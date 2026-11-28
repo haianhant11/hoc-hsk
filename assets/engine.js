@@ -730,6 +730,10 @@ function wbFindItem(d,key){
     if(!it)return null;
     if(ex.type==='fill-tone')return{answer:it.answer,display:WB_TONE_MARKS[it.answer],type:ex.type};
     if(ex.type==='fill-initial'||ex.type==='fill-final')return{answer:it.answer,display:it.full||it.answer,type:ex.type};
+    if(ex.type==='picture-mcq'){
+      const dlg=(ex.dialogues||[])[+it.answer-1]||'';
+      return{answer:String(it.answer),display:dlg,type:ex.type};
+    }
     if(it.options&&/^[A-D]$/.test(String(it.answer))){
       const idx='ABCD'.indexOf(it.answer);
       return{answer:it.options[idx],display:it.options[idx],type:ex.type};
@@ -890,6 +894,14 @@ function wbFeedbackHTML(ans){
 function wbOptsHTML(key,ans,options){
   return '<div class="wb-opts">'+options.map(function(o,i){return '<button class="wb-opt'+wbOptClass(ans,o)+'" data-wb-opt="'+key+'" data-val="'+esc(o)+'"'+(ans?' disabled':'')+'><span class="ans-num">'+String.fromCharCode(65+i)+'</span><span>'+esc(o)+'</span></button>';}).join('')+'</div>';
 }
+var WB_NUM_MARKS=['①','②','③','④'];
+function wbDialoguesHTML(ex){
+  if(!ex.dialogues||!ex.dialogues.length)return '';
+  return '<div class="wb-list">'+ex.dialogues.map(function(dg){return '<div class="wb-list-item"><span class="wb-text">'+esc(dg)+'</span></div>';}).join('')+'</div>';
+}
+function wbNumPickerHTML(key,ans,n){
+  return '<div class="wb-tone-row">'+WB_NUM_MARKS.slice(0,n).map(function(c,i){return '<button class="wb-opt'+wbOptClass(ans,String(i+1))+'" data-wb-opt="'+key+'" data-val="'+(i+1)+'" title="Hội thoại '+(i+1)+'"'+(ans?' disabled':'')+'><span>'+c+'</span></button>';}).join('')+'</div>';
+}
 function wbItemHTML(d,ex,it,row){
   const key='ex'+ex.no+'-'+it.no;
   const ans=wbState.answers[key];
@@ -913,7 +925,7 @@ function wbItemHTML(d,ex,it,row){
   }else if(ex.type==='picture-mcq'){
     head+='</div>';
     const pic='assets/workbook-photos/wb-l'+wbState.lesson+'-'+ex.no+'-'+it.no+'.jpg';
-    body='<div class="wb-pic"><img src="'+pic+'" alt="Hình minh họa câu '+it.no+'" loading="lazy"></div>'+wbOptsHTML(key,ans,it.options);
+    body='<div class="wb-pic"><img src="'+pic+'" alt="Hình minh họa câu '+it.no+'" loading="lazy"></div>'+wbNumPickerHTML(key,ans,(ex.dialogues||[]).length);
   }else{
     head+='</div>';
   }
@@ -949,10 +961,11 @@ function wbExerciseItemsHTML(d,ex){
     return '<div class="wb-grid wb-grid-choose" data-cols="'+wbCols(ex,2)+'">'+items.map(function(it){return wbItemHTML(d,ex,it);}).join('')+'</div>';
   }
   if(ex.type==='picture-mcq'){
+    const dlg=wbDialoguesHTML(ex);
     if(ex.layout==='picture-row'){
-      return '<div class="wb-grid wb-grid-picrow" data-cols="'+wbCols(ex,3)+'" data-layout="picture-row">'+items.map(function(it){return wbItemHTML(d,ex,it);}).join('')+'</div>';
+      return dlg+'<div class="wb-grid wb-grid-picrow" data-cols="'+wbCols(ex,3)+'" data-layout="picture-row">'+items.map(function(it){return wbItemHTML(d,ex,it);}).join('')+'</div>';
     }
-    return items.map(function(it){return wbItemHTML(d,ex,it,true);}).join('');
+    return dlg+items.map(function(it){return wbItemHTML(d,ex,it,true);}).join('');
   }
   return items.map(function(it){return wbItemHTML(d,ex,it,true);}).join('');
 }

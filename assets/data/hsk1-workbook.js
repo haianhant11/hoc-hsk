@@ -460,38 +460,28 @@ var workbook1 = {
           345.01,
           348.76
         ],
+        "dialogues": [
+          "① A：你好！ B：你好！",
+          "② A：你好！ B：你们好！",
+          "③ A：谢谢！ B：不客气！"
+        ],
         "items": [
           {
             "no": 1,
             "pictureDesc": "một người đàn ông vẫy tay chào một phụ nữ ở quầy lễ tân",
-            "options": [
-              "① A：你好！ B：你好！",
-              "② A：你好！ B：你们好！",
-              "③ A：谢谢！ B：不客气！"
-            ],
-            "answer": "A",
+            "answer": "1",
             "confidence": "high"
           },
           {
             "no": 2,
             "pictureDesc": "một người đỡ một người bị ngã trên sân băng",
-            "options": [
-              "① A：你好！ B：你好！",
-              "② A：你好！ B：你们好！",
-              "③ A：谢谢！ B：不客气！"
-            ],
-            "answer": "C",
+            "answer": "3",
             "confidence": "high"
           },
           {
             "no": 3,
             "pictureDesc": "một người đàn ông cầm sách đỏ đối diện một phụ nữ và một thanh niên",
-            "options": [
-              "① A：你好！ B：你好！",
-              "② A：你好！ B：你们好！",
-              "③ A：谢谢！ B：不客气！"
-            ],
-            "answer": "B",
+            "answer": "2",
             "confidence": "high"
           }
         ]
@@ -782,46 +772,36 @@ var workbook1 = {
           210.11,
           213.95
         ],
+        "dialogues": [
+          "① A：老师，再见！ B：再见！",
+          "② A：对不起。 B：没关系。",
+          "③ A：很高兴认识你。 B：认识你我也很高兴。",
+          "④ A：大家好，我叫白家月。 B：白家月，你好。"
+        ],
         "items": [
           {
             "no": 1,
-            "pictureDesc": "hai người đàn ông bắt tay (học trò chào tạm biệt thầy)",
-            "options": [
-              "老师，再见！",
-              "再见！"
-            ],
-            "answer": "A",
-            "confidence": "medium"
+            "pictureDesc": "hai người đàn ông mặc vest bắt tay",
+            "answer": "3",
+            "confidence": "high"
           },
           {
             "no": 2,
             "pictureDesc": "hai nữ sinh đồng phục vẫy tay chào một cô giáo (quay lưng)",
-            "options": [
-              "对不起。",
-              "没关系。"
-            ],
-            "answer": "A",
-            "confidence": "low"
+            "answer": "1",
+            "confidence": "high"
           },
           {
             "no": 3,
-            "pictureDesc": "một phụ nữ tóc vàng cười, ngoài trời",
-            "options": [
-              "很高兴认识你。",
-              "认识你我也很高兴。"
-            ],
-            "answer": "A",
-            "confidence": "medium"
+            "pictureDesc": "một phụ nữ tóc vàng, ảnh chân dung cười nhìn máy ảnh",
+            "answer": "4",
+            "confidence": "high"
           },
           {
             "no": 4,
             "pictureDesc": "một phụ nữ và một người đàn ông ngồi sát nhau trò chuyện",
-            "options": [
-              "大家好，我叫白家月。",
-              "白家月，你好。"
-            ],
-            "answer": "B",
-            "confidence": "medium"
+            "answer": "2",
+            "confidence": "high"
           }
         ]
       }
@@ -1150,46 +1130,36 @@ var workbook1 = {
           233.98,
           237.69
         ],
+        "dialogues": [
+          "① A：我是法国人。 B：我也是法国人。",
+          "② A：这是我女朋友。 B：你好，很高兴认识你。",
+          "③ A：王老师是你的中文老师吗？ B：是的。",
+          "④ A：喂，你工作忙吗？ B：我工作不忙。"
+        ],
         "items": [
           {
             "no": 1,
             "pictureDesc": "một cô giáo đứng trước bảng đen",
-            "options": [
-              "我是法国人。",
-              "我也是法国人。"
-            ],
-            "answer": "A",
-            "confidence": "medium"
+            "answer": "3",
+            "confidence": "high"
           },
           {
             "no": 2,
             "pictureDesc": "một người đàn ông đang nghe điện thoại (doanh nhân)",
-            "options": [
-              "这是我女朋友。",
-              "你好，很高兴认识你。"
-            ],
-            "answer": "A",
-            "confidence": "medium"
+            "answer": "4",
+            "confidence": "high"
           },
           {
             "no": 3,
             "pictureDesc": "hành khách trên máy bay",
-            "options": [
-              "王老师是你的中文老师吗？",
-              "是的。"
-            ],
-            "answer": "A",
-            "confidence": "medium"
+            "answer": "1",
+            "confidence": "high"
           },
           {
             "no": 4,
-            "pictureDesc": "một phụ nữ mặc vest bắt tay một cặp đôi (gặp gỡ công việc)",
-            "options": [
-              "喂，你工作忙吗？",
-              "我工作不忙。"
-            ],
-            "answer": "A",
-            "confidence": "medium"
+            "pictureDesc": "một người đàn ông giới thiệu bạn gái với một phụ nữ mặc vest, bắt tay",
+            "answer": "2",
+            "confidence": "high"
           }
         ]
       }
@@ -2766,9 +2736,9 @@ var workbook1 = {
           "partNo": 1,
           "question": "听短语，选择正确图片。",
           "options": [
-            "书",
+            "两本书",
             "电话",
-            "书"
+            "一本书"
           ],
           "answer": "C",
           "confidence": "medium",
@@ -3677,8 +3647,8 @@ var workbook1 = {
           "question": "听短语，选择正确图片。",
           "options": [
             "画画",
-            "学习",
-            "学习"
+            "用电脑学习",
+            "在图书馆学习"
           ],
           "answer": "C",
           "confidence": "high",
