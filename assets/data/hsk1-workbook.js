@@ -465,8 +465,9 @@ var workbook1 = {
             "no": 1,
             "pictureDesc": "một người đàn ông vẫy tay chào một phụ nữ ở quầy lễ tân",
             "options": [
-              "你好！",
-              "你们好！"
+              "① A：你好！ B：你好！",
+              "② A：你好！ B：你们好！",
+              "③ A：谢谢！ B：不客气！"
             ],
             "answer": "A",
             "confidence": "high"
@@ -475,20 +476,22 @@ var workbook1 = {
             "no": 2,
             "pictureDesc": "một người đỡ một người bị ngã trên sân băng",
             "options": [
-              "你好！",
-              "你们好！"
+              "① A：你好！ B：你好！",
+              "② A：你好！ B：你们好！",
+              "③ A：谢谢！ B：不客气！"
             ],
-            "answer": "B",
+            "answer": "C",
             "confidence": "high"
           },
           {
             "no": 3,
             "pictureDesc": "một người đàn ông cầm sách đỏ đối diện một phụ nữ và một thanh niên",
             "options": [
-              "谢谢！",
-              "不客气！"
+              "① A：你好！ B：你好！",
+              "② A：你好！ B：你们好！",
+              "③ A：谢谢！ B：不客气！"
             ],
-            "answer": "A",
+            "answer": "B",
             "confidence": "high"
           }
         ]
