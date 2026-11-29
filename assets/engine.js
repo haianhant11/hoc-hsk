@@ -642,6 +642,7 @@ let wbTopArmed=false;
 function wbLessonData(){try{if(typeof workbook1==='undefined')return null;return workbook1[String(lessons[activeLesson].num)]||null;}catch(e){return null;}}
 function wbHasData(){return !!wbLessonData();}
 function wbAudioSrc(){const d=wbLessonData();return d?('assets/audio/h1/'+d.audio):'';}
+function wbMoniAudioSrc(d){return 'assets/audio/h1/'+((d.listening&&d.listening.audio)||d.audio);}
 function wbTopAudio(){try{var p=document.getElementById('workbookPanel');return p?p.querySelector('audio.orig-audio'):null;}catch(e){return null;}}
 function wbWireTopAudio(){
   var a=wbTopAudio();
@@ -680,6 +681,8 @@ function wbPlaySegment(src,start,end){
     };
     if(a.getAttribute('src')!==src){
       a.src=src;
+      var lbl=a.parentElement?a.parentElement.querySelector('.orig-audio-label'):null;
+      if(lbl)lbl.textContent='Nghe toàn bài · '+src.split('/').pop();
       a.addEventListener('loadedmetadata',playFrom,{once:true});
       try{a.load();}catch(e){}
     }else if(a.readyState<1){
@@ -744,13 +747,13 @@ function wbFindItem(d,key){
     const it=(d.listening?d.listening.items:[]).find(function(x){return x.no===+key.slice(4);});
     if(!it)return null;
     const idx='ABCD'.indexOf(it.answer);
-    return{answer:it.options[idx],display:it.options[idx],type:'moni'};
+    return{answer:it.options[idx],display:it.answer+' · '+it.options[idx],type:'moni'};
   }
   if(key.indexOf('read-')===0){
     const it=(d.reading?d.reading.items:[]).find(function(x){return x.no===+key.slice(5);});
     if(!it)return null;
     const idx='ABCD'.indexOf(it.answer);
-    return{answer:it.options[idx],display:it.options[idx],type:'moni'};
+    return{answer:it.options[idx],display:it.answer+' · '+it.options[idx],type:'moni'};
   }
   return null;
 }
@@ -782,8 +785,7 @@ function wbUpdateScore(){
 function wbMarkAnswered(btn,key){
   const box=document.querySelector('[data-wb-item="'+key+'"]');
   if(box){
-    box.querySelectorAll('button[data-wb-opt],button[data-wb-tone],button[data-wb-check]').forEach(function(b){b.disabled=true;});
-    const inp=box.querySelector('input.wb-input');if(inp)inp.disabled=true;
+    box.querySelectorAll('button[data-wb-opt],button[data-wb-tone]').forEach(function(b){b.classList.remove('wb-chosen');});
   }
   if(btn)btn.classList.add('wb-chosen');
 }
@@ -799,7 +801,7 @@ function wbMarkItem(btn,key,correct,correctAnswer){
   if(btn)btn.classList.add(correct?'wb-chosen-ok':'wb-chosen-bad');
 }
 function wbAnswerOpt(btn,key,val){
-  if(!wbState||wbState.answers[key])return;
+  if(!wbState||wbState.checked)return;
   const d=wbLessonData();if(!d)return;
   const found=wbFindItem(d,key);if(!found)return;
   const correct=val===found.answer;
@@ -808,7 +810,7 @@ function wbAnswerOpt(btn,key,val){
   wbUpdateScore();
 }
 function wbAnswerTone(btn,key,val){
-  if(!wbState||wbState.answers[key])return;
+  if(!wbState||wbState.checked)return;
   const d=wbLessonData();if(!d)return;
   const found=wbFindItem(d,key);if(!found)return;
   const correct=String(val)===String(found.answer);
@@ -817,7 +819,7 @@ function wbAnswerTone(btn,key,val){
   wbUpdateScore();
 }
 function wbCheckFill(key){
-  if(!wbState||wbState.answers[key])return;
+  if(!wbState||wbState.checked)return;
   const d=wbLessonData();if(!d)return;
   const found=wbFindItem(d,key);if(!found)return;
   const inp=document.getElementById('wb-in-'+key);
@@ -891,16 +893,34 @@ function wbFeedbackHTML(ans){
   if(!(ans&&wbState.checked))return '';
   return ans.correct?'<span class="wb-ok">✓ Đúng rồi!</span>':'<span class="wb-bad">✗ Chưa đúng. Đáp án: <strong>'+esc(ans.correctAnswer)+'</strong></span>';
 }
-function wbOptsHTML(key,ans,options){
-  return '<div class="wb-opts">'+options.map(function(o,i){return '<button class="wb-opt'+wbOptClass(ans,o)+'" data-wb-opt="'+key+'" data-val="'+esc(o)+'"'+(ans?' disabled':'')+'><span class="ans-num">'+String.fromCharCode(65+i)+'</span><span>'+esc(o)+'</span></button>';}).join('')+'</div>';
+function wbOptsHTML(key,ans,options,optPy){
+  return '<div class="wb-opts">'+options.map(function(o,i){return '<button class="wb-opt'+wbOptClass(ans,o)+'" data-wb-opt="'+key+'" data-val="'+esc(o)+'"'+(wbState.checked?' disabled':'')+'><span class="ans-num">'+String.fromCharCode(65+i)+'</span><span>'+(optPy&&optPy[i]?rubyLine(o,optPy[i]):esc(o))+'</span></button>';}).join('')+'</div>';
 }
 var WB_NUM_MARKS=['①','②','③','④'];
 function wbDialoguesHTML(ex){
   if(!ex.dialogues||!ex.dialogues.length)return '';
-  return '<div class="wb-list">'+ex.dialogues.map(function(dg){return '<div class="wb-list-item"><span class="wb-text">'+esc(dg)+'</span></div>';}).join('')+'</div>';
+  return '<div>'+ex.dialogues.map(function(dg,i){return '<p class="wb-passage">'+(ex.dlgPy&&ex.dlgPy[i]?rubyLine(dg,ex.dlgPy[i]):esc(dg))+'</p>';}).join('')+'</div>';
+}
+function wbPicOptsHTML(key,ans,it){
+  return '<div class="wb-grid wb-grid-pic" data-cols="'+it.pictures.length+'">'+it.pictures.map(function(src,i){
+    const L='ABCD'[i];
+    return '<button class="wb-opt wb-pic-opt'+wbOptClass(ans,it.options[i])+'" data-wb-opt="'+key+'" data-val="'+esc(it.options[i])+'"'+(wbState.checked?' disabled':'')+'><img src="'+src+'" alt="'+esc(((it.picAlts||[])[i])||('Hình '+L))+'" loading="lazy"><span class="ans-num">'+L+'</span></button>';
+  }).join('')+'</div>';
+}
+function wbSharedPicsHTML(pictures,picAlts){
+  return '<div class="wb-grid wb-grid-pic" data-cols="'+pictures.length+'">'+pictures.map(function(src,i){
+    const L='ABCD'[i];
+    return '<div class="wb-pic"><img src="'+src+'" alt="'+esc(((picAlts||[])[i])||('Hình '+L))+'" loading="lazy"><div class="wb-pic-lbl">'+L+'</div></div>';
+  }).join('')+'</div>';
+}
+function wbLetterOptsHTML(key,ans,it){
+  return '<div class="wb-tone-row">'+it.options.map(function(o,i){
+    const L='ABCD'[i];
+    return '<button class="wb-opt'+wbOptClass(ans,o)+'" data-wb-opt="'+key+'" data-val="'+esc(o)+'"'+(wbState.checked?' disabled':'')+'><span class="ans-num">'+L+'</span></button>';
+  }).join('')+'</div>';
 }
 function wbNumPickerHTML(key,ans,n){
-  return '<div class="wb-tone-row">'+WB_NUM_MARKS.slice(0,n).map(function(c,i){return '<button class="wb-opt'+wbOptClass(ans,String(i+1))+'" data-wb-opt="'+key+'" data-val="'+(i+1)+'" title="Hội thoại '+(i+1)+'"'+(ans?' disabled':'')+'><span>'+c+'</span></button>';}).join('')+'</div>';
+  return '<div class="wb-tone-row">'+WB_NUM_MARKS.slice(0,n).map(function(c,i){return '<button class="wb-opt'+wbOptClass(ans,String(i+1))+'" data-wb-opt="'+key+'" data-val="'+(i+1)+'" title="Hội thoại '+(i+1)+'"'+(wbState.checked?' disabled':'')+'><span>'+c+'</span></button>';}).join('')+'</div>';
 }
 function wbItemHTML(d,ex,it,row){
   const key='ex'+ex.no+'-'+it.no;
@@ -915,10 +935,10 @@ function wbItemHTML(d,ex,it,row){
   let body='';
   if(ex.type==='fill-initial'||ex.type==='fill-final'){
     head+='<span class="wb-printed">'+esc(it.printed)+'</span></div>';
-    body='<div class="wb-fill-row"><input id="wb-in-'+key+'" class="wb-input" placeholder="'+(ex.type==='fill-initial'?'thanh mẫu':'vận mẫu')+'" autocomplete="off"'+(ans?' disabled value="'+esc(ans.given)+'"':'')+'><button class="action wb-check wb-check-mini" data-wb-check="'+key+'" aria-label="Xong"'+(ans?' disabled':'')+'>✓</button></div>';
+    body='<div class="wb-fill-row"><input id="wb-in-'+key+'" class="wb-input" placeholder="'+(ex.type==='fill-initial'?'thanh mẫu':'vận mẫu')+'" autocomplete="off"'+(ans?' value="'+esc(ans.given)+'"':'')+(wbState.checked?' disabled':'')+'><button class="action wb-check wb-check-mini" data-wb-check="'+key+'" aria-label="Xong"'+(wbState.checked?' disabled':'')+'>✓</button></div>';
   }else if(ex.type==='fill-tone'){
     head+='<span class="wb-printed">'+esc(it.printed)+'</span></div>';
-    body='<div class="wb-tone-row">'+[1,2,3,4].map(function(t){return '<button class="wb-tone-btn'+wbOptClass(ans,WB_TONE_MARKS[t])+'" data-wb-tone="'+key+'" data-val="'+t+'" title="Thanh '+t+'"'+(ans?' disabled':'')+'>'+wbToneSVG(t)+'</button>';}).join('')+'</div>';
+    body='<div class="wb-tone-row">'+[1,2,3,4].map(function(t){return '<button class="wb-tone-btn'+wbOptClass(ans,WB_TONE_MARKS[t])+'" data-wb-tone="'+key+'" data-val="'+t+'" title="Thanh '+t+'"'+(wbState.checked?' disabled':'')+'>'+wbToneSVG(t)+'</button>';}).join('')+'</div>';
   }else if(ex.type==='choose-syllable'||ex.type==='choose-word'){
     head+='</div>';
     body=wbOptsHTML(key,ans,it.options);
@@ -969,26 +989,34 @@ function wbExerciseItemsHTML(d,ex){
   }
   return items.map(function(it){return wbItemHTML(d,ex,it,true);}).join('');
 }
-function wbMoniListenHTML(d,it,showPicDesc){
+function wbMoniListenHTML(d,it,ownPics){
   const key='lis-'+it.no;
   const ans=wbState.answers[key];
   let h='<div class="wb-item" data-wb-item="'+key+'">';
   h+='<div class="wb-item-head"><span class="wb-item-no">'+it.no+'.</span></div>';
-  if(showPicDesc&&it.pictureDesc)h+='<p class="wb-picdesc">'+esc(it.pictureDesc)+'</p>';
-  h+=wbOptsHTML(key,ans,it.options);
+  if(it.pictures){
+    h+=ownPics?wbPicOptsHTML(key,ans,it):wbLetterOptsHTML(key,ans,it);
+  }else{
+    if(ownPics&&it.pictureDesc)h+='<p class="wb-picdesc">'+esc(it.pictureDesc)+'</p>';
+    h+=wbOptsHTML(key,ans,it.options,it.optPy);
+  }
   h+='<div class="wb-feedback">'+wbFeedbackHTML(ans)+'</div>';
   h+='</div>';
   return h;
 }
-function wbMoniReadHTML(d,it,groupBody,showOptionsDesc){
+function wbMoniReadHTML(d,it,groupBody,ownPics){
   const key='read-'+it.no;
   const ans=wbState.answers[key];
   let h='<div class="wb-item" data-wb-item="'+key+'">';
   h+='<div class="wb-item-head"><span class="wb-item-no">'+it.no+'.</span></div>';
-  if(it.passage)h+='<p class="wb-passage">'+esc(it.passage)+'</p>';
-  if(it.question&&it.question!==groupBody)h+='<p class="wb-question">'+esc(it.question)+'</p>';
-  if(showOptionsDesc&&it.optionsDesc)h+='<p class="wb-picdesc">'+esc(it.optionsDesc)+'</p>';
-  h+=wbOptsHTML(key,ans,it.options);
+  if(it.passage)h+='<p class="wb-passage">'+(it.py?rubyLine(it.passage,it.py):esc(it.passage))+'</p>';
+  if(it.question&&it.question!==groupBody)h+='<p class="wb-question">'+(it.qpy?rubyLine(it.question,it.qpy):esc(it.question))+'</p>';
+  if(it.pictures){
+    h+=ownPics?wbPicOptsHTML(key,ans,it):wbLetterOptsHTML(key,ans,it);
+  }else{
+    if(ownPics&&it.optionsDesc)h+='<p class="wb-picdesc">'+esc(it.optionsDesc)+'</p>';
+    h+=wbOptsHTML(key,ans,it.options,it.optPy);
+  }
   h+='<div class="wb-feedback">'+wbFeedbackHTML(ans)+'</div>';
   h+='</div>';
   return h;
@@ -1027,15 +1055,18 @@ function wbPanelHTML(l,d){
     });
   }
   if(d.listening){
+    if(d.exercises)h+='<div class="wb-part"><div class="wb-part-title">模拟测练 · Luyện tập mô phỏng</div></div>';
     h+='<article class="grammar-card wb-ex"><div class="grammar-title">'+esc(d.listening.part)+' <span style="font-weight:600;color:var(--muted);font-size:.95rem">('+esc(d.listening.partVi)+')</span>'+(d.listening.track?' <span style="font-weight:600;color:var(--muted);font-size:.95rem">♪ '+esc(d.listening.track)+'</span>':'')+'</div><div class="grammar-body">';
     d.listening.parts.forEach(function(part){
       const items=d.listening.items.filter(function(it){return it.partNo===part.partNo;});
       const nos=items.map(function(it){return it.no;});
       const lo=Math.min.apply(null,nos),hi=Math.max.apply(null,nos);
       const sharedPic=items.length>0&&items.every(function(it){return it.pictureDesc&&it.pictureDesc===items[0].pictureDesc;});
+      const sharedPics=items.length>0&&items.every(function(it){return it.pictures&&items[0].pictures&&it.pictures.join('|')===items[0].pictures.join('|');});
       h+='<div class="wb-part"><div class="wb-part-head"><div class="wb-part-ord">'+esc(wbPartOrd(part.partNo))+'</div><div class="wb-part-title">'+esc(part.instruction)+'</div><p class="wb-note">'+esc(part.instructionVi)+'</p>';
-      if(sharedPic)h+='<p class="wb-picdesc">'+esc(items[0].pictureDesc)+'</p>';
-      h+='<button class="py-mixer-listen is-primary" data-wb-play data-src="'+wbAudioSrc()+'" data-start="'+part.audioRange[0]+'" data-end="'+part.audioRange[1]+'">▶ Nghe (Câu '+lo+'-'+hi+')</button></div>';
+      if(sharedPics)h+=wbSharedPicsHTML(items[0].pictures,items[0].picAlts);
+      else if(sharedPic)h+='<p class="wb-picdesc">'+esc(items[0].pictureDesc)+'</p>';
+      h+='<button class="py-mixer-listen is-primary" data-wb-play data-src="'+wbMoniAudioSrc(d)+'" data-start="'+part.audioRange[0]+'" data-end="'+part.audioRange[1]+'">▶ Nghe (Câu '+lo+'-'+hi+')</button></div>';
       h+=wbExampleHTML(part.example);
       items.forEach(function(it){h+=wbMoniListenHTML(d,it,!sharedPic);});
       h+='</div>';
@@ -1048,8 +1079,10 @@ function wbPanelHTML(l,d){
       const items=d.reading.items.filter(function(it){return it.partNo===part.partNo;});
       const groupBody=wbStripPartPrefix(part.instruction);
       const sharedDesc=items.length>0&&items.every(function(it){return it.optionsDesc&&it.optionsDesc===items[0].optionsDesc;});
+      const sharedPics=items.length>0&&items.every(function(it){return it.pictures&&items[0].pictures&&it.pictures.join('|')===items[0].pictures.join('|');});
       h+='<div class="wb-part"><div class="wb-part-head"><div class="wb-part-ord">'+esc(wbPartOrd(part.partNo))+'</div><div class="wb-part-title">'+esc(part.instruction)+'</div><p class="wb-note">'+esc(part.instructionVi)+'</p>';
-      if(sharedDesc)h+='<p class="wb-picdesc">'+esc(items[0].optionsDesc)+'</p>';
+      if(sharedPics)h+=wbSharedPicsHTML(items[0].pictures,items[0].picAlts);
+      else if(sharedDesc)h+='<p class="wb-picdesc">'+esc(items[0].optionsDesc)+'</p>';
       h+='</div>';
       h+=wbExampleHTML(part.example);
       items.forEach(function(it){h+=wbMoniReadHTML(d,it,groupBody,!sharedDesc);});

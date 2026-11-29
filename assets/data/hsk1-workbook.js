@@ -465,6 +465,28 @@ var workbook1 = {
           "② A：你好！ B：你们好！",
           "③ A：谢谢！ B：不客气！"
         ],
+        "dlgPy": [
+          [
+            "nǐ",
+            "hǎo",
+            "nǐ",
+            "hǎo"
+          ],
+          [
+            "nǐ",
+            "hǎo",
+            "nǐ",
+            "men",
+            "hǎo"
+          ],
+          [
+            "xiè",
+            "xiè",
+            "bú",
+            "kè",
+            "qi"
+          ]
+        ],
         "items": [
           {
             "no": 1,
@@ -777,6 +799,55 @@ var workbook1 = {
           "② A：对不起。 B：没关系。",
           "③ A：很高兴认识你。 B：认识你我也很高兴。",
           "④ A：大家好，我叫白家月。 B：白家月，你好。"
+        ],
+        "dlgPy": [
+          [
+            "lǎo",
+            "shī",
+            "zài",
+            "jiàn",
+            "zài",
+            "jiàn"
+          ],
+          [
+            "duì",
+            "bù",
+            "qǐ",
+            "méi",
+            "guān",
+            "xi"
+          ],
+          [
+            "hěn",
+            "gāo",
+            "xìng",
+            "rèn",
+            "shi",
+            "nǐ",
+            "rèn",
+            "shi",
+            "nǐ",
+            "wǒ",
+            "yě",
+            "hěn",
+            "gāo",
+            "xìng"
+          ],
+          [
+            "dà",
+            "jiā",
+            "hǎo",
+            "wǒ",
+            "jiào",
+            "bái",
+            "jiā",
+            "yuè",
+            "bái",
+            "jiā",
+            "yuè",
+            "nǐ",
+            "hǎo"
+          ]
         ],
         "items": [
           {
@@ -1136,6 +1207,65 @@ var workbook1 = {
           "③ A：王老师是你的中文老师吗？ B：是的。",
           "④ A：喂，你工作忙吗？ B：我工作不忙。"
         ],
+        "dlgPy": [
+          [
+            "wǒ",
+            "shì",
+            "fǎ",
+            "guó",
+            "rén",
+            "wǒ",
+            "yě",
+            "shì",
+            "fǎ",
+            "guó",
+            "rén"
+          ],
+          [
+            "zhè",
+            "shì",
+            "wǒ",
+            "nǚ",
+            "péng",
+            "you",
+            "nǐ",
+            "hǎo",
+            "hěn",
+            "gāo",
+            "xìng",
+            "rèn",
+            "shi",
+            "nǐ"
+          ],
+          [
+            "wáng",
+            "lǎo",
+            "shī",
+            "shì",
+            "nǐ",
+            "de",
+            "zhōng",
+            "wén",
+            "lǎo",
+            "shī",
+            "ma",
+            "shì",
+            "de"
+          ],
+          [
+            "wèi",
+            "nǐ",
+            "gōng",
+            "zuò",
+            "máng",
+            "ma",
+            "wǒ",
+            "gōng",
+            "zuò",
+            "bù",
+            "máng"
+          ]
+        ],
         "items": [
           {
             "no": 1,
@@ -1418,7 +1548,1091 @@ var workbook1 = {
           }
         ]
       }
-    ]
+    ],
+    "listening": {
+      "part": "一、听力",
+      "partVi": "Phần nghe",
+      "track": "4-3",
+      "audio": "h1-mn-4.mp3",
+      "parts": [
+        {
+          "partNo": 1,
+          "instruction": "第1—3题：听短语，选择正确图片。每题听两次。",
+          "instructionVi": "Câu 1-3: Nghe và chọn hình ảnh phù hợp với nội dung nghe được. Mỗi câu nghe hai lần。",
+          "audioRange": [
+            46.32,
+            86.28
+          ],
+          "example": {
+            "question": "三个苹果",
+            "pinyin": "sān gè píngguǒ",
+            "options": [
+              "一摞书",
+              "笔记本电脑",
+              "三个苹果"
+            ],
+            "answer": "C"
+          }
+        },
+        {
+          "partNo": 2,
+          "instruction": "第4—5题：听问题，选择正确回答。每题听两次。",
+          "instructionVi": "Câu 4-5: Nghe câu hỏi, chọn câu trả lời đúng. Mỗi câu nghe hai lần。",
+          "audioRange": [
+            144.22,
+            175.37
+          ],
+          "example": {
+            "question": "今天天气怎么样？",
+            "pinyin": "Jīntiān tiānqì zěnmeyàng?",
+            "options": [
+              "非常热",
+              "很好听",
+              "在喝水"
+            ],
+            "answer": "A"
+          }
+        },
+        {
+          "partNo": 3,
+          "instruction": "第6—8题：听对话，选择最匹配的图片。每题听两次。",
+          "instructionVi": "Câu 6-8: Nghe và chọn hình ảnh phù hợp nhất với hội thoại nghe được. Mỗi câu nghe hai lần。",
+          "audioRange": [
+            244.79,
+            332.35
+          ],
+          "example": {
+            "question": "女：你好！男：你好！很高兴认识你。",
+            "pinyin": "Nǚ: Nǐ hǎo! Nán: Nǐ hǎo! Hěn gāoxìng rènshi nǐ.",
+            "options": [
+              "握手",
+              "小女孩",
+              "一男一女",
+              "老师"
+            ],
+            "answer": "A"
+          }
+        },
+        {
+          "partNo": 4,
+          "instruction": "第9—10题：听句子和问题，选择正确答案。每题听两次。",
+          "instructionVi": "Câu 9-10: Nghe và chọn đáp án đúng. Mỗi câu nghe hai lần。",
+          "audioRange": [
+            414.09,
+            474.31
+          ],
+          "example": {
+            "question": "下午我去超市，我想买一些水果。问：说话人下午去哪里？",
+            "pinyin": "Xiàwǔ wǒ qù chāoshì, wǒ xiǎng mǎi yìxiē shuǐguǒ. Shuōhuàrén xiàwǔ qù nǎlǐ?",
+            "options": [
+              "超市",
+              "医院",
+              "学校"
+            ],
+            "answer": "A"
+          }
+        }
+      ],
+      "items": [
+        {
+          "no": 1,
+          "partNo": 1,
+          "question": "听短语，选择正确图片。",
+          "options": [
+            "工人",
+            "老师",
+            "小孩子"
+          ],
+          "answer": "B",
+          "confidence": "high",
+          "hasPicture": true,
+          "pictureDesc": "A: người đàn ông đội mũ bảo hộ, mặc áo phản quang màu cam, đứng trước xe tải màu xanh lá; B: cô giáo đứng trong lớp học, có bàn học sinh; C: em bé gái đội mũ, mặc đồ vàng, đang ngồi trên giường",
+          "optPy": [
+            [
+              "gōng",
+              "rén"
+            ],
+            [
+              "lǎo",
+              "shī"
+            ],
+            [
+              "xiǎo",
+              "hái",
+              "zi"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l4-q1-a.jpg",
+            "assets/workbook-photos/moni/moni-l4-q1-b.jpg",
+            "assets/workbook-photos/moni/moni-l4-q1-c.jpg"
+          ],
+          "picAlts": [
+            "A: người đàn ông đội mũ bảo hộ, mặc áo phản quang màu cam, đứng trước xe tải màu xanh lá",
+            "B: cô giáo đứng trong lớp học, có bàn học sinh",
+            "C: em bé gái đội mũ, mặc đồ vàng, đang ngồi trên giường"
+          ]
+        },
+        {
+          "no": 2,
+          "partNo": 1,
+          "question": "听短语，选择正确图片。",
+          "options": [
+            "不高兴的女孩",
+            "生气的男孩",
+            "很高兴的女人"
+          ],
+          "answer": "C",
+          "confidence": "high",
+          "hasPicture": true,
+          "pictureDesc": "A: cô gái trẻ mặt buồn, bĩu môi; B: cậu bé mặt giận dữ, nhăn nhó; C: hai phụ nữ trẻ đang cười rất vui vẻ, khoác vai nhau",
+          "optPy": [
+            [
+              "bù",
+              "gāo",
+              "xìng",
+              "de",
+              "nǚ",
+              "hái"
+            ],
+            [
+              "shēng",
+              "qì",
+              "de",
+              "nán",
+              "hái"
+            ],
+            [
+              "hěn",
+              "gāo",
+              "xìng",
+              "de",
+              "nǚ",
+              "rén"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l4-q2-a.jpg",
+            "assets/workbook-photos/moni/moni-l4-q2-b.jpg",
+            "assets/workbook-photos/moni/moni-l4-q2-c.jpg"
+          ],
+          "picAlts": [
+            "A: cô gái trẻ mặt buồn, bĩu môi",
+            "B: cậu bé mặt giận dữ, nhăn nhó",
+            "C: hai phụ nữ trẻ đang cười rất vui vẻ, khoác vai nhau"
+          ]
+        },
+        {
+          "no": 3,
+          "partNo": 1,
+          "question": "听短语，选择正确图片。",
+          "options": [
+            "三个孩子",
+            "两个孩子",
+            "两个杯子"
+          ],
+          "answer": "B",
+          "confidence": "high",
+          "hasPicture": true,
+          "pictureDesc": "A: ba đứa trẻ đang chơi cùng nhau; B: hai đứa trẻ đang nằm sấp, chống cằm; C: hai chiếc cốc trắng",
+          "optPy": [
+            [
+              "sān",
+              "gè",
+              "hái",
+              "zi"
+            ],
+            [
+              "liǎng",
+              "gè",
+              "hái",
+              "zi"
+            ],
+            [
+              "liǎng",
+              "gè",
+              "bēi",
+              "zi"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l4-q3-a.jpg",
+            "assets/workbook-photos/moni/moni-l4-q3-b.jpg",
+            "assets/workbook-photos/moni/moni-l4-q3-c.jpg"
+          ],
+          "picAlts": [
+            "A: ba đứa trẻ đang chơi cùng nhau",
+            "B: hai đứa trẻ đang nằm sấp, chống cằm",
+            "C: hai chiếc cốc trắng"
+          ]
+        },
+        {
+          "no": 4,
+          "partNo": 2,
+          "question": "听问题，选择正确回答。",
+          "options": [
+            "十人",
+            "20个",
+            "三口人"
+          ],
+          "answer": "B",
+          "confidence": "medium",
+          "hasPicture": false,
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "shí",
+              "rén"
+            ],
+            [
+              "gè"
+            ],
+            [
+              "sān",
+              "kǒu",
+              "rén"
+            ]
+          ]
+        },
+        {
+          "no": 5,
+          "partNo": 2,
+          "question": "听问题，选择正确回答。",
+          "options": [
+            "大",
+            "12岁",
+            "两千"
+          ],
+          "answer": "B",
+          "confidence": "high",
+          "hasPicture": false,
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "dà"
+            ],
+            [
+              "suì"
+            ],
+            [
+              "liǎng",
+              "qiān"
+            ]
+          ]
+        },
+        {
+          "no": 6,
+          "partNo": 3,
+          "question": "听对话，选择最匹配的图片。",
+          "options": [
+            "握手",
+            "小女孩",
+            "一男一女",
+            "老师"
+          ],
+          "answer": "D",
+          "confidence": "high",
+          "hasPicture": true,
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: bé gái đang gục cằm lên hai tay trên bàn; C: một nam một nữ trẻ đang đứng cười, nói chuyện với một người phụ nữ khác; D: thầy giáo đứng trước bảng đen trong lớp học",
+          "optPy": [
+            [
+              "wò",
+              "shǒu"
+            ],
+            [
+              "xiǎo",
+              "nǚ",
+              "hái"
+            ],
+            [
+              "yì",
+              "nán",
+              "yì",
+              "nǚ"
+            ],
+            [
+              "lǎo",
+              "shī"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l4-q6-a.jpg",
+            "assets/workbook-photos/moni/moni-l4-q6-b.jpg",
+            "assets/workbook-photos/moni/moni-l4-q6-c.jpg",
+            "assets/workbook-photos/moni/moni-l4-q6-d.jpg"
+          ],
+          "picAlts": [
+            "A: hai doanh nhân bắt tay",
+            "B: bé gái đang gục cằm lên hai tay trên bàn",
+            "C: một nam một nữ trẻ đang đứng cười, nói chuyện với một người phụ nữ khác",
+            "D: thầy giáo đứng trước bảng đen trong lớp học"
+          ]
+        },
+        {
+          "no": 7,
+          "partNo": 3,
+          "question": "听对话，选择最匹配的图片。",
+          "options": [
+            "握手",
+            "小女孩",
+            "一男一女",
+            "老师"
+          ],
+          "answer": "C",
+          "confidence": "high",
+          "hasPicture": true,
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: bé gái đang gục cằm lên hai tay trên bàn; C: một nam một nữ trẻ đang đứng cười, nói chuyện với một người phụ nữ khác; D: thầy giáo đứng trước bảng đen trong lớp học",
+          "optPy": [
+            [
+              "wò",
+              "shǒu"
+            ],
+            [
+              "xiǎo",
+              "nǚ",
+              "hái"
+            ],
+            [
+              "yì",
+              "nán",
+              "yì",
+              "nǚ"
+            ],
+            [
+              "lǎo",
+              "shī"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l4-q6-a.jpg",
+            "assets/workbook-photos/moni/moni-l4-q6-b.jpg",
+            "assets/workbook-photos/moni/moni-l4-q6-c.jpg",
+            "assets/workbook-photos/moni/moni-l4-q6-d.jpg"
+          ],
+          "picAlts": [
+            "A: hai doanh nhân bắt tay",
+            "B: bé gái đang gục cằm lên hai tay trên bàn",
+            "C: một nam một nữ trẻ đang đứng cười, nói chuyện với một người phụ nữ khác",
+            "D: thầy giáo đứng trước bảng đen trong lớp học"
+          ]
+        },
+        {
+          "no": 8,
+          "partNo": 3,
+          "question": "听对话，选择最匹配的图片。",
+          "options": [
+            "握手",
+            "小女孩",
+            "一男一女",
+            "老师"
+          ],
+          "answer": "B",
+          "confidence": "high",
+          "hasPicture": true,
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: bé gái đang gục cằm lên hai tay trên bàn; C: một nam một nữ trẻ đang đứng cười, nói chuyện với một người phụ nữ khác; D: thầy giáo đứng trước bảng đen trong lớp học",
+          "optPy": [
+            [
+              "wò",
+              "shǒu"
+            ],
+            [
+              "xiǎo",
+              "nǚ",
+              "hái"
+            ],
+            [
+              "yì",
+              "nán",
+              "yì",
+              "nǚ"
+            ],
+            [
+              "lǎo",
+              "shī"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l4-q6-a.jpg",
+            "assets/workbook-photos/moni/moni-l4-q6-b.jpg",
+            "assets/workbook-photos/moni/moni-l4-q6-c.jpg",
+            "assets/workbook-photos/moni/moni-l4-q6-d.jpg"
+          ],
+          "picAlts": [
+            "A: hai doanh nhân bắt tay",
+            "B: bé gái đang gục cằm lên hai tay trên bàn",
+            "C: một nam một nữ trẻ đang đứng cười, nói chuyện với một người phụ nữ khác",
+            "D: thầy giáo đứng trước bảng đen trong lớp học"
+          ]
+        },
+        {
+          "no": 9,
+          "partNo": 4,
+          "question": "听句子和问题，选择正确答案。",
+          "options": [
+            "中国人",
+            "泰国人",
+            "法国人"
+          ],
+          "answer": "A",
+          "confidence": "high",
+          "hasPicture": false,
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "zhōng",
+              "guó",
+              "rén"
+            ],
+            [
+              "tài",
+              "guó",
+              "rén"
+            ],
+            [
+              "fǎ",
+              "guó",
+              "rén"
+            ]
+          ]
+        },
+        {
+          "no": 10,
+          "partNo": 4,
+          "question": "听句子和问题，选择正确答案。",
+          "options": [
+            "安妮",
+            "王一飞",
+            "白家月"
+          ],
+          "answer": "C",
+          "confidence": "high",
+          "hasPicture": false,
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "ān",
+              "nī"
+            ],
+            [
+              "wáng",
+              "yì",
+              "fēi"
+            ],
+            [
+              "bái",
+              "jiā",
+              "yuè"
+            ]
+          ]
+        }
+      ]
+    },
+    "reading": {
+      "part": "二、阅读",
+      "partVi": "Phần đọc",
+      "parts": [
+        {
+          "partNo": 1,
+          "instruction": "第11—13题：选择与句子最匹配的图片。",
+          "instructionVi": "Câu 11-13: Chọn hình ảnh phù hợp nhất với câu.",
+          "example": {
+            "question": "我很喜欢这本书。",
+            "pinyin": "Wǒ hěn xǐhuan zhè běn shū.",
+            "options": [
+              "读书",
+              "学生",
+              "打招呼",
+              "一家人"
+            ],
+            "answer": "A"
+          }
+        },
+        {
+          "partNo": 2,
+          "instruction": "第14—16题：匹配句子。",
+          "instructionVi": "Câu 14-16: Nối câu.",
+          "example": {
+            "question": "你喝水吗？",
+            "pinyin": "Nǐ hē shuǐ ma?",
+            "options": [
+              "好的，谢谢！",
+              "他今年5岁。",
+              "我女朋友。",
+              "是的。"
+            ],
+            "answer": "A"
+          }
+        },
+        {
+          "partNo": 3,
+          "instruction": "第17—18题：选词填空。",
+          "instructionVi": "Câu 17-18: Chọn từ thích hợp điền vào chỗ trống.",
+          "example": {
+            "question": "你叫什么（ ）？",
+            "pinyin": "Nǐ jiào shénme ( )?",
+            "options": [
+              "想",
+              "忙",
+              "名字"
+            ],
+            "answer": "C"
+          }
+        },
+        {
+          "partNo": 4,
+          "instruction": "第19—20题：选择正确答案。",
+          "instructionVi": "Câu 19-20: Chọn đáp án đúng.",
+          "example": {
+            "question": "请问现在几点了？★说话人想知道什么？",
+            "pinyin": "Qǐngwèn xiànzài jǐ diǎn le? Shuōhuàrén xiǎng zhīdào shénme?",
+            "options": [
+              "时间",
+              "名字",
+              "房间号"
+            ],
+            "answer": "A"
+          }
+        }
+      ],
+      "items": [
+        {
+          "no": 11,
+          "partNo": 1,
+          "passage": "老师，您好！",
+          "question": "选择与句子最匹配的图片。",
+          "options": [
+            "读书",
+            "学生",
+            "打招呼",
+            "一家人"
+          ],
+          "answer": "C",
+          "confidence": "high",
+          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: nam thanh niên mặc áo hoodie xanh, ôm sách; C: hai người đàn ông đang chào nhau, một người giơ tay; D: ảnh gia đình bốn người ngoài trời",
+          "py": [
+            "lǎo",
+            "shī",
+            "nín",
+            "hǎo"
+          ],
+          "qpy": [
+            "xuǎn",
+            "zé",
+            "yǔ",
+            "jù",
+            "zi",
+            "zuì",
+            "pǐ",
+            "pèi",
+            "de",
+            "tú",
+            "piàn"
+          ],
+          "optPy": [
+            [
+              "dú",
+              "shū"
+            ],
+            [
+              "xué",
+              "shēng"
+            ],
+            [
+              "dǎ",
+              "zhāo",
+              "hū"
+            ],
+            [
+              "yì",
+              "jiā",
+              "rén"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l4-q11-a.jpg",
+            "assets/workbook-photos/moni/moni-l4-q11-b.jpg",
+            "assets/workbook-photos/moni/moni-l4-q11-c.jpg",
+            "assets/workbook-photos/moni/moni-l4-q11-d.jpg"
+          ],
+          "picAlts": [
+            "A: cô gái trẻ đang đọc sách",
+            "B: nam thanh niên mặc áo hoodie xanh, ôm sách",
+            "C: hai người đàn ông đang chào nhau, một người giơ tay",
+            "D: ảnh gia đình bốn người ngoài trời"
+          ]
+        },
+        {
+          "no": 12,
+          "partNo": 1,
+          "passage": "我家有四口人。",
+          "question": "选择与句子最匹配的图片。",
+          "options": [
+            "读书",
+            "学生",
+            "打招呼",
+            "一家人"
+          ],
+          "answer": "D",
+          "confidence": "high",
+          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: nam thanh niên mặc áo hoodie xanh, ôm sách; C: hai người đàn ông đang chào nhau, một người giơ tay; D: ảnh gia đình bốn người ngoài trời",
+          "py": [
+            "wǒ",
+            "jiā",
+            "yǒu",
+            "sì",
+            "kǒu",
+            "rén"
+          ],
+          "qpy": [
+            "xuǎn",
+            "zé",
+            "yǔ",
+            "jù",
+            "zi",
+            "zuì",
+            "pǐ",
+            "pèi",
+            "de",
+            "tú",
+            "piàn"
+          ],
+          "optPy": [
+            [
+              "dú",
+              "shū"
+            ],
+            [
+              "xué",
+              "shēng"
+            ],
+            [
+              "dǎ",
+              "zhāo",
+              "hū"
+            ],
+            [
+              "yì",
+              "jiā",
+              "rén"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l4-q11-a.jpg",
+            "assets/workbook-photos/moni/moni-l4-q11-b.jpg",
+            "assets/workbook-photos/moni/moni-l4-q11-c.jpg",
+            "assets/workbook-photos/moni/moni-l4-q11-d.jpg"
+          ],
+          "picAlts": [
+            "A: cô gái trẻ đang đọc sách",
+            "B: nam thanh niên mặc áo hoodie xanh, ôm sách",
+            "C: hai người đàn ông đang chào nhau, một người giơ tay",
+            "D: ảnh gia đình bốn người ngoài trời"
+          ]
+        },
+        {
+          "no": 13,
+          "partNo": 1,
+          "passage": "我哥哥今年20岁。",
+          "question": "选择与句子最匹配的图片。",
+          "options": [
+            "读书",
+            "学生",
+            "打招呼",
+            "一家人"
+          ],
+          "answer": "B",
+          "confidence": "high",
+          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: nam thanh niên mặc áo hoodie xanh, ôm sách; C: hai người đàn ông đang chào nhau, một người giơ tay; D: ảnh gia đình bốn người ngoài trời",
+          "py": [
+            "wǒ",
+            "gē",
+            "ge",
+            "jīn",
+            "nián",
+            "suì"
+          ],
+          "qpy": [
+            "xuǎn",
+            "zé",
+            "yǔ",
+            "jù",
+            "zi",
+            "zuì",
+            "pǐ",
+            "pèi",
+            "de",
+            "tú",
+            "piàn"
+          ],
+          "optPy": [
+            [
+              "dú",
+              "shū"
+            ],
+            [
+              "xué",
+              "shēng"
+            ],
+            [
+              "dǎ",
+              "zhāo",
+              "hū"
+            ],
+            [
+              "yì",
+              "jiā",
+              "rén"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l4-q11-a.jpg",
+            "assets/workbook-photos/moni/moni-l4-q11-b.jpg",
+            "assets/workbook-photos/moni/moni-l4-q11-c.jpg",
+            "assets/workbook-photos/moni/moni-l4-q11-d.jpg"
+          ],
+          "picAlts": [
+            "A: cô gái trẻ đang đọc sách",
+            "B: nam thanh niên mặc áo hoodie xanh, ôm sách",
+            "C: hai người đàn ông đang chào nhau, một người giơ tay",
+            "D: ảnh gia đình bốn người ngoài trời"
+          ]
+        },
+        {
+          "no": 14,
+          "partNo": 2,
+          "passage": "她是谁？",
+          "question": "匹配句子。",
+          "options": [
+            "好的，谢谢！",
+            "他今年5岁。",
+            "我女朋友。",
+            "是的。"
+          ],
+          "answer": "C",
+          "confidence": "high",
+          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: được, cảm ơn!; B: anh ấy năm nay 5 tuổi; C: bạn gái của tôi; D: đúng vậy",
+          "py": [
+            "tā",
+            "shì",
+            "shéi"
+          ],
+          "qpy": [
+            "pǐ",
+            "pèi",
+            "jù",
+            "zi"
+          ],
+          "optPy": [
+            [
+              "hǎo",
+              "de",
+              "xiè",
+              "xiè"
+            ],
+            [
+              "tā",
+              "jīn",
+              "nián",
+              "suì"
+            ],
+            [
+              "wǒ",
+              "nǚ",
+              "péng",
+              "you"
+            ],
+            [
+              "shì",
+              "de"
+            ]
+          ]
+        },
+        {
+          "no": 15,
+          "partNo": 2,
+          "passage": "你是法国人吗？",
+          "question": "匹配句子。",
+          "options": [
+            "好的，谢谢！",
+            "他今年5岁。",
+            "我女朋友。",
+            "是的。"
+          ],
+          "answer": "D",
+          "confidence": "high",
+          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: được, cảm ơn!; B: anh ấy năm nay 5 tuổi; C: bạn gái của tôi; D: đúng vậy",
+          "py": [
+            "nǐ",
+            "shì",
+            "fǎ",
+            "guó",
+            "rén",
+            "ma"
+          ],
+          "qpy": [
+            "pǐ",
+            "pèi",
+            "jù",
+            "zi"
+          ],
+          "optPy": [
+            [
+              "hǎo",
+              "de",
+              "xiè",
+              "xiè"
+            ],
+            [
+              "tā",
+              "jīn",
+              "nián",
+              "suì"
+            ],
+            [
+              "wǒ",
+              "nǚ",
+              "péng",
+              "you"
+            ],
+            [
+              "shì",
+              "de"
+            ]
+          ]
+        },
+        {
+          "no": 16,
+          "partNo": 2,
+          "passage": "您儿子多大？",
+          "question": "匹配句子。",
+          "options": [
+            "好的，谢谢！",
+            "他今年5岁。",
+            "我女朋友。",
+            "是的。"
+          ],
+          "answer": "B",
+          "confidence": "high",
+          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: được, cảm ơn!; B: anh ấy năm nay 5 tuổi; C: bạn gái của tôi; D: đúng vậy",
+          "py": [
+            "ní",
+            "nér",
+            "zi",
+            "duō",
+            "dà"
+          ],
+          "qpy": [
+            "pǐ",
+            "pèi",
+            "jù",
+            "zi"
+          ],
+          "optPy": [
+            [
+              "hǎo",
+              "de",
+              "xiè",
+              "xiè"
+            ],
+            [
+              "tā",
+              "jīn",
+              "nián",
+              "suì"
+            ],
+            [
+              "wǒ",
+              "nǚ",
+              "péng",
+              "you"
+            ],
+            [
+              "shì",
+              "de"
+            ]
+          ]
+        },
+        {
+          "no": 17,
+          "partNo": 3,
+          "passage": "她工作很（ ）。",
+          "question": "选词填空。",
+          "options": [
+            "想",
+            "忙",
+            "名字"
+          ],
+          "answer": "B",
+          "confidence": "high",
+          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: muốn, nhớ; B: bận; C: tên",
+          "py": [
+            "tā",
+            "gōng",
+            "zuò",
+            "hěn"
+          ],
+          "qpy": [
+            "xuǎn",
+            "cí",
+            "tián",
+            "kòng"
+          ],
+          "optPy": [
+            [
+              "xiǎng"
+            ],
+            [
+              "máng"
+            ],
+            [
+              "míng",
+              "zì"
+            ]
+          ]
+        },
+        {
+          "no": 18,
+          "partNo": 3,
+          "passage": "男：你们好吗？\n女：很好，我们很（ ）你。",
+          "question": "选词填空。",
+          "options": [
+            "想",
+            "忙",
+            "名字"
+          ],
+          "answer": "A",
+          "confidence": "high",
+          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: muốn, nhớ; B: bận; C: tên",
+          "py": [
+            "nán",
+            "nǐ",
+            "men",
+            "hǎo",
+            "ma",
+            "nǚ",
+            "hěn",
+            "hǎo",
+            "wǒ",
+            "men",
+            "hěn",
+            "nǐ"
+          ],
+          "qpy": [
+            "xuǎn",
+            "cí",
+            "tián",
+            "kòng"
+          ],
+          "optPy": [
+            [
+              "xiǎng"
+            ],
+            [
+              "máng"
+            ],
+            [
+              "míng",
+              "zì"
+            ]
+          ]
+        },
+        {
+          "no": 19,
+          "partNo": 4,
+          "passage": "我家有三口人，爸爸、妈妈和我。",
+          "question": "★说话人家里有：",
+          "options": [
+            "姐姐",
+            "三口人",
+            "四口人"
+          ],
+          "answer": "B",
+          "confidence": "high",
+          "py": [
+            "wǒ",
+            "jiā",
+            "yǒu",
+            "sān",
+            "kǒu",
+            "rén",
+            "bà",
+            "ba",
+            "mā",
+            "ma",
+            "hé",
+            "wǒ"
+          ],
+          "qpy": [
+            "shuō",
+            "huà",
+            "rén",
+            "jiā",
+            "lǐ",
+            "yǒu"
+          ],
+          "optPy": [
+            [
+              "jiě",
+              "jie"
+            ],
+            [
+              "sān",
+              "kǒu",
+              "rén"
+            ],
+            [
+              "sì",
+              "kǒu",
+              "rén"
+            ]
+          ]
+        },
+        {
+          "no": 20,
+          "partNo": 4,
+          "passage": "她是法国人，我不是。",
+          "question": "★“她”是：",
+          "options": [
+            "法国人",
+            "中国人",
+            "泰国人"
+          ],
+          "answer": "A",
+          "confidence": "high",
+          "py": [
+            "tā",
+            "shì",
+            "fǎ",
+            "guó",
+            "rén",
+            "wǒ",
+            "bú",
+            "shì"
+          ],
+          "qpy": [
+            "tā",
+            "shì"
+          ],
+          "optPy": [
+            [
+              "fǎ",
+              "guó",
+              "rén"
+            ],
+            [
+              "zhōng",
+              "guó",
+              "rén"
+            ],
+            [
+              "tài",
+              "guó",
+              "rén"
+            ]
+          ]
+        }
+      ]
+    }
   },
   "5": {
     "section": "听读练",
@@ -1601,7 +2815,1087 @@ var workbook1 = {
           }
         ]
       }
-    ]
+    ],
+    "listening": {
+      "part": "一、听力",
+      "partVi": "Phần nghe",
+      "track": "5-3",
+      "audio": "h1-mn-5.mp3",
+      "parts": [
+        {
+          "partNo": 1,
+          "instruction": "第1—3题：听短语，选择正确图片。每题听两次。",
+          "instructionVi": "Câu 1-3: Nghe và chọn hình ảnh phù hợp với nội dung nghe được. Mỗi câu nghe hai lần。",
+          "audioRange": [
+            43.9,
+            67.76
+          ],
+          "example": {
+            "question": "三个苹果",
+            "pinyin": "sān gè píngguǒ",
+            "options": [
+              "一摞书",
+              "笔记本电脑",
+              "三个苹果"
+            ],
+            "answer": "C"
+          }
+        },
+        {
+          "partNo": 2,
+          "instruction": "第4—5题：听问题，选择正确回答。每题听两次。",
+          "instructionVi": "Câu 4-5: Nghe câu hỏi, chọn câu trả lời đúng. Mỗi câu nghe hai lần。",
+          "audioRange": [
+            116.46,
+            146.33
+          ],
+          "example": {
+            "question": "今天天气怎么样？",
+            "pinyin": "Jīntiān tiānqì zěnmeyàng?",
+            "options": [
+              "非常热",
+              "很好听",
+              "在喝水"
+            ],
+            "answer": "A"
+          }
+        },
+        {
+          "partNo": 3,
+          "instruction": "第6—8题：听对话，选择最匹配的图片。每题听两次。",
+          "instructionVi": "Câu 6-8: Nghe và chọn hình ảnh phù hợp nhất với hội thoại nghe được. Mỗi câu nghe hai lần。",
+          "audioRange": [
+            216.23,
+            289.62
+          ],
+          "example": {
+            "question": "女：你好！男：你好！很高兴认识你。",
+            "pinyin": "Nǚ: Nǐ hǎo! Nán: Nǐ hǎo! Hěn gāoxìng rènshi nǐ.",
+            "options": [
+              "握手",
+              "6月8号",
+              "一盘菜",
+              "笔记本电脑"
+            ],
+            "answer": "A"
+          }
+        },
+        {
+          "partNo": 4,
+          "instruction": "第9—10题：听句子和问题，选择正确答案。每题听两次。",
+          "instructionVi": "Câu 9-10: Nghe và chọn đáp án đúng. Mỗi câu nghe hai lần。",
+          "audioRange": [
+            373.39,
+            427.64
+          ],
+          "example": {
+            "question": "下午我去超市，我想买一些水果。问：说话人下午去哪里？",
+            "pinyin": "Xiàwǔ wǒ qù chāoshì, wǒ xiǎng mǎi yìxiē shuǐguǒ. Shuōhuàrén xiàwǔ qù nǎlǐ?",
+            "options": [
+              "超市",
+              "医院",
+              "学校"
+            ],
+            "answer": "A"
+          }
+        }
+      ],
+      "items": [
+        {
+          "no": 1,
+          "partNo": 1,
+          "question": "听短语，选择正确图片。",
+          "options": [
+            "跑步",
+            "读书",
+            "做饭"
+          ],
+          "answer": "C",
+          "confidence": "high",
+          "hasPicture": true,
+          "pictureDesc": "A: một nam một nữ đang chạy bộ ngoài trời; B: phụ nữ đang ngồi đọc sách ngoài trời, tay cầm cốc; C: một nam một nữ đang cùng nấu ăn trong bếp",
+          "optPy": [
+            [
+              "pǎo",
+              "bù"
+            ],
+            [
+              "dú",
+              "shū"
+            ],
+            [
+              "zuò",
+              "fàn"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l5-q1-a.jpg",
+            "assets/workbook-photos/moni/moni-l5-q1-b.jpg",
+            "assets/workbook-photos/moni/moni-l5-q1-c.jpg"
+          ],
+          "picAlts": [
+            "A: một nam một nữ đang chạy bộ ngoài trời",
+            "B: phụ nữ đang ngồi đọc sách ngoài trời, tay cầm cốc",
+            "C: một nam một nữ đang cùng nấu ăn trong bếp"
+          ]
+        },
+        {
+          "no": 2,
+          "partNo": 1,
+          "question": "听短语，选择正确图片。",
+          "options": [
+            "看病",
+            "学习",
+            "聊天"
+          ],
+          "answer": "A",
+          "confidence": "high",
+          "hasPicture": true,
+          "pictureDesc": "A: hai y tá và một bác sĩ đang xem phim X-quang cùng một bệnh nhân cao tuổi; B: một phụ nữ đang hướng dẫn một nữ sinh làm bài ở bàn học; C: ba người đang ngồi trò chuyện quanh bàn",
+          "optPy": [
+            [
+              "kàn",
+              "bìng"
+            ],
+            [
+              "xué",
+              "xí"
+            ],
+            [
+              "liáo",
+              "tiān"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l5-q2-a.jpg",
+            "assets/workbook-photos/moni/moni-l5-q2-b.jpg",
+            "assets/workbook-photos/moni/moni-l5-q2-c.jpg"
+          ],
+          "picAlts": [
+            "A: hai y tá và một bác sĩ đang xem phim X-quang cùng một bệnh nhân cao tuổi",
+            "B: một phụ nữ đang hướng dẫn một nữ sinh làm bài ở bàn học",
+            "C: ba người đang ngồi trò chuyện quanh bàn"
+          ]
+        },
+        {
+          "no": 3,
+          "partNo": 1,
+          "question": "听短语，选择正确图片。",
+          "options": [
+            "6月3号",
+            "6月12号",
+            "6月21号"
+          ],
+          "answer": "B",
+          "confidence": "high",
+          "hasPicture": true,
+          "pictureDesc": "A: tờ lịch tháng 6, ngày 3 được khoanh tròn đỏ; B: tờ lịch tháng 6, ngày 12 được khoanh tròn đỏ; C: tờ lịch tháng 6, ngày 21 được khoanh tròn đỏ",
+          "optPy": [
+            [
+              "yuè",
+              "hào"
+            ],
+            [
+              "yuè",
+              "hào"
+            ],
+            [
+              "yuè",
+              "hào"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l5-q3-a.jpg",
+            "assets/workbook-photos/moni/moni-l5-q3-b.jpg",
+            "assets/workbook-photos/moni/moni-l5-q3-c.jpg"
+          ],
+          "picAlts": [
+            "A: tờ lịch tháng 6, ngày 3 được khoanh tròn đỏ",
+            "B: tờ lịch tháng 6, ngày 12 được khoanh tròn đỏ",
+            "C: tờ lịch tháng 6, ngày 21 được khoanh tròn đỏ"
+          ]
+        },
+        {
+          "no": 4,
+          "partNo": 2,
+          "question": "听问题，选择正确回答。",
+          "options": [
+            "我不会",
+            "我吃饺子",
+            "做面条儿"
+          ],
+          "answer": "A",
+          "confidence": "high",
+          "hasPicture": false,
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "wǒ",
+              "bú",
+              "huì"
+            ],
+            [
+              "wǒ",
+              "chī",
+              "jiǎo",
+              "zi"
+            ],
+            [
+              "zuò",
+              "miàn",
+              "tiáor",
+              ""
+            ]
+          ]
+        },
+        {
+          "no": 5,
+          "partNo": 2,
+          "question": "听问题，选择正确回答。",
+          "options": [
+            "休息",
+            "星期四",
+            "五口人"
+          ],
+          "answer": "B",
+          "confidence": "high",
+          "hasPicture": false,
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "xiū",
+              "xi"
+            ],
+            [
+              "xīng",
+              "qī",
+              "sì"
+            ],
+            [
+              "wǔ",
+              "kǒu",
+              "rén"
+            ]
+          ]
+        },
+        {
+          "no": 6,
+          "partNo": 3,
+          "question": "听对话，选择最匹配的图片。",
+          "options": [
+            "握手",
+            "6月8号",
+            "一盘菜",
+            "笔记本电脑"
+          ],
+          "answer": "C",
+          "confidence": "high",
+          "hasPicture": true,
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: tờ lịch treo tường tháng 6, ngày 8 được khoanh tròn đỏ; C: một đĩa thức ăn xào tôm; D: máy tính xách tay",
+          "optPy": [
+            [
+              "wò",
+              "shǒu"
+            ],
+            [
+              "yuè",
+              "hào"
+            ],
+            [
+              "yì",
+              "pán",
+              "cài"
+            ],
+            [
+              "bǐ",
+              "jì",
+              "běn",
+              "diàn",
+              "nǎo"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l5-q6-a.jpg",
+            "assets/workbook-photos/moni/moni-l5-q6-b.jpg",
+            "assets/workbook-photos/moni/moni-l5-q6-c.jpg",
+            "assets/workbook-photos/moni/moni-l5-q6-d.jpg"
+          ],
+          "picAlts": [
+            "A: hai doanh nhân bắt tay",
+            "B: tờ lịch treo tường tháng 6, ngày 8 được khoanh tròn đỏ",
+            "C: một đĩa thức ăn xào tôm",
+            "D: máy tính xách tay"
+          ]
+        },
+        {
+          "no": 7,
+          "partNo": 3,
+          "question": "听对话，选择最匹配的图片。",
+          "options": [
+            "握手",
+            "6月8号",
+            "一盘菜",
+            "笔记本电脑"
+          ],
+          "answer": "B",
+          "confidence": "high",
+          "hasPicture": true,
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: tờ lịch treo tường tháng 6, ngày 8 được khoanh tròn đỏ; C: một đĩa thức ăn xào tôm; D: máy tính xách tay",
+          "optPy": [
+            [
+              "wò",
+              "shǒu"
+            ],
+            [
+              "yuè",
+              "hào"
+            ],
+            [
+              "yì",
+              "pán",
+              "cài"
+            ],
+            [
+              "bǐ",
+              "jì",
+              "běn",
+              "diàn",
+              "nǎo"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l5-q6-a.jpg",
+            "assets/workbook-photos/moni/moni-l5-q6-b.jpg",
+            "assets/workbook-photos/moni/moni-l5-q6-c.jpg",
+            "assets/workbook-photos/moni/moni-l5-q6-d.jpg"
+          ],
+          "picAlts": [
+            "A: hai doanh nhân bắt tay",
+            "B: tờ lịch treo tường tháng 6, ngày 8 được khoanh tròn đỏ",
+            "C: một đĩa thức ăn xào tôm",
+            "D: máy tính xách tay"
+          ]
+        },
+        {
+          "no": 8,
+          "partNo": 3,
+          "question": "听对话，选择最匹配的图片。",
+          "options": [
+            "握手",
+            "6月8号",
+            "一盘菜",
+            "笔记本电脑"
+          ],
+          "answer": "D",
+          "confidence": "high",
+          "hasPicture": true,
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: tờ lịch treo tường tháng 6, ngày 8 được khoanh tròn đỏ; C: một đĩa thức ăn xào tôm; D: máy tính xách tay",
+          "optPy": [
+            [
+              "wò",
+              "shǒu"
+            ],
+            [
+              "yuè",
+              "hào"
+            ],
+            [
+              "yì",
+              "pán",
+              "cài"
+            ],
+            [
+              "bǐ",
+              "jì",
+              "běn",
+              "diàn",
+              "nǎo"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l5-q6-a.jpg",
+            "assets/workbook-photos/moni/moni-l5-q6-b.jpg",
+            "assets/workbook-photos/moni/moni-l5-q6-c.jpg",
+            "assets/workbook-photos/moni/moni-l5-q6-d.jpg"
+          ],
+          "picAlts": [
+            "A: hai doanh nhân bắt tay",
+            "B: tờ lịch treo tường tháng 6, ngày 8 được khoanh tròn đỏ",
+            "C: một đĩa thức ăn xào tôm",
+            "D: máy tính xách tay"
+          ]
+        },
+        {
+          "no": 9,
+          "partNo": 4,
+          "question": "听句子和问题，选择正确答案。",
+          "options": [
+            "菜",
+            "饺子",
+            "面条儿"
+          ],
+          "answer": "B",
+          "confidence": "high",
+          "hasPicture": false,
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "cài"
+            ],
+            [
+              "jiǎo",
+              "zi"
+            ],
+            [
+              "miàn",
+              "tiáor",
+              ""
+            ]
+          ]
+        },
+        {
+          "no": 10,
+          "partNo": 4,
+          "question": "听句子和问题，选择正确答案。",
+          "options": [
+            "4号",
+            "10号",
+            "14号"
+          ],
+          "answer": "B",
+          "confidence": "high",
+          "hasPicture": false,
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "hào"
+            ],
+            [
+              "hào"
+            ],
+            [
+              "hào"
+            ]
+          ]
+        }
+      ]
+    },
+    "reading": {
+      "part": "二、阅读",
+      "partVi": "Phần đọc",
+      "parts": [
+        {
+          "partNo": 1,
+          "instruction": "第11—13题：选择与句子最匹配的图片。",
+          "instructionVi": "Câu 11-13: Chọn hình ảnh phù hợp nhất với câu.",
+          "example": {
+            "question": "我很喜欢这本书。",
+            "pinyin": "Wǒ hěn xǐhuan zhè běn shū.",
+            "options": [
+              "读书",
+              "写字",
+              "休息",
+              "再见"
+            ],
+            "answer": "A"
+          }
+        },
+        {
+          "partNo": 2,
+          "instruction": "第14—16题：匹配句子。",
+          "instructionVi": "Câu 14-16: Nối câu.",
+          "example": {
+            "question": "你喝水吗？",
+            "pinyin": "Nǐ hē shuǐ ma?",
+            "options": [
+              "好的，谢谢！",
+              "我不会。",
+              "面条儿。",
+              "5月6号。"
+            ],
+            "answer": "A"
+          }
+        },
+        {
+          "partNo": 3,
+          "instruction": "第17—18题：选词填空。",
+          "instructionVi": "Câu 17-18: Chọn từ thích hợp điền vào chỗ trống.",
+          "example": {
+            "question": "你叫什么（ ）？",
+            "pinyin": "Nǐ jiào shénme ( )?",
+            "options": [
+              "几",
+              "好看",
+              "名字"
+            ],
+            "answer": "C"
+          }
+        },
+        {
+          "partNo": 4,
+          "instruction": "第19—20题：选择正确答案。",
+          "instructionVi": "Câu 19-20: Chọn đáp án đúng.",
+          "example": {
+            "question": "请问现在几点了？★说话人想知道什么？",
+            "pinyin": "Qǐngwèn xiànzài jǐ diǎn le? Shuōhuàrén xiǎng zhīdào shénme?",
+            "options": [
+              "时间",
+              "名字",
+              "房间号"
+            ],
+            "answer": "A"
+          }
+        }
+      ],
+      "items": [
+        {
+          "no": 11,
+          "partNo": 1,
+          "passage": "王老师，再见。",
+          "question": "选择与句子最匹配的图片。",
+          "options": [
+            "读书",
+            "写字",
+            "休息",
+            "再见"
+          ],
+          "answer": "D",
+          "confidence": "high",
+          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: bé trai đang viết bài ở bàn học; C: người đàn ông đang nằm nghỉ trên ghế sofa; D: hai người đang vẫy tay chào tạm biệt",
+          "py": [
+            "wáng",
+            "lǎo",
+            "shī",
+            "zài",
+            "jiàn"
+          ],
+          "qpy": [
+            "xuǎn",
+            "zé",
+            "yǔ",
+            "jù",
+            "zi",
+            "zuì",
+            "pǐ",
+            "pèi",
+            "de",
+            "tú",
+            "piàn"
+          ],
+          "optPy": [
+            [
+              "dú",
+              "shū"
+            ],
+            [
+              "xiě",
+              "zì"
+            ],
+            [
+              "xiū",
+              "xi"
+            ],
+            [
+              "zài",
+              "jiàn"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l5-q11-a.jpg",
+            "assets/workbook-photos/moni/moni-l5-q11-b.jpg",
+            "assets/workbook-photos/moni/moni-l5-q11-c.jpg",
+            "assets/workbook-photos/moni/moni-l5-q11-d.jpg"
+          ],
+          "picAlts": [
+            "A: cô gái trẻ đang đọc sách",
+            "B: bé trai đang viết bài ở bàn học",
+            "C: người đàn ông đang nằm nghỉ trên ghế sofa",
+            "D: hai người đang vẫy tay chào tạm biệt"
+          ]
+        },
+        {
+          "no": 12,
+          "partNo": 1,
+          "passage": "今天我休息。",
+          "question": "选择与句子最匹配的图片。",
+          "options": [
+            "读书",
+            "写字",
+            "休息",
+            "再见"
+          ],
+          "answer": "C",
+          "confidence": "high",
+          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: bé trai đang viết bài ở bàn học; C: người đàn ông đang nằm nghỉ trên ghế sofa; D: hai người đang vẫy tay chào tạm biệt",
+          "py": [
+            "jīn",
+            "tiān",
+            "wǒ",
+            "xiū",
+            "xi"
+          ],
+          "qpy": [
+            "xuǎn",
+            "zé",
+            "yǔ",
+            "jù",
+            "zi",
+            "zuì",
+            "pǐ",
+            "pèi",
+            "de",
+            "tú",
+            "piàn"
+          ],
+          "optPy": [
+            [
+              "dú",
+              "shū"
+            ],
+            [
+              "xiě",
+              "zì"
+            ],
+            [
+              "xiū",
+              "xi"
+            ],
+            [
+              "zài",
+              "jiàn"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l5-q11-a.jpg",
+            "assets/workbook-photos/moni/moni-l5-q11-b.jpg",
+            "assets/workbook-photos/moni/moni-l5-q11-c.jpg",
+            "assets/workbook-photos/moni/moni-l5-q11-d.jpg"
+          ],
+          "picAlts": [
+            "A: cô gái trẻ đang đọc sách",
+            "B: bé trai đang viết bài ở bàn học",
+            "C: người đàn ông đang nằm nghỉ trên ghế sofa",
+            "D: hai người đang vẫy tay chào tạm biệt"
+          ]
+        },
+        {
+          "no": 13,
+          "partNo": 1,
+          "passage": "我有一个儿子，他今年7岁。",
+          "question": "选择与句子最匹配的图片。",
+          "options": [
+            "读书",
+            "写字",
+            "休息",
+            "再见"
+          ],
+          "answer": "B",
+          "confidence": "high",
+          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: bé trai đang viết bài ở bàn học; C: người đàn ông đang nằm nghỉ trên ghế sofa; D: hai người đang vẫy tay chào tạm biệt",
+          "py": [
+            "wǒ",
+            "yǒu",
+            "yí",
+            "gè",
+            "ér",
+            "zi",
+            "tā",
+            "jīn",
+            "nián",
+            "suì"
+          ],
+          "qpy": [
+            "xuǎn",
+            "zé",
+            "yǔ",
+            "jù",
+            "zi",
+            "zuì",
+            "pǐ",
+            "pèi",
+            "de",
+            "tú",
+            "piàn"
+          ],
+          "optPy": [
+            [
+              "dú",
+              "shū"
+            ],
+            [
+              "xiě",
+              "zì"
+            ],
+            [
+              "xiū",
+              "xi"
+            ],
+            [
+              "zài",
+              "jiàn"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l5-q11-a.jpg",
+            "assets/workbook-photos/moni/moni-l5-q11-b.jpg",
+            "assets/workbook-photos/moni/moni-l5-q11-c.jpg",
+            "assets/workbook-photos/moni/moni-l5-q11-d.jpg"
+          ],
+          "picAlts": [
+            "A: cô gái trẻ đang đọc sách",
+            "B: bé trai đang viết bài ở bàn học",
+            "C: người đàn ông đang nằm nghỉ trên ghế sofa",
+            "D: hai người đang vẫy tay chào tạm biệt"
+          ]
+        },
+        {
+          "no": 14,
+          "partNo": 2,
+          "passage": "你去超市买什么？",
+          "question": "匹配句子。",
+          "options": [
+            "好的，谢谢！",
+            "我不会。",
+            "面条儿。",
+            "5月6号。"
+          ],
+          "answer": "C",
+          "confidence": "high",
+          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: được, cảm ơn!; B: tôi không biết; C: mì; D: ngày 6 tháng 5",
+          "py": [
+            "nǐ",
+            "qù",
+            "chāo",
+            "shì",
+            "mǎi",
+            "shén",
+            "me"
+          ],
+          "qpy": [
+            "pǐ",
+            "pèi",
+            "jù",
+            "zi"
+          ],
+          "optPy": [
+            [
+              "hǎo",
+              "de",
+              "xiè",
+              "xiè"
+            ],
+            [
+              "wǒ",
+              "bú",
+              "huì"
+            ],
+            [
+              "miàn",
+              "tiáor",
+              ""
+            ],
+            [
+              "yuè",
+              "hào"
+            ]
+          ]
+        },
+        {
+          "no": 15,
+          "partNo": 2,
+          "passage": "你会做饭吗？",
+          "question": "匹配句子。",
+          "options": [
+            "好的，谢谢！",
+            "我不会。",
+            "面条儿。",
+            "5月6号。"
+          ],
+          "answer": "B",
+          "confidence": "high",
+          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: được, cảm ơn!; B: tôi không biết; C: mì; D: ngày 6 tháng 5",
+          "py": [
+            "nǐ",
+            "huì",
+            "zuò",
+            "fàn",
+            "ma"
+          ],
+          "qpy": [
+            "pǐ",
+            "pèi",
+            "jù",
+            "zi"
+          ],
+          "optPy": [
+            [
+              "hǎo",
+              "de",
+              "xiè",
+              "xiè"
+            ],
+            [
+              "wǒ",
+              "bú",
+              "huì"
+            ],
+            [
+              "miàn",
+              "tiáor",
+              ""
+            ],
+            [
+              "yuè",
+              "hào"
+            ]
+          ]
+        },
+        {
+          "no": 16,
+          "partNo": 2,
+          "passage": "今天几号？",
+          "question": "匹配句子。",
+          "options": [
+            "好的，谢谢！",
+            "我不会。",
+            "面条儿。",
+            "5月6号。"
+          ],
+          "answer": "D",
+          "confidence": "high",
+          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: được, cảm ơn!; B: tôi không biết; C: mì; D: ngày 6 tháng 5",
+          "py": [
+            "jīn",
+            "tiān",
+            "jǐ",
+            "hào"
+          ],
+          "qpy": [
+            "pǐ",
+            "pèi",
+            "jù",
+            "zi"
+          ],
+          "optPy": [
+            [
+              "hǎo",
+              "de",
+              "xiè",
+              "xiè"
+            ],
+            [
+              "wǒ",
+              "bú",
+              "huì"
+            ],
+            [
+              "miàn",
+              "tiáor",
+              ""
+            ],
+            [
+              "yuè",
+              "hào"
+            ]
+          ]
+        },
+        {
+          "no": 17,
+          "partNo": 3,
+          "passage": "今天（ ）号？",
+          "question": "选词填空。",
+          "options": [
+            "几",
+            "好看",
+            "名字"
+          ],
+          "answer": "A",
+          "confidence": "high",
+          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: mấy; B: đẹp; C: tên",
+          "py": [
+            "jīn",
+            "tiān",
+            "hào"
+          ],
+          "qpy": [
+            "xuǎn",
+            "cí",
+            "tián",
+            "kòng"
+          ],
+          "optPy": [
+            [
+              "jǐ"
+            ],
+            [
+              "hǎo",
+              "kàn"
+            ],
+            [
+              "míng",
+              "zì"
+            ]
+          ]
+        },
+        {
+          "no": 18,
+          "partNo": 3,
+          "passage": "男：你的新电脑真（ ）！\n女：谢谢，我也很喜欢。",
+          "question": "选词填空。",
+          "options": [
+            "几",
+            "好看",
+            "名字"
+          ],
+          "answer": "B",
+          "confidence": "high",
+          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: mấy; B: đẹp; C: tên",
+          "py": [
+            "nán",
+            "nǐ",
+            "de",
+            "xīn",
+            "diàn",
+            "nǎo",
+            "zhēn",
+            "nǚ",
+            "xiè",
+            "xie",
+            "wǒ",
+            "yě",
+            "hěn",
+            "xǐ",
+            "huan"
+          ],
+          "qpy": [
+            "xuǎn",
+            "cí",
+            "tián",
+            "kòng"
+          ],
+          "optPy": [
+            [
+              "jǐ"
+            ],
+            [
+              "hǎo",
+              "kàn"
+            ],
+            [
+              "míng",
+              "zì"
+            ]
+          ]
+        },
+        {
+          "no": 19,
+          "partNo": 4,
+          "passage": "我非常喜欢我的中文名字。",
+          "question": "★说话人喜欢什么？",
+          "options": [
+            "新电脑",
+            "中国菜",
+            "中文名字"
+          ],
+          "answer": "C",
+          "confidence": "high",
+          "py": [
+            "wǒ",
+            "fēi",
+            "cháng",
+            "xǐ",
+            "huan",
+            "wǒ",
+            "de",
+            "zhōng",
+            "wén",
+            "míng",
+            "zi"
+          ],
+          "qpy": [
+            "shuō",
+            "huà",
+            "rén",
+            "xǐ",
+            "huan",
+            "shén",
+            "me"
+          ],
+          "optPy": [
+            [
+              "xīn",
+              "diàn",
+              "nǎo"
+            ],
+            [
+              "zhōng",
+              "guó",
+              "cài"
+            ],
+            [
+              "zhōng",
+              "wén",
+              "míng",
+              "zì"
+            ]
+          ]
+        },
+        {
+          "no": 20,
+          "partNo": 4,
+          "passage": "今天8号，你几号休息？",
+          "question": "★说话人想知道什么？",
+          "options": [
+            "今天几号",
+            "哪天休息",
+            "星期几上班"
+          ],
+          "answer": "B",
+          "confidence": "high",
+          "py": [
+            "jīn",
+            "tiān",
+            "hào",
+            "nǐ",
+            "jǐ",
+            "hào",
+            "xiū",
+            "xi"
+          ],
+          "qpy": [
+            "shuō",
+            "huà",
+            "rén",
+            "xiǎng",
+            "zhī",
+            "dao",
+            "shén",
+            "me"
+          ],
+          "optPy": [
+            [
+              "jīn",
+              "tiān",
+              "jǐ",
+              "hào"
+            ],
+            [
+              "nǎ",
+              "tiān",
+              "xiū",
+              "xi"
+            ],
+            [
+              "xīng",
+              "qī",
+              "jǐ",
+              "shàng",
+              "bān"
+            ]
+          ]
+        }
+      ]
+    }
   },
   "6": {
     "section": "听读练",
@@ -1731,7 +4025,1091 @@ var workbook1 = {
           }
         ]
       }
-    ]
+    ],
+    "listening": {
+      "part": "一、听力",
+      "partVi": "Phần nghe",
+      "track": "6-3",
+      "audio": "h1-mn-6.mp3",
+      "parts": [
+        {
+          "partNo": 1,
+          "instruction": "第1—3题：听短语，选择正确图片。每题听两次。",
+          "instructionVi": "Câu 1-3: Nghe và chọn hình ảnh phù hợp với nội dung nghe được. Mỗi câu nghe hai lần。",
+          "audioRange": [
+            44.61,
+            86.89
+          ],
+          "example": {
+            "question": "三个苹果",
+            "pinyin": "sān gè píngguǒ",
+            "options": [
+              "一摞书",
+              "笔记本电脑",
+              "三个苹果"
+            ],
+            "answer": "C"
+          }
+        },
+        {
+          "partNo": 2,
+          "instruction": "第4—5题：听问题，选择正确回答。每题听两次。",
+          "instructionVi": "Câu 4-5: Nghe câu hỏi, chọn câu trả lời đúng. Mỗi câu nghe hai lần。",
+          "audioRange": [
+            141.5,
+            174.27
+          ],
+          "example": {
+            "question": "今天天气怎么样？",
+            "pinyin": "Jīntiān tiānqì zěnmeyàng?",
+            "options": [
+              "非常热",
+              "很好听",
+              "在喝水"
+            ],
+            "answer": "A"
+          }
+        },
+        {
+          "partNo": 3,
+          "instruction": "第6—8题：听对话，选择最匹配的图片。每题听两次。",
+          "instructionVi": "Câu 6-8: Nghe và chọn hình ảnh phù hợp nhất với hội thoại nghe được. Mỗi câu nghe hai lần。",
+          "audioRange": [
+            243.38,
+            338.91
+          ],
+          "example": {
+            "question": "女：你好！男：你好！很高兴认识你。",
+            "pinyin": "Nǚ: Nǐ hǎo! Nán: Nǐ hǎo! Hěn gāoxìng rènshi nǐ.",
+            "options": [
+              "握手",
+              "饭店",
+              "看手机",
+              "老师"
+            ],
+            "answer": "A"
+          }
+        },
+        {
+          "partNo": 4,
+          "instruction": "第9—10题：听句子和问题，选择正确答案。每题听两次。",
+          "instructionVi": "Câu 9-10: Nghe và chọn đáp án đúng. Mỗi câu nghe hai lần。",
+          "audioRange": [
+            418.84,
+            487.61
+          ],
+          "example": {
+            "question": "下午我去超市，我想买一些水果。问：说话人下午去哪里？",
+            "pinyin": "Xiàwǔ wǒ qù chāoshì, wǒ xiǎng mǎi yìxiē shuǐguǒ. Shuōhuàrén xiàwǔ qù nǎlǐ?",
+            "options": [
+              "超市",
+              "医院",
+              "学校"
+            ],
+            "answer": "A"
+          }
+        }
+      ],
+      "items": [
+        {
+          "no": 1,
+          "partNo": 1,
+          "question": "听短语，选择正确图片。",
+          "options": [
+            "电话",
+            "手机",
+            "小汽车"
+          ],
+          "answer": "B",
+          "confidence": "high",
+          "hasPicture": true,
+          "pictureDesc": "A: điện thoại bàn cổ màu be; B: bàn tay cầm điện thoại di động, màn hình hiện biểu tượng wifi; C: ô tô nhỏ màu đỏ",
+          "optPy": [
+            [
+              "diàn",
+              "huà"
+            ],
+            [
+              "shǒu",
+              "jī"
+            ],
+            [
+              "xiǎo",
+              "qì",
+              "chē"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l6-q1-a.jpg",
+            "assets/workbook-photos/moni/moni-l6-q1-b.jpg",
+            "assets/workbook-photos/moni/moni-l6-q1-c.jpg"
+          ],
+          "picAlts": [
+            "A: điện thoại bàn cổ màu be",
+            "B: bàn tay cầm điện thoại di động, màn hình hiện biểu tượng wifi",
+            "C: ô tô nhỏ màu đỏ"
+          ]
+        },
+        {
+          "no": 2,
+          "partNo": 1,
+          "question": "听短语，选择正确图片。",
+          "options": [
+            "三杯牛奶",
+            "一杯牛奶",
+            "果汁"
+          ],
+          "answer": "B",
+          "confidence": "high",
+          "hasPicture": true,
+          "pictureDesc": "A: ba cốc sữa; B: một cốc sữa; C: một cốc nước ép đỏ có ống hút và một chai nước ép đỏ",
+          "optPy": [
+            [
+              "sān",
+              "bēi",
+              "niú",
+              "nǎi"
+            ],
+            [
+              "yì",
+              "bēi",
+              "niú",
+              "nǎi"
+            ],
+            [
+              "guǒ",
+              "zhī"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l6-q2-a.jpg",
+            "assets/workbook-photos/moni/moni-l6-q2-b.jpg",
+            "assets/workbook-photos/moni/moni-l6-q2-c.jpg"
+          ],
+          "picAlts": [
+            "A: ba cốc sữa",
+            "B: một cốc sữa",
+            "C: một cốc nước ép đỏ có ống hút và một chai nước ép đỏ"
+          ]
+        },
+        {
+          "no": 3,
+          "partNo": 1,
+          "question": "听短语，选择正确图片。",
+          "options": [
+            "吃饭",
+            "做饭",
+            "吃面条儿"
+          ],
+          "answer": "C",
+          "confidence": "high",
+          "hasPicture": true,
+          "pictureDesc": "A: người đàn ông đang ăn ở bàn trong quán; B: một nam một nữ đang cùng nấu ăn trong bếp; C: người đàn ông đang ăn mì bằng đũa",
+          "optPy": [
+            [
+              "chī",
+              "fàn"
+            ],
+            [
+              "zuò",
+              "fàn"
+            ],
+            [
+              "chī",
+              "miàn",
+              "tiáor",
+              ""
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l6-q3-a.jpg",
+            "assets/workbook-photos/moni/moni-l6-q3-b.jpg",
+            "assets/workbook-photos/moni/moni-l6-q3-c.jpg"
+          ],
+          "picAlts": [
+            "A: người đàn ông đang ăn ở bàn trong quán",
+            "B: một nam một nữ đang cùng nấu ăn trong bếp",
+            "C: người đàn ông đang ăn mì bằng đũa"
+          ]
+        },
+        {
+          "no": 4,
+          "partNo": 2,
+          "question": "听问题，选择正确回答。",
+          "options": [
+            "超市",
+            "做饭",
+            "东西"
+          ],
+          "answer": "A",
+          "confidence": "high",
+          "hasPicture": false,
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "chāo",
+              "shì"
+            ],
+            [
+              "zuò",
+              "fàn"
+            ],
+            [
+              "dōng",
+              "xi"
+            ]
+          ]
+        },
+        {
+          "no": 5,
+          "partNo": 2,
+          "question": "听问题，选择正确回答。",
+          "options": [
+            "去",
+            "西安饭店",
+            "坐出租车"
+          ],
+          "answer": "C",
+          "confidence": "high",
+          "hasPicture": false,
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "qù"
+            ],
+            [
+              "xī",
+              "ān",
+              "fàn",
+              "diàn"
+            ],
+            [
+              "zuò",
+              "chū",
+              "zū",
+              "chē"
+            ]
+          ]
+        },
+        {
+          "no": 6,
+          "partNo": 3,
+          "question": "听对话，选择最匹配的图片。",
+          "options": [
+            "握手",
+            "饭店",
+            "看手机",
+            "老师"
+          ],
+          "answer": "C",
+          "confidence": "high",
+          "hasPicture": true,
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: bên trong nhà hàng với nhiều bàn ăn; C: một nam một nữ đang cùng xem điện thoại di động; D: cô giáo đứng trước bảng đen, tay cầm sách",
+          "optPy": [
+            [
+              "wò",
+              "shǒu"
+            ],
+            [
+              "fàn",
+              "diàn"
+            ],
+            [
+              "kàn",
+              "shǒu",
+              "jī"
+            ],
+            [
+              "lǎo",
+              "shī"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l6-q6-a.jpg",
+            "assets/workbook-photos/moni/moni-l6-q6-b.jpg",
+            "assets/workbook-photos/moni/moni-l6-q6-c.jpg",
+            "assets/workbook-photos/moni/moni-l6-q6-d.jpg"
+          ],
+          "picAlts": [
+            "A: hai doanh nhân bắt tay",
+            "B: bên trong nhà hàng với nhiều bàn ăn",
+            "C: một nam một nữ đang cùng xem điện thoại di động",
+            "D: cô giáo đứng trước bảng đen, tay cầm sách"
+          ]
+        },
+        {
+          "no": 7,
+          "partNo": 3,
+          "question": "听对话，选择最匹配的图片。",
+          "options": [
+            "握手",
+            "饭店",
+            "看手机",
+            "老师"
+          ],
+          "answer": "B",
+          "confidence": "high",
+          "hasPicture": true,
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: bên trong nhà hàng với nhiều bàn ăn; C: một nam một nữ đang cùng xem điện thoại di động; D: cô giáo đứng trước bảng đen, tay cầm sách",
+          "optPy": [
+            [
+              "wò",
+              "shǒu"
+            ],
+            [
+              "fàn",
+              "diàn"
+            ],
+            [
+              "kàn",
+              "shǒu",
+              "jī"
+            ],
+            [
+              "lǎo",
+              "shī"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l6-q6-a.jpg",
+            "assets/workbook-photos/moni/moni-l6-q6-b.jpg",
+            "assets/workbook-photos/moni/moni-l6-q6-c.jpg",
+            "assets/workbook-photos/moni/moni-l6-q6-d.jpg"
+          ],
+          "picAlts": [
+            "A: hai doanh nhân bắt tay",
+            "B: bên trong nhà hàng với nhiều bàn ăn",
+            "C: một nam một nữ đang cùng xem điện thoại di động",
+            "D: cô giáo đứng trước bảng đen, tay cầm sách"
+          ]
+        },
+        {
+          "no": 8,
+          "partNo": 3,
+          "question": "听对话，选择最匹配的图片。",
+          "options": [
+            "握手",
+            "饭店",
+            "看手机",
+            "老师"
+          ],
+          "answer": "D",
+          "confidence": "high",
+          "hasPicture": true,
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: bên trong nhà hàng với nhiều bàn ăn; C: một nam một nữ đang cùng xem điện thoại di động; D: cô giáo đứng trước bảng đen, tay cầm sách",
+          "optPy": [
+            [
+              "wò",
+              "shǒu"
+            ],
+            [
+              "fàn",
+              "diàn"
+            ],
+            [
+              "kàn",
+              "shǒu",
+              "jī"
+            ],
+            [
+              "lǎo",
+              "shī"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l6-q6-a.jpg",
+            "assets/workbook-photos/moni/moni-l6-q6-b.jpg",
+            "assets/workbook-photos/moni/moni-l6-q6-c.jpg",
+            "assets/workbook-photos/moni/moni-l6-q6-d.jpg"
+          ],
+          "picAlts": [
+            "A: hai doanh nhân bắt tay",
+            "B: bên trong nhà hàng với nhiều bàn ăn",
+            "C: một nam một nữ đang cùng xem điện thoại di động",
+            "D: cô giáo đứng trước bảng đen, tay cầm sách"
+          ]
+        },
+        {
+          "no": 9,
+          "partNo": 4,
+          "question": "听句子和问题，选择正确答案。",
+          "options": [
+            "5362805",
+            "5398205",
+            "5326085"
+          ],
+          "answer": "A",
+          "confidence": "high",
+          "hasPicture": false,
+          "pictureDesc": "",
+          "optPy": [
+            [],
+            [],
+            []
+          ]
+        },
+        {
+          "no": 10,
+          "partNo": 4,
+          "question": "听句子和问题，选择正确答案。",
+          "options": [
+            "包子",
+            "饺子",
+            "面条儿"
+          ],
+          "answer": "C",
+          "confidence": "high",
+          "hasPicture": false,
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "bāo",
+              "zi"
+            ],
+            [
+              "jiǎo",
+              "zi"
+            ],
+            [
+              "miàn",
+              "tiáor",
+              ""
+            ]
+          ]
+        }
+      ]
+    },
+    "reading": {
+      "part": "二、阅读",
+      "partVi": "Phần đọc",
+      "parts": [
+        {
+          "partNo": 1,
+          "instruction": "第11—13题：选择与句子最匹配的图片。",
+          "instructionVi": "Câu 11-13: Chọn hình ảnh phù hợp nhất với câu.",
+          "example": {
+            "question": "我很喜欢这本书。",
+            "pinyin": "Wǒ hěn xǐhuan zhè běn shū.",
+            "options": [
+              "读书",
+              "星期二",
+              "新电脑",
+              "超市"
+            ],
+            "answer": "A"
+          }
+        },
+        {
+          "partNo": 2,
+          "instruction": "第14—16题：匹配句子。",
+          "instructionVi": "Câu 14-16: Nối câu.",
+          "example": {
+            "question": "你喝水吗？",
+            "pinyin": "Nǐ hē shuǐ ma?",
+            "options": [
+              "坐出租车。",
+              "真好看！",
+              "包子。",
+              "好的，谢谢！"
+            ],
+            "answer": "D"
+          }
+        },
+        {
+          "partNo": 3,
+          "instruction": "第17—18题：选词填空。",
+          "instructionVi": "Câu 17-18: Chọn từ thích hợp điền vào chỗ trống.",
+          "example": {
+            "question": "你叫什么（ ）？",
+            "pinyin": "Nǐ jiào shénme ( )?",
+            "options": [
+              "有",
+              "牛奶",
+              "名字"
+            ],
+            "answer": "C"
+          }
+        },
+        {
+          "partNo": 4,
+          "instruction": "第19—20题：选择正确答案。",
+          "instructionVi": "Câu 19-20: Chọn đáp án đúng.",
+          "example": {
+            "question": "请问现在几点了？★说话人想知道什么？",
+            "pinyin": "Qǐngwèn xiànzài jǐ diǎn le? Shuōhuàrén xiǎng zhīdào shénme?",
+            "options": [
+              "时间",
+              "名字",
+              "房间号"
+            ],
+            "answer": "A"
+          }
+        }
+      ],
+      "items": [
+        {
+          "no": 11,
+          "partNo": 1,
+          "passage": "我有一个新电脑。",
+          "question": "选择与句子最匹配的图片。",
+          "options": [
+            "读书",
+            "星期二",
+            "新电脑",
+            "超市"
+          ],
+          "answer": "C",
+          "confidence": "high",
+          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: tờ giấy nhớ màu vàng ghi thứ Ba, ghim trên tường; C: máy tính xách tay; D: bên trong siêu thị",
+          "py": [
+            "wǒ",
+            "yǒu",
+            "yí",
+            "gè",
+            "xīn",
+            "diàn",
+            "nǎo"
+          ],
+          "qpy": [
+            "xuǎn",
+            "zé",
+            "yǔ",
+            "jù",
+            "zi",
+            "zuì",
+            "pǐ",
+            "pèi",
+            "de",
+            "tú",
+            "piàn"
+          ],
+          "optPy": [
+            [
+              "dú",
+              "shū"
+            ],
+            [
+              "xīng",
+              "qī",
+              "èr"
+            ],
+            [
+              "xīn",
+              "diàn",
+              "nǎo"
+            ],
+            [
+              "chāo",
+              "shì"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l6-q11-a.jpg",
+            "assets/workbook-photos/moni/moni-l6-q11-b.jpg",
+            "assets/workbook-photos/moni/moni-l6-q11-c.jpg",
+            "assets/workbook-photos/moni/moni-l6-q11-d.jpg"
+          ],
+          "picAlts": [
+            "A: cô gái trẻ đang đọc sách",
+            "B: tờ giấy nhớ màu vàng ghi thứ Ba, ghim trên tường",
+            "C: máy tính xách tay",
+            "D: bên trong siêu thị"
+          ]
+        },
+        {
+          "no": 12,
+          "partNo": 1,
+          "passage": "今天星期二。",
+          "question": "选择与句子最匹配的图片。",
+          "options": [
+            "读书",
+            "星期二",
+            "新电脑",
+            "超市"
+          ],
+          "answer": "B",
+          "confidence": "high",
+          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: tờ giấy nhớ màu vàng ghi thứ Ba, ghim trên tường; C: máy tính xách tay; D: bên trong siêu thị",
+          "py": [
+            "jīn",
+            "tiān",
+            "xīng",
+            "qī",
+            "èr"
+          ],
+          "qpy": [
+            "xuǎn",
+            "zé",
+            "yǔ",
+            "jù",
+            "zi",
+            "zuì",
+            "pǐ",
+            "pèi",
+            "de",
+            "tú",
+            "piàn"
+          ],
+          "optPy": [
+            [
+              "dú",
+              "shū"
+            ],
+            [
+              "xīng",
+              "qī",
+              "èr"
+            ],
+            [
+              "xīn",
+              "diàn",
+              "nǎo"
+            ],
+            [
+              "chāo",
+              "shì"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l6-q11-a.jpg",
+            "assets/workbook-photos/moni/moni-l6-q11-b.jpg",
+            "assets/workbook-photos/moni/moni-l6-q11-c.jpg",
+            "assets/workbook-photos/moni/moni-l6-q11-d.jpg"
+          ],
+          "picAlts": [
+            "A: cô gái trẻ đang đọc sách",
+            "B: tờ giấy nhớ màu vàng ghi thứ Ba, ghim trên tường",
+            "C: máy tính xách tay",
+            "D: bên trong siêu thị"
+          ]
+        },
+        {
+          "no": 13,
+          "partNo": 1,
+          "passage": "我想去超市买东西。",
+          "question": "选择与句子最匹配的图片。",
+          "options": [
+            "读书",
+            "星期二",
+            "新电脑",
+            "超市"
+          ],
+          "answer": "D",
+          "confidence": "high",
+          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: tờ giấy nhớ màu vàng ghi thứ Ba, ghim trên tường; C: máy tính xách tay; D: bên trong siêu thị",
+          "py": [
+            "wǒ",
+            "xiǎng",
+            "qù",
+            "chāo",
+            "shì",
+            "mǎi",
+            "dōng",
+            "xi"
+          ],
+          "qpy": [
+            "xuǎn",
+            "zé",
+            "yǔ",
+            "jù",
+            "zi",
+            "zuì",
+            "pǐ",
+            "pèi",
+            "de",
+            "tú",
+            "piàn"
+          ],
+          "optPy": [
+            [
+              "dú",
+              "shū"
+            ],
+            [
+              "xīng",
+              "qī",
+              "èr"
+            ],
+            [
+              "xīn",
+              "diàn",
+              "nǎo"
+            ],
+            [
+              "chāo",
+              "shì"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l6-q11-a.jpg",
+            "assets/workbook-photos/moni/moni-l6-q11-b.jpg",
+            "assets/workbook-photos/moni/moni-l6-q11-c.jpg",
+            "assets/workbook-photos/moni/moni-l6-q11-d.jpg"
+          ],
+          "picAlts": [
+            "A: cô gái trẻ đang đọc sách",
+            "B: tờ giấy nhớ màu vàng ghi thứ Ba, ghim trên tường",
+            "C: máy tính xách tay",
+            "D: bên trong siêu thị"
+          ]
+        },
+        {
+          "no": 14,
+          "partNo": 2,
+          "passage": "你吃什么？",
+          "question": "匹配句子。",
+          "options": [
+            "坐出租车。",
+            "真好看！",
+            "包子。",
+            "好的，谢谢！"
+          ],
+          "answer": "C",
+          "confidence": "high",
+          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: đi taxi; B: đẹp thật!; C: bánh bao; D: được, cảm ơn!",
+          "py": [
+            "nǐ",
+            "chī",
+            "shén",
+            "me"
+          ],
+          "qpy": [
+            "pǐ",
+            "pèi",
+            "jù",
+            "zi"
+          ],
+          "optPy": [
+            [
+              "zuò",
+              "chū",
+              "zū",
+              "chē"
+            ],
+            [
+              "zhēn",
+              "hǎo",
+              "kàn"
+            ],
+            [
+              "bāo",
+              "zi"
+            ],
+            [
+              "hǎo",
+              "de",
+              "xiè",
+              "xiè"
+            ]
+          ]
+        },
+        {
+          "no": 15,
+          "partNo": 2,
+          "passage": "我们怎么去？",
+          "question": "匹配句子。",
+          "options": [
+            "坐出租车。",
+            "真好看！",
+            "包子。",
+            "好的，谢谢！"
+          ],
+          "answer": "A",
+          "confidence": "high",
+          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: đi taxi; B: đẹp thật!; C: bánh bao; D: được, cảm ơn!",
+          "py": [
+            "wǒ",
+            "men",
+            "zěn",
+            "me",
+            "qù"
+          ],
+          "qpy": [
+            "pǐ",
+            "pèi",
+            "jù",
+            "zi"
+          ],
+          "optPy": [
+            [
+              "zuò",
+              "chū",
+              "zū",
+              "chē"
+            ],
+            [
+              "zhēn",
+              "hǎo",
+              "kàn"
+            ],
+            [
+              "bāo",
+              "zi"
+            ],
+            [
+              "hǎo",
+              "de",
+              "xiè",
+              "xiè"
+            ]
+          ]
+        },
+        {
+          "no": 16,
+          "partNo": 2,
+          "passage": "这是老师的新电脑。",
+          "question": "匹配句子。",
+          "options": [
+            "坐出租车。",
+            "真好看！",
+            "包子。",
+            "好的，谢谢！"
+          ],
+          "answer": "B",
+          "confidence": "high",
+          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: đi taxi; B: đẹp thật!; C: bánh bao; D: được, cảm ơn!",
+          "py": [
+            "zhè",
+            "shì",
+            "lǎo",
+            "shī",
+            "de",
+            "xīn",
+            "diàn",
+            "nǎo"
+          ],
+          "qpy": [
+            "pǐ",
+            "pèi",
+            "jù",
+            "zi"
+          ],
+          "optPy": [
+            [
+              "zuò",
+              "chū",
+              "zū",
+              "chē"
+            ],
+            [
+              "zhēn",
+              "hǎo",
+              "kàn"
+            ],
+            [
+              "bāo",
+              "zi"
+            ],
+            [
+              "hǎo",
+              "de",
+              "xiè",
+              "xiè"
+            ]
+          ]
+        },
+        {
+          "no": 17,
+          "partNo": 3,
+          "passage": "我想买（ ）。",
+          "question": "选词填空。",
+          "options": [
+            "有",
+            "牛奶",
+            "名字"
+          ],
+          "answer": "B",
+          "confidence": "high",
+          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: có; B: sữa; C: tên",
+          "py": [
+            "wǒ",
+            "xiǎng",
+            "mǎi"
+          ],
+          "qpy": [
+            "xuǎn",
+            "cí",
+            "tián",
+            "kòng"
+          ],
+          "optPy": [
+            [
+              "yǒu"
+            ],
+            [
+              "niú",
+              "nǎi"
+            ],
+            [
+              "míng",
+              "zì"
+            ]
+          ]
+        },
+        {
+          "no": 18,
+          "partNo": 3,
+          "passage": "男：我的手机号是+86 13552721160。\n女：我（ ）你的手机号，你的电话号呢？",
+          "question": "选词填空。",
+          "options": [
+            "有",
+            "牛奶",
+            "名字"
+          ],
+          "answer": "A",
+          "confidence": "high",
+          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: có; B: sữa; C: tên",
+          "py": [
+            "nán",
+            "wǒ",
+            "de",
+            "shǒu",
+            "jī",
+            "hào",
+            "shì",
+            "nǚ",
+            "wǒ",
+            "nǐ",
+            "de",
+            "shǒu",
+            "jī",
+            "hào",
+            "nǐ",
+            "de",
+            "diàn",
+            "huà",
+            "hào",
+            "ne"
+          ],
+          "qpy": [
+            "xuǎn",
+            "cí",
+            "tián",
+            "kòng"
+          ],
+          "optPy": [
+            [
+              "yǒu"
+            ],
+            [
+              "niú",
+              "nǎi"
+            ],
+            [
+              "míng",
+              "zì"
+            ]
+          ]
+        },
+        {
+          "no": 19,
+          "partNo": 4,
+          "passage": "我家有三口人：爸爸、妈妈和我。",
+          "question": "★说话人家里有几口人？",
+          "options": [
+            "三口人",
+            "四口人",
+            "六口人"
+          ],
+          "answer": "A",
+          "confidence": "high",
+          "py": [
+            "wǒ",
+            "jiā",
+            "yǒu",
+            "sān",
+            "kǒu",
+            "rén",
+            "bà",
+            "ba",
+            "mā",
+            "ma",
+            "hé",
+            "wǒ"
+          ],
+          "qpy": [
+            "shuō",
+            "huà",
+            "rén",
+            "jiā",
+            "lǐ",
+            "yǒu",
+            "jǐ",
+            "kǒu",
+            "rén"
+          ],
+          "optPy": [
+            [
+              "sān",
+              "kǒu",
+              "rén"
+            ],
+            [
+              "sì",
+              "kǒu",
+              "rén"
+            ],
+            [
+              "liù",
+              "kǒu",
+              "rén"
+            ]
+          ]
+        },
+        {
+          "no": 20,
+          "partNo": 4,
+          "passage": "明天星期天，我休息，想去超市买牛奶。",
+          "question": "★说话人想买什么？",
+          "options": [
+            "菜",
+            "牛奶",
+            "饺子"
+          ],
+          "answer": "B",
+          "confidence": "high",
+          "py": [
+            "míng",
+            "tiān",
+            "xīng",
+            "qī",
+            "tiān",
+            "wǒ",
+            "xiū",
+            "xi",
+            "xiǎng",
+            "qù",
+            "chāo",
+            "shì",
+            "mǎi",
+            "niú",
+            "nǎi"
+          ],
+          "qpy": [
+            "shuō",
+            "huà",
+            "rén",
+            "xiǎng",
+            "mǎi",
+            "shén",
+            "me"
+          ],
+          "optPy": [
+            [
+              "cài"
+            ],
+            [
+              "niú",
+              "nǎi"
+            ],
+            [
+              "jiǎo",
+              "zi"
+            ]
+          ]
+        }
+      ]
+    }
   },
   "7": {
     "section": "模拟测练",
@@ -1833,7 +5211,38 @@ var workbook1 = {
           "answer": "C",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "A: một bàn tay đang cầm đồng hồ báo thức; B: đồng hồ treo tường viền xanh; C: đồng hồ báo thức màu đen trên nền trắng"
+          "pictureDesc": "A: một bàn tay đang cầm đồng hồ báo thức; B: đồng hồ treo tường viền xanh; C: đồng hồ báo thức màu đen trên nền trắng",
+          "optPy": [
+            [
+              "shǒu",
+              "ná",
+              "zhe",
+              "nào",
+              "zhōng"
+            ],
+            [
+              "lán",
+              "biān",
+              "guà",
+              "zhōng"
+            ],
+            [
+              "hēi",
+              "sè",
+              "nào",
+              "zhōng"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l7-q1-a.jpg",
+            "assets/workbook-photos/moni/moni-l7-q1-b.jpg",
+            "assets/workbook-photos/moni/moni-l7-q1-c.jpg"
+          ],
+          "picAlts": [
+            "A: một bàn tay đang cầm đồng hồ báo thức",
+            "B: đồng hồ treo tường viền xanh",
+            "C: đồng hồ báo thức màu đen trên nền trắng"
+          ]
         },
         {
           "no": 2,
@@ -1847,7 +5256,38 @@ var workbook1 = {
           "answer": "A",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "A: lớp học, thầy giáo đứng trước bảng, học sinh giơ tay; B: trận bóng đá, cầu thủ đang sút bóng; C: người đàn ông làm việc ở bàn với máy tính trong văn phòng"
+          "pictureDesc": "A: lớp học, thầy giáo đứng trước bảng, học sinh giơ tay; B: trận bóng đá, cầu thủ đang sút bóng; C: người đàn ông làm việc ở bàn với máy tính trong văn phòng",
+          "optPy": [
+            [
+              "jiào",
+              "shì",
+              "shàng",
+              "kè"
+            ],
+            [
+              "tī",
+              "zú",
+              "qiú"
+            ],
+            [
+              "zài",
+              "bàn",
+              "gōng",
+              "shì",
+              "gōng",
+              "zuò"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l7-q2-a.jpg",
+            "assets/workbook-photos/moni/moni-l7-q2-b.jpg",
+            "assets/workbook-photos/moni/moni-l7-q2-c.jpg"
+          ],
+          "picAlts": [
+            "A: lớp học, thầy giáo đứng trước bảng, học sinh giơ tay",
+            "B: trận bóng đá, cầu thủ đang sút bóng",
+            "C: người đàn ông làm việc ở bàn với máy tính trong văn phòng"
+          ]
         },
         {
           "no": 3,
@@ -1861,7 +5301,33 @@ var workbook1 = {
           "answer": "C",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "A: nghệ sĩ đường phố vừa hát vừa chơi ghi-ta; B: trẻ em đang vẽ ở bàn; C: phụ nữ đang mua cà chua ở chợ"
+          "pictureDesc": "A: nghệ sĩ đường phố vừa hát vừa chơi ghi-ta; B: trẻ em đang vẽ ở bàn; C: phụ nữ đang mua cà chua ở chợ",
+          "optPy": [
+            [
+              "jiē",
+              "tóu",
+              "chàng",
+              "gē"
+            ],
+            [
+              "huà",
+              "huà"
+            ],
+            [
+              "mǎi",
+              "cài"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l7-q3-a.jpg",
+            "assets/workbook-photos/moni/moni-l7-q3-b.jpg",
+            "assets/workbook-photos/moni/moni-l7-q3-c.jpg"
+          ],
+          "picAlts": [
+            "A: nghệ sĩ đường phố vừa hát vừa chơi ghi-ta",
+            "B: trẻ em đang vẽ ở bàn",
+            "C: phụ nữ đang mua cà chua ở chợ"
+          ]
         },
         {
           "no": 4,
@@ -1875,7 +5341,14 @@ var workbook1 = {
           "answer": "B",
           "confidence": "high",
           "hasPicture": false,
-          "pictureDesc": ""
+          "pictureDesc": "",
+          "optPy": [
+            [],
+            [],
+            [
+              "hào"
+            ]
+          ]
         },
         {
           "no": 5,
@@ -1889,7 +5362,18 @@ var workbook1 = {
           "answer": "C",
           "confidence": "high",
           "hasPicture": false,
-          "pictureDesc": ""
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "yuè"
+            ],
+            [
+              "sān",
+              "fēn",
+              "zhōng"
+            ],
+            []
+          ]
         },
         {
           "no": 6,
@@ -1904,7 +5388,40 @@ var workbook1 = {
           "answer": "C",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: sách mở và đồng hồ báo thức trên bàn; C: xửng tre đựng bánh bao; D: taxi màu vàng trên cầu trong thành phố"
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: sách mở và đồng hồ báo thức trên bàn; C: xửng tre đựng bánh bao; D: taxi màu vàng trên cầu trong thành phố",
+          "optPy": [
+            [
+              "wò",
+              "shǒu"
+            ],
+            [
+              "shū",
+              "hé",
+              "nào",
+              "zhōng"
+            ],
+            [
+              "bāo",
+              "zi"
+            ],
+            [
+              "chū",
+              "zū",
+              "chē"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l7-q6-a.jpg",
+            "assets/workbook-photos/moni/moni-l7-q6-b.jpg",
+            "assets/workbook-photos/moni/moni-l7-q6-c.jpg",
+            "assets/workbook-photos/moni/moni-l7-q6-d.jpg"
+          ],
+          "picAlts": [
+            "A: hai doanh nhân bắt tay",
+            "B: sách mở và đồng hồ báo thức trên bàn",
+            "C: xửng tre đựng bánh bao",
+            "D: taxi màu vàng trên cầu trong thành phố"
+          ]
         },
         {
           "no": 7,
@@ -1919,7 +5436,40 @@ var workbook1 = {
           "answer": "D",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: sách mở và đồng hồ báo thức trên bàn; C: xửng tre đựng bánh bao; D: taxi màu vàng trên cầu trong thành phố"
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: sách mở và đồng hồ báo thức trên bàn; C: xửng tre đựng bánh bao; D: taxi màu vàng trên cầu trong thành phố",
+          "optPy": [
+            [
+              "wò",
+              "shǒu"
+            ],
+            [
+              "shū",
+              "hé",
+              "nào",
+              "zhōng"
+            ],
+            [
+              "bāo",
+              "zi"
+            ],
+            [
+              "chū",
+              "zū",
+              "chē"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l7-q6-a.jpg",
+            "assets/workbook-photos/moni/moni-l7-q6-b.jpg",
+            "assets/workbook-photos/moni/moni-l7-q6-c.jpg",
+            "assets/workbook-photos/moni/moni-l7-q6-d.jpg"
+          ],
+          "picAlts": [
+            "A: hai doanh nhân bắt tay",
+            "B: sách mở và đồng hồ báo thức trên bàn",
+            "C: xửng tre đựng bánh bao",
+            "D: taxi màu vàng trên cầu trong thành phố"
+          ]
         },
         {
           "no": 8,
@@ -1934,7 +5484,40 @@ var workbook1 = {
           "answer": "B",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: sách mở và đồng hồ báo thức trên bàn; C: xửng tre đựng bánh bao; D: taxi màu vàng trên cầu trong thành phố"
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: sách mở và đồng hồ báo thức trên bàn; C: xửng tre đựng bánh bao; D: taxi màu vàng trên cầu trong thành phố",
+          "optPy": [
+            [
+              "wò",
+              "shǒu"
+            ],
+            [
+              "shū",
+              "hé",
+              "nào",
+              "zhōng"
+            ],
+            [
+              "bāo",
+              "zi"
+            ],
+            [
+              "chū",
+              "zū",
+              "chē"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l7-q6-a.jpg",
+            "assets/workbook-photos/moni/moni-l7-q6-b.jpg",
+            "assets/workbook-photos/moni/moni-l7-q6-c.jpg",
+            "assets/workbook-photos/moni/moni-l7-q6-d.jpg"
+          ],
+          "picAlts": [
+            "A: hai doanh nhân bắt tay",
+            "B: sách mở và đồng hồ báo thức trên bàn",
+            "C: xửng tre đựng bánh bao",
+            "D: taxi màu vàng trên cầu trong thành phố"
+          ]
         },
         {
           "no": 9,
@@ -1948,7 +5531,22 @@ var workbook1 = {
           "answer": "A",
           "confidence": "high",
           "hasPicture": false,
-          "pictureDesc": ""
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "shàng",
+              "kè"
+            ],
+            [
+              "shàng",
+              "bān"
+            ],
+            [
+              "kàn",
+              "diàn",
+              "yǐng"
+            ]
+          ]
         },
         {
           "no": 10,
@@ -1962,7 +5560,21 @@ var workbook1 = {
           "answer": "C",
           "confidence": "high",
           "hasPicture": false,
-          "pictureDesc": ""
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "fàn",
+              "diàn"
+            ],
+            [
+              "cài",
+              "diàn"
+            ],
+            [
+              "chāo",
+              "shì"
+            ]
+          ]
         }
       ]
     },
@@ -2047,7 +5659,58 @@ var workbook1 = {
           ],
           "answer": "D",
           "confidence": "high",
-          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: phụ nữ mua hàng trong siêu thị; C: đồng hồ báo thức chỉ 7:00 đặt cạnh giỏ; D: cô giáo đang dạy trong lớp học"
+          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: phụ nữ mua hàng trong siêu thị; C: đồng hồ báo thức chỉ 7:00 đặt cạnh giỏ; D: cô giáo đang dạy trong lớp học",
+          "py": [
+            "wǒ",
+            "zài",
+            "shàng",
+            "kè",
+            "ne"
+          ],
+          "qpy": [
+            "xuǎn",
+            "zé",
+            "yǔ",
+            "jù",
+            "zi",
+            "zuì",
+            "pǐ",
+            "pèi",
+            "de",
+            "tú",
+            "piàn"
+          ],
+          "optPy": [
+            [
+              "dú",
+              "shū"
+            ],
+            [
+              "mǎi",
+              "dōng",
+              "xi"
+            ],
+            [
+              "nào",
+              "zhōng"
+            ],
+            [
+              "shàng",
+              "kè"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l7-q11-a.jpg",
+            "assets/workbook-photos/moni/moni-l7-q11-b.jpg",
+            "assets/workbook-photos/moni/moni-l7-q11-c.jpg",
+            "assets/workbook-photos/moni/moni-l7-q11-d.jpg"
+          ],
+          "picAlts": [
+            "A: cô gái trẻ đang đọc sách",
+            "B: phụ nữ mua hàng trong siêu thị",
+            "C: đồng hồ báo thức chỉ 7:00 đặt cạnh giỏ",
+            "D: cô giáo đang dạy trong lớp học"
+          ]
         },
         {
           "no": 12,
@@ -2062,7 +5725,62 @@ var workbook1 = {
           ],
           "answer": "C",
           "confidence": "high",
-          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: phụ nữ mua hàng trong siêu thị; C: đồng hồ báo thức chỉ 7:00 đặt cạnh giỏ; D: cô giáo đang dạy trong lớp học"
+          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: phụ nữ mua hàng trong siêu thị; C: đồng hồ báo thức chỉ 7:00 đặt cạnh giỏ; D: cô giáo đang dạy trong lớp học",
+          "py": [
+            "wǒ",
+            "xià",
+            "wǔ",
+            "yǒu",
+            "shì",
+            "wǎn",
+            "shang",
+            "jiàn",
+            "ba"
+          ],
+          "qpy": [
+            "xuǎn",
+            "zé",
+            "yǔ",
+            "jù",
+            "zi",
+            "zuì",
+            "pǐ",
+            "pèi",
+            "de",
+            "tú",
+            "piàn"
+          ],
+          "optPy": [
+            [
+              "dú",
+              "shū"
+            ],
+            [
+              "mǎi",
+              "dōng",
+              "xi"
+            ],
+            [
+              "nào",
+              "zhōng"
+            ],
+            [
+              "shàng",
+              "kè"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l7-q11-a.jpg",
+            "assets/workbook-photos/moni/moni-l7-q11-b.jpg",
+            "assets/workbook-photos/moni/moni-l7-q11-c.jpg",
+            "assets/workbook-photos/moni/moni-l7-q11-d.jpg"
+          ],
+          "picAlts": [
+            "A: cô gái trẻ đang đọc sách",
+            "B: phụ nữ mua hàng trong siêu thị",
+            "C: đồng hồ báo thức chỉ 7:00 đặt cạnh giỏ",
+            "D: cô giáo đang dạy trong lớp học"
+          ]
         },
         {
           "no": 13,
@@ -2077,7 +5795,65 @@ var workbook1 = {
           ],
           "answer": "B",
           "confidence": "high",
-          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: phụ nữ mua hàng trong siêu thị; C: đồng hồ báo thức chỉ 7:00 đặt cạnh giỏ; D: cô giáo đang dạy trong lớp học"
+          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: phụ nữ mua hàng trong siêu thị; C: đồng hồ báo thức chỉ 7:00 đặt cạnh giỏ; D: cô giáo đang dạy trong lớp học",
+          "py": [
+            "jīn",
+            "tiān",
+            "bú",
+            "shàng",
+            "bān",
+            "wǒ",
+            "qù",
+            "chāo",
+            "shì",
+            "mǎi",
+            "dōng",
+            "xi"
+          ],
+          "qpy": [
+            "xuǎn",
+            "zé",
+            "yǔ",
+            "jù",
+            "zi",
+            "zuì",
+            "pǐ",
+            "pèi",
+            "de",
+            "tú",
+            "piàn"
+          ],
+          "optPy": [
+            [
+              "dú",
+              "shū"
+            ],
+            [
+              "mǎi",
+              "dōng",
+              "xi"
+            ],
+            [
+              "nào",
+              "zhōng"
+            ],
+            [
+              "shàng",
+              "kè"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l7-q11-a.jpg",
+            "assets/workbook-photos/moni/moni-l7-q11-b.jpg",
+            "assets/workbook-photos/moni/moni-l7-q11-c.jpg",
+            "assets/workbook-photos/moni/moni-l7-q11-d.jpg"
+          ],
+          "picAlts": [
+            "A: cô gái trẻ đang đọc sách",
+            "B: phụ nữ mua hàng trong siêu thị",
+            "C: đồng hồ báo thức chỉ 7:00 đặt cạnh giỏ",
+            "D: cô giáo đang dạy trong lớp học"
+          ]
         },
         {
           "no": 14,
@@ -2092,7 +5868,49 @@ var workbook1 = {
           ],
           "answer": "C",
           "confidence": "high",
-          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: buổi sáng 7 giờ rưỡi; B: xin lỗi, tôi có tiết học; C: rạp chiếu phim; D: được, cảm ơn!"
+          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: buổi sáng 7 giờ rưỡi; B: xin lỗi, tôi có tiết học; C: rạp chiếu phim; D: được, cảm ơn!",
+          "py": [
+            "wǒ",
+            "men",
+            "zài",
+            "nǎr",
+            "",
+            "jiàn"
+          ],
+          "qpy": [
+            "pǐ",
+            "pèi",
+            "jù",
+            "zi"
+          ],
+          "optPy": [
+            [
+              "zǎo",
+              "shàng",
+              "qī",
+              "diǎn",
+              "bàn"
+            ],
+            [
+              "duì",
+              "bù",
+              "qǐ",
+              "wǒ",
+              "yǒu",
+              "kè"
+            ],
+            [
+              "diàn",
+              "yǐng",
+              "yuàn"
+            ],
+            [
+              "hǎo",
+              "de",
+              "xiè",
+              "xiè"
+            ]
+          ]
         },
         {
           "no": 15,
@@ -2107,7 +5925,47 @@ var workbook1 = {
           ],
           "answer": "A",
           "confidence": "high",
-          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: buổi sáng 7 giờ rưỡi; B: xin lỗi, tôi có tiết học; C: rạp chiếu phim; D: được, cảm ơn!"
+          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: buổi sáng 7 giờ rưỡi; B: xin lỗi, tôi có tiết học; C: rạp chiếu phim; D: được, cảm ơn!",
+          "py": [
+            "xiàn",
+            "zài",
+            "jǐ",
+            "diǎn"
+          ],
+          "qpy": [
+            "pǐ",
+            "pèi",
+            "jù",
+            "zi"
+          ],
+          "optPy": [
+            [
+              "zǎo",
+              "shàng",
+              "qī",
+              "diǎn",
+              "bàn"
+            ],
+            [
+              "duì",
+              "bù",
+              "qǐ",
+              "wǒ",
+              "yǒu",
+              "kè"
+            ],
+            [
+              "diàn",
+              "yǐng",
+              "yuàn"
+            ],
+            [
+              "hǎo",
+              "de",
+              "xiè",
+              "xiè"
+            ]
+          ]
         },
         {
           "no": 16,
@@ -2122,7 +5980,51 @@ var workbook1 = {
           ],
           "answer": "D",
           "confidence": "high",
-          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: buổi sáng 7 giờ rưỡi; B: xin lỗi, tôi có tiết học; C: rạp chiếu phim; D: được, cảm ơn!"
+          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: buổi sáng 7 giờ rưỡi; B: xin lỗi, tôi có tiết học; C: rạp chiếu phim; D: được, cảm ơn!",
+          "py": [
+            "wǒ",
+            "men",
+            "xià",
+            "wǔ",
+            "qù",
+            "chāo",
+            "shì",
+            "ba"
+          ],
+          "qpy": [
+            "pǐ",
+            "pèi",
+            "jù",
+            "zi"
+          ],
+          "optPy": [
+            [
+              "zǎo",
+              "shàng",
+              "qī",
+              "diǎn",
+              "bàn"
+            ],
+            [
+              "duì",
+              "bù",
+              "qǐ",
+              "wǒ",
+              "yǒu",
+              "kè"
+            ],
+            [
+              "diàn",
+              "yǐng",
+              "yuàn"
+            ],
+            [
+              "hǎo",
+              "de",
+              "xiè",
+              "xiè"
+            ]
+          ]
         },
         {
           "no": 17,
@@ -2136,7 +6038,33 @@ var workbook1 = {
           ],
           "answer": "B",
           "confidence": "high",
-          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: bệnh viện; B: buổi trưa; C: tên"
+          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: bệnh viện; B: buổi trưa; C: tên",
+          "py": [
+            "wǒ",
+            "men",
+            "xià",
+            "kè"
+          ],
+          "qpy": [
+            "xuǎn",
+            "cí",
+            "tián",
+            "kòng"
+          ],
+          "optPy": [
+            [
+              "yī",
+              "yuàn"
+            ],
+            [
+              "zhōng",
+              "wǔ"
+            ],
+            [
+              "míng",
+              "zì"
+            ]
+          ]
         },
         {
           "no": 18,
@@ -2150,7 +6078,40 @@ var workbook1 = {
           ],
           "answer": "A",
           "confidence": "high",
-          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: bệnh viện; B: buổi trưa; C: tên"
+          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: bệnh viện; B: buổi trưa; C: tên",
+          "py": [
+            "nán",
+            "nǐ",
+            "xiàn",
+            "zài",
+            "zài",
+            "nǎr",
+            "",
+            "nǚ",
+            "wǒ",
+            "zài",
+            "ne"
+          ],
+          "qpy": [
+            "xuǎn",
+            "cí",
+            "tián",
+            "kòng"
+          ],
+          "optPy": [
+            [
+              "yī",
+              "yuàn"
+            ],
+            [
+              "zhōng",
+              "wǔ"
+            ],
+            [
+              "míng",
+              "zì"
+            ]
+          ]
         },
         {
           "no": 19,
@@ -2163,7 +6124,41 @@ var workbook1 = {
             "10:20"
           ],
           "answer": "B",
-          "confidence": "high"
+          "confidence": "high",
+          "py": [
+            "wǒ",
+            "jīn",
+            "tiān",
+            "zǎo",
+            "shang",
+            "bā",
+            "diǎn",
+            "bàn",
+            "shàng",
+            "kè",
+            "shí",
+            "diǎn",
+            "shí",
+            "fēn",
+            "xià",
+            "kè"
+          ],
+          "qpy": [
+            "shuō",
+            "huà",
+            "rén",
+            "jīn",
+            "tiān",
+            "jǐ",
+            "diǎn",
+            "xià",
+            "kè"
+          ],
+          "optPy": [
+            [],
+            [],
+            []
+          ]
         },
         {
           "no": 20,
@@ -2176,7 +6171,48 @@ var workbook1 = {
             "牛奶"
           ],
           "answer": "A",
-          "confidence": "high"
+          "confidence": "high",
+          "py": [
+            "mā",
+            "ma",
+            "jīn",
+            "tiān",
+            "xiū",
+            "xi",
+            "xià",
+            "wǔ",
+            "xiǎng",
+            "qù",
+            "cài",
+            "diàn",
+            "mǎi",
+            "xiē",
+            "cài"
+          ],
+          "qpy": [
+            "mā",
+            "ma",
+            "xià",
+            "wǔ",
+            "xiǎng",
+            "qù",
+            "cài",
+            "diàn",
+            "mǎi"
+          ],
+          "optPy": [
+            [
+              "cài"
+            ],
+            [
+              "jiǎo",
+              "zi"
+            ],
+            [
+              "niú",
+              "nǎi"
+            ]
+          ]
         }
       ]
     }
@@ -2281,7 +6317,32 @@ var workbook1 = {
           "answer": "C",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "A: cô giáo cùng hai học sinh ngồi học ở bàn; B: sạp rau ở chợ; C: bên trong hiệu sách"
+          "pictureDesc": "A: cô giáo cùng hai học sinh ngồi học ở bàn; B: sạp rau ở chợ; C: bên trong hiệu sách",
+          "optPy": [
+            [
+              "shàng",
+              "kè"
+            ],
+            [
+              "cài",
+              "shì",
+              "chǎng"
+            ],
+            [
+              "shū",
+              "diàn"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l8-q1-a.jpg",
+            "assets/workbook-photos/moni/moni-l8-q1-b.jpg",
+            "assets/workbook-photos/moni/moni-l8-q1-c.jpg"
+          ],
+          "picAlts": [
+            "A: cô giáo cùng hai học sinh ngồi học ở bàn",
+            "B: sạp rau ở chợ",
+            "C: bên trong hiệu sách"
+          ]
         },
         {
           "no": 2,
@@ -2289,13 +6350,46 @@ var workbook1 = {
           "question": "听短语，选择正确图片。",
           "options": [
             "猫在桌子上",
-            "猫在椅子下",
+            "猫在桌子下",
             "猫在椅子上"
           ],
           "answer": "B",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "A: mèo vàng ngồi trên bàn trong phòng; B: mèo vàng trắng nằm dưới ghế; C: mèo vàng ngồi trên ghế cạnh bàn tròn"
+          "pictureDesc": "A: mèo vàng ngồi trên bàn trong phòng; B: mèo vàng trắng nằm dưới gầm bàn; C: mèo vàng ngồi trên ghế cạnh bàn tròn",
+          "optPy": [
+            [
+              "māo",
+              "zài",
+              "zhuō",
+              "zi",
+              "shàng"
+            ],
+            [
+              "māo",
+              "zài",
+              "zhuō",
+              "zi",
+              "xià"
+            ],
+            [
+              "māo",
+              "zài",
+              "yǐ",
+              "zi",
+              "shàng"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l8-q2-a.jpg",
+            "assets/workbook-photos/moni/moni-l8-q2-b.jpg",
+            "assets/workbook-photos/moni/moni-l8-q2-c.jpg"
+          ],
+          "picAlts": [
+            "A: mèo vàng ngồi trên bàn trong phòng",
+            "B: mèo vàng trắng nằm dưới gầm bàn",
+            "C: mèo vàng ngồi trên ghế cạnh bàn tròn"
+          ]
         },
         {
           "no": 3,
@@ -2309,7 +6403,32 @@ var workbook1 = {
           "answer": "A",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "A: phụ nữ làm việc ở bàn với máy tính; B: hai cha con đá bóng trên bãi cỏ; C: người đang ngủ trên giường"
+          "pictureDesc": "A: phụ nữ làm việc ở bàn với máy tính; B: hai cha con đá bóng trên bãi cỏ; C: người đang ngủ trên giường",
+          "optPy": [
+            [
+              "gōng",
+              "zuò"
+            ],
+            [
+              "tī",
+              "zú",
+              "qiú"
+            ],
+            [
+              "shuì",
+              "jiào"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l8-q3-a.jpg",
+            "assets/workbook-photos/moni/moni-l8-q3-b.jpg",
+            "assets/workbook-photos/moni/moni-l8-q3-c.jpg"
+          ],
+          "picAlts": [
+            "A: phụ nữ làm việc ở bàn với máy tính",
+            "B: hai cha con đá bóng trên bãi cỏ",
+            "C: người đang ngủ trên giường"
+          ]
         },
         {
           "no": 4,
@@ -2323,7 +6442,25 @@ var workbook1 = {
           "answer": "B",
           "confidence": "high",
           "hasPicture": false,
-          "pictureDesc": ""
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "qù",
+              "xué",
+              "xiào"
+            ],
+            [
+              "fáng",
+              "jiān",
+              "wài"
+            ],
+            [
+              "zài",
+              "chī",
+              "dōng",
+              "xi"
+            ]
+          ]
         },
         {
           "no": 5,
@@ -2337,7 +6474,27 @@ var workbook1 = {
           "answer": "A",
           "confidence": "high",
           "hasPicture": false,
-          "pictureDesc": ""
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "wǒ",
+              "néng",
+              "dào"
+            ],
+            [
+              "wǒ",
+              "chī",
+              "wǔ",
+              "fàn"
+            ],
+            [
+              "wǒ",
+              "bù",
+              "néng",
+              "gōng",
+              "zuò"
+            ]
+          ]
         },
         {
           "no": 6,
@@ -2352,7 +6509,37 @@ var workbook1 = {
           "answer": "D",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: lối đi trong siêu thị; C: học sinh ăn cơm cùng nhau ở căng-tin; D: người đàn ông làm việc với máy tính ở bàn"
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: lối đi trong siêu thị; C: học sinh ăn cơm cùng nhau ở căng-tin; D: người đàn ông làm việc với máy tính ở bàn",
+          "optPy": [
+            [
+              "wò",
+              "shǒu"
+            ],
+            [
+              "chāo",
+              "shì"
+            ],
+            [
+              "chī",
+              "fàn"
+            ],
+            [
+              "gōng",
+              "zuò"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l8-q6-a.jpg",
+            "assets/workbook-photos/moni/moni-l8-q6-b.jpg",
+            "assets/workbook-photos/moni/moni-l8-q6-c.jpg",
+            "assets/workbook-photos/moni/moni-l8-q6-d.jpg"
+          ],
+          "picAlts": [
+            "A: hai doanh nhân bắt tay",
+            "B: lối đi trong siêu thị",
+            "C: học sinh ăn cơm cùng nhau ở căng-tin",
+            "D: người đàn ông làm việc với máy tính ở bàn"
+          ]
         },
         {
           "no": 7,
@@ -2367,7 +6554,37 @@ var workbook1 = {
           "answer": "C",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: lối đi trong siêu thị; C: học sinh ăn cơm cùng nhau ở căng-tin; D: người đàn ông làm việc với máy tính ở bàn"
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: lối đi trong siêu thị; C: học sinh ăn cơm cùng nhau ở căng-tin; D: người đàn ông làm việc với máy tính ở bàn",
+          "optPy": [
+            [
+              "wò",
+              "shǒu"
+            ],
+            [
+              "chāo",
+              "shì"
+            ],
+            [
+              "chī",
+              "fàn"
+            ],
+            [
+              "gōng",
+              "zuò"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l8-q6-a.jpg",
+            "assets/workbook-photos/moni/moni-l8-q6-b.jpg",
+            "assets/workbook-photos/moni/moni-l8-q6-c.jpg",
+            "assets/workbook-photos/moni/moni-l8-q6-d.jpg"
+          ],
+          "picAlts": [
+            "A: hai doanh nhân bắt tay",
+            "B: lối đi trong siêu thị",
+            "C: học sinh ăn cơm cùng nhau ở căng-tin",
+            "D: người đàn ông làm việc với máy tính ở bàn"
+          ]
         },
         {
           "no": 8,
@@ -2382,7 +6599,37 @@ var workbook1 = {
           "answer": "B",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: lối đi trong siêu thị; C: học sinh ăn cơm cùng nhau ở căng-tin; D: người đàn ông làm việc với máy tính ở bàn"
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: lối đi trong siêu thị; C: học sinh ăn cơm cùng nhau ở căng-tin; D: người đàn ông làm việc với máy tính ở bàn",
+          "optPy": [
+            [
+              "wò",
+              "shǒu"
+            ],
+            [
+              "chāo",
+              "shì"
+            ],
+            [
+              "chī",
+              "fàn"
+            ],
+            [
+              "gōng",
+              "zuò"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l8-q6-a.jpg",
+            "assets/workbook-photos/moni/moni-l8-q6-b.jpg",
+            "assets/workbook-photos/moni/moni-l8-q6-c.jpg",
+            "assets/workbook-photos/moni/moni-l8-q6-d.jpg"
+          ],
+          "picAlts": [
+            "A: hai doanh nhân bắt tay",
+            "B: lối đi trong siêu thị",
+            "C: học sinh ăn cơm cùng nhau ở căng-tin",
+            "D: người đàn ông làm việc với máy tính ở bàn"
+          ]
         },
         {
           "no": 9,
@@ -2396,7 +6643,23 @@ var workbook1 = {
           "answer": "C",
           "confidence": "high",
           "hasPicture": false,
-          "pictureDesc": ""
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "chāo",
+              "shì"
+            ],
+            [
+              "fàn",
+              "diàn"
+            ],
+            [
+              "xué",
+              "xiào",
+              "shū",
+              "diàn"
+            ]
+          ]
         },
         {
           "no": 10,
@@ -2410,7 +6673,24 @@ var workbook1 = {
           "answer": "B",
           "confidence": "high",
           "hasPicture": false,
-          "pictureDesc": ""
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "qù",
+              "xué",
+              "xiào"
+            ],
+            [
+              "kàn",
+              "diàn",
+              "yǐng"
+            ],
+            [
+              "qù",
+              "shàng",
+              "bān"
+            ]
+          ]
         }
       ]
     },
@@ -2495,7 +6775,61 @@ var workbook1 = {
           ],
           "answer": "B",
           "confidence": "high",
-          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: điện thoại đặt trên bàn; C: bác sĩ và y tá xem phim X-quang cùng bệnh nhân; D: cô gái đang ăn cơm"
+          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: điện thoại đặt trên bàn; C: bác sĩ và y tá xem phim X-quang cùng bệnh nhân; D: cô gái đang ăn cơm",
+          "py": [
+            "nǐ",
+            "de",
+            "shǒu",
+            "jī",
+            "zài",
+            "zhuō",
+            "zi",
+            "shang",
+            "ne"
+          ],
+          "qpy": [
+            "xuǎn",
+            "zé",
+            "yǔ",
+            "jù",
+            "zi",
+            "zuì",
+            "pǐ",
+            "pèi",
+            "de",
+            "tú",
+            "piàn"
+          ],
+          "optPy": [
+            [
+              "dú",
+              "shū"
+            ],
+            [
+              "shǒu",
+              "jī"
+            ],
+            [
+              "yī",
+              "yuàn"
+            ],
+            [
+              "chī",
+              "fàn"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l8-q11-a.jpg",
+            "assets/workbook-photos/moni/moni-l8-q11-b.jpg",
+            "assets/workbook-photos/moni/moni-l8-q11-c.jpg",
+            "assets/workbook-photos/moni/moni-l8-q11-d.jpg"
+          ],
+          "picAlts": [
+            "A: cô gái trẻ đang đọc sách",
+            "B: điện thoại đặt trên bàn",
+            "C: bác sĩ và y tá xem phim X-quang cùng bệnh nhân",
+            "D: cô gái đang ăn cơm"
+          ]
         },
         {
           "no": 12,
@@ -2510,7 +6844,59 @@ var workbook1 = {
           ],
           "answer": "D",
           "confidence": "high",
-          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: điện thoại đặt trên bàn; C: bác sĩ và y tá xem phim X-quang cùng bệnh nhân; D: cô gái đang ăn cơm"
+          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: điện thoại đặt trên bàn; C: bác sĩ và y tá xem phim X-quang cùng bệnh nhân; D: cô gái đang ăn cơm",
+          "py": [
+            "wǒ",
+            "zài",
+            "xué",
+            "xiào",
+            "chī",
+            "wǔ",
+            "fàn"
+          ],
+          "qpy": [
+            "xuǎn",
+            "zé",
+            "yǔ",
+            "jù",
+            "zi",
+            "zuì",
+            "pǐ",
+            "pèi",
+            "de",
+            "tú",
+            "piàn"
+          ],
+          "optPy": [
+            [
+              "dú",
+              "shū"
+            ],
+            [
+              "shǒu",
+              "jī"
+            ],
+            [
+              "yī",
+              "yuàn"
+            ],
+            [
+              "chī",
+              "fàn"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l8-q11-a.jpg",
+            "assets/workbook-photos/moni/moni-l8-q11-b.jpg",
+            "assets/workbook-photos/moni/moni-l8-q11-c.jpg",
+            "assets/workbook-photos/moni/moni-l8-q11-d.jpg"
+          ],
+          "picAlts": [
+            "A: cô gái trẻ đang đọc sách",
+            "B: điện thoại đặt trên bàn",
+            "C: bác sĩ và y tá xem phim X-quang cùng bệnh nhân",
+            "D: cô gái đang ăn cơm"
+          ]
         },
         {
           "no": 13,
@@ -2525,7 +6911,66 @@ var workbook1 = {
           ],
           "answer": "C",
           "confidence": "high",
-          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: điện thoại đặt trên bàn; C: bác sĩ và y tá xem phim X-quang cùng bệnh nhân; D: cô gái đang ăn cơm"
+          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: điện thoại đặt trên bàn; C: bác sĩ và y tá xem phim X-quang cùng bệnh nhân; D: cô gái đang ăn cơm",
+          "py": [
+            "zhè",
+            "ge",
+            "yī",
+            "yuàn",
+            "li",
+            "bìng",
+            "rén",
+            "duō",
+            "yī",
+            "shēng",
+            "gōng",
+            "zuò",
+            "hěn",
+            "máng"
+          ],
+          "qpy": [
+            "xuǎn",
+            "zé",
+            "yǔ",
+            "jù",
+            "zi",
+            "zuì",
+            "pǐ",
+            "pèi",
+            "de",
+            "tú",
+            "piàn"
+          ],
+          "optPy": [
+            [
+              "dú",
+              "shū"
+            ],
+            [
+              "shǒu",
+              "jī"
+            ],
+            [
+              "yī",
+              "yuàn"
+            ],
+            [
+              "chī",
+              "fàn"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l8-q11-a.jpg",
+            "assets/workbook-photos/moni/moni-l8-q11-b.jpg",
+            "assets/workbook-photos/moni/moni-l8-q11-c.jpg",
+            "assets/workbook-photos/moni/moni-l8-q11-d.jpg"
+          ],
+          "picAlts": [
+            "A: cô gái trẻ đang đọc sách",
+            "B: điện thoại đặt trên bàn",
+            "C: bác sĩ và y tá xem phim X-quang cùng bệnh nhân",
+            "D: cô gái đang ăn cơm"
+          ]
         },
         {
           "no": 14,
@@ -2540,7 +6985,46 @@ var workbook1 = {
           ],
           "answer": "C",
           "confidence": "medium",
-          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: bệnh viện; B: thầy tôi; C: sủi cảo và mì; D: được, cảm ơn!"
+          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: bệnh viện; B: thầy tôi; C: sủi cảo và mì; D: được, cảm ơn!",
+          "py": [
+            "zhuō",
+            "zi",
+            "shang",
+            "yǒu",
+            "shén",
+            "me"
+          ],
+          "qpy": [
+            "pǐ",
+            "pèi",
+            "jù",
+            "zi"
+          ],
+          "optPy": [
+            [
+              "yī",
+              "yuàn"
+            ],
+            [
+              "wǒ",
+              "lǎo",
+              "shī"
+            ],
+            [
+              "jiǎo",
+              "zi",
+              "hé",
+              "miàn",
+              "tiáor",
+              ""
+            ],
+            [
+              "hǎo",
+              "de",
+              "xiè",
+              "xiè"
+            ]
+          ]
         },
         {
           "no": 15,
@@ -2555,7 +7039,43 @@ var workbook1 = {
           ],
           "answer": "B",
           "confidence": "high",
-          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: bệnh viện; B: thầy tôi; C: sủi cảo và mì; D: được, cảm ơn!"
+          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: bệnh viện; B: thầy tôi; C: sủi cảo và mì; D: được, cảm ơn!",
+          "py": [
+            "tā",
+            "shì",
+            "shéi"
+          ],
+          "qpy": [
+            "pǐ",
+            "pèi",
+            "jù",
+            "zi"
+          ],
+          "optPy": [
+            [
+              "yī",
+              "yuàn"
+            ],
+            [
+              "wǒ",
+              "lǎo",
+              "shī"
+            ],
+            [
+              "jiǎo",
+              "zi",
+              "hé",
+              "miàn",
+              "tiáor",
+              ""
+            ],
+            [
+              "hǎo",
+              "de",
+              "xiè",
+              "xiè"
+            ]
+          ]
         },
         {
           "no": 16,
@@ -2570,7 +7090,48 @@ var workbook1 = {
           ],
           "answer": "A",
           "confidence": "high",
-          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: bệnh viện; B: thầy tôi; C: sủi cảo và mì; D: được, cảm ơn!"
+          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: bệnh viện; B: thầy tôi; C: sủi cảo và mì; D: được, cảm ơn!",
+          "py": [
+            "nǐ",
+            "bà",
+            "ba",
+            "zài",
+            "nǎr",
+            "",
+            "gōng",
+            "zuò"
+          ],
+          "qpy": [
+            "pǐ",
+            "pèi",
+            "jù",
+            "zi"
+          ],
+          "optPy": [
+            [
+              "yī",
+              "yuàn"
+            ],
+            [
+              "wǒ",
+              "lǎo",
+              "shī"
+            ],
+            [
+              "jiǎo",
+              "zi",
+              "hé",
+              "miàn",
+              "tiáor",
+              ""
+            ],
+            [
+              "hǎo",
+              "de",
+              "xiè",
+              "xiè"
+            ]
+          ]
         },
         {
           "no": 17,
@@ -2584,7 +7145,36 @@ var workbook1 = {
           ],
           "answer": "B",
           "confidence": "high",
-          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: có thể; B: có; C: tên"
+          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: có thể; B: có; C: tên",
+          "py": [
+            "wǒ",
+            "de",
+            "fáng",
+            "jiān",
+            "li",
+            "yì",
+            "zhī",
+            "xiǎo",
+            "māo"
+          ],
+          "qpy": [
+            "xuǎn",
+            "cí",
+            "tián",
+            "kòng"
+          ],
+          "optPy": [
+            [
+              "néng"
+            ],
+            [
+              "yǒu"
+            ],
+            [
+              "míng",
+              "zì"
+            ]
+          ]
         },
         {
           "no": 18,
@@ -2598,7 +7188,42 @@ var workbook1 = {
           ],
           "answer": "A",
           "confidence": "high",
-          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: có thể; B: có; C: tên"
+          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: có thể; B: có; C: tên",
+          "py": [
+            "nán",
+            "wǒ",
+            "men",
+            "xià",
+            "wǔ",
+            "zài",
+            "shū",
+            "diàn",
+            "jiàn",
+            "ba",
+            "nǚ",
+            "hǎo",
+            "de",
+            "wǒ",
+            "dào"
+          ],
+          "qpy": [
+            "xuǎn",
+            "cí",
+            "tián",
+            "kòng"
+          ],
+          "optPy": [
+            [
+              "néng"
+            ],
+            [
+              "yǒu"
+            ],
+            [
+              "míng",
+              "zì"
+            ]
+          ]
         },
         {
           "no": 19,
@@ -2611,7 +7236,58 @@ var workbook1 = {
             "在医院工作"
           ],
           "answer": "A",
-          "confidence": "high"
+          "confidence": "high",
+          "py": [
+            "zuó",
+            "tiān",
+            "bà",
+            "ba",
+            "zài",
+            "yī",
+            "yuàn",
+            "gōng",
+            "zuò",
+            "gē",
+            "ge",
+            "zài",
+            "jiā",
+            "li",
+            "xiū",
+            "xi",
+            "méi",
+            "qù",
+            "shū",
+            "diàn"
+          ],
+          "qpy": [
+            "shuō",
+            "huà",
+            "rén",
+            "de",
+            "gē",
+            "ge",
+            "zuó",
+            "tiān"
+          ],
+          "optPy": [
+            [
+              "zài",
+              "jiā",
+              "lǐ"
+            ],
+            [
+              "zài",
+              "shū",
+              "diàn"
+            ],
+            [
+              "zài",
+              "yī",
+              "yuàn",
+              "gōng",
+              "zuò"
+            ]
+          ]
         },
         {
           "no": 20,
@@ -2624,7 +7300,50 @@ var workbook1 = {
             "面条儿"
           ],
           "answer": "A",
-          "confidence": "high"
+          "confidence": "high",
+          "py": [
+            "wǒ",
+            "xǐ",
+            "huan",
+            "chī",
+            "mǐ",
+            "fàn",
+            "wǒ",
+            "nǚ",
+            "péng",
+            "you",
+            "bù",
+            "xǐ",
+            "huan"
+          ],
+          "qpy": [
+            "shuō",
+            "huà",
+            "rén",
+            "de",
+            "nǚ",
+            "péng",
+            "you",
+            "bù",
+            "xǐ",
+            "huan",
+            "chī"
+          ],
+          "optPy": [
+            [
+              "mǐ",
+              "fàn"
+            ],
+            [
+              "bāo",
+              "zi"
+            ],
+            [
+              "miàn",
+              "tiáor",
+              ""
+            ]
+          ]
         }
       ]
     }
@@ -2729,7 +7448,34 @@ var workbook1 = {
           "answer": "B",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "A: mọi người đá bóng trên sân cỏ; B: gia đình xem ti-vi trong phòng khách; C: khán giả ngồi xem phim trong rạp (ghế đỏ)"
+          "pictureDesc": "A: mọi người đá bóng trên sân cỏ; B: gia đình xem ti-vi trong phòng khách; C: khán giả ngồi xem phim trong rạp (ghế đỏ)",
+          "optPy": [
+            [
+              "tī",
+              "zú",
+              "qiú"
+            ],
+            [
+              "kàn",
+              "diàn",
+              "shì"
+            ],
+            [
+              "kàn",
+              "diàn",
+              "yǐng"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l9-q1-a.jpg",
+            "assets/workbook-photos/moni/moni-l9-q1-b.jpg",
+            "assets/workbook-photos/moni/moni-l9-q1-c.jpg"
+          ],
+          "picAlts": [
+            "A: mọi người đá bóng trên sân cỏ",
+            "B: gia đình xem ti-vi trong phòng khách",
+            "C: khán giả ngồi xem phim trong rạp (ghế đỏ)"
+          ]
         },
         {
           "no": 2,
@@ -2743,7 +7489,33 @@ var workbook1 = {
           "answer": "C",
           "confidence": "medium",
           "hasPicture": true,
-          "pictureDesc": "A: hai quyển sách xếp chồng; B: điện thoại bàn màu trắng; C: một quyển sách đang mở"
+          "pictureDesc": "A: hai quyển sách xếp chồng; B: điện thoại bàn màu trắng; C: một quyển sách đang mở",
+          "optPy": [
+            [
+              "liǎng",
+              "běn",
+              "shū"
+            ],
+            [
+              "diàn",
+              "huà"
+            ],
+            [
+              "yì",
+              "běn",
+              "shū"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l9-q2-a.jpg",
+            "assets/workbook-photos/moni/moni-l9-q2-b.jpg",
+            "assets/workbook-photos/moni/moni-l9-q2-c.jpg"
+          ],
+          "picAlts": [
+            "A: hai quyển sách xếp chồng",
+            "B: điện thoại bàn màu trắng",
+            "C: một quyển sách đang mở"
+          ]
         },
         {
           "no": 3,
@@ -2757,7 +7529,32 @@ var workbook1 = {
           "answer": "A",
           "confidence": "medium",
           "hasPicture": true,
-          "pictureDesc": "A: phụ nữ đọc sách ở bàn; B: doanh nhân đang gọi điện thoại di động; C: phụ nữ đang hát với micro"
+          "pictureDesc": "A: phụ nữ đọc sách ở bàn; B: doanh nhân đang gọi điện thoại di động; C: phụ nữ đang hát với micro",
+          "optPy": [
+            [
+              "kàn",
+              "shū"
+            ],
+            [
+              "dǎ",
+              "diàn",
+              "huà"
+            ],
+            [
+              "chàng",
+              "gē"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l9-q3-a.jpg",
+            "assets/workbook-photos/moni/moni-l9-q3-b.jpg",
+            "assets/workbook-photos/moni/moni-l9-q3-c.jpg"
+          ],
+          "picAlts": [
+            "A: phụ nữ đọc sách ở bàn",
+            "B: doanh nhân đang gọi điện thoại di động",
+            "C: phụ nữ đang hát với micro"
+          ]
         },
         {
           "no": 4,
@@ -2771,7 +7568,22 @@ var workbook1 = {
           "answer": "B",
           "confidence": "high",
           "hasPicture": false,
-          "pictureDesc": ""
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "shū"
+            ],
+            [
+              "wǒ",
+              "de"
+            ],
+            [
+              "tā",
+              "de",
+              "diàn",
+              "nǎo"
+            ]
+          ]
         },
         {
           "no": 5,
@@ -2785,7 +7597,26 @@ var workbook1 = {
           "answer": "C",
           "confidence": "high",
           "hasPicture": false,
-          "pictureDesc": ""
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "xīng",
+              "qī",
+              "tiān"
+            ],
+            [
+              "hái",
+              "zi",
+              "men"
+            ],
+            [
+              "qù",
+              "wài",
+              "biān",
+              "chàng",
+              "gē"
+            ]
+          ]
         },
         {
           "no": 6,
@@ -2800,7 +7631,37 @@ var workbook1 = {
           "answer": "D",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: chàng trai đọc sách trong thư viện; C: bố và con mua rau trong siêu thị; D: chó con màu trắng ngồi trước cửa"
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: chàng trai đọc sách trong thư viện; C: bố và con mua rau trong siêu thị; D: chó con màu trắng ngồi trước cửa",
+          "optPy": [
+            [
+              "wò",
+              "shǒu"
+            ],
+            [
+              "kàn",
+              "shū"
+            ],
+            [
+              "mǎi",
+              "cài"
+            ],
+            [
+              "xiǎo",
+              "gǒu"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l9-q6-a.jpg",
+            "assets/workbook-photos/moni/moni-l9-q6-b.jpg",
+            "assets/workbook-photos/moni/moni-l9-q6-c.jpg",
+            "assets/workbook-photos/moni/moni-l9-q6-d.jpg"
+          ],
+          "picAlts": [
+            "A: hai doanh nhân bắt tay",
+            "B: chàng trai đọc sách trong thư viện",
+            "C: bố và con mua rau trong siêu thị",
+            "D: chó con màu trắng ngồi trước cửa"
+          ]
         },
         {
           "no": 7,
@@ -2815,7 +7676,37 @@ var workbook1 = {
           "answer": "C",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: chàng trai đọc sách trong thư viện; C: bố và con mua rau trong siêu thị; D: chó con màu trắng ngồi trước cửa"
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: chàng trai đọc sách trong thư viện; C: bố và con mua rau trong siêu thị; D: chó con màu trắng ngồi trước cửa",
+          "optPy": [
+            [
+              "wò",
+              "shǒu"
+            ],
+            [
+              "kàn",
+              "shū"
+            ],
+            [
+              "mǎi",
+              "cài"
+            ],
+            [
+              "xiǎo",
+              "gǒu"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l9-q6-a.jpg",
+            "assets/workbook-photos/moni/moni-l9-q6-b.jpg",
+            "assets/workbook-photos/moni/moni-l9-q6-c.jpg",
+            "assets/workbook-photos/moni/moni-l9-q6-d.jpg"
+          ],
+          "picAlts": [
+            "A: hai doanh nhân bắt tay",
+            "B: chàng trai đọc sách trong thư viện",
+            "C: bố và con mua rau trong siêu thị",
+            "D: chó con màu trắng ngồi trước cửa"
+          ]
         },
         {
           "no": 8,
@@ -2830,7 +7721,37 @@ var workbook1 = {
           "answer": "B",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: chàng trai đọc sách trong thư viện; C: bố và con mua rau trong siêu thị; D: chó con màu trắng ngồi trước cửa"
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: chàng trai đọc sách trong thư viện; C: bố và con mua rau trong siêu thị; D: chó con màu trắng ngồi trước cửa",
+          "optPy": [
+            [
+              "wò",
+              "shǒu"
+            ],
+            [
+              "kàn",
+              "shū"
+            ],
+            [
+              "mǎi",
+              "cài"
+            ],
+            [
+              "xiǎo",
+              "gǒu"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l9-q6-a.jpg",
+            "assets/workbook-photos/moni/moni-l9-q6-b.jpg",
+            "assets/workbook-photos/moni/moni-l9-q6-c.jpg",
+            "assets/workbook-photos/moni/moni-l9-q6-d.jpg"
+          ],
+          "picAlts": [
+            "A: hai doanh nhân bắt tay",
+            "B: chàng trai đọc sách trong thư viện",
+            "C: bố và con mua rau trong siêu thị",
+            "D: chó con màu trắng ngồi trước cửa"
+          ]
         },
         {
           "no": 9,
@@ -2844,7 +7765,21 @@ var workbook1 = {
           "answer": "A",
           "confidence": "high",
           "hasPicture": false,
-          "pictureDesc": ""
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "shàng",
+              "wǔ"
+            ],
+            [
+              "shàng",
+              "wǔ"
+            ],
+            [
+              "wǎn",
+              "shàng"
+            ]
+          ]
         },
         {
           "no": 10,
@@ -2858,7 +7793,21 @@ var workbook1 = {
           "answer": "B",
           "confidence": "high",
           "hasPicture": false,
-          "pictureDesc": ""
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "cài",
+              "diàn"
+            ],
+            [
+              "shū",
+              "diàn"
+            ],
+            [
+              "chāo",
+              "shì"
+            ]
+          ]
         }
       ]
     },
@@ -2943,7 +7892,63 @@ var workbook1 = {
           ],
           "answer": "D",
           "confidence": "high",
-          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: cô gái cầm máy tính xách tay; C: mèo con ngồi cạnh cửa; D: bé gái chơi với chó con màu trắng trên ghế sofa"
+          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: cô gái cầm máy tính xách tay; C: mèo con ngồi cạnh cửa; D: bé gái chơi với chó con màu trắng trên ghế sofa",
+          "py": [
+            "mèi",
+            "mei",
+            "hé",
+            "xiǎo",
+            "gǒu",
+            "jīn",
+            "tiān",
+            "zài",
+            "jiā",
+            "li",
+            "wán"
+          ],
+          "qpy": [
+            "xuǎn",
+            "zé",
+            "yǔ",
+            "jù",
+            "zi",
+            "zuì",
+            "pǐ",
+            "pèi",
+            "de",
+            "tú",
+            "piàn"
+          ],
+          "optPy": [
+            [
+              "dú",
+              "shū"
+            ],
+            [
+              "diàn",
+              "nǎo"
+            ],
+            [
+              "xiǎo",
+              "māo"
+            ],
+            [
+              "xiǎo",
+              "gǒu"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l9-q11-a.jpg",
+            "assets/workbook-photos/moni/moni-l9-q11-b.jpg",
+            "assets/workbook-photos/moni/moni-l9-q11-c.jpg",
+            "assets/workbook-photos/moni/moni-l9-q11-d.jpg"
+          ],
+          "picAlts": [
+            "A: cô gái trẻ đang đọc sách",
+            "B: cô gái cầm máy tính xách tay",
+            "C: mèo con ngồi cạnh cửa",
+            "D: bé gái chơi với chó con màu trắng trên ghế sofa"
+          ]
         },
         {
           "no": 12,
@@ -2958,7 +7963,60 @@ var workbook1 = {
           ],
           "answer": "C",
           "confidence": "high",
-          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: cô gái cầm máy tính xách tay; C: mèo con ngồi cạnh cửa; D: bé gái chơi với chó con màu trắng trên ghế sofa"
+          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: cô gái cầm máy tính xách tay; C: mèo con ngồi cạnh cửa; D: bé gái chơi với chó con màu trắng trên ghế sofa",
+          "py": [
+            "fáng",
+            "jiān",
+            "wài",
+            "yǒu",
+            "yì",
+            "zhī",
+            "xiǎo",
+            "māo"
+          ],
+          "qpy": [
+            "xuǎn",
+            "zé",
+            "yǔ",
+            "jù",
+            "zi",
+            "zuì",
+            "pǐ",
+            "pèi",
+            "de",
+            "tú",
+            "piàn"
+          ],
+          "optPy": [
+            [
+              "dú",
+              "shū"
+            ],
+            [
+              "diàn",
+              "nǎo"
+            ],
+            [
+              "xiǎo",
+              "māo"
+            ],
+            [
+              "xiǎo",
+              "gǒu"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l9-q11-a.jpg",
+            "assets/workbook-photos/moni/moni-l9-q11-b.jpg",
+            "assets/workbook-photos/moni/moni-l9-q11-c.jpg",
+            "assets/workbook-photos/moni/moni-l9-q11-d.jpg"
+          ],
+          "picAlts": [
+            "A: cô gái trẻ đang đọc sách",
+            "B: cô gái cầm máy tính xách tay",
+            "C: mèo con ngồi cạnh cửa",
+            "D: bé gái chơi với chó con màu trắng trên ghế sofa"
+          ]
         },
         {
           "no": 13,
@@ -2973,7 +8031,61 @@ var workbook1 = {
           ],
           "answer": "B",
           "confidence": "high",
-          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: cô gái cầm máy tính xách tay; C: mèo con ngồi cạnh cửa; D: bé gái chơi với chó con màu trắng trên ghế sofa"
+          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: cô gái cầm máy tính xách tay; C: mèo con ngồi cạnh cửa; D: bé gái chơi với chó con màu trắng trên ghế sofa",
+          "py": [
+            "zhè",
+            "shì",
+            "wǒ",
+            "de",
+            "dì",
+            "sān",
+            "gè",
+            "diàn",
+            "nǎo"
+          ],
+          "qpy": [
+            "xuǎn",
+            "zé",
+            "yǔ",
+            "jù",
+            "zi",
+            "zuì",
+            "pǐ",
+            "pèi",
+            "de",
+            "tú",
+            "piàn"
+          ],
+          "optPy": [
+            [
+              "dú",
+              "shū"
+            ],
+            [
+              "diàn",
+              "nǎo"
+            ],
+            [
+              "xiǎo",
+              "māo"
+            ],
+            [
+              "xiǎo",
+              "gǒu"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l9-q11-a.jpg",
+            "assets/workbook-photos/moni/moni-l9-q11-b.jpg",
+            "assets/workbook-photos/moni/moni-l9-q11-c.jpg",
+            "assets/workbook-photos/moni/moni-l9-q11-d.jpg"
+          ],
+          "picAlts": [
+            "A: cô gái trẻ đang đọc sách",
+            "B: cô gái cầm máy tính xách tay",
+            "C: mèo con ngồi cạnh cửa",
+            "D: bé gái chơi với chó con màu trắng trên ghế sofa"
+          ]
         },
         {
           "no": 14,
@@ -2988,7 +8100,46 @@ var workbook1 = {
           ],
           "answer": "C",
           "confidence": "medium",
-          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: ở nhà; B: bạn gái tôi; C: một con mèo con; D: được, cảm ơn!"
+          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: ở nhà; B: bạn gái tôi; C: một con mèo con; D: được, cảm ơn!",
+          "py": [
+            "zhuō",
+            "zi",
+            "shang",
+            "yǒu",
+            "shén",
+            "me"
+          ],
+          "qpy": [
+            "pǐ",
+            "pèi",
+            "jù",
+            "zi"
+          ],
+          "optPy": [
+            [
+              "zài",
+              "jiā",
+              "lǐ"
+            ],
+            [
+              "wǒ",
+              "nǚ",
+              "péng",
+              "you"
+            ],
+            [
+              "yì",
+              "zhī",
+              "xiǎo",
+              "māo"
+            ],
+            [
+              "hǎo",
+              "de",
+              "xiè",
+              "xiè"
+            ]
+          ]
         },
         {
           "no": 15,
@@ -3003,7 +8154,48 @@ var workbook1 = {
           ],
           "answer": "A",
           "confidence": "high",
-          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: ở nhà; B: bạn gái tôi; C: một con mèo con; D: được, cảm ơn!"
+          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: ở nhà; B: bạn gái tôi; C: một con mèo con; D: được, cảm ơn!",
+          "py": [
+            "nǐ",
+            "jīn",
+            "tiān",
+            "xià",
+            "wǔ",
+            "zài",
+            "nǎr",
+            ""
+          ],
+          "qpy": [
+            "pǐ",
+            "pèi",
+            "jù",
+            "zi"
+          ],
+          "optPy": [
+            [
+              "zài",
+              "jiā",
+              "lǐ"
+            ],
+            [
+              "wǒ",
+              "nǚ",
+              "péng",
+              "you"
+            ],
+            [
+              "yì",
+              "zhī",
+              "xiǎo",
+              "māo"
+            ],
+            [
+              "hǎo",
+              "de",
+              "xiè",
+              "xiè"
+            ]
+          ]
         },
         {
           "no": 16,
@@ -3018,7 +8210,47 @@ var workbook1 = {
           ],
           "answer": "B",
           "confidence": "high",
-          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: ở nhà; B: bạn gái tôi; C: một con mèo con; D: được, cảm ơn!"
+          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: ở nhà; B: bạn gái tôi; C: một con mèo con; D: được, cảm ơn!",
+          "py": [
+            "nǐ",
+            "hé",
+            "shéi",
+            "zài",
+            "chāo",
+            "shì",
+            "ne"
+          ],
+          "qpy": [
+            "pǐ",
+            "pèi",
+            "jù",
+            "zi"
+          ],
+          "optPy": [
+            [
+              "zài",
+              "jiā",
+              "lǐ"
+            ],
+            [
+              "wǒ",
+              "nǚ",
+              "péng",
+              "you"
+            ],
+            [
+              "yì",
+              "zhī",
+              "xiǎo",
+              "māo"
+            ],
+            [
+              "hǎo",
+              "de",
+              "xiè",
+              "xiè"
+            ]
+          ]
         },
         {
           "no": 17,
@@ -3032,7 +8264,41 @@ var workbook1 = {
           ],
           "answer": "B",
           "confidence": "high",
-          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: 2 giờ; B: học; C: tên"
+          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: 2 giờ; B: học; C: tên",
+          "py": [
+            "wǒ",
+            "shàng",
+            "wǔ",
+            "zài",
+            "xué",
+            "xiào",
+            "wǒ",
+            "men",
+            "xià",
+            "wǔ",
+            "qù",
+            "kàn",
+            "diàn",
+            "yǐng",
+            "ba"
+          ],
+          "qpy": [
+            "xuǎn",
+            "cí",
+            "tián",
+            "kòng"
+          ],
+          "optPy": [
+            [],
+            [
+              "shàng",
+              "kè"
+            ],
+            [
+              "míng",
+              "zì"
+            ]
+          ]
         },
         {
           "no": 18,
@@ -3046,7 +8312,41 @@ var workbook1 = {
           ],
           "answer": "A",
           "confidence": "high",
-          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: 2 giờ; B: học; C: tên"
+          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: 2 giờ; B: học; C: tên",
+          "py": [
+            "nán",
+            "wǒ",
+            "men",
+            "xià",
+            "wǔ",
+            "jǐ",
+            "diǎn",
+            "zài",
+            "xué",
+            "xiào",
+            "jiàn",
+            "nǚ",
+            "xià",
+            "wǔ",
+            "ba"
+          ],
+          "qpy": [
+            "xuǎn",
+            "cí",
+            "tián",
+            "kòng"
+          ],
+          "optPy": [
+            [],
+            [
+              "shàng",
+              "kè"
+            ],
+            [
+              "míng",
+              "zì"
+            ]
+          ]
         },
         {
           "no": 19,
@@ -3059,7 +8359,47 @@ var workbook1 = {
             "十一"
           ],
           "answer": "A",
-          "confidence": "high"
+          "confidence": "high",
+          "py": [
+            "wǒ",
+            "yǒu",
+            "yì",
+            "zhī",
+            "xiǎo",
+            "gǒu",
+            "hěn",
+            "piào",
+            "liang",
+            "tā",
+            "shì",
+            "wǒ",
+            "de",
+            "hǎo",
+            "péng",
+            "you"
+          ],
+          "qpy": [
+            "shuō",
+            "huà",
+            "rén",
+            "yǒu",
+            "jǐ",
+            "zhī",
+            "xiǎo",
+            "gǒu"
+          ],
+          "optPy": [
+            [
+              "yī"
+            ],
+            [
+              "sì"
+            ],
+            [
+              "shí",
+              "yī"
+            ]
+          ]
         },
         {
           "no": 20,
@@ -3072,7 +8412,55 @@ var workbook1 = {
             "超市里"
           ],
           "answer": "B",
-          "confidence": "high"
+          "confidence": "high",
+          "py": [
+            "xīng",
+            "qī",
+            "tiān",
+            "zhōng",
+            "wǔ",
+            "mā",
+            "ma",
+            "zài",
+            "zuò",
+            "fàn",
+            "wǒ",
+            "hé",
+            "mèi",
+            "mei",
+            "zài",
+            "fáng",
+            "jiān",
+            "li",
+            "wán"
+          ],
+          "qpy": [
+            "shuō",
+            "huà",
+            "rén",
+            "hé",
+            "mèi",
+            "mei",
+            "zài",
+            "nǎr",
+            ""
+          ],
+          "optPy": [
+            [
+              "wài",
+              "biān"
+            ],
+            [
+              "fáng",
+              "jiān",
+              "lǐ"
+            ],
+            [
+              "chāo",
+              "shì",
+              "lǐ"
+            ]
+          ]
         }
       ]
     }
@@ -3177,7 +8565,32 @@ var workbook1 = {
           "answer": "B",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "A: một cây cải thảo; B: sạp hoa quả ở chợ; C: hai ổ bánh mì"
+          "pictureDesc": "A: một cây cải thảo; B: sạp hoa quả ở chợ; C: hai ổ bánh mì",
+          "optPy": [
+            [
+              "bái",
+              "cài"
+            ],
+            [
+              "shuǐ",
+              "guǒ",
+              "tān"
+            ],
+            [
+              "miàn",
+              "bāo"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l10-q1-a.jpg",
+            "assets/workbook-photos/moni/moni-l10-q1-b.jpg",
+            "assets/workbook-photos/moni/moni-l10-q1-c.jpg"
+          ],
+          "picAlts": [
+            "A: một cây cải thảo",
+            "B: sạp hoa quả ở chợ",
+            "C: hai ổ bánh mì"
+          ]
         },
         {
           "no": 2,
@@ -3191,7 +8604,29 @@ var workbook1 = {
           "answer": "C",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "A: đôi giày thể thao màu trắng; B: chồng sách buộc nơ; C: quần áo phơi trên dây"
+          "pictureDesc": "A: đôi giày thể thao màu trắng; B: chồng sách buộc nơ; C: quần áo phơi trên dây",
+          "optPy": [
+            [
+              "xié"
+            ],
+            [
+              "shū"
+            ],
+            [
+              "yī",
+              "fú"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l10-q2-a.jpg",
+            "assets/workbook-photos/moni/moni-l10-q2-b.jpg",
+            "assets/workbook-photos/moni/moni-l10-q2-c.jpg"
+          ],
+          "picAlts": [
+            "A: đôi giày thể thao màu trắng",
+            "B: chồng sách buộc nơ",
+            "C: quần áo phơi trên dây"
+          ]
         },
         {
           "no": 3,
@@ -3205,7 +8640,32 @@ var workbook1 = {
           "answer": "B",
           "confidence": "medium",
           "hasPicture": true,
-          "pictureDesc": "A: bát sa-lát rau; B: phụ nữ mua hàng trong cửa hàng; C: chăn gấp màu trắng"
+          "pictureDesc": "A: bát sa-lát rau; B: phụ nữ mua hàng trong cửa hàng; C: chăn gấp màu trắng",
+          "optPy": [
+            [
+              "shā",
+              "lā"
+            ],
+            [
+              "mǎi",
+              "dōng",
+              "xi"
+            ],
+            [
+              "bèi",
+              "zi"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l10-q3-a.jpg",
+            "assets/workbook-photos/moni/moni-l10-q3-b.jpg",
+            "assets/workbook-photos/moni/moni-l10-q3-c.jpg"
+          ],
+          "picAlts": [
+            "A: bát sa-lát rau",
+            "B: phụ nữ mua hàng trong cửa hàng",
+            "C: chăn gấp màu trắng"
+          ]
         },
         {
           "no": 4,
@@ -3219,7 +8679,20 @@ var workbook1 = {
           "answer": "B",
           "confidence": "high",
           "hasPicture": false,
-          "pictureDesc": ""
+          "pictureDesc": "",
+          "optPy": [
+            [],
+            [
+              "shí",
+              "kuài",
+              "qián"
+            ],
+            [
+              "shí",
+              "běn",
+              "shū"
+            ]
+          ]
         },
         {
           "no": 5,
@@ -3233,7 +8706,21 @@ var workbook1 = {
           "answer": "B",
           "confidence": "high",
           "hasPicture": false,
-          "pictureDesc": ""
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "bú",
+              "guì"
+            ],
+            [
+              "hěn",
+              "hǎo",
+              "kàn"
+            ],
+            [
+              "yuán"
+            ]
+          ]
         },
         {
           "no": 6,
@@ -3248,7 +8735,38 @@ var workbook1 = {
           "answer": "C",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: bốn quả táo trong khay giấy; C: ba chiếc cốc màu đỏ, vàng, xanh; D: phụ nữ mua sắm trong cửa hàng"
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: bốn quả táo trong khay giấy; C: ba chiếc cốc màu đỏ, vàng, xanh; D: phụ nữ mua sắm trong cửa hàng",
+          "optPy": [
+            [
+              "wò",
+              "shǒu"
+            ],
+            [
+              "píng",
+              "guǒ"
+            ],
+            [
+              "bēi",
+              "zi"
+            ],
+            [
+              "mǎi",
+              "dōng",
+              "xi"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l10-q6-a.jpg",
+            "assets/workbook-photos/moni/moni-l10-q6-b.jpg",
+            "assets/workbook-photos/moni/moni-l10-q6-c.jpg",
+            "assets/workbook-photos/moni/moni-l10-q6-d.jpg"
+          ],
+          "picAlts": [
+            "A: hai doanh nhân bắt tay",
+            "B: bốn quả táo trong khay giấy",
+            "C: ba chiếc cốc màu đỏ, vàng, xanh",
+            "D: phụ nữ mua sắm trong cửa hàng"
+          ]
         },
         {
           "no": 7,
@@ -3263,7 +8781,38 @@ var workbook1 = {
           "answer": "D",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: bốn quả táo trong khay giấy; C: ba chiếc cốc màu đỏ, vàng, xanh; D: phụ nữ mua sắm trong cửa hàng"
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: bốn quả táo trong khay giấy; C: ba chiếc cốc màu đỏ, vàng, xanh; D: phụ nữ mua sắm trong cửa hàng",
+          "optPy": [
+            [
+              "wò",
+              "shǒu"
+            ],
+            [
+              "píng",
+              "guǒ"
+            ],
+            [
+              "bēi",
+              "zi"
+            ],
+            [
+              "mǎi",
+              "dōng",
+              "xi"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l10-q6-a.jpg",
+            "assets/workbook-photos/moni/moni-l10-q6-b.jpg",
+            "assets/workbook-photos/moni/moni-l10-q6-c.jpg",
+            "assets/workbook-photos/moni/moni-l10-q6-d.jpg"
+          ],
+          "picAlts": [
+            "A: hai doanh nhân bắt tay",
+            "B: bốn quả táo trong khay giấy",
+            "C: ba chiếc cốc màu đỏ, vàng, xanh",
+            "D: phụ nữ mua sắm trong cửa hàng"
+          ]
         },
         {
           "no": 8,
@@ -3278,7 +8827,38 @@ var workbook1 = {
           "answer": "B",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: bốn quả táo trong khay giấy; C: ba chiếc cốc màu đỏ, vàng, xanh; D: phụ nữ mua sắm trong cửa hàng"
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: bốn quả táo trong khay giấy; C: ba chiếc cốc màu đỏ, vàng, xanh; D: phụ nữ mua sắm trong cửa hàng",
+          "optPy": [
+            [
+              "wò",
+              "shǒu"
+            ],
+            [
+              "píng",
+              "guǒ"
+            ],
+            [
+              "bēi",
+              "zi"
+            ],
+            [
+              "mǎi",
+              "dōng",
+              "xi"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l10-q6-a.jpg",
+            "assets/workbook-photos/moni/moni-l10-q6-b.jpg",
+            "assets/workbook-photos/moni/moni-l10-q6-c.jpg",
+            "assets/workbook-photos/moni/moni-l10-q6-d.jpg"
+          ],
+          "picAlts": [
+            "A: hai doanh nhân bắt tay",
+            "B: bốn quả táo trong khay giấy",
+            "C: ba chiếc cốc màu đỏ, vàng, xanh",
+            "D: phụ nữ mua sắm trong cửa hàng"
+          ]
         },
         {
           "no": 9,
@@ -3292,7 +8872,22 @@ var workbook1 = {
           "answer": "A",
           "confidence": "medium",
           "hasPicture": false,
-          "pictureDesc": ""
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "hěn",
+              "duō"
+            ],
+            [
+              "zhēn",
+              "guì"
+            ],
+            [
+              "bù",
+              "hǎo",
+              "kàn"
+            ]
+          ]
         },
         {
           "no": 10,
@@ -3306,7 +8901,23 @@ var workbook1 = {
           "answer": "B",
           "confidence": "medium",
           "hasPicture": false,
-          "pictureDesc": ""
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "hěn",
+              "shǎo"
+            ],
+            [
+              "hěn",
+              "pián",
+              "yi"
+            ],
+            [
+              "hěn",
+              "piào",
+              "liang"
+            ]
+          ]
         }
       ]
     },
@@ -3391,7 +9002,61 @@ var workbook1 = {
           ],
           "answer": "C",
           "confidence": "high",
-          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: giỏ táo đỏ; C: xửng tre đựng ba chiếc bánh bao; D: bé trai xem quần áo trong cửa hàng"
+          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: giỏ táo đỏ; C: xửng tre đựng ba chiếc bánh bao; D: bé trai xem quần áo trong cửa hàng",
+          "py": [
+            "qǐng",
+            "wèn",
+            "bāo",
+            "zi",
+            "duō",
+            "shao",
+            "qián",
+            "yí",
+            "gè"
+          ],
+          "qpy": [
+            "xuǎn",
+            "zé",
+            "yǔ",
+            "jù",
+            "zi",
+            "zuì",
+            "pǐ",
+            "pèi",
+            "de",
+            "tú",
+            "piàn"
+          ],
+          "optPy": [
+            [
+              "dú",
+              "shū"
+            ],
+            [
+              "píng",
+              "guǒ"
+            ],
+            [
+              "bāo",
+              "zi"
+            ],
+            [
+              "yī",
+              "fú"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l10-q11-a.jpg",
+            "assets/workbook-photos/moni/moni-l10-q11-b.jpg",
+            "assets/workbook-photos/moni/moni-l10-q11-c.jpg",
+            "assets/workbook-photos/moni/moni-l10-q11-d.jpg"
+          ],
+          "picAlts": [
+            "A: cô gái trẻ đang đọc sách",
+            "B: giỏ táo đỏ",
+            "C: xửng tre đựng ba chiếc bánh bao",
+            "D: bé trai xem quần áo trong cửa hàng"
+          ]
         },
         {
           "no": 12,
@@ -3406,7 +9071,60 @@ var workbook1 = {
           ],
           "answer": "B",
           "confidence": "high",
-          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: giỏ táo đỏ; C: xửng tre đựng ba chiếc bánh bao; D: bé trai xem quần áo trong cửa hàng"
+          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: giỏ táo đỏ; C: xửng tre đựng ba chiếc bánh bao; D: bé trai xem quần áo trong cửa hàng",
+          "py": [
+            "zhè",
+            "biān",
+            "de",
+            "píng",
+            "guǒ",
+            "zhēn",
+            "pián",
+            "yi"
+          ],
+          "qpy": [
+            "xuǎn",
+            "zé",
+            "yǔ",
+            "jù",
+            "zi",
+            "zuì",
+            "pǐ",
+            "pèi",
+            "de",
+            "tú",
+            "piàn"
+          ],
+          "optPy": [
+            [
+              "dú",
+              "shū"
+            ],
+            [
+              "píng",
+              "guǒ"
+            ],
+            [
+              "bāo",
+              "zi"
+            ],
+            [
+              "yī",
+              "fú"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l10-q11-a.jpg",
+            "assets/workbook-photos/moni/moni-l10-q11-b.jpg",
+            "assets/workbook-photos/moni/moni-l10-q11-c.jpg",
+            "assets/workbook-photos/moni/moni-l10-q11-d.jpg"
+          ],
+          "picAlts": [
+            "A: cô gái trẻ đang đọc sách",
+            "B: giỏ táo đỏ",
+            "C: xửng tre đựng ba chiếc bánh bao",
+            "D: bé trai xem quần áo trong cửa hàng"
+          ]
         },
         {
           "no": 13,
@@ -3421,7 +9139,62 @@ var workbook1 = {
           ],
           "answer": "D",
           "confidence": "high",
-          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: giỏ táo đỏ; C: xửng tre đựng ba chiếc bánh bao; D: bé trai xem quần áo trong cửa hàng"
+          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: giỏ táo đỏ; C: xửng tre đựng ba chiếc bánh bao; D: bé trai xem quần áo trong cửa hàng",
+          "py": [
+            "zhè",
+            "xiē",
+            "shì",
+            "nán",
+            "hái",
+            "zi",
+            "chuān",
+            "de",
+            "yī",
+            "fu"
+          ],
+          "qpy": [
+            "xuǎn",
+            "zé",
+            "yǔ",
+            "jù",
+            "zi",
+            "zuì",
+            "pǐ",
+            "pèi",
+            "de",
+            "tú",
+            "piàn"
+          ],
+          "optPy": [
+            [
+              "dú",
+              "shū"
+            ],
+            [
+              "píng",
+              "guǒ"
+            ],
+            [
+              "bāo",
+              "zi"
+            ],
+            [
+              "yī",
+              "fú"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l10-q11-a.jpg",
+            "assets/workbook-photos/moni/moni-l10-q11-b.jpg",
+            "assets/workbook-photos/moni/moni-l10-q11-c.jpg",
+            "assets/workbook-photos/moni/moni-l10-q11-d.jpg"
+          ],
+          "picAlts": [
+            "A: cô gái trẻ đang đọc sách",
+            "B: giỏ táo đỏ",
+            "C: xửng tre đựng ba chiếc bánh bao",
+            "D: bé trai xem quần áo trong cửa hàng"
+          ]
         },
         {
           "no": 14,
@@ -3436,7 +9209,49 @@ var workbook1 = {
           ],
           "answer": "C",
           "confidence": "high",
-          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: mười đồng; B: xin lỗi, không có; C: ở bên kia; D: được, cảm ơn!"
+          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: mười đồng; B: xin lỗi, không có; C: ở bên kia; D: được, cảm ơn!",
+          "py": [
+            "nǚ",
+            "hái",
+            "zi",
+            "de",
+            "yī",
+            "fu",
+            "zài",
+            "nǎr",
+            ""
+          ],
+          "qpy": [
+            "pǐ",
+            "pèi",
+            "jù",
+            "zi"
+          ],
+          "optPy": [
+            [
+              "shí",
+              "kuài",
+              "qián"
+            ],
+            [
+              "duì",
+              "bù",
+              "qǐ",
+              "méi",
+              "yǒu"
+            ],
+            [
+              "zài",
+              "nà",
+              "biān"
+            ],
+            [
+              "hǎo",
+              "de",
+              "xiè",
+              "xiè"
+            ]
+          ]
         },
         {
           "no": 15,
@@ -3451,7 +9266,47 @@ var workbook1 = {
           ],
           "answer": "A",
           "confidence": "high",
-          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: mười đồng; B: xin lỗi, không có; C: ở bên kia; D: được, cảm ơn!"
+          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: mười đồng; B: xin lỗi, không có; C: ở bên kia; D: được, cảm ơn!",
+          "py": [
+            "bēi",
+            "zi",
+            "duō",
+            "shao",
+            "qián",
+            "yí",
+            "gè"
+          ],
+          "qpy": [
+            "pǐ",
+            "pèi",
+            "jù",
+            "zi"
+          ],
+          "optPy": [
+            [
+              "shí",
+              "kuài",
+              "qián"
+            ],
+            [
+              "duì",
+              "bù",
+              "qǐ",
+              "méi",
+              "yǒu"
+            ],
+            [
+              "zài",
+              "nà",
+              "biān"
+            ],
+            [
+              "hǎo",
+              "de",
+              "xiè",
+              "xiè"
+            ]
+          ]
         },
         {
           "no": 16,
@@ -3466,7 +9321,48 @@ var workbook1 = {
           ],
           "answer": "B",
           "confidence": "high",
-          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: mười đồng; B: xin lỗi, không có; C: ở bên kia; D: được, cảm ơn!"
+          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: mười đồng; B: xin lỗi, không có; C: ở bên kia; D: được, cảm ơn!",
+          "py": [
+            "qǐng",
+            "wèn",
+            "zhèr",
+            "",
+            "yǒu",
+            "niú",
+            "nǎi",
+            "ma"
+          ],
+          "qpy": [
+            "pǐ",
+            "pèi",
+            "jù",
+            "zi"
+          ],
+          "optPy": [
+            [
+              "shí",
+              "kuài",
+              "qián"
+            ],
+            [
+              "duì",
+              "bù",
+              "qǐ",
+              "méi",
+              "yǒu"
+            ],
+            [
+              "zài",
+              "nà",
+              "biān"
+            ],
+            [
+              "hǎo",
+              "de",
+              "xiè",
+              "xiè"
+            ]
+          ]
         },
         {
           "no": 17,
@@ -3480,7 +9376,38 @@ var workbook1 = {
           ],
           "answer": "B",
           "confidence": "high",
-          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: mặc; B: đồng (đơn vị tiền); C: tên"
+          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: mặc; B: đồng (đơn vị tiền); C: tên",
+          "py": [
+            "nà",
+            "xiē",
+            "píng",
+            "guǒ",
+            "liǎng",
+            "qián",
+            "yì",
+            "jīn",
+            "hěn",
+            "pián",
+            "yi"
+          ],
+          "qpy": [
+            "xuǎn",
+            "cí",
+            "tián",
+            "kòng"
+          ],
+          "optPy": [
+            [
+              "chuān"
+            ],
+            [
+              "kuài"
+            ],
+            [
+              "míng",
+              "zì"
+            ]
+          ]
         },
         {
           "no": 18,
@@ -3494,7 +9421,45 @@ var workbook1 = {
           ],
           "answer": "A",
           "confidence": "high",
-          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: mặc; B: đồng (đơn vị tiền); C: tên"
+          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: mặc; B: đồng (đơn vị tiền); C: tên",
+          "py": [
+            "nán",
+            "zhè",
+            "jiàn",
+            "yī",
+            "fu",
+            "zěn",
+            "me",
+            "yàng",
+            "nǚ",
+            "hěn",
+            "hǎo",
+            "kàn",
+            "suì",
+            "de",
+            "nán",
+            "hái",
+            "zi",
+            "néng"
+          ],
+          "qpy": [
+            "xuǎn",
+            "cí",
+            "tián",
+            "kòng"
+          ],
+          "optPy": [
+            [
+              "chuān"
+            ],
+            [
+              "kuài"
+            ],
+            [
+              "míng",
+              "zì"
+            ]
+          ]
         },
         {
           "no": 19,
@@ -3507,7 +9472,46 @@ var workbook1 = {
             "水果"
           ],
           "answer": "B",
-          "confidence": "high"
+          "confidence": "high",
+          "py": [
+            "wǒ",
+            "méi",
+            "yǒu",
+            "shǒu",
+            "jī",
+            "jīn",
+            "tiān",
+            "xiǎng",
+            "qù",
+            "shāng",
+            "diàn",
+            "mǎi",
+            "yí",
+            "gè"
+          ],
+          "qpy": [
+            "shuō",
+            "huà",
+            "rén",
+            "xiǎng",
+            "mǎi",
+            "shén",
+            "me"
+          ],
+          "optPy": [
+            [
+              "bēi",
+              "zi"
+            ],
+            [
+              "shǒu",
+              "jī"
+            ],
+            [
+              "shuǐ",
+              "guǒ"
+            ]
+          ]
         },
         {
           "no": 20,
@@ -3520,7 +9524,44 @@ var workbook1 = {
             "很贵"
           ],
           "answer": "A",
-          "confidence": "high"
+          "confidence": "high",
+          "py": [
+            "zhè",
+            "jiàn",
+            "yī",
+            "fu",
+            "hěn",
+            "hǎo",
+            "kàn",
+            "nǐ",
+            "yě",
+            "néng",
+            "chuān",
+            "mǎi",
+            "yí",
+            "jiàn",
+            "ba"
+          ],
+          "qpy": [
+            "nà",
+            "jiàn",
+            "yī",
+            "fú"
+          ],
+          "optPy": [
+            [
+              "hǎo",
+              "kàn"
+            ],
+            [
+              "pián",
+              "yi"
+            ],
+            [
+              "hěn",
+              "guì"
+            ]
+          ]
         }
       ]
     }
@@ -3625,7 +9666,32 @@ var workbook1 = {
           "answer": "C",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "A: phụ nữ ngồi ghế phụ đọc sách trong xe; B: phụ nữ ngồi ghế sau nhìn ra ngoài cửa xe; C: đàn ông đang lái xe"
+          "pictureDesc": "A: phụ nữ ngồi ghế phụ đọc sách trong xe; B: phụ nữ ngồi ghế sau nhìn ra ngoài cửa xe; C: đàn ông đang lái xe",
+          "optPy": [
+            [
+              "kàn",
+              "shū"
+            ],
+            [
+              "kàn",
+              "wài",
+              "biān"
+            ],
+            [
+              "kāi",
+              "chē"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l11-q1-a.jpg",
+            "assets/workbook-photos/moni/moni-l11-q1-b.jpg",
+            "assets/workbook-photos/moni/moni-l11-q1-c.jpg"
+          ],
+          "picAlts": [
+            "A: phụ nữ ngồi ghế phụ đọc sách trong xe",
+            "B: phụ nữ ngồi ghế sau nhìn ra ngoài cửa xe",
+            "C: đàn ông đang lái xe"
+          ]
         },
         {
           "no": 2,
@@ -3639,7 +9705,31 @@ var workbook1 = {
           "answer": "B",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "A: đàn ông ôm đầu tỏ vẻ buồn bực; B: hai bé trai đang cười vui; C: phụ nữ đứng chống nạnh tỏ vẻ giận"
+          "pictureDesc": "A: đàn ông ôm đầu tỏ vẻ buồn bực; B: hai bé trai đang cười vui; C: phụ nữ đứng chống nạnh tỏ vẻ giận",
+          "optPy": [
+            [
+              "nán",
+              "guò"
+            ],
+            [
+              "gāo",
+              "xìng"
+            ],
+            [
+              "shēng",
+              "qì"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l11-q2-a.jpg",
+            "assets/workbook-photos/moni/moni-l11-q2-b.jpg",
+            "assets/workbook-photos/moni/moni-l11-q2-c.jpg"
+          ],
+          "picAlts": [
+            "A: đàn ông ôm đầu tỏ vẻ buồn bực",
+            "B: hai bé trai đang cười vui",
+            "C: phụ nữ đứng chống nạnh tỏ vẻ giận"
+          ]
         },
         {
           "no": 3,
@@ -3653,7 +9743,38 @@ var workbook1 = {
           "answer": "C",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "A: hai trẻ em vẽ ở bàn; B: mẹ và con dùng máy tính; C: sinh viên học cùng nhau trong thư viện"
+          "pictureDesc": "A: hai trẻ em vẽ ở bàn; B: mẹ và con dùng máy tính; C: sinh viên học cùng nhau trong thư viện",
+          "optPy": [
+            [
+              "huà",
+              "huà"
+            ],
+            [
+              "yòng",
+              "diàn",
+              "nǎo",
+              "xué",
+              "xí"
+            ],
+            [
+              "zài",
+              "tú",
+              "shū",
+              "guǎn",
+              "xué",
+              "xí"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l11-q3-a.jpg",
+            "assets/workbook-photos/moni/moni-l11-q3-b.jpg",
+            "assets/workbook-photos/moni/moni-l11-q3-c.jpg"
+          ],
+          "picAlts": [
+            "A: hai trẻ em vẽ ở bàn",
+            "B: mẹ và con dùng máy tính",
+            "C: sinh viên học cùng nhau trong thư viện"
+          ]
         },
         {
           "no": 4,
@@ -3667,7 +9788,27 @@ var workbook1 = {
           "answer": "B",
           "confidence": "high",
           "hasPicture": false,
-          "pictureDesc": ""
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "bù",
+              "chī",
+              "wǔ",
+              "fàn"
+            ],
+            [
+              "zài",
+              "wài",
+              "biān",
+              "wán"
+            ],
+            [
+              "shuǐ",
+              "guǒ",
+              "pián",
+              "yi"
+            ]
+          ]
         },
         {
           "no": 5,
@@ -3681,7 +9822,23 @@ var workbook1 = {
           "answer": "C",
           "confidence": "high",
           "hasPicture": false,
-          "pictureDesc": ""
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "néng",
+              "dào"
+            ],
+            [
+              "xiǎng",
+              "qù",
+              "ne"
+            ],
+            [
+              "méi",
+              "dào",
+              "ne"
+            ]
+          ]
         },
         {
           "no": 6,
@@ -3696,7 +9853,37 @@ var workbook1 = {
           "answer": "D",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: em bé đang ngủ; C: nam sinh viên đứng ngoài trời đeo túi; D: bên trong cửa hàng quần áo"
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: em bé đang ngủ; C: nam sinh viên đứng ngoài trời đeo túi; D: bên trong cửa hàng quần áo",
+          "optPy": [
+            [
+              "wò",
+              "shǒu"
+            ],
+            [
+              "shuì",
+              "jiào"
+            ],
+            [
+              "xué",
+              "shēng"
+            ],
+            [
+              "shāng",
+              "diàn"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l11-q6-a.jpg",
+            "assets/workbook-photos/moni/moni-l11-q6-b.jpg",
+            "assets/workbook-photos/moni/moni-l11-q6-c.jpg",
+            "assets/workbook-photos/moni/moni-l11-q6-d.jpg"
+          ],
+          "picAlts": [
+            "A: hai doanh nhân bắt tay",
+            "B: em bé đang ngủ",
+            "C: nam sinh viên đứng ngoài trời đeo túi",
+            "D: bên trong cửa hàng quần áo"
+          ]
         },
         {
           "no": 7,
@@ -3711,7 +9898,37 @@ var workbook1 = {
           "answer": "C",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: em bé đang ngủ; C: nam sinh viên đứng ngoài trời đeo túi; D: bên trong cửa hàng quần áo"
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: em bé đang ngủ; C: nam sinh viên đứng ngoài trời đeo túi; D: bên trong cửa hàng quần áo",
+          "optPy": [
+            [
+              "wò",
+              "shǒu"
+            ],
+            [
+              "shuì",
+              "jiào"
+            ],
+            [
+              "xué",
+              "shēng"
+            ],
+            [
+              "shāng",
+              "diàn"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l11-q6-a.jpg",
+            "assets/workbook-photos/moni/moni-l11-q6-b.jpg",
+            "assets/workbook-photos/moni/moni-l11-q6-c.jpg",
+            "assets/workbook-photos/moni/moni-l11-q6-d.jpg"
+          ],
+          "picAlts": [
+            "A: hai doanh nhân bắt tay",
+            "B: em bé đang ngủ",
+            "C: nam sinh viên đứng ngoài trời đeo túi",
+            "D: bên trong cửa hàng quần áo"
+          ]
         },
         {
           "no": 8,
@@ -3726,7 +9943,37 @@ var workbook1 = {
           "answer": "B",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: em bé đang ngủ; C: nam sinh viên đứng ngoài trời đeo túi; D: bên trong cửa hàng quần áo"
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: em bé đang ngủ; C: nam sinh viên đứng ngoài trời đeo túi; D: bên trong cửa hàng quần áo",
+          "optPy": [
+            [
+              "wò",
+              "shǒu"
+            ],
+            [
+              "shuì",
+              "jiào"
+            ],
+            [
+              "xué",
+              "shēng"
+            ],
+            [
+              "shāng",
+              "diàn"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l11-q6-a.jpg",
+            "assets/workbook-photos/moni/moni-l11-q6-b.jpg",
+            "assets/workbook-photos/moni/moni-l11-q6-c.jpg",
+            "assets/workbook-photos/moni/moni-l11-q6-d.jpg"
+          ],
+          "picAlts": [
+            "A: hai doanh nhân bắt tay",
+            "B: em bé đang ngủ",
+            "C: nam sinh viên đứng ngoài trời đeo túi",
+            "D: bên trong cửa hàng quần áo"
+          ]
         },
         {
           "no": 9,
@@ -3740,7 +9987,22 @@ var workbook1 = {
           "answer": "B",
           "confidence": "high",
           "hasPicture": false,
-          "pictureDesc": ""
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "chāo",
+              "shì"
+            ],
+            [
+              "wài",
+              "biān"
+            ],
+            [
+              "fáng",
+              "jiān",
+              "lǐ"
+            ]
+          ]
         },
         {
           "no": 10,
@@ -3754,7 +10016,27 @@ var workbook1 = {
           "answer": "C",
           "confidence": "high",
           "hasPicture": false,
-          "pictureDesc": ""
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "xué",
+              "xiào",
+              "hòu",
+              "biān"
+            ],
+            [
+              "chāo",
+              "shì",
+              "qián",
+              "biān"
+            ],
+            [
+              "chāo",
+              "shì",
+              "hòu",
+              "biān"
+            ]
+          ]
         }
       ]
     },
@@ -3839,7 +10121,58 @@ var workbook1 = {
           ],
           "answer": "C",
           "confidence": "high",
-          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: phụ nữ nói chuyện với bé trai ngoài trời; C: mẹ và con gái nấu ăn trong bếp; D: nhóm bạn cắm trại trong rừng"
+          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: phụ nữ nói chuyện với bé trai ngoài trời; C: mẹ và con gái nấu ăn trong bếp; D: nhóm bạn cắm trại trong rừng",
+          "py": [
+            "mā",
+            "ma",
+            "zhèng",
+            "zài",
+            "zuò",
+            "fàn",
+            "ne"
+          ],
+          "qpy": [
+            "xuǎn",
+            "zé",
+            "yǔ",
+            "jù",
+            "zi",
+            "zuì",
+            "pǐ",
+            "pèi",
+            "de",
+            "tú",
+            "piàn"
+          ],
+          "optPy": [
+            [
+              "dú",
+              "shū"
+            ],
+            [
+              "tán",
+              "huà"
+            ],
+            [
+              "zuò",
+              "fàn"
+            ],
+            [
+              "wán"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l11-q11-a.jpg",
+            "assets/workbook-photos/moni/moni-l11-q11-b.jpg",
+            "assets/workbook-photos/moni/moni-l11-q11-c.jpg",
+            "assets/workbook-photos/moni/moni-l11-q11-d.jpg"
+          ],
+          "picAlts": [
+            "A: cô gái trẻ đang đọc sách",
+            "B: phụ nữ nói chuyện với bé trai ngoài trời",
+            "C: mẹ và con gái nấu ăn trong bếp",
+            "D: nhóm bạn cắm trại trong rừng"
+          ]
         },
         {
           "no": 12,
@@ -3854,7 +10187,60 @@ var workbook1 = {
           ],
           "answer": "B",
           "confidence": "medium",
-          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: phụ nữ nói chuyện với bé trai ngoài trời; C: mẹ và con gái nấu ăn trong bếp; D: nhóm bạn cắm trại trong rừng"
+          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: phụ nữ nói chuyện với bé trai ngoài trời; C: mẹ và con gái nấu ăn trong bếp; D: nhóm bạn cắm trại trong rừng",
+          "py": [
+            "nǐ",
+            "jīn",
+            "tiān",
+            "bù",
+            "xiǎng",
+            "qù",
+            "xué",
+            "xiào",
+            "ma"
+          ],
+          "qpy": [
+            "xuǎn",
+            "zé",
+            "yǔ",
+            "jù",
+            "zi",
+            "zuì",
+            "pǐ",
+            "pèi",
+            "de",
+            "tú",
+            "piàn"
+          ],
+          "optPy": [
+            [
+              "dú",
+              "shū"
+            ],
+            [
+              "tán",
+              "huà"
+            ],
+            [
+              "zuò",
+              "fàn"
+            ],
+            [
+              "wán"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l11-q11-a.jpg",
+            "assets/workbook-photos/moni/moni-l11-q11-b.jpg",
+            "assets/workbook-photos/moni/moni-l11-q11-c.jpg",
+            "assets/workbook-photos/moni/moni-l11-q11-d.jpg"
+          ],
+          "picAlts": [
+            "A: cô gái trẻ đang đọc sách",
+            "B: phụ nữ nói chuyện với bé trai ngoài trời",
+            "C: mẹ và con gái nấu ăn trong bếp",
+            "D: nhóm bạn cắm trại trong rừng"
+          ]
         },
         {
           "no": 13,
@@ -3869,7 +10255,61 @@ var workbook1 = {
           ],
           "answer": "D",
           "confidence": "high",
-          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: phụ nữ nói chuyện với bé trai ngoài trời; C: mẹ và con gái nấu ăn trong bếp; D: nhóm bạn cắm trại trong rừng"
+          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: phụ nữ nói chuyện với bé trai ngoài trời; C: mẹ và con gái nấu ăn trong bếp; D: nhóm bạn cắm trại trong rừng",
+          "py": [
+            "wǒ",
+            "hé",
+            "péng",
+            "you",
+            "men",
+            "zài",
+            "wài",
+            "bian",
+            "wán",
+            "ne"
+          ],
+          "qpy": [
+            "xuǎn",
+            "zé",
+            "yǔ",
+            "jù",
+            "zi",
+            "zuì",
+            "pǐ",
+            "pèi",
+            "de",
+            "tú",
+            "piàn"
+          ],
+          "optPy": [
+            [
+              "dú",
+              "shū"
+            ],
+            [
+              "tán",
+              "huà"
+            ],
+            [
+              "zuò",
+              "fàn"
+            ],
+            [
+              "wán"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l11-q11-a.jpg",
+            "assets/workbook-photos/moni/moni-l11-q11-b.jpg",
+            "assets/workbook-photos/moni/moni-l11-q11-c.jpg",
+            "assets/workbook-photos/moni/moni-l11-q11-d.jpg"
+          ],
+          "picAlts": [
+            "A: cô gái trẻ đang đọc sách",
+            "B: phụ nữ nói chuyện với bé trai ngoài trời",
+            "C: mẹ và con gái nấu ăn trong bếp",
+            "D: nhóm bạn cắm trại trong rừng"
+          ]
         },
         {
           "no": 14,
@@ -3884,7 +10324,50 @@ var workbook1 = {
           ],
           "answer": "A",
           "confidence": "high",
-          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: không, tôi đi taxi; B: rất bận; C: không, tôi đang lái xe đây; D: được, cảm ơn!"
+          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: không, tôi đi taxi; B: rất bận; C: không, tôi đang lái xe đây; D: được, cảm ơn!",
+          "py": [
+            "nǐ",
+            "kāi",
+            "chē",
+            "qù",
+            "ma"
+          ],
+          "qpy": [
+            "pǐ",
+            "pèi",
+            "jù",
+            "zi"
+          ],
+          "optPy": [
+            [
+              "bù",
+              "wǒ",
+              "zuò",
+              "chū",
+              "zū",
+              "chē"
+            ],
+            [
+              "fēi",
+              "cháng",
+              "máng"
+            ],
+            [
+              "méi",
+              "yǒu",
+              "wǒ",
+              "zài",
+              "kāi",
+              "chē",
+              "ne"
+            ],
+            [
+              "hǎo",
+              "de",
+              "xiè",
+              "xiè"
+            ]
+          ]
         },
         {
           "no": 15,
@@ -3899,7 +10382,52 @@ var workbook1 = {
           ],
           "answer": "B",
           "confidence": "high",
-          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: không, tôi đi taxi; B: rất bận; C: không, tôi đang lái xe đây; D: được, cảm ơn!"
+          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: không, tôi đi taxi; B: rất bận; C: không, tôi đang lái xe đây; D: được, cảm ơn!",
+          "py": [
+            "nǐ",
+            "men",
+            "xué",
+            "xí",
+            "máng",
+            "bu",
+            "máng"
+          ],
+          "qpy": [
+            "pǐ",
+            "pèi",
+            "jù",
+            "zi"
+          ],
+          "optPy": [
+            [
+              "bù",
+              "wǒ",
+              "zuò",
+              "chū",
+              "zū",
+              "chē"
+            ],
+            [
+              "fēi",
+              "cháng",
+              "máng"
+            ],
+            [
+              "méi",
+              "yǒu",
+              "wǒ",
+              "zài",
+              "kāi",
+              "chē",
+              "ne"
+            ],
+            [
+              "hǎo",
+              "de",
+              "xiè",
+              "xiè"
+            ]
+          ]
         },
         {
           "no": 16,
@@ -3914,7 +10442,51 @@ var workbook1 = {
           ],
           "answer": "C",
           "confidence": "high",
-          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: không, tôi đi taxi; B: rất bận; C: không, tôi đang lái xe đây; D: được, cảm ơn!"
+          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: không, tôi đi taxi; B: rất bận; C: không, tôi đang lái xe đây; D: được, cảm ơn!",
+          "py": [
+            "nǐ",
+            "zài",
+            "chī",
+            "wǔ",
+            "fàn",
+            "ma"
+          ],
+          "qpy": [
+            "pǐ",
+            "pèi",
+            "jù",
+            "zi"
+          ],
+          "optPy": [
+            [
+              "bù",
+              "wǒ",
+              "zuò",
+              "chū",
+              "zū",
+              "chē"
+            ],
+            [
+              "fēi",
+              "cháng",
+              "máng"
+            ],
+            [
+              "méi",
+              "yǒu",
+              "wǒ",
+              "zài",
+              "kāi",
+              "chē",
+              "ne"
+            ],
+            [
+              "hǎo",
+              "de",
+              "xiè",
+              "xiè"
+            ]
+          ]
         },
         {
           "no": 17,
@@ -3928,7 +10500,36 @@ var workbook1 = {
           ],
           "answer": "B",
           "confidence": "high",
-          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: tìm; B: ngủ; C: tên"
+          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: tìm; B: ngủ; C: tên",
+          "py": [
+            "dì",
+            "di",
+            "méi",
+            "qǐ",
+            "chuáng",
+            "hái",
+            "zài",
+            "ne"
+          ],
+          "qpy": [
+            "xuǎn",
+            "cí",
+            "tián",
+            "kòng"
+          ],
+          "optPy": [
+            [
+              "zhǎo"
+            ],
+            [
+              "shuì",
+              "jiào"
+            ],
+            [
+              "míng",
+              "zì"
+            ]
+          ]
         },
         {
           "no": 18,
@@ -3942,7 +10543,50 @@ var workbook1 = {
           ],
           "answer": "A",
           "confidence": "high",
-          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: tìm; B: ngủ; C: tên"
+          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: tìm; B: ngủ; C: tên",
+          "py": [
+            "nán",
+            "wèi",
+            "nǐ",
+            "dào",
+            "méi",
+            "dào",
+            "fàn",
+            "diàn",
+            "ne",
+            "nǚ",
+            "méi",
+            "dào",
+            "ne",
+            "wǒ",
+            "zhèng",
+            "zài",
+            "fàn",
+            "diàn",
+            "zài",
+            "nǎ",
+            "lǐ",
+            "ne"
+          ],
+          "qpy": [
+            "xuǎn",
+            "cí",
+            "tián",
+            "kòng"
+          ],
+          "optPy": [
+            [
+              "zhǎo"
+            ],
+            [
+              "shuì",
+              "jiào"
+            ],
+            [
+              "míng",
+              "zì"
+            ]
+          ]
         },
         {
           "no": 19,
@@ -3955,7 +10599,48 @@ var workbook1 = {
             "大学生"
           ],
           "answer": "C",
-          "confidence": "high"
+          "confidence": "high",
+          "py": [
+            "wǒ",
+            "jiě",
+            "jie",
+            "jīn",
+            "nián",
+            "suì",
+            "zhèng",
+            "zài",
+            "dú",
+            "dà",
+            "xué",
+            "ne",
+            "tā",
+            "xué",
+            "yī"
+          ],
+          "qpy": [
+            "shuō",
+            "huà",
+            "rén",
+            "de",
+            "jiě",
+            "jie",
+            "shì"
+          ],
+          "optPy": [
+            [
+              "lǎo",
+              "shī"
+            ],
+            [
+              "yī",
+              "shēng"
+            ],
+            [
+              "dà",
+              "xué",
+              "shēng"
+            ]
+          ]
         },
         {
           "no": 20,
@@ -3968,7 +10653,55 @@ var workbook1 = {
             "老师"
           ],
           "answer": "C",
-          "confidence": "high"
+          "confidence": "high",
+          "py": [
+            "wǒ",
+            "míng",
+            "tiān",
+            "yǒu",
+            "shì",
+            "yào",
+            "qù",
+            "xué",
+            "xiào",
+            "zhǎo",
+            "lǎo",
+            "shī",
+            "bù",
+            "zhī",
+            "dào",
+            "lǎo",
+            "shī",
+            "zài",
+            "bu",
+            "zài"
+          ],
+          "qpy": [
+            "shuō",
+            "huà",
+            "rén",
+            "míng",
+            "tiān",
+            "yào",
+            "qù",
+            "xué",
+            "xiào",
+            "jiàn"
+          ],
+          "optPy": [
+            [
+              "péng",
+              "you"
+            ],
+            [
+              "xué",
+              "shēng"
+            ],
+            [
+              "lǎo",
+              "shī"
+            ]
+          ]
         }
       ]
     }
@@ -4073,7 +10806,31 @@ var workbook1 = {
           "answer": "A",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "A: bãi biển nắng đẹp, trời xanh; B: thành phố bên sông trời nhiều mây u ám; C: phòng khách với ghế sofa đỏ"
+          "pictureDesc": "A: bãi biển nắng đẹp, trời xanh; B: thành phố bên sông trời nhiều mây u ám; C: phòng khách với ghế sofa đỏ",
+          "optPy": [
+            [
+              "hǎi",
+              "biān"
+            ],
+            [
+              "yīn",
+              "tiān"
+            ],
+            [
+              "fáng",
+              "jiān"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l12-q1-a.jpg",
+            "assets/workbook-photos/moni/moni-l12-q1-b.jpg",
+            "assets/workbook-photos/moni/moni-l12-q1-c.jpg"
+          ],
+          "picAlts": [
+            "A: bãi biển nắng đẹp, trời xanh",
+            "B: thành phố bên sông trời nhiều mây u ám",
+            "C: phòng khách với ghế sofa đỏ"
+          ]
         },
         {
           "no": 2,
@@ -4087,7 +10844,28 @@ var workbook1 = {
           "answer": "C",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "A: núi có sương mù; B: cánh đồng hoa vàng với con đường; C: cảnh mùa đông tuyết phủ trắng"
+          "pictureDesc": "A: núi có sương mù; B: cánh đồng hoa vàng với con đường; C: cảnh mùa đông tuyết phủ trắng",
+          "optPy": [
+            [
+              "shān"
+            ],
+            [
+              "huā"
+            ],
+            [
+              "xuě"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l12-q2-a.jpg",
+            "assets/workbook-photos/moni/moni-l12-q2-b.jpg",
+            "assets/workbook-photos/moni/moni-l12-q2-c.jpg"
+          ],
+          "picAlts": [
+            "A: núi có sương mù",
+            "B: cánh đồng hoa vàng với con đường",
+            "C: cảnh mùa đông tuyết phủ trắng"
+          ]
         },
         {
           "no": 3,
@@ -4101,7 +10879,29 @@ var workbook1 = {
           "answer": "B",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "A: phụ nữ uống nước, lau mồ hôi vì nóng; B: phụ nữ mặc áo ấm đứng trong tuyết; C: đàn ông nằm võng nghỉ ngơi ngoài vườn"
+          "pictureDesc": "A: phụ nữ uống nước, lau mồ hôi vì nóng; B: phụ nữ mặc áo ấm đứng trong tuyết; C: đàn ông nằm võng nghỉ ngơi ngoài vườn",
+          "optPy": [
+            [
+              "rè"
+            ],
+            [
+              "lěng"
+            ],
+            [
+              "xiū",
+              "xi"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l12-q3-a.jpg",
+            "assets/workbook-photos/moni/moni-l12-q3-b.jpg",
+            "assets/workbook-photos/moni/moni-l12-q3-c.jpg"
+          ],
+          "picAlts": [
+            "A: phụ nữ uống nước, lau mồ hôi vì nóng",
+            "B: phụ nữ mặc áo ấm đứng trong tuyết",
+            "C: đàn ông nằm võng nghỉ ngơi ngoài vườn"
+          ]
         },
         {
           "no": 4,
@@ -4115,7 +10915,24 @@ var workbook1 = {
           "answer": "C",
           "confidence": "high",
           "hasPicture": false,
-          "pictureDesc": ""
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "zài",
+              "chī",
+              "yào"
+            ],
+            [
+              "yǒu",
+              "diǎnr",
+              ""
+            ],
+            [
+              "bú",
+              "tài",
+              "hǎo"
+            ]
+          ]
         },
         {
           "no": 5,
@@ -4129,7 +10946,24 @@ var workbook1 = {
           "answer": "B",
           "confidence": "medium",
           "hasPicture": false,
-          "pictureDesc": ""
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "xià",
+              "xuě",
+              "le"
+            ],
+            [
+              "tài",
+              "rè",
+              "le"
+            ],
+            [
+              "bù",
+              "hē",
+              "shuǐ"
+            ]
+          ]
         },
         {
           "no": 6,
@@ -4144,7 +10978,37 @@ var workbook1 = {
           "answer": "D",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: đàn ông ôm người run vì lạnh; C: mưa trong công viên; D: bác sĩ nói chuyện với bệnh nhân"
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: đàn ông ôm người run vì lạnh; C: mưa trong công viên; D: bác sĩ nói chuyện với bệnh nhân",
+          "optPy": [
+            [
+              "wò",
+              "shǒu"
+            ],
+            [
+              "lěng"
+            ],
+            [
+              "xià",
+              "yǔ"
+            ],
+            [
+              "kàn",
+              "yī",
+              "shēng"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l12-q6-a.jpg",
+            "assets/workbook-photos/moni/moni-l12-q6-b.jpg",
+            "assets/workbook-photos/moni/moni-l12-q6-c.jpg",
+            "assets/workbook-photos/moni/moni-l12-q6-d.jpg"
+          ],
+          "picAlts": [
+            "A: hai doanh nhân bắt tay",
+            "B: đàn ông ôm người run vì lạnh",
+            "C: mưa trong công viên",
+            "D: bác sĩ nói chuyện với bệnh nhân"
+          ]
         },
         {
           "no": 7,
@@ -4159,7 +11023,37 @@ var workbook1 = {
           "answer": "C",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: đàn ông ôm người run vì lạnh; C: mưa trong công viên; D: bác sĩ nói chuyện với bệnh nhân"
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: đàn ông ôm người run vì lạnh; C: mưa trong công viên; D: bác sĩ nói chuyện với bệnh nhân",
+          "optPy": [
+            [
+              "wò",
+              "shǒu"
+            ],
+            [
+              "lěng"
+            ],
+            [
+              "xià",
+              "yǔ"
+            ],
+            [
+              "kàn",
+              "yī",
+              "shēng"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l12-q6-a.jpg",
+            "assets/workbook-photos/moni/moni-l12-q6-b.jpg",
+            "assets/workbook-photos/moni/moni-l12-q6-c.jpg",
+            "assets/workbook-photos/moni/moni-l12-q6-d.jpg"
+          ],
+          "picAlts": [
+            "A: hai doanh nhân bắt tay",
+            "B: đàn ông ôm người run vì lạnh",
+            "C: mưa trong công viên",
+            "D: bác sĩ nói chuyện với bệnh nhân"
+          ]
         },
         {
           "no": 8,
@@ -4174,7 +11068,37 @@ var workbook1 = {
           "answer": "B",
           "confidence": "medium",
           "hasPicture": true,
-          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: đàn ông ôm người run vì lạnh; C: mưa trong công viên; D: bác sĩ nói chuyện với bệnh nhân"
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: đàn ông ôm người run vì lạnh; C: mưa trong công viên; D: bác sĩ nói chuyện với bệnh nhân",
+          "optPy": [
+            [
+              "wò",
+              "shǒu"
+            ],
+            [
+              "lěng"
+            ],
+            [
+              "xià",
+              "yǔ"
+            ],
+            [
+              "kàn",
+              "yī",
+              "shēng"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l12-q6-a.jpg",
+            "assets/workbook-photos/moni/moni-l12-q6-b.jpg",
+            "assets/workbook-photos/moni/moni-l12-q6-c.jpg",
+            "assets/workbook-photos/moni/moni-l12-q6-d.jpg"
+          ],
+          "picAlts": [
+            "A: hai doanh nhân bắt tay",
+            "B: đàn ông ôm người run vì lạnh",
+            "C: mưa trong công viên",
+            "D: bác sĩ nói chuyện với bệnh nhân"
+          ]
         },
         {
           "no": 9,
@@ -4188,7 +11112,24 @@ var workbook1 = {
           "answer": "A",
           "confidence": "high",
           "hasPicture": false,
-          "pictureDesc": ""
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "kàn",
+              "yī",
+              "shēng"
+            ],
+            [
+              "kàn",
+              "péng",
+              "you"
+            ],
+            [
+              "kàn",
+              "bìng",
+              "rén"
+            ]
+          ]
         },
         {
           "no": 10,
@@ -4202,7 +11143,21 @@ var workbook1 = {
           "answer": "B",
           "confidence": "high",
           "hasPicture": false,
-          "pictureDesc": ""
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "gōng",
+              "zuò"
+            ],
+            [
+              "xiū",
+              "xi"
+            ],
+            [
+              "dú",
+              "shū"
+            ]
+          ]
         }
       ]
     },
@@ -4287,7 +11242,59 @@ var workbook1 = {
           ],
           "answer": "D",
           "confidence": "high",
-          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: đường phố phủ tuyết; C: gia đình xem ti-vi trên ghế sofa; D: bé gái ốm nằm trên giường"
+          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: đường phố phủ tuyết; C: gia đình xem ti-vi trên ghế sofa; D: bé gái ốm nằm trên giường",
+          "py": [
+            "wǒ",
+            "nǚ",
+            "ér",
+            "shēng",
+            "bìng",
+            "le"
+          ],
+          "qpy": [
+            "xuǎn",
+            "zé",
+            "yǔ",
+            "jù",
+            "zi",
+            "zuì",
+            "pǐ",
+            "pèi",
+            "de",
+            "tú",
+            "piàn"
+          ],
+          "optPy": [
+            [
+              "dú",
+              "shū"
+            ],
+            [
+              "xià",
+              "xuě"
+            ],
+            [
+              "kàn",
+              "diàn",
+              "shì"
+            ],
+            [
+              "shēng",
+              "bìng"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l12-q11-a.jpg",
+            "assets/workbook-photos/moni/moni-l12-q11-b.jpg",
+            "assets/workbook-photos/moni/moni-l12-q11-c.jpg",
+            "assets/workbook-photos/moni/moni-l12-q11-d.jpg"
+          ],
+          "picAlts": [
+            "A: cô gái trẻ đang đọc sách",
+            "B: đường phố phủ tuyết",
+            "C: gia đình xem ti-vi trên ghế sofa",
+            "D: bé gái ốm nằm trên giường"
+          ]
         },
         {
           "no": 12,
@@ -4302,7 +11309,62 @@ var workbook1 = {
           ],
           "answer": "B",
           "confidence": "high",
-          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: đường phố phủ tuyết; C: gia đình xem ti-vi trên ghế sofa; D: bé gái ốm nằm trên giường"
+          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: đường phố phủ tuyết; C: gia đình xem ti-vi trên ghế sofa; D: bé gái ốm nằm trên giường",
+          "py": [
+            "jīn",
+            "tiān",
+            "tiān",
+            "bú",
+            "tài",
+            "hǎo",
+            "xià",
+            "xuě",
+            "le"
+          ],
+          "qpy": [
+            "xuǎn",
+            "zé",
+            "yǔ",
+            "jù",
+            "zi",
+            "zuì",
+            "pǐ",
+            "pèi",
+            "de",
+            "tú",
+            "piàn"
+          ],
+          "optPy": [
+            [
+              "dú",
+              "shū"
+            ],
+            [
+              "xià",
+              "xuě"
+            ],
+            [
+              "kàn",
+              "diàn",
+              "shì"
+            ],
+            [
+              "shēng",
+              "bìng"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l12-q11-a.jpg",
+            "assets/workbook-photos/moni/moni-l12-q11-b.jpg",
+            "assets/workbook-photos/moni/moni-l12-q11-c.jpg",
+            "assets/workbook-photos/moni/moni-l12-q11-d.jpg"
+          ],
+          "picAlts": [
+            "A: cô gái trẻ đang đọc sách",
+            "B: đường phố phủ tuyết",
+            "C: gia đình xem ti-vi trên ghế sofa",
+            "D: bé gái ốm nằm trên giường"
+          ]
         },
         {
           "no": 13,
@@ -4317,7 +11379,63 @@ var workbook1 = {
           ],
           "answer": "C",
           "confidence": "high",
-          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: đường phố phủ tuyết; C: gia đình xem ti-vi trên ghế sofa; D: bé gái ốm nằm trên giường"
+          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: đường phố phủ tuyết; C: gia đình xem ti-vi trên ghế sofa; D: bé gái ốm nằm trên giường",
+          "py": [
+            "le",
+            "nǐ",
+            "men",
+            "zěn",
+            "me",
+            "hái",
+            "zài",
+            "kàn",
+            "diàn",
+            "shì"
+          ],
+          "qpy": [
+            "xuǎn",
+            "zé",
+            "yǔ",
+            "jù",
+            "zi",
+            "zuì",
+            "pǐ",
+            "pèi",
+            "de",
+            "tú",
+            "piàn"
+          ],
+          "optPy": [
+            [
+              "dú",
+              "shū"
+            ],
+            [
+              "xià",
+              "xuě"
+            ],
+            [
+              "kàn",
+              "diàn",
+              "shì"
+            ],
+            [
+              "shēng",
+              "bìng"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l12-q11-a.jpg",
+            "assets/workbook-photos/moni/moni-l12-q11-b.jpg",
+            "assets/workbook-photos/moni/moni-l12-q11-c.jpg",
+            "assets/workbook-photos/moni/moni-l12-q11-d.jpg"
+          ],
+          "picAlts": [
+            "A: cô gái trẻ đang đọc sách",
+            "B: đường phố phủ tuyết",
+            "C: gia đình xem ti-vi trên ghế sofa",
+            "D: bé gái ốm nằm trên giường"
+          ]
         },
         {
           "no": 14,
@@ -4332,7 +11450,39 @@ var workbook1 = {
           ],
           "answer": "B",
           "confidence": "high",
-          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: nước nóng; B: tôi bị ốm rồi; C: đúng; D: được, cảm ơn!"
+          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: nước nóng; B: tôi bị ốm rồi; C: đúng; D: được, cảm ơn!",
+          "py": [
+            "nǐ",
+            "zěn",
+            "me",
+            "le"
+          ],
+          "qpy": [
+            "pǐ",
+            "pèi",
+            "jù",
+            "zi"
+          ],
+          "optPy": [
+            [
+              "rè",
+              "shuǐ"
+            ],
+            [
+              "wǒ",
+              "bìng",
+              "le"
+            ],
+            [
+              "duì"
+            ],
+            [
+              "hǎo",
+              "de",
+              "xiè",
+              "xiè"
+            ]
+          ]
         },
         {
           "no": 15,
@@ -4347,7 +11497,42 @@ var workbook1 = {
           ],
           "answer": "A",
           "confidence": "high",
-          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: nước nóng; B: tôi bị ốm rồi; C: đúng; D: được, cảm ơn!"
+          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: nước nóng; B: tôi bị ốm rồi; C: đúng; D: được, cảm ơn!",
+          "py": [
+            "nǐ",
+            "xiǎng",
+            "hē",
+            "diǎnr",
+            "",
+            "shén",
+            "me"
+          ],
+          "qpy": [
+            "pǐ",
+            "pèi",
+            "jù",
+            "zi"
+          ],
+          "optPy": [
+            [
+              "rè",
+              "shuǐ"
+            ],
+            [
+              "wǒ",
+              "bìng",
+              "le"
+            ],
+            [
+              "duì"
+            ],
+            [
+              "hǎo",
+              "de",
+              "xiè",
+              "xiè"
+            ]
+          ]
         },
         {
           "no": 16,
@@ -4362,7 +11547,39 @@ var workbook1 = {
           ],
           "answer": "C",
           "confidence": "high",
-          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: nước nóng; B: tôi bị ốm rồi; C: đúng; D: được, cảm ơn!"
+          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: nước nóng; B: tôi bị ốm rồi; C: đúng; D: được, cảm ơn!",
+          "py": [
+            "nǐ",
+            "kāi",
+            "chē",
+            "le"
+          ],
+          "qpy": [
+            "pǐ",
+            "pèi",
+            "jù",
+            "zi"
+          ],
+          "optPy": [
+            [
+              "rè",
+              "shuǐ"
+            ],
+            [
+              "wǒ",
+              "bìng",
+              "le"
+            ],
+            [
+              "duì"
+            ],
+            [
+              "hǎo",
+              "de",
+              "xiè",
+              "xiè"
+            ]
+          ]
         },
         {
           "no": 17,
@@ -4376,7 +11593,34 @@ var workbook1 = {
           ],
           "answer": "B",
           "confidence": "high",
-          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: lạnh; B: bị ốm; C: tên"
+          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: lạnh; B: bị ốm; C: tên",
+          "py": [
+            "tā",
+            "le",
+            "méi",
+            "lái",
+            "shàng",
+            "bān"
+          ],
+          "qpy": [
+            "xuǎn",
+            "cí",
+            "tián",
+            "kòng"
+          ],
+          "optPy": [
+            [
+              "lěng"
+            ],
+            [
+              "shēng",
+              "bìng"
+            ],
+            [
+              "míng",
+              "zì"
+            ]
+          ]
         },
         {
           "no": 18,
@@ -4390,7 +11634,43 @@ var workbook1 = {
           ],
           "answer": "A",
           "confidence": "high",
-          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: lạnh; B: bị ốm; C: tên"
+          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: lạnh; B: bị ốm; C: tên",
+          "py": [
+            "nán",
+            "wài",
+            "bian",
+            "yǔ",
+            "dà",
+            "ma",
+            "nǚ",
+            "hěn",
+            "dà",
+            "wǒ",
+            "jué",
+            "de",
+            "yǒu",
+            "diǎnr",
+            ""
+          ],
+          "qpy": [
+            "xuǎn",
+            "cí",
+            "tián",
+            "kòng"
+          ],
+          "optPy": [
+            [
+              "lěng"
+            ],
+            [
+              "shēng",
+              "bìng"
+            ],
+            [
+              "míng",
+              "zì"
+            ]
+          ]
         },
         {
           "no": 19,
@@ -4403,7 +11683,53 @@ var workbook1 = {
             "有点儿冷"
           ],
           "answer": "A",
-          "confidence": "high"
+          "confidence": "high",
+          "py": [
+            "zuó",
+            "tiān",
+            "de",
+            "tiān",
+            "qì",
+            "hěn",
+            "hǎo",
+            "wǒ",
+            "hé",
+            "péng",
+            "you",
+            "men",
+            "qù",
+            "wài",
+            "bian",
+            "wán",
+            "le"
+          ],
+          "qpy": [
+            "shuō",
+            "huà",
+            "rén",
+            "jué",
+            "de",
+            "zuó",
+            "tiān"
+          ],
+          "optPy": [
+            [
+              "tiān",
+              "qì",
+              "hǎo"
+            ],
+            [
+              "yǔ",
+              "bú",
+              "dà"
+            ],
+            [
+              "yǒu",
+              "diǎnr",
+              "",
+              "lěng"
+            ]
+          ]
         },
         {
           "no": 20,
@@ -4416,7 +11742,49 @@ var workbook1 = {
             "要多喝水"
           ],
           "answer": "A",
-          "confidence": "high"
+          "confidence": "high",
+          "py": [
+            "lǎo",
+            "zhāng",
+            "qù",
+            "kàn",
+            "bìng",
+            "yī",
+            "shēng",
+            "shuō",
+            "tā",
+            "yào",
+            "chī",
+            "sān",
+            "tiān",
+            "yào"
+          ],
+          "qpy": [
+            "yī",
+            "shēng",
+            "shuō",
+            "lǎo",
+            "zhāng"
+          ],
+          "optPy": [
+            [
+              "yào",
+              "chī",
+              "yào"
+            ],
+            [
+              "yào",
+              "duō",
+              "shuì",
+              "jiào"
+            ],
+            [
+              "yào",
+              "duō",
+              "hē",
+              "shuǐ"
+            ]
+          ]
         }
       ]
     }
@@ -4521,7 +11889,31 @@ var workbook1 = {
           "answer": "C",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "A: bát mì; B: bát cơm trắng; C: đĩa sủi cảo"
+          "pictureDesc": "A: bát mì; B: bát cơm trắng; C: đĩa sủi cảo",
+          "optPy": [
+            [
+              "miàn",
+              "tiáo"
+            ],
+            [
+              "mǐ",
+              "fàn"
+            ],
+            [
+              "jiǎo",
+              "zi"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l13-q1-a.jpg",
+            "assets/workbook-photos/moni/moni-l13-q1-b.jpg",
+            "assets/workbook-photos/moni/moni-l13-q1-c.jpg"
+          ],
+          "picAlts": [
+            "A: bát mì",
+            "B: bát cơm trắng",
+            "C: đĩa sủi cảo"
+          ]
         },
         {
           "no": 2,
@@ -4535,7 +11927,32 @@ var workbook1 = {
           "answer": "A",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "A: đàn ông đưa đồ cho bé trai; B: rót trà vào chén; C: ba doanh nhân bắt tay"
+          "pictureDesc": "A: đàn ông đưa đồ cho bé trai; B: rót trà vào chén; C: ba doanh nhân bắt tay",
+          "optPy": [
+            [
+              "gěi",
+              "dōng",
+              "xi"
+            ],
+            [
+              "dào",
+              "chá"
+            ],
+            [
+              "wò",
+              "shǒu"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l13-q2-a.jpg",
+            "assets/workbook-photos/moni/moni-l13-q2-b.jpg",
+            "assets/workbook-photos/moni/moni-l13-q2-c.jpg"
+          ],
+          "picAlts": [
+            "A: đàn ông đưa đồ cho bé trai",
+            "B: rót trà vào chén",
+            "C: ba doanh nhân bắt tay"
+          ]
         },
         {
           "no": 3,
@@ -4549,7 +11966,31 @@ var workbook1 = {
           "answer": "C",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "A: phụ nữ cầm chậu hoa; B: hai phụ nữ đang nói chuyện; C: đàn ông gọi điện thoại trong sảnh khách sạn"
+          "pictureDesc": "A: phụ nữ cầm chậu hoa; B: hai phụ nữ đang nói chuyện; C: đàn ông gọi điện thoại trong sảnh khách sạn",
+          "optPy": [
+            [
+              "huā"
+            ],
+            [
+              "shuō",
+              "huà"
+            ],
+            [
+              "dǎ",
+              "diàn",
+              "huà"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l13-q3-a.jpg",
+            "assets/workbook-photos/moni/moni-l13-q3-b.jpg",
+            "assets/workbook-photos/moni/moni-l13-q3-c.jpg"
+          ],
+          "picAlts": [
+            "A: phụ nữ cầm chậu hoa",
+            "B: hai phụ nữ đang nói chuyện",
+            "C: đàn ông gọi điện thoại trong sảnh khách sạn"
+          ]
         },
         {
           "no": 4,
@@ -4563,7 +12004,24 @@ var workbook1 = {
           "answer": "C",
           "confidence": "high",
           "hasPicture": false,
-          "pictureDesc": ""
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "gěi",
+              "nǐ"
+            ],
+            [
+              "chī",
+              "zǎo",
+              "fàn"
+            ],
+            [
+              "yào",
+              "yì",
+              "bēi",
+              "chá"
+            ]
+          ]
         },
         {
           "no": 5,
@@ -4577,7 +12035,22 @@ var workbook1 = {
           "answer": "C",
           "confidence": "high",
           "hasPicture": false,
-          "pictureDesc": ""
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "xué",
+              "xí"
+            ],
+            [
+              "bú",
+              "duì"
+            ],
+            [
+              "méi",
+              "wèn",
+              "tí"
+            ]
+          ]
         },
         {
           "no": 6,
@@ -4592,7 +12065,37 @@ var workbook1 = {
           "answer": "C",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: đũa gắp sủi cảo từ đĩa; C: hai tay bẻ ổ bánh mì; D: nhân viên phục vụ nói chuyện với khách trong nhà hàng"
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: đũa gắp sủi cảo từ đĩa; C: hai tay bẻ ổ bánh mì; D: nhân viên phục vụ nói chuyện với khách trong nhà hàng",
+          "optPy": [
+            [
+              "wò",
+              "shǒu"
+            ],
+            [
+              "jiǎo",
+              "zi"
+            ],
+            [
+              "miàn",
+              "bāo"
+            ],
+            [
+              "fàn",
+              "diàn"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l13-q6-a.jpg",
+            "assets/workbook-photos/moni/moni-l13-q6-b.jpg",
+            "assets/workbook-photos/moni/moni-l13-q6-c.jpg",
+            "assets/workbook-photos/moni/moni-l13-q6-d.jpg"
+          ],
+          "picAlts": [
+            "A: hai doanh nhân bắt tay",
+            "B: đũa gắp sủi cảo từ đĩa",
+            "C: hai tay bẻ ổ bánh mì",
+            "D: nhân viên phục vụ nói chuyện với khách trong nhà hàng"
+          ]
         },
         {
           "no": 7,
@@ -4607,7 +12110,37 @@ var workbook1 = {
           "answer": "D",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: đũa gắp sủi cảo từ đĩa; C: hai tay bẻ ổ bánh mì; D: nhân viên phục vụ nói chuyện với khách trong nhà hàng"
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: đũa gắp sủi cảo từ đĩa; C: hai tay bẻ ổ bánh mì; D: nhân viên phục vụ nói chuyện với khách trong nhà hàng",
+          "optPy": [
+            [
+              "wò",
+              "shǒu"
+            ],
+            [
+              "jiǎo",
+              "zi"
+            ],
+            [
+              "miàn",
+              "bāo"
+            ],
+            [
+              "fàn",
+              "diàn"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l13-q6-a.jpg",
+            "assets/workbook-photos/moni/moni-l13-q6-b.jpg",
+            "assets/workbook-photos/moni/moni-l13-q6-c.jpg",
+            "assets/workbook-photos/moni/moni-l13-q6-d.jpg"
+          ],
+          "picAlts": [
+            "A: hai doanh nhân bắt tay",
+            "B: đũa gắp sủi cảo từ đĩa",
+            "C: hai tay bẻ ổ bánh mì",
+            "D: nhân viên phục vụ nói chuyện với khách trong nhà hàng"
+          ]
         },
         {
           "no": 8,
@@ -4622,7 +12155,37 @@ var workbook1 = {
           "answer": "B",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: đũa gắp sủi cảo từ đĩa; C: hai tay bẻ ổ bánh mì; D: nhân viên phục vụ nói chuyện với khách trong nhà hàng"
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: đũa gắp sủi cảo từ đĩa; C: hai tay bẻ ổ bánh mì; D: nhân viên phục vụ nói chuyện với khách trong nhà hàng",
+          "optPy": [
+            [
+              "wò",
+              "shǒu"
+            ],
+            [
+              "jiǎo",
+              "zi"
+            ],
+            [
+              "miàn",
+              "bāo"
+            ],
+            [
+              "fàn",
+              "diàn"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l13-q6-a.jpg",
+            "assets/workbook-photos/moni/moni-l13-q6-b.jpg",
+            "assets/workbook-photos/moni/moni-l13-q6-c.jpg",
+            "assets/workbook-photos/moni/moni-l13-q6-d.jpg"
+          ],
+          "picAlts": [
+            "A: hai doanh nhân bắt tay",
+            "B: đũa gắp sủi cảo từ đĩa",
+            "C: hai tay bẻ ổ bánh mì",
+            "D: nhân viên phục vụ nói chuyện với khách trong nhà hàng"
+          ]
         },
         {
           "no": 9,
@@ -4636,7 +12199,24 @@ var workbook1 = {
           "answer": "B",
           "confidence": "high",
           "hasPicture": false,
-          "pictureDesc": ""
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "wèn",
+              "wèn",
+              "tí"
+            ],
+            [
+              "zhǎo",
+              "rén",
+              "wán"
+            ],
+            [
+              "kàn",
+              "yī",
+              "shēng"
+            ]
+          ]
         },
         {
           "no": 10,
@@ -4650,7 +12230,22 @@ var workbook1 = {
           "answer": "A",
           "confidence": "high",
           "hasPicture": false,
-          "pictureDesc": ""
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "fàn",
+              "diàn"
+            ],
+            [
+              "xué",
+              "xiào"
+            ],
+            [
+              "péng",
+              "you",
+              "jiā"
+            ]
+          ]
         }
       ]
     },
@@ -4735,7 +12330,65 @@ var workbook1 = {
           ],
           "answer": "B",
           "confidence": "high",
-          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: quả táo cắt làm đôi; C: tay bấm điện thoại bàn; D: sữa đang được rót vào cốc"
+          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: quả táo cắt làm đôi; C: tay bấm điện thoại bàn; D: sữa đang được rót vào cốc",
+          "py": [
+            "tā",
+            "tài",
+            "xiǎo",
+            "le",
+            "zhè",
+            "ge",
+            "píng",
+            "guǒ",
+            "gěi",
+            "tā",
+            "yí",
+            "bàn",
+            "ba"
+          ],
+          "qpy": [
+            "xuǎn",
+            "zé",
+            "yǔ",
+            "jù",
+            "zi",
+            "zuì",
+            "pǐ",
+            "pèi",
+            "de",
+            "tú",
+            "piàn"
+          ],
+          "optPy": [
+            [
+              "dú",
+              "shū"
+            ],
+            [
+              "píng",
+              "guǒ"
+            ],
+            [
+              "diàn",
+              "huà"
+            ],
+            [
+              "niú",
+              "nǎi"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l13-q11-a.jpg",
+            "assets/workbook-photos/moni/moni-l13-q11-b.jpg",
+            "assets/workbook-photos/moni/moni-l13-q11-c.jpg",
+            "assets/workbook-photos/moni/moni-l13-q11-d.jpg"
+          ],
+          "picAlts": [
+            "A: cô gái trẻ đang đọc sách",
+            "B: quả táo cắt làm đôi",
+            "C: tay bấm điện thoại bàn",
+            "D: sữa đang được rót vào cốc"
+          ]
         },
         {
           "no": 12,
@@ -4750,7 +12403,61 @@ var workbook1 = {
           ],
           "answer": "D",
           "confidence": "high",
-          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: quả táo cắt làm đôi; C: tay bấm điện thoại bàn; D: sữa đang được rót vào cốc"
+          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: quả táo cắt làm đôi; C: tay bấm điện thoại bàn; D: sữa đang được rót vào cốc",
+          "py": [
+            "qǐng",
+            "gěi",
+            "wǒ",
+            "yì",
+            "bēi",
+            "niú",
+            "nǎi",
+            "xiè",
+            "xie"
+          ],
+          "qpy": [
+            "xuǎn",
+            "zé",
+            "yǔ",
+            "jù",
+            "zi",
+            "zuì",
+            "pǐ",
+            "pèi",
+            "de",
+            "tú",
+            "piàn"
+          ],
+          "optPy": [
+            [
+              "dú",
+              "shū"
+            ],
+            [
+              "píng",
+              "guǒ"
+            ],
+            [
+              "diàn",
+              "huà"
+            ],
+            [
+              "niú",
+              "nǎi"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l13-q11-a.jpg",
+            "assets/workbook-photos/moni/moni-l13-q11-b.jpg",
+            "assets/workbook-photos/moni/moni-l13-q11-c.jpg",
+            "assets/workbook-photos/moni/moni-l13-q11-d.jpg"
+          ],
+          "picAlts": [
+            "A: cô gái trẻ đang đọc sách",
+            "B: quả táo cắt làm đôi",
+            "C: tay bấm điện thoại bàn",
+            "D: sữa đang được rót vào cốc"
+          ]
         },
         {
           "no": 13,
@@ -4765,7 +12472,60 @@ var workbook1 = {
           ],
           "answer": "C",
           "confidence": "high",
-          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: quả táo cắt làm đôi; C: tay bấm điện thoại bàn; D: sữa đang được rót vào cốc"
+          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: quả táo cắt làm đôi; C: tay bấm điện thoại bàn; D: sữa đang được rót vào cốc",
+          "py": [
+            "wǒ",
+            "dǎ",
+            "diàn",
+            "huà",
+            "wèn",
+            "yí",
+            "xià",
+            "ba"
+          ],
+          "qpy": [
+            "xuǎn",
+            "zé",
+            "yǔ",
+            "jù",
+            "zi",
+            "zuì",
+            "pǐ",
+            "pèi",
+            "de",
+            "tú",
+            "piàn"
+          ],
+          "optPy": [
+            [
+              "dú",
+              "shū"
+            ],
+            [
+              "píng",
+              "guǒ"
+            ],
+            [
+              "diàn",
+              "huà"
+            ],
+            [
+              "niú",
+              "nǎi"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l13-q11-a.jpg",
+            "assets/workbook-photos/moni/moni-l13-q11-b.jpg",
+            "assets/workbook-photos/moni/moni-l13-q11-c.jpg",
+            "assets/workbook-photos/moni/moni-l13-q11-d.jpg"
+          ],
+          "picAlts": [
+            "A: cô gái trẻ đang đọc sách",
+            "B: quả táo cắt làm đôi",
+            "C: tay bấm điện thoại bàn",
+            "D: sữa đang được rót vào cốc"
+          ]
         },
         {
           "no": 14,
@@ -4780,7 +12540,46 @@ var workbook1 = {
           ],
           "answer": "C",
           "confidence": "high",
-          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: không có gì; B: một cái bánh mì; C: không biết; D: được, cảm ơn!"
+          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: không có gì; B: một cái bánh mì; C: không biết; D: được, cảm ơn!",
+          "py": [
+            "nà",
+            "lǐ",
+            "mài",
+            "bu",
+            "mài",
+            "shǒu",
+            "jī"
+          ],
+          "qpy": [
+            "pǐ",
+            "pèi",
+            "jù",
+            "zi"
+          ],
+          "optPy": [
+            [
+              "bú",
+              "kè",
+              "qi"
+            ],
+            [
+              "yí",
+              "gè",
+              "miàn",
+              "bāo"
+            ],
+            [
+              "bù",
+              "zhī",
+              "dao"
+            ],
+            [
+              "hǎo",
+              "de",
+              "xiè",
+              "xiè"
+            ]
+          ]
         },
         {
           "no": 15,
@@ -4795,7 +12594,47 @@ var workbook1 = {
           ],
           "answer": "A",
           "confidence": "high",
-          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: không có gì; B: một cái bánh mì; C: không biết; D: được, cảm ơn!"
+          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: không có gì; B: một cái bánh mì; C: không biết; D: được, cảm ơn!",
+          "py": [
+            "wǒ",
+            "huì",
+            "xiě",
+            "le",
+            "xiè",
+            "xie",
+            "lǎo",
+            "shī"
+          ],
+          "qpy": [
+            "pǐ",
+            "pèi",
+            "jù",
+            "zi"
+          ],
+          "optPy": [
+            [
+              "bú",
+              "kè",
+              "qi"
+            ],
+            [
+              "yí",
+              "gè",
+              "miàn",
+              "bāo"
+            ],
+            [
+              "bù",
+              "zhī",
+              "dao"
+            ],
+            [
+              "hǎo",
+              "de",
+              "xiè",
+              "xiè"
+            ]
+          ]
         },
         {
           "no": 16,
@@ -4810,7 +12649,43 @@ var workbook1 = {
           ],
           "answer": "B",
           "confidence": "high",
-          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: không có gì; B: một cái bánh mì; C: không biết; D: được, cảm ơn!"
+          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: không có gì; B: một cái bánh mì; C: không biết; D: được, cảm ơn!",
+          "py": [
+            "nǐ",
+            "yào",
+            "shén",
+            "me"
+          ],
+          "qpy": [
+            "pǐ",
+            "pèi",
+            "jù",
+            "zi"
+          ],
+          "optPy": [
+            [
+              "bú",
+              "kè",
+              "qi"
+            ],
+            [
+              "yí",
+              "gè",
+              "miàn",
+              "bāo"
+            ],
+            [
+              "bù",
+              "zhī",
+              "dao"
+            ],
+            [
+              "hǎo",
+              "de",
+              "xiè",
+              "xiè"
+            ]
+          ]
         },
         {
           "no": 17,
@@ -4824,7 +12699,34 @@ var workbook1 = {
           ],
           "answer": "B",
           "confidence": "high",
-          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: cho; B: một chút/thử; C: tên"
+          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: cho; B: một chút/thử; C: tên",
+          "py": [
+            "nǐ",
+            "kàn",
+            "nǐ",
+            "yào",
+            "shén",
+            "me"
+          ],
+          "qpy": [
+            "xuǎn",
+            "cí",
+            "tián",
+            "kòng"
+          ],
+          "optPy": [
+            [
+              "gěi"
+            ],
+            [
+              "yí",
+              "xià"
+            ],
+            [
+              "míng",
+              "zì"
+            ]
+          ]
         },
         {
           "no": 18,
@@ -4838,7 +12740,41 @@ var workbook1 = {
           ],
           "answer": "A",
           "confidence": "high",
-          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: cho; B: một chút/thử; C: tên"
+          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: cho; B: một chút/thử; C: tên",
+          "py": [
+            "nán",
+            "qǐng",
+            "zuò",
+            "nín",
+            "yào",
+            "shén",
+            "me",
+            "nǚ",
+            "qǐng",
+            "wǒ",
+            "yì",
+            "bēi",
+            "chá"
+          ],
+          "qpy": [
+            "xuǎn",
+            "cí",
+            "tián",
+            "kòng"
+          ],
+          "optPy": [
+            [
+              "gěi"
+            ],
+            [
+              "yí",
+              "xià"
+            ],
+            [
+              "míng",
+              "zì"
+            ]
+          ]
         },
         {
           "no": 19,
@@ -4851,7 +12787,47 @@ var workbook1 = {
             "星期日"
           ],
           "answer": "C",
-          "confidence": "high"
+          "confidence": "high",
+          "py": [
+            "míng",
+            "tiān",
+            "xīng",
+            "qī",
+            "tiān",
+            "wǒ",
+            "men",
+            "kě",
+            "yǐ",
+            "qù",
+            "fàn",
+            "diàn",
+            "chī",
+            "jiǎo",
+            "zi",
+            "ma"
+          ],
+          "qpy": [
+            "míng",
+            "tiān",
+            "shì"
+          ],
+          "optPy": [
+            [
+              "xīng",
+              "qī",
+              "wǔ"
+            ],
+            [
+              "xīng",
+              "qī",
+              "liù"
+            ],
+            [
+              "xīng",
+              "qī",
+              "rì"
+            ]
+          ]
         },
         {
           "no": 20,
@@ -4864,7 +12840,56 @@ var workbook1 = {
             "不能去公司"
           ],
           "answer": "A",
-          "confidence": "high"
+          "confidence": "high",
+          "py": [
+            "bà",
+            "ba",
+            "jīn",
+            "tiān",
+            "zài",
+            "jiā",
+            "li",
+            "gōng",
+            "zuò",
+            "wǒ",
+            "men",
+            "bú",
+            "yào",
+            "qù",
+            "tā",
+            "de",
+            "fáng",
+            "jiān"
+          ],
+          "qpy": [
+            "bà",
+            "ba",
+            "jīn",
+            "tiān"
+          ],
+          "optPy": [
+            [
+              "zài",
+              "jiā",
+              "lǐ",
+              "gōng",
+              "zuò"
+            ],
+            [
+              "zuò",
+              "le",
+              "miàn",
+              "tiáor",
+              ""
+            ],
+            [
+              "bù",
+              "néng",
+              "qù",
+              "gōng",
+              "sī"
+            ]
+          ]
         }
       ]
     }
@@ -4969,7 +12994,32 @@ var workbook1 = {
           "answer": "C",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "A: đàn ông viết ở bàn làm việc; B: bốn người bạn trò chuyện trên ghế sofa; C: phụ nữ ra dấu “suỵt” (ngón tay lên môi)"
+          "pictureDesc": "A: đàn ông viết ở bàn làm việc; B: bốn người bạn trò chuyện trên ghế sofa; C: phụ nữ ra dấu “suỵt” (ngón tay lên môi)",
+          "optPy": [
+            [
+              "xiě",
+              "zì"
+            ],
+            [
+              "shuō",
+              "huà"
+            ],
+            [
+              "bié",
+              "shuō",
+              "huà"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l14-q1-a.jpg",
+            "assets/workbook-photos/moni/moni-l14-q1-b.jpg",
+            "assets/workbook-photos/moni/moni-l14-q1-c.jpg"
+          ],
+          "picAlts": [
+            "A: đàn ông viết ở bàn làm việc",
+            "B: bốn người bạn trò chuyện trên ghế sofa",
+            "C: phụ nữ ra dấu “suỵt” (ngón tay lên môi)"
+          ]
         },
         {
           "no": 2,
@@ -4983,7 +13033,32 @@ var workbook1 = {
           "answer": "C",
           "confidence": "medium",
           "hasPicture": true,
-          "pictureDesc": "A: phụ nữ chơi ukulele trên ghế sofa; B: ba người bạn cùng xem điện thoại; C: tay viết chữ Hán trên giấy kẻ ô"
+          "pictureDesc": "A: phụ nữ chơi ukulele trên ghế sofa; B: ba người bạn cùng xem điện thoại; C: tay viết chữ Hán trên giấy kẻ ô",
+          "optPy": [
+            [
+              "chàng",
+              "gē"
+            ],
+            [
+              "kàn",
+              "shǒu",
+              "jī"
+            ],
+            [
+              "xiě",
+              "zì"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l14-q2-a.jpg",
+            "assets/workbook-photos/moni/moni-l14-q2-b.jpg",
+            "assets/workbook-photos/moni/moni-l14-q2-c.jpg"
+          ],
+          "picAlts": [
+            "A: phụ nữ chơi ukulele trên ghế sofa",
+            "B: ba người bạn cùng xem điện thoại",
+            "C: tay viết chữ Hán trên giấy kẻ ô"
+          ]
         },
         {
           "no": 3,
@@ -4997,7 +13072,33 @@ var workbook1 = {
           "answer": "B",
           "confidence": "medium",
           "hasPicture": true,
-          "pictureDesc": "A: hai người đạp xe trên đường; B: đàn ông ngồi trên tàu gọi điện thoại; C: phụ nữ đeo tai nghe xem điện thoại trên tàu"
+          "pictureDesc": "A: hai người đạp xe trên đường; B: đàn ông ngồi trên tàu gọi điện thoại; C: phụ nữ đeo tai nghe xem điện thoại trên tàu",
+          "optPy": [
+            [
+              "qí",
+              "chē"
+            ],
+            [
+              "dǎ",
+              "diàn",
+              "huà"
+            ],
+            [
+              "tīng",
+              "yīn",
+              "yuè"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l14-q3-a.jpg",
+            "assets/workbook-photos/moni/moni-l14-q3-b.jpg",
+            "assets/workbook-photos/moni/moni-l14-q3-c.jpg"
+          ],
+          "picAlts": [
+            "A: hai người đạp xe trên đường",
+            "B: đàn ông ngồi trên tàu gọi điện thoại",
+            "C: phụ nữ đeo tai nghe xem điện thoại trên tàu"
+          ]
         },
         {
           "no": 4,
@@ -5011,7 +13112,24 @@ var workbook1 = {
           "answer": "C",
           "confidence": "high",
           "hasPicture": false,
-          "pictureDesc": ""
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "dōu",
+              "xiě"
+            ],
+            [
+              "tīng",
+              "jiàn",
+              "le"
+            ],
+            [
+              "dōu",
+              "huì",
+              "xiě",
+              "le"
+            ]
+          ]
         },
         {
           "no": 5,
@@ -5025,7 +13143,22 @@ var workbook1 = {
           "answer": "B",
           "confidence": "high",
           "hasPicture": false,
-          "pictureDesc": ""
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "xué",
+              "xí"
+            ],
+            [
+              "chāo",
+              "shì"
+            ],
+            [
+              "mǎi",
+              "miàn",
+              "bāo"
+            ]
+          ]
         },
         {
           "no": 6,
@@ -5040,7 +13173,37 @@ var workbook1 = {
           "answer": "D",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: đàn ông học ở bàn với máy tính; C: đàn ông đeo tai nghe giơ tay vui vẻ; D: phụ nữ đeo tai nghe ngồi trên tàu xem điện thoại"
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: đàn ông học ở bàn với máy tính; C: đàn ông đeo tai nghe giơ tay vui vẻ; D: phụ nữ đeo tai nghe ngồi trên tàu xem điện thoại",
+          "optPy": [
+            [
+              "wò",
+              "shǒu"
+            ],
+            [
+              "xué",
+              "xí"
+            ],
+            [
+              "gāo",
+              "xìng"
+            ],
+            [
+              "zuò",
+              "chē"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l14-q6-a.jpg",
+            "assets/workbook-photos/moni/moni-l14-q6-b.jpg",
+            "assets/workbook-photos/moni/moni-l14-q6-c.jpg",
+            "assets/workbook-photos/moni/moni-l14-q6-d.jpg"
+          ],
+          "picAlts": [
+            "A: hai doanh nhân bắt tay",
+            "B: đàn ông học ở bàn với máy tính",
+            "C: đàn ông đeo tai nghe giơ tay vui vẻ",
+            "D: phụ nữ đeo tai nghe ngồi trên tàu xem điện thoại"
+          ]
         },
         {
           "no": 7,
@@ -5055,7 +13218,37 @@ var workbook1 = {
           "answer": "B",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: đàn ông học ở bàn với máy tính; C: đàn ông đeo tai nghe giơ tay vui vẻ; D: phụ nữ đeo tai nghe ngồi trên tàu xem điện thoại"
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: đàn ông học ở bàn với máy tính; C: đàn ông đeo tai nghe giơ tay vui vẻ; D: phụ nữ đeo tai nghe ngồi trên tàu xem điện thoại",
+          "optPy": [
+            [
+              "wò",
+              "shǒu"
+            ],
+            [
+              "xué",
+              "xí"
+            ],
+            [
+              "gāo",
+              "xìng"
+            ],
+            [
+              "zuò",
+              "chē"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l14-q6-a.jpg",
+            "assets/workbook-photos/moni/moni-l14-q6-b.jpg",
+            "assets/workbook-photos/moni/moni-l14-q6-c.jpg",
+            "assets/workbook-photos/moni/moni-l14-q6-d.jpg"
+          ],
+          "picAlts": [
+            "A: hai doanh nhân bắt tay",
+            "B: đàn ông học ở bàn với máy tính",
+            "C: đàn ông đeo tai nghe giơ tay vui vẻ",
+            "D: phụ nữ đeo tai nghe ngồi trên tàu xem điện thoại"
+          ]
         },
         {
           "no": 8,
@@ -5070,7 +13263,37 @@ var workbook1 = {
           "answer": "C",
           "confidence": "medium",
           "hasPicture": true,
-          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: đàn ông học ở bàn với máy tính; C: đàn ông đeo tai nghe giơ tay vui vẻ; D: phụ nữ đeo tai nghe ngồi trên tàu xem điện thoại"
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: đàn ông học ở bàn với máy tính; C: đàn ông đeo tai nghe giơ tay vui vẻ; D: phụ nữ đeo tai nghe ngồi trên tàu xem điện thoại",
+          "optPy": [
+            [
+              "wò",
+              "shǒu"
+            ],
+            [
+              "xué",
+              "xí"
+            ],
+            [
+              "gāo",
+              "xìng"
+            ],
+            [
+              "zuò",
+              "chē"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l14-q6-a.jpg",
+            "assets/workbook-photos/moni/moni-l14-q6-b.jpg",
+            "assets/workbook-photos/moni/moni-l14-q6-c.jpg",
+            "assets/workbook-photos/moni/moni-l14-q6-d.jpg"
+          ],
+          "picAlts": [
+            "A: hai doanh nhân bắt tay",
+            "B: đàn ông học ở bàn với máy tính",
+            "C: đàn ông đeo tai nghe giơ tay vui vẻ",
+            "D: phụ nữ đeo tai nghe ngồi trên tàu xem điện thoại"
+          ]
         },
         {
           "no": 9,
@@ -5084,7 +13307,24 @@ var workbook1 = {
           "answer": "A",
           "confidence": "high",
           "hasPicture": false,
-          "pictureDesc": ""
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "xià",
+              "kè",
+              "hòu"
+            ],
+            [
+              "shàng",
+              "kè",
+              "qián"
+            ],
+            [
+              "huí",
+              "jiā",
+              "hòu"
+            ]
+          ]
         },
         {
           "no": 10,
@@ -5098,7 +13338,24 @@ var workbook1 = {
           "answer": "A",
           "confidence": "high",
           "hasPicture": false,
-          "pictureDesc": ""
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "xiǎo",
+              "gǒu"
+            ],
+            [
+              "xiǎo",
+              "māo"
+            ],
+            [
+              "xiǎo",
+              "gǒu",
+              "hé",
+              "xiǎo",
+              "māo"
+            ]
+          ]
         }
       ]
     },
@@ -5183,7 +13440,65 @@ var workbook1 = {
           ],
           "answer": "C",
           "confidence": "high",
-          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: mọi người đọc sách trên tàu hỏa; C: đàn ông ốm đang hắt hơi; D: phụ nữ vừa nấu ăn vừa gọi điện thoại"
+          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: mọi người đọc sách trên tàu hỏa; C: đàn ông ốm đang hắt hơi; D: phụ nữ vừa nấu ăn vừa gọi điện thoại",
+          "py": [
+            "wáng",
+            "xiān",
+            "sheng",
+            "jīn",
+            "tiān",
+            "shēng",
+            "bìng",
+            "le",
+            "méi",
+            "lái",
+            "shàng",
+            "bān"
+          ],
+          "qpy": [
+            "xuǎn",
+            "zé",
+            "yǔ",
+            "jù",
+            "zi",
+            "zuì",
+            "pǐ",
+            "pèi",
+            "de",
+            "tú",
+            "piàn"
+          ],
+          "optPy": [
+            [
+              "dú",
+              "shū"
+            ],
+            [
+              "huǒ",
+              "chē"
+            ],
+            [
+              "shēng",
+              "bìng"
+            ],
+            [
+              "dǎ",
+              "diàn",
+              "huà"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l14-q11-a.jpg",
+            "assets/workbook-photos/moni/moni-l14-q11-b.jpg",
+            "assets/workbook-photos/moni/moni-l14-q11-c.jpg",
+            "assets/workbook-photos/moni/moni-l14-q11-d.jpg"
+          ],
+          "picAlts": [
+            "A: cô gái trẻ đang đọc sách",
+            "B: mọi người đọc sách trên tàu hỏa",
+            "C: đàn ông ốm đang hắt hơi",
+            "D: phụ nữ vừa nấu ăn vừa gọi điện thoại"
+          ]
         },
         {
           "no": 12,
@@ -5198,7 +13513,68 @@ var workbook1 = {
           ],
           "answer": "B",
           "confidence": "high",
-          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: mọi người đọc sách trên tàu hỏa; C: đàn ông ốm đang hắt hơi; D: phụ nữ vừa nấu ăn vừa gọi điện thoại"
+          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: mọi người đọc sách trên tàu hỏa; C: đàn ông ốm đang hắt hơi; D: phụ nữ vừa nấu ăn vừa gọi điện thoại",
+          "py": [
+            "huǒ",
+            "chē",
+            "shang",
+            "yǒu",
+            "de",
+            "rén",
+            "zài",
+            "dú",
+            "shū",
+            "yǒu",
+            "de",
+            "rén",
+            "zài",
+            "shuì",
+            "jiào"
+          ],
+          "qpy": [
+            "xuǎn",
+            "zé",
+            "yǔ",
+            "jù",
+            "zi",
+            "zuì",
+            "pǐ",
+            "pèi",
+            "de",
+            "tú",
+            "piàn"
+          ],
+          "optPy": [
+            [
+              "dú",
+              "shū"
+            ],
+            [
+              "huǒ",
+              "chē"
+            ],
+            [
+              "shēng",
+              "bìng"
+            ],
+            [
+              "dǎ",
+              "diàn",
+              "huà"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l14-q11-a.jpg",
+            "assets/workbook-photos/moni/moni-l14-q11-b.jpg",
+            "assets/workbook-photos/moni/moni-l14-q11-c.jpg",
+            "assets/workbook-photos/moni/moni-l14-q11-d.jpg"
+          ],
+          "picAlts": [
+            "A: cô gái trẻ đang đọc sách",
+            "B: mọi người đọc sách trên tàu hỏa",
+            "C: đàn ông ốm đang hắt hơi",
+            "D: phụ nữ vừa nấu ăn vừa gọi điện thoại"
+          ]
         },
         {
           "no": 13,
@@ -5213,7 +13589,65 @@ var workbook1 = {
           ],
           "answer": "D",
           "confidence": "medium",
-          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: mọi người đọc sách trên tàu hỏa; C: đàn ông ốm đang hắt hơi; D: phụ nữ vừa nấu ăn vừa gọi điện thoại"
+          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: mọi người đọc sách trên tàu hỏa; C: đàn ông ốm đang hắt hơi; D: phụ nữ vừa nấu ăn vừa gọi điện thoại",
+          "py": [
+            "wèi",
+            "tā",
+            "men",
+            "dōu",
+            "lái",
+            "wǒ",
+            "jiā",
+            "le",
+            "nǐ",
+            "yě",
+            "lái",
+            "ba"
+          ],
+          "qpy": [
+            "xuǎn",
+            "zé",
+            "yǔ",
+            "jù",
+            "zi",
+            "zuì",
+            "pǐ",
+            "pèi",
+            "de",
+            "tú",
+            "piàn"
+          ],
+          "optPy": [
+            [
+              "dú",
+              "shū"
+            ],
+            [
+              "huǒ",
+              "chē"
+            ],
+            [
+              "shēng",
+              "bìng"
+            ],
+            [
+              "dǎ",
+              "diàn",
+              "huà"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l14-q11-a.jpg",
+            "assets/workbook-photos/moni/moni-l14-q11-b.jpg",
+            "assets/workbook-photos/moni/moni-l14-q11-c.jpg",
+            "assets/workbook-photos/moni/moni-l14-q11-d.jpg"
+          ],
+          "picAlts": [
+            "A: cô gái trẻ đang đọc sách",
+            "B: mọi người đọc sách trên tàu hỏa",
+            "C: đàn ông ốm đang hắt hơi",
+            "D: phụ nữ vừa nấu ăn vừa gọi điện thoại"
+          ]
         },
         {
           "no": 14,
@@ -5228,7 +13662,52 @@ var workbook1 = {
           ],
           "answer": "B",
           "confidence": "high",
-          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: đúng, tôi đã ngủ một giấc; B: chúng tôi đều đã đi; C: viết chữ, đọc sách, ăn cơm; D: được, cảm ơn!"
+          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: đúng, tôi đã ngủ một giấc; B: chúng tôi đều đã đi; C: viết chữ, đọc sách, ăn cơm; D: được, cảm ơn!",
+          "py": [
+            "shéi",
+            "qù",
+            "xué",
+            "xiào",
+            "le"
+          ],
+          "qpy": [
+            "pǐ",
+            "pèi",
+            "jù",
+            "zi"
+          ],
+          "optPy": [
+            [
+              "shì",
+              "de",
+              "wǒ",
+              "shuì",
+              "le",
+              "yí",
+              "jiào"
+            ],
+            [
+              "wǒ",
+              "men",
+              "dōu",
+              "qù",
+              "le"
+            ],
+            [
+              "xiě",
+              "zì",
+              "kàn",
+              "shū",
+              "chī",
+              "fàn"
+            ],
+            [
+              "hǎo",
+              "de",
+              "xiè",
+              "xiè"
+            ]
+          ]
         },
         {
           "no": 15,
@@ -5243,7 +13722,55 @@ var workbook1 = {
           ],
           "answer": "A",
           "confidence": "high",
-          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: đúng, tôi đã ngủ một giấc; B: chúng tôi đều đã đi; C: viết chữ, đọc sách, ăn cơm; D: được, cảm ơn!"
+          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: đúng, tôi đã ngủ một giấc; B: chúng tôi đều đã đi; C: viết chữ, đọc sách, ăn cơm; D: được, cảm ơn!",
+          "py": [
+            "nǐ",
+            "xià",
+            "wǔ",
+            "méi",
+            "qù",
+            "yī",
+            "yuàn",
+            "ma"
+          ],
+          "qpy": [
+            "pǐ",
+            "pèi",
+            "jù",
+            "zi"
+          ],
+          "optPy": [
+            [
+              "shì",
+              "de",
+              "wǒ",
+              "shuì",
+              "le",
+              "yí",
+              "jiào"
+            ],
+            [
+              "wǒ",
+              "men",
+              "dōu",
+              "qù",
+              "le"
+            ],
+            [
+              "xiě",
+              "zì",
+              "kàn",
+              "shū",
+              "chī",
+              "fàn"
+            ],
+            [
+              "hǎo",
+              "de",
+              "xiè",
+              "xiè"
+            ]
+          ]
         },
         {
           "no": 16,
@@ -5258,7 +13785,58 @@ var workbook1 = {
           ],
           "answer": "C",
           "confidence": "high",
-          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: đúng, tôi đã ngủ một giấc; B: chúng tôi đều đã đi; C: viết chữ, đọc sách, ăn cơm; D: được, cảm ơn!"
+          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: đúng, tôi đã ngủ một giấc; B: chúng tôi đều đã đi; C: viết chữ, đọc sách, ăn cơm; D: được, cảm ơn!",
+          "py": [
+            "nǐ",
+            "jīn",
+            "tiān",
+            "shàng",
+            "wǔ",
+            "dōu",
+            "máng",
+            "le",
+            "xiē",
+            "shén",
+            "me"
+          ],
+          "qpy": [
+            "pǐ",
+            "pèi",
+            "jù",
+            "zi"
+          ],
+          "optPy": [
+            [
+              "shì",
+              "de",
+              "wǒ",
+              "shuì",
+              "le",
+              "yí",
+              "jiào"
+            ],
+            [
+              "wǒ",
+              "men",
+              "dōu",
+              "qù",
+              "le"
+            ],
+            [
+              "xiě",
+              "zì",
+              "kàn",
+              "shū",
+              "chī",
+              "fàn"
+            ],
+            [
+              "hǎo",
+              "de",
+              "xiè",
+              "xiè"
+            ]
+          ]
         },
         {
           "no": 17,
@@ -5272,7 +13850,32 @@ var workbook1 = {
           ],
           "answer": "B",
           "confidence": "high",
-          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: đều; B: trà; C: tên"
+          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: đều; B: trà; C: tên",
+          "py": [
+            "wǒ",
+            "hē",
+            "le",
+            "yì",
+            "bēi"
+          ],
+          "qpy": [
+            "xuǎn",
+            "cí",
+            "tián",
+            "kòng"
+          ],
+          "optPy": [
+            [
+              "dōu"
+            ],
+            [
+              "chá"
+            ],
+            [
+              "míng",
+              "zì"
+            ]
+          ]
         },
         {
           "no": 18,
@@ -5286,7 +13889,49 @@ var workbook1 = {
           ],
           "answer": "A",
           "confidence": "high",
-          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: đều; B: trà; C: tên"
+          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: đều; B: trà; C: tên",
+          "py": [
+            "nán",
+            "shàng",
+            "kè",
+            "le",
+            "qǐng",
+            "dà",
+            "jiā",
+            "bú",
+            "yào",
+            "shuō",
+            "huà",
+            "nǚ",
+            "hǎo",
+            "de",
+            "lǎo",
+            "shī",
+            "wǒ",
+            "men",
+            "bù",
+            "shuō",
+            "huà",
+            "le"
+          ],
+          "qpy": [
+            "xuǎn",
+            "cí",
+            "tián",
+            "kòng"
+          ],
+          "optPy": [
+            [
+              "dōu"
+            ],
+            [
+              "chá"
+            ],
+            [
+              "míng",
+              "zì"
+            ]
+          ]
         },
         {
           "no": 19,
@@ -5299,7 +13944,52 @@ var workbook1 = {
             "房间号"
           ],
           "answer": "C",
-          "confidence": "high"
+          "confidence": "high",
+          "py": [
+            "fú",
+            "wù",
+            "yuán",
+            "wǒ",
+            "xiǎng",
+            "wèn",
+            "yí",
+            "xià",
+            "wǒ",
+            "men",
+            "de",
+            "fáng",
+            "jiān",
+            "hào",
+            "shì",
+            "duō",
+            "shao"
+          ],
+          "qpy": [
+            "shuō",
+            "huà",
+            "rén",
+            "xiǎng",
+            "zhī",
+            "dao",
+            "shén",
+            "me"
+          ],
+          "optPy": [
+            [
+              "shí",
+              "jiān"
+            ],
+            [
+              "diàn",
+              "huà",
+              "hào"
+            ],
+            [
+              "fáng",
+              "jiān",
+              "hào"
+            ]
+          ]
         },
         {
           "no": 20,
@@ -5312,7 +14002,55 @@ var workbook1 = {
             "大学生"
           ],
           "answer": "A",
-          "confidence": "high"
+          "confidence": "high",
+          "py": [
+            "ér",
+            "zi",
+            "hé",
+            "nǚ",
+            "ér",
+            "dōu",
+            "shàng",
+            "xiǎo",
+            "xué",
+            "le",
+            "tā",
+            "men",
+            "huì",
+            "xiě",
+            "hěn",
+            "duō",
+            "zì",
+            "le"
+          ],
+          "qpy": [
+            "shuō",
+            "huà",
+            "rén",
+            "de",
+            "liǎng",
+            "gè",
+            "hái",
+            "zi",
+            "shì"
+          ],
+          "optPy": [
+            [
+              "xiǎo",
+              "xué",
+              "shēng"
+            ],
+            [
+              "zhōng",
+              "xué",
+              "shēng"
+            ],
+            [
+              "dà",
+              "xué",
+              "shēng"
+            ]
+          ]
         }
       ]
     }
@@ -5417,7 +14155,30 @@ var workbook1 = {
           "answer": "A",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "A: ấm trà với hai chén trà; B: hai trẻ em ăn táo ngoài trời; C: cốc cà phê latte"
+          "pictureDesc": "A: ấm trà với hai chén trà; B: hai trẻ em ăn táo ngoài trời; C: cốc cà phê latte",
+          "optPy": [
+            [
+              "chá"
+            ],
+            [
+              "píng",
+              "guǒ"
+            ],
+            [
+              "kā",
+              "fēi"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l15-q1-a.jpg",
+            "assets/workbook-photos/moni/moni-l15-q1-b.jpg",
+            "assets/workbook-photos/moni/moni-l15-q1-c.jpg"
+          ],
+          "picAlts": [
+            "A: ấm trà với hai chén trà",
+            "B: hai trẻ em ăn táo ngoài trời",
+            "C: cốc cà phê latte"
+          ]
         },
         {
           "no": 2,
@@ -5431,7 +14192,35 @@ var workbook1 = {
           "answer": "B",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "A: trẻ em lên xe ô tô; B: hành khách lên máy bay; C: phụ nữ lên xe buýt"
+          "pictureDesc": "A: trẻ em lên xe ô tô; B: hành khách lên máy bay; C: phụ nữ lên xe buýt",
+          "optPy": [
+            [
+              "zuò",
+              "chē"
+            ],
+            [
+              "zuò",
+              "fēi",
+              "jī"
+            ],
+            [
+              "zuò",
+              "gōng",
+              "gòng",
+              "qì",
+              "chē"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l15-q2-a.jpg",
+            "assets/workbook-photos/moni/moni-l15-q2-b.jpg",
+            "assets/workbook-photos/moni/moni-l15-q2-c.jpg"
+          ],
+          "picAlts": [
+            "A: trẻ em lên xe ô tô",
+            "B: hành khách lên máy bay",
+            "C: phụ nữ lên xe buýt"
+          ]
         },
         {
           "no": 3,
@@ -5445,7 +14234,31 @@ var workbook1 = {
           "answer": "C",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "A: mẹ và con cùng đọc sách; B: bốn người họp ở bàn làm việc; C: gia đình ăn cơm cùng nhau"
+          "pictureDesc": "A: mẹ và con cùng đọc sách; B: bốn người họp ở bàn làm việc; C: gia đình ăn cơm cùng nhau",
+          "optPy": [
+            [
+              "dú",
+              "shū"
+            ],
+            [
+              "kāi",
+              "huì"
+            ],
+            [
+              "chī",
+              "fàn"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l15-q3-a.jpg",
+            "assets/workbook-photos/moni/moni-l15-q3-b.jpg",
+            "assets/workbook-photos/moni/moni-l15-q3-c.jpg"
+          ],
+          "picAlts": [
+            "A: mẹ và con cùng đọc sách",
+            "B: bốn người họp ở bàn làm việc",
+            "C: gia đình ăn cơm cùng nhau"
+          ]
         },
         {
           "no": 4,
@@ -5459,7 +14272,24 @@ var workbook1 = {
           "answer": "A",
           "confidence": "high",
           "hasPicture": false,
-          "pictureDesc": ""
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "tài",
+              "zǎo",
+              "le"
+            ],
+            [
+              "méi",
+              "shuì",
+              "jiào"
+            ],
+            [
+              "bù",
+              "xiǎng",
+              "qù"
+            ]
+          ]
         },
         {
           "no": 5,
@@ -5473,7 +14303,24 @@ var workbook1 = {
           "answer": "C",
           "confidence": "high",
           "hasPicture": false,
-          "pictureDesc": ""
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "hěn",
+              "duō"
+            ],
+            [
+              "yě",
+              "bú",
+              "guì"
+            ],
+            [
+              "yě",
+              "hěn",
+              "hǎo",
+              "kàn"
+            ]
+          ]
         },
         {
           "no": 6,
@@ -5488,7 +14335,37 @@ var workbook1 = {
           "answer": "B",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: bộ ấm trà với ba chén trà; C: đường chân trời thành phố Bắc Kinh; D: đàn ông mua quần áo trong cửa hàng"
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: bộ ấm trà với ba chén trà; C: đường chân trời thành phố Bắc Kinh; D: đàn ông mua quần áo trong cửa hàng",
+          "optPy": [
+            [
+              "wò",
+              "shǒu"
+            ],
+            [
+              "chá"
+            ],
+            [
+              "běi",
+              "jīng"
+            ],
+            [
+              "mǎi",
+              "yī",
+              "fú"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l15-q6-a.jpg",
+            "assets/workbook-photos/moni/moni-l15-q6-b.jpg",
+            "assets/workbook-photos/moni/moni-l15-q6-c.jpg",
+            "assets/workbook-photos/moni/moni-l15-q6-d.jpg"
+          ],
+          "picAlts": [
+            "A: hai doanh nhân bắt tay",
+            "B: bộ ấm trà với ba chén trà",
+            "C: đường chân trời thành phố Bắc Kinh",
+            "D: đàn ông mua quần áo trong cửa hàng"
+          ]
         },
         {
           "no": 7,
@@ -5503,7 +14380,37 @@ var workbook1 = {
           "answer": "D",
           "confidence": "medium",
           "hasPicture": true,
-          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: bộ ấm trà với ba chén trà; C: đường chân trời thành phố Bắc Kinh; D: đàn ông mua quần áo trong cửa hàng"
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: bộ ấm trà với ba chén trà; C: đường chân trời thành phố Bắc Kinh; D: đàn ông mua quần áo trong cửa hàng",
+          "optPy": [
+            [
+              "wò",
+              "shǒu"
+            ],
+            [
+              "chá"
+            ],
+            [
+              "běi",
+              "jīng"
+            ],
+            [
+              "mǎi",
+              "yī",
+              "fú"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l15-q6-a.jpg",
+            "assets/workbook-photos/moni/moni-l15-q6-b.jpg",
+            "assets/workbook-photos/moni/moni-l15-q6-c.jpg",
+            "assets/workbook-photos/moni/moni-l15-q6-d.jpg"
+          ],
+          "picAlts": [
+            "A: hai doanh nhân bắt tay",
+            "B: bộ ấm trà với ba chén trà",
+            "C: đường chân trời thành phố Bắc Kinh",
+            "D: đàn ông mua quần áo trong cửa hàng"
+          ]
         },
         {
           "no": 8,
@@ -5518,7 +14425,37 @@ var workbook1 = {
           "answer": "C",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: bộ ấm trà với ba chén trà; C: đường chân trời thành phố Bắc Kinh; D: đàn ông mua quần áo trong cửa hàng"
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: bộ ấm trà với ba chén trà; C: đường chân trời thành phố Bắc Kinh; D: đàn ông mua quần áo trong cửa hàng",
+          "optPy": [
+            [
+              "wò",
+              "shǒu"
+            ],
+            [
+              "chá"
+            ],
+            [
+              "běi",
+              "jīng"
+            ],
+            [
+              "mǎi",
+              "yī",
+              "fú"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l15-q6-a.jpg",
+            "assets/workbook-photos/moni/moni-l15-q6-b.jpg",
+            "assets/workbook-photos/moni/moni-l15-q6-c.jpg",
+            "assets/workbook-photos/moni/moni-l15-q6-d.jpg"
+          ],
+          "picAlts": [
+            "A: hai doanh nhân bắt tay",
+            "B: bộ ấm trà với ba chén trà",
+            "C: đường chân trời thành phố Bắc Kinh",
+            "D: đàn ông mua quần áo trong cửa hàng"
+          ]
         },
         {
           "no": 9,
@@ -5532,7 +14469,21 @@ var workbook1 = {
           "answer": "A",
           "confidence": "high",
           "hasPicture": false,
-          "pictureDesc": ""
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "xī",
+              "ān"
+            ],
+            [
+              "běi",
+              "jīng"
+            ],
+            [
+              "shàng",
+              "hǎi"
+            ]
+          ]
         },
         {
           "no": 10,
@@ -5546,7 +14497,25 @@ var workbook1 = {
           "answer": "B",
           "confidence": "high",
           "hasPicture": false,
-          "pictureDesc": ""
+          "pictureDesc": "",
+          "optPy": [
+            [
+              "zuò",
+              "fēi",
+              "jī"
+            ],
+            [
+              "zuò",
+              "huǒ",
+              "chē"
+            ],
+            [
+              "zuò",
+              "chū",
+              "zū",
+              "chē"
+            ]
+          ]
         }
       ]
     },
@@ -5631,7 +14600,66 @@ var workbook1 = {
           ],
           "answer": "D",
           "confidence": "high",
-          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: vòng quay ngựa gỗ ở công viên; C: bảng tập viết chữ Hán trên giấy kẻ ô; D: gia đình năm người ngồi trên ghế sofa"
+          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: vòng quay ngựa gỗ ở công viên; C: bảng tập viết chữ Hán trên giấy kẻ ô; D: gia đình năm người ngồi trên ghế sofa",
+          "py": [
+            "wǒ",
+            "jiā",
+            "yǒu",
+            "wǔ",
+            "kǒu",
+            "rén",
+            "wǒ",
+            "men",
+            "xiàn",
+            "zài",
+            "zhù",
+            "zài",
+            "běi",
+            "jīng"
+          ],
+          "qpy": [
+            "xuǎn",
+            "zé",
+            "yǔ",
+            "jù",
+            "zi",
+            "zuì",
+            "pǐ",
+            "pèi",
+            "de",
+            "tú",
+            "piàn"
+          ],
+          "optPy": [
+            [
+              "dú",
+              "shū"
+            ],
+            [
+              "hǎo",
+              "wánr",
+              ""
+            ],
+            [
+              "hàn",
+              "zì"
+            ],
+            [
+              "jiā"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l15-q11-a.jpg",
+            "assets/workbook-photos/moni/moni-l15-q11-b.jpg",
+            "assets/workbook-photos/moni/moni-l15-q11-c.jpg",
+            "assets/workbook-photos/moni/moni-l15-q11-d.jpg"
+          ],
+          "picAlts": [
+            "A: cô gái trẻ đang đọc sách",
+            "B: vòng quay ngựa gỗ ở công viên",
+            "C: bảng tập viết chữ Hán trên giấy kẻ ô",
+            "D: gia đình năm người ngồi trên ghế sofa"
+          ]
         },
         {
           "no": 12,
@@ -5646,7 +14674,64 @@ var workbook1 = {
           ],
           "answer": "B",
           "confidence": "high",
-          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: vòng quay ngựa gỗ ở công viên; C: bảng tập viết chữ Hán trên giấy kẻ ô; D: gia đình năm người ngồi trên ghế sofa"
+          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: vòng quay ngựa gỗ ở công viên; C: bảng tập viết chữ Hán trên giấy kẻ ô; D: gia đình năm người ngồi trên ghế sofa",
+          "py": [
+            "zhè",
+            "lǐ",
+            "yǒu",
+            "hǎo",
+            "chī",
+            "de",
+            "hái",
+            "yǒu",
+            "hǎo",
+            "wánr",
+            "",
+            "de"
+          ],
+          "qpy": [
+            "xuǎn",
+            "zé",
+            "yǔ",
+            "jù",
+            "zi",
+            "zuì",
+            "pǐ",
+            "pèi",
+            "de",
+            "tú",
+            "piàn"
+          ],
+          "optPy": [
+            [
+              "dú",
+              "shū"
+            ],
+            [
+              "hǎo",
+              "wánr",
+              ""
+            ],
+            [
+              "hàn",
+              "zì"
+            ],
+            [
+              "jiā"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l15-q11-a.jpg",
+            "assets/workbook-photos/moni/moni-l15-q11-b.jpg",
+            "assets/workbook-photos/moni/moni-l15-q11-c.jpg",
+            "assets/workbook-photos/moni/moni-l15-q11-d.jpg"
+          ],
+          "picAlts": [
+            "A: cô gái trẻ đang đọc sách",
+            "B: vòng quay ngựa gỗ ở công viên",
+            "C: bảng tập viết chữ Hán trên giấy kẻ ô",
+            "D: gia đình năm người ngồi trên ghế sofa"
+          ]
         },
         {
           "no": 13,
@@ -5661,7 +14746,70 @@ var workbook1 = {
           ],
           "answer": "C",
           "confidence": "high",
-          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: vòng quay ngựa gỗ ở công viên; C: bảng tập viết chữ Hán trên giấy kẻ ô; D: gia đình năm người ngồi trên ghế sofa"
+          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: vòng quay ngựa gỗ ở công viên; C: bảng tập viết chữ Hán trên giấy kẻ ô; D: gia đình năm người ngồi trên ghế sofa",
+          "py": [
+            "xiàn",
+            "zài",
+            "wǒ",
+            "huì",
+            "shuō",
+            "yì",
+            "diǎnr",
+            "",
+            "hàn",
+            "yǔ",
+            "yě",
+            "huì",
+            "xiě",
+            "yì",
+            "xiē",
+            "hàn",
+            "zì",
+            "le"
+          ],
+          "qpy": [
+            "xuǎn",
+            "zé",
+            "yǔ",
+            "jù",
+            "zi",
+            "zuì",
+            "pǐ",
+            "pèi",
+            "de",
+            "tú",
+            "piàn"
+          ],
+          "optPy": [
+            [
+              "dú",
+              "shū"
+            ],
+            [
+              "hǎo",
+              "wánr",
+              ""
+            ],
+            [
+              "hàn",
+              "zì"
+            ],
+            [
+              "jiā"
+            ]
+          ],
+          "pictures": [
+            "assets/workbook-photos/moni/moni-l15-q11-a.jpg",
+            "assets/workbook-photos/moni/moni-l15-q11-b.jpg",
+            "assets/workbook-photos/moni/moni-l15-q11-c.jpg",
+            "assets/workbook-photos/moni/moni-l15-q11-d.jpg"
+          ],
+          "picAlts": [
+            "A: cô gái trẻ đang đọc sách",
+            "B: vòng quay ngựa gỗ ở công viên",
+            "C: bảng tập viết chữ Hán trên giấy kẻ ô",
+            "D: gia đình năm người ngồi trên ghế sofa"
+          ]
         },
         {
           "no": 14,
@@ -5676,7 +14824,43 @@ var workbook1 = {
           ],
           "answer": "B",
           "confidence": "high",
-          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: con gái tôi; B: mười cái; C: táo; D: được, cảm ơn!"
+          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: con gái tôi; B: mười cái; C: táo; D: được, cảm ơn!",
+          "py": [
+            "nǐ",
+            "huì",
+            "xiě",
+            "jǐ",
+            "gè",
+            "hàn",
+            "zì"
+          ],
+          "qpy": [
+            "pǐ",
+            "pèi",
+            "jù",
+            "zi"
+          ],
+          "optPy": [
+            [
+              "wǒ",
+              "nǚr",
+              ""
+            ],
+            [
+              "shí",
+              "gè"
+            ],
+            [
+              "píng",
+              "guǒ"
+            ],
+            [
+              "hǎo",
+              "de",
+              "xiè",
+              "xiè"
+            ]
+          ]
         },
         {
           "no": 15,
@@ -5691,7 +14875,41 @@ var workbook1 = {
           ],
           "answer": "A",
           "confidence": "high",
-          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: con gái tôi; B: mười cái; C: táo; D: được, cảm ơn!"
+          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: con gái tôi; B: mười cái; C: táo; D: được, cảm ơn!",
+          "py": [
+            "shéi",
+            "shàng",
+            "zhōng",
+            "xué",
+            "le"
+          ],
+          "qpy": [
+            "pǐ",
+            "pèi",
+            "jù",
+            "zi"
+          ],
+          "optPy": [
+            [
+              "wǒ",
+              "nǚr",
+              ""
+            ],
+            [
+              "shí",
+              "gè"
+            ],
+            [
+              "píng",
+              "guǒ"
+            ],
+            [
+              "hǎo",
+              "de",
+              "xiè",
+              "xiè"
+            ]
+          ]
         },
         {
           "no": 16,
@@ -5706,7 +14924,41 @@ var workbook1 = {
           ],
           "answer": "C",
           "confidence": "high",
-          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: con gái tôi; B: mười cái; C: táo; D: được, cảm ơn!"
+          "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: con gái tôi; B: mười cái; C: táo; D: được, cảm ơn!",
+          "py": [
+            "nǐ",
+            "ài",
+            "chī",
+            "shén",
+            "me"
+          ],
+          "qpy": [
+            "pǐ",
+            "pèi",
+            "jù",
+            "zi"
+          ],
+          "optPy": [
+            [
+              "wǒ",
+              "nǚr",
+              ""
+            ],
+            [
+              "shí",
+              "gè"
+            ],
+            [
+              "píng",
+              "guǒ"
+            ],
+            [
+              "hǎo",
+              "de",
+              "xiè",
+              "xiè"
+            ]
+          ]
         },
         {
           "no": 17,
@@ -5720,7 +14972,36 @@ var workbook1 = {
           ],
           "answer": "B",
           "confidence": "high",
-          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: ti-vi; B: Bắc Kinh; C: tên"
+          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: ti-vi; B: Bắc Kinh; C: tên",
+          "py": [
+            "jīn",
+            "nián",
+            "wǒ",
+            "men",
+            "dōu",
+            "xiǎng",
+            "qù"
+          ],
+          "qpy": [
+            "xuǎn",
+            "cí",
+            "tián",
+            "kòng"
+          ],
+          "optPy": [
+            [
+              "diàn",
+              "shì"
+            ],
+            [
+              "běi",
+              "jīng"
+            ],
+            [
+              "míng",
+              "zì"
+            ]
+          ]
         },
         {
           "no": 18,
@@ -5734,7 +15015,46 @@ var workbook1 = {
           ],
           "answer": "A",
           "confidence": "high",
-          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: ti-vi; B: Bắc Kinh; C: tên"
+          "optionsDesc": "Ba từ dùng chung cho câu 17-18. A: ti-vi; B: Bắc Kinh; C: tên",
+          "py": [
+            "nán",
+            "wǒ",
+            "ài",
+            "kàn",
+            "diàn",
+            "yǐng",
+            "yě",
+            "ài",
+            "chàng",
+            "gē",
+            "nǐ",
+            "ne",
+            "nǚ",
+            "wǒ",
+            "xǐ",
+            "huan",
+            "kàn"
+          ],
+          "qpy": [
+            "xuǎn",
+            "cí",
+            "tián",
+            "kòng"
+          ],
+          "optPy": [
+            [
+              "diàn",
+              "shì"
+            ],
+            [
+              "běi",
+              "jīng"
+            ],
+            [
+              "míng",
+              "zì"
+            ]
+          ]
         },
         {
           "no": 19,
@@ -5747,7 +15067,47 @@ var workbook1 = {
             "看电影"
           ],
           "answer": "C",
-          "confidence": "high"
+          "confidence": "high",
+          "py": [
+            "míng",
+            "tiān",
+            "xīng",
+            "qī",
+            "tiā",
+            "nér",
+            "zi",
+            "xiǎng",
+            "qù",
+            "kàn",
+            "yí",
+            "gè",
+            "diàn",
+            "yǐng"
+          ],
+          "qpy": [
+            "ér",
+            "zi",
+            "míng",
+            "tiān",
+            "xiǎng"
+          ],
+          "optPy": [
+            [
+              "mǎi",
+              "diàn",
+              "nǎo"
+            ],
+            [
+              "dǎ",
+              "diàn",
+              "huà"
+            ],
+            [
+              "kàn",
+              "diàn",
+              "yǐng"
+            ]
+          ]
         },
         {
           "no": 20,
@@ -5760,7 +15120,47 @@ var workbook1 = {
             "下小雪"
           ],
           "answer": "A",
-          "confidence": "high"
+          "confidence": "high",
+          "py": [
+            "xià",
+            "xiǎo",
+            "yǔ",
+            "le",
+            "xiǎo",
+            "gǒu",
+            "fēi",
+            "cháng",
+            "gāo",
+            "xìng",
+            "tā",
+            "xǐ",
+            "huan",
+            "xiǎo",
+            "yǔ"
+          ],
+          "qpy": [
+            "xiǎo",
+            "gǒu",
+            "xǐ",
+            "huan"
+          ],
+          "optPy": [
+            [
+              "xià",
+              "xiǎo",
+              "yǔ"
+            ],
+            [
+              "xià",
+              "dà",
+              "yǔ"
+            ],
+            [
+              "xià",
+              "xiǎo",
+              "xuě"
+            ]
+          ]
         }
       ]
     }
