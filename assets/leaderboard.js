@@ -274,7 +274,10 @@
     try { return JSON.parse(localStorage.getItem(CACHE_ME) || 'null'); } catch (e) { return null; }
   }
   function setCachedMe(data) {
-    try { if (data) localStorage.setItem(CACHE_ME, JSON.stringify(data)); } catch (e) {}
+    try {
+      if (data) localStorage.setItem(CACHE_ME, JSON.stringify(data));
+      else localStorage.removeItem(CACHE_ME);
+    } catch (e) {}
   }
 
   function refreshMe(cb) {
@@ -300,7 +303,17 @@
       renderUserSlots();
       window.dispatchEvent(new CustomEvent('hoc-hsk:user-updated', { detail: meData }));
       if (typeof cb === 'function') cb(null, meData);
-    }).catch(function () {
+    }).catch(function (err) {
+      if (err && err.message === 'http 404') {
+        // Người chơi đã bị xóa khỏi máy chủ (chủ web xóa hồ sơ): quên hồ sơ
+        // cũ còn lưu trong trình duyệt để hiện lại form ghi danh, bạn đó chỉ
+        // cần nhập lại tên là xong (tên đã trống, nhận lại 20đ chào mừng).
+        saveProfile(null);
+        setCachedMe(null);
+        renderUserSlots();
+        if (typeof cb === 'function') cb(null, null);
+        return;
+      }
       var localInfo = localRankInfo(p.id) || { id: p.id, name: p.name, points: 20, rank: null };
       setCachedMe(localInfo);
       renderUserSlots();
@@ -1025,7 +1038,15 @@
           setCachedMe(r);
           renderMe();
           renderUserSlots();
-        }).catch(function () {
+        }).catch(function (err) {
+          if (err && err.message === 'http 404') {
+            saveProfile(null);
+            setCachedMe(null);
+            state.me = null;
+            renderMe();
+            renderUserSlots();
+            return;
+          }
           if (!state.me) {
             state.me = window.LB.localMe();
             setCachedMe(state.me);
