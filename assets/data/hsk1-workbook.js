@@ -1663,9 +1663,9 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l4-q1-a.jpg",
-            "assets/workbook-photos/moni/moni-l4-q1-b.jpg",
-            "assets/workbook-photos/moni/moni-l4-q1-c.jpg"
+            "assets/workbook-photos/moni-ai/moni-l4-q1-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l4-q1-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l4-q1-c.jpg"
           ],
           "picAlts": [
             "A: người đàn ông đội mũ bảo hộ, mặc áo phản quang màu cam, đứng trước xe tải màu xanh lá",
@@ -1712,9 +1712,9 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l4-q2-a.jpg",
-            "assets/workbook-photos/moni/moni-l4-q2-b.jpg",
-            "assets/workbook-photos/moni/moni-l4-q2-c.jpg"
+            "assets/workbook-photos/moni-ai/moni-l4-q2-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l4-q2-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l4-q2-c.jpg"
           ],
           "picAlts": [
             "A: cô gái trẻ mặt buồn, bĩu môi",
@@ -1756,9 +1756,9 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l4-q3-a.jpg",
-            "assets/workbook-photos/moni/moni-l4-q3-b.jpg",
-            "assets/workbook-photos/moni/moni-l4-q3-c.jpg"
+            "assets/workbook-photos/moni-ai/moni-l4-q3-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l4-q3-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l4-q3-c.jpg"
           ],
           "picAlts": [
             "A: ba đứa trẻ đang chơi cùng nhau",
@@ -1856,10 +1856,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l4-q6-a.jpg",
-            "assets/workbook-photos/moni/moni-l4-q6-b.jpg",
-            "assets/workbook-photos/moni/moni-l4-q6-c.jpg",
-            "assets/workbook-photos/moni/moni-l4-q6-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l4-q6-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l4-q6-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l4-q6-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l4-q6-d.jpg"
           ],
           "picAlts": [
             "A: hai doanh nhân bắt tay",
@@ -1904,10 +1904,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l4-q6-a.jpg",
-            "assets/workbook-photos/moni/moni-l4-q6-b.jpg",
-            "assets/workbook-photos/moni/moni-l4-q6-c.jpg",
-            "assets/workbook-photos/moni/moni-l4-q6-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l4-q6-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l4-q6-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l4-q6-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l4-q6-d.jpg"
           ],
           "picAlts": [
             "A: hai doanh nhân bắt tay",
@@ -1952,10 +1952,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l4-q6-a.jpg",
-            "assets/workbook-photos/moni/moni-l4-q6-b.jpg",
-            "assets/workbook-photos/moni/moni-l4-q6-c.jpg",
-            "assets/workbook-photos/moni/moni-l4-q6-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l4-q6-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l4-q6-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l4-q6-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l4-q6-d.jpg"
           ],
           "picAlts": [
             "A: hai doanh nhân bắt tay",
@@ -2149,10 +2149,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l4-q11-a.jpg",
-            "assets/workbook-photos/moni/moni-l4-q11-b.jpg",
-            "assets/workbook-photos/moni/moni-l4-q11-c.jpg",
-            "assets/workbook-photos/moni/moni-l4-q11-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l4-q11-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l4-q11-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l4-q11-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l4-q11-d.jpg"
           ],
           "picAlts": [
             "A: cô gái trẻ đang đọc sách",
@@ -2217,10 +2217,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l4-q11-a.jpg",
-            "assets/workbook-photos/moni/moni-l4-q11-b.jpg",
-            "assets/workbook-photos/moni/moni-l4-q11-c.jpg",
-            "assets/workbook-photos/moni/moni-l4-q11-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l4-q11-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l4-q11-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l4-q11-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l4-q11-d.jpg"
           ],
           "picAlts": [
             "A: cô gái trẻ đang đọc sách",
@@ -2285,10 +2285,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l4-q11-a.jpg",
-            "assets/workbook-photos/moni/moni-l4-q11-b.jpg",
-            "assets/workbook-photos/moni/moni-l4-q11-c.jpg",
-            "assets/workbook-photos/moni/moni-l4-q11-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l4-q11-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l4-q11-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l4-q11-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l4-q11-d.jpg"
           ],
           "picAlts": [
             "A: cô gái trẻ đang đọc sách",
@@ -2929,9 +2929,9 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l5-q1-a.jpg",
-            "assets/workbook-photos/moni/moni-l5-q1-b.jpg",
-            "assets/workbook-photos/moni/moni-l5-q1-c.jpg"
+            "assets/workbook-photos/moni-ai/moni-l5-q1-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l5-q1-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l5-q1-c.jpg"
           ],
           "picAlts": [
             "A: một nam một nữ đang chạy bộ ngoài trời",
@@ -2967,9 +2967,9 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l5-q2-a.jpg",
-            "assets/workbook-photos/moni/moni-l5-q2-b.jpg",
-            "assets/workbook-photos/moni/moni-l5-q2-c.jpg"
+            "assets/workbook-photos/moni-ai/moni-l5-q2-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l5-q2-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l5-q2-c.jpg"
           ],
           "picAlts": [
             "A: hai y tá và một bác sĩ đang xem phim X-quang cùng một bệnh nhân cao tuổi",
@@ -3005,9 +3005,9 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l5-q3-a.jpg",
-            "assets/workbook-photos/moni/moni-l5-q3-b.jpg",
-            "assets/workbook-photos/moni/moni-l5-q3-c.jpg"
+            "assets/workbook-photos/moni-ai/moni-l5-q3-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l5-q3-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l5-q3-c.jpg"
           ],
           "picAlts": [
             "A: tờ lịch tháng 6, ngày 3 được khoanh tròn đỏ",
@@ -3115,10 +3115,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l5-q6-a.jpg",
-            "assets/workbook-photos/moni/moni-l5-q6-b.jpg",
-            "assets/workbook-photos/moni/moni-l5-q6-c.jpg",
-            "assets/workbook-photos/moni/moni-l5-q6-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l5-q6-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l5-q6-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l5-q6-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l5-q6-d.jpg"
           ],
           "picAlts": [
             "A: hai doanh nhân bắt tay",
@@ -3164,10 +3164,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l5-q6-a.jpg",
-            "assets/workbook-photos/moni/moni-l5-q6-b.jpg",
-            "assets/workbook-photos/moni/moni-l5-q6-c.jpg",
-            "assets/workbook-photos/moni/moni-l5-q6-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l5-q6-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l5-q6-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l5-q6-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l5-q6-d.jpg"
           ],
           "picAlts": [
             "A: hai doanh nhân bắt tay",
@@ -3213,10 +3213,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l5-q6-a.jpg",
-            "assets/workbook-photos/moni/moni-l5-q6-b.jpg",
-            "assets/workbook-photos/moni/moni-l5-q6-c.jpg",
-            "assets/workbook-photos/moni/moni-l5-q6-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l5-q6-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l5-q6-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l5-q6-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l5-q6-d.jpg"
           ],
           "picAlts": [
             "A: hai doanh nhân bắt tay",
@@ -3401,10 +3401,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l5-q11-a.jpg",
-            "assets/workbook-photos/moni/moni-l5-q11-b.jpg",
-            "assets/workbook-photos/moni/moni-l5-q11-c.jpg",
-            "assets/workbook-photos/moni/moni-l5-q11-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l5-q11-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l5-q11-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l5-q11-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l5-q11-d.jpg"
           ],
           "picAlts": [
             "A: cô gái trẻ đang đọc sách",
@@ -3466,10 +3466,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l5-q11-a.jpg",
-            "assets/workbook-photos/moni/moni-l5-q11-b.jpg",
-            "assets/workbook-photos/moni/moni-l5-q11-c.jpg",
-            "assets/workbook-photos/moni/moni-l5-q11-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l5-q11-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l5-q11-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l5-q11-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l5-q11-d.jpg"
           ],
           "picAlts": [
             "A: cô gái trẻ đang đọc sách",
@@ -3536,10 +3536,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l5-q11-a.jpg",
-            "assets/workbook-photos/moni/moni-l5-q11-b.jpg",
-            "assets/workbook-photos/moni/moni-l5-q11-c.jpg",
-            "assets/workbook-photos/moni/moni-l5-q11-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l5-q11-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l5-q11-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l5-q11-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l5-q11-d.jpg"
           ],
           "picAlts": [
             "A: cô gái trẻ đang đọc sách",
@@ -4140,9 +4140,9 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l6-q1-a.jpg",
-            "assets/workbook-photos/moni/moni-l6-q1-b.jpg",
-            "assets/workbook-photos/moni/moni-l6-q1-c.jpg"
+            "assets/workbook-photos/moni-ai/moni-l6-q1-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l6-q1-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l6-q1-c.jpg"
           ],
           "picAlts": [
             "A: điện thoại bàn cổ màu be",
@@ -4182,9 +4182,9 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l6-q2-a.jpg",
-            "assets/workbook-photos/moni/moni-l6-q2-b.jpg",
-            "assets/workbook-photos/moni/moni-l6-q2-c.jpg"
+            "assets/workbook-photos/moni-ai/moni-l6-q2-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l6-q2-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l6-q2-c.jpg"
           ],
           "picAlts": [
             "A: ba cốc sữa",
@@ -4222,9 +4222,9 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l6-q3-a.jpg",
-            "assets/workbook-photos/moni/moni-l6-q3-b.jpg",
-            "assets/workbook-photos/moni/moni-l6-q3-c.jpg"
+            "assets/workbook-photos/moni-ai/moni-l6-q3-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l6-q3-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l6-q3-c.jpg"
           ],
           "picAlts": [
             "A: người đàn ông đang ăn ở bàn trong quán",
@@ -4325,10 +4325,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l6-q6-a.jpg",
-            "assets/workbook-photos/moni/moni-l6-q6-b.jpg",
-            "assets/workbook-photos/moni/moni-l6-q6-c.jpg",
-            "assets/workbook-photos/moni/moni-l6-q6-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l6-q6-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l6-q6-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l6-q6-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l6-q6-d.jpg"
           ],
           "picAlts": [
             "A: hai doanh nhân bắt tay",
@@ -4371,10 +4371,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l6-q6-a.jpg",
-            "assets/workbook-photos/moni/moni-l6-q6-b.jpg",
-            "assets/workbook-photos/moni/moni-l6-q6-c.jpg",
-            "assets/workbook-photos/moni/moni-l6-q6-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l6-q6-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l6-q6-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l6-q6-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l6-q6-d.jpg"
           ],
           "picAlts": [
             "A: hai doanh nhân bắt tay",
@@ -4417,10 +4417,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l6-q6-a.jpg",
-            "assets/workbook-photos/moni/moni-l6-q6-b.jpg",
-            "assets/workbook-photos/moni/moni-l6-q6-c.jpg",
-            "assets/workbook-photos/moni/moni-l6-q6-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l6-q6-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l6-q6-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l6-q6-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l6-q6-d.jpg"
           ],
           "picAlts": [
             "A: hai doanh nhân bắt tay",
@@ -4604,10 +4604,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l6-q11-a.jpg",
-            "assets/workbook-photos/moni/moni-l6-q11-b.jpg",
-            "assets/workbook-photos/moni/moni-l6-q11-c.jpg",
-            "assets/workbook-photos/moni/moni-l6-q11-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l6-q11-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l6-q11-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l6-q11-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l6-q11-d.jpg"
           ],
           "picAlts": [
             "A: cô gái trẻ đang đọc sách",
@@ -4671,10 +4671,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l6-q11-a.jpg",
-            "assets/workbook-photos/moni/moni-l6-q11-b.jpg",
-            "assets/workbook-photos/moni/moni-l6-q11-c.jpg",
-            "assets/workbook-photos/moni/moni-l6-q11-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l6-q11-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l6-q11-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l6-q11-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l6-q11-d.jpg"
           ],
           "picAlts": [
             "A: cô gái trẻ đang đọc sách",
@@ -4741,10 +4741,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l6-q11-a.jpg",
-            "assets/workbook-photos/moni/moni-l6-q11-b.jpg",
-            "assets/workbook-photos/moni/moni-l6-q11-c.jpg",
-            "assets/workbook-photos/moni/moni-l6-q11-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l6-q11-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l6-q11-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l6-q11-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l6-q11-d.jpg"
           ],
           "picAlts": [
             "A: cô gái trẻ đang đọc sách",
@@ -5234,9 +5234,9 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l7-q1-a.jpg",
-            "assets/workbook-photos/moni/moni-l7-q1-b.jpg",
-            "assets/workbook-photos/moni/moni-l7-q1-c.jpg"
+            "assets/workbook-photos/moni-ai/moni-l7-q1-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l7-q1-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l7-q1-c.jpg"
           ],
           "picAlts": [
             "A: một bàn tay đang cầm đồng hồ báo thức",
@@ -5279,9 +5279,9 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l7-q2-a.jpg",
-            "assets/workbook-photos/moni/moni-l7-q2-b.jpg",
-            "assets/workbook-photos/moni/moni-l7-q2-c.jpg"
+            "assets/workbook-photos/moni-ai/moni-l7-q2-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l7-q2-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l7-q2-c.jpg"
           ],
           "picAlts": [
             "A: lớp học, thầy giáo đứng trước bảng, học sinh giơ tay",
@@ -5319,9 +5319,9 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l7-q3-a.jpg",
-            "assets/workbook-photos/moni/moni-l7-q3-b.jpg",
-            "assets/workbook-photos/moni/moni-l7-q3-c.jpg"
+            "assets/workbook-photos/moni-ai/moni-l7-q3-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l7-q3-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l7-q3-c.jpg"
           ],
           "picAlts": [
             "A: nghệ sĩ đường phố vừa hát vừa chơi ghi-ta",
@@ -5411,10 +5411,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l7-q6-a.jpg",
-            "assets/workbook-photos/moni/moni-l7-q6-b.jpg",
-            "assets/workbook-photos/moni/moni-l7-q6-c.jpg",
-            "assets/workbook-photos/moni/moni-l7-q6-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l7-q6-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l7-q6-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l7-q6-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l7-q6-d.jpg"
           ],
           "picAlts": [
             "A: hai doanh nhân bắt tay",
@@ -5459,10 +5459,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l7-q6-a.jpg",
-            "assets/workbook-photos/moni/moni-l7-q6-b.jpg",
-            "assets/workbook-photos/moni/moni-l7-q6-c.jpg",
-            "assets/workbook-photos/moni/moni-l7-q6-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l7-q6-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l7-q6-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l7-q6-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l7-q6-d.jpg"
           ],
           "picAlts": [
             "A: hai doanh nhân bắt tay",
@@ -5507,10 +5507,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l7-q6-a.jpg",
-            "assets/workbook-photos/moni/moni-l7-q6-b.jpg",
-            "assets/workbook-photos/moni/moni-l7-q6-c.jpg",
-            "assets/workbook-photos/moni/moni-l7-q6-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l7-q6-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l7-q6-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l7-q6-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l7-q6-d.jpg"
           ],
           "picAlts": [
             "A: hai doanh nhân bắt tay",
@@ -5700,10 +5700,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l7-q11-a.jpg",
-            "assets/workbook-photos/moni/moni-l7-q11-b.jpg",
-            "assets/workbook-photos/moni/moni-l7-q11-c.jpg",
-            "assets/workbook-photos/moni/moni-l7-q11-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l7-q11-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l7-q11-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l7-q11-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l7-q11-d.jpg"
           ],
           "picAlts": [
             "A: cô gái trẻ đang đọc sách",
@@ -5770,10 +5770,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l7-q11-a.jpg",
-            "assets/workbook-photos/moni/moni-l7-q11-b.jpg",
-            "assets/workbook-photos/moni/moni-l7-q11-c.jpg",
-            "assets/workbook-photos/moni/moni-l7-q11-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l7-q11-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l7-q11-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l7-q11-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l7-q11-d.jpg"
           ],
           "picAlts": [
             "A: cô gái trẻ đang đọc sách",
@@ -5843,10 +5843,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l7-q11-a.jpg",
-            "assets/workbook-photos/moni/moni-l7-q11-b.jpg",
-            "assets/workbook-photos/moni/moni-l7-q11-c.jpg",
-            "assets/workbook-photos/moni/moni-l7-q11-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l7-q11-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l7-q11-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l7-q11-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l7-q11-d.jpg"
           ],
           "picAlts": [
             "A: cô gái trẻ đang đọc sách",
@@ -6334,9 +6334,9 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l8-q1-a.jpg",
-            "assets/workbook-photos/moni/moni-l8-q1-b.jpg",
-            "assets/workbook-photos/moni/moni-l8-q1-c.jpg"
+            "assets/workbook-photos/moni-ai/moni-l8-q1-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l8-q1-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l8-q1-c.jpg"
           ],
           "picAlts": [
             "A: cô giáo cùng hai học sinh ngồi học ở bàn",
@@ -6381,9 +6381,9 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l8-q2-a.jpg",
-            "assets/workbook-photos/moni/moni-l8-q2-b.jpg",
-            "assets/workbook-photos/moni/moni-l8-q2-c.jpg"
+            "assets/workbook-photos/moni-ai/moni-l8-q2-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l8-q2-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l8-q2-c.jpg"
           ],
           "picAlts": [
             "A: mèo vàng ngồi trên bàn trong phòng",
@@ -6420,9 +6420,9 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l8-q3-a.jpg",
-            "assets/workbook-photos/moni/moni-l8-q3-b.jpg",
-            "assets/workbook-photos/moni/moni-l8-q3-c.jpg"
+            "assets/workbook-photos/moni-ai/moni-l8-q3-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l8-q3-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l8-q3-c.jpg"
           ],
           "picAlts": [
             "A: phụ nữ làm việc ở bàn với máy tính",
@@ -6529,10 +6529,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l8-q6-a.jpg",
-            "assets/workbook-photos/moni/moni-l8-q6-b.jpg",
-            "assets/workbook-photos/moni/moni-l8-q6-c.jpg",
-            "assets/workbook-photos/moni/moni-l8-q6-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l8-q6-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l8-q6-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l8-q6-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l8-q6-d.jpg"
           ],
           "picAlts": [
             "A: hai doanh nhân bắt tay",
@@ -6574,10 +6574,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l8-q6-a.jpg",
-            "assets/workbook-photos/moni/moni-l8-q6-b.jpg",
-            "assets/workbook-photos/moni/moni-l8-q6-c.jpg",
-            "assets/workbook-photos/moni/moni-l8-q6-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l8-q6-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l8-q6-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l8-q6-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l8-q6-d.jpg"
           ],
           "picAlts": [
             "A: hai doanh nhân bắt tay",
@@ -6619,10 +6619,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l8-q6-a.jpg",
-            "assets/workbook-photos/moni/moni-l8-q6-b.jpg",
-            "assets/workbook-photos/moni/moni-l8-q6-c.jpg",
-            "assets/workbook-photos/moni/moni-l8-q6-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l8-q6-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l8-q6-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l8-q6-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l8-q6-d.jpg"
           ],
           "picAlts": [
             "A: hai doanh nhân bắt tay",
@@ -6819,10 +6819,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l8-q11-a.jpg",
-            "assets/workbook-photos/moni/moni-l8-q11-b.jpg",
-            "assets/workbook-photos/moni/moni-l8-q11-c.jpg",
-            "assets/workbook-photos/moni/moni-l8-q11-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l8-q11-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l8-q11-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l8-q11-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l8-q11-d.jpg"
           ],
           "picAlts": [
             "A: cô gái trẻ đang đọc sách",
@@ -6886,10 +6886,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l8-q11-a.jpg",
-            "assets/workbook-photos/moni/moni-l8-q11-b.jpg",
-            "assets/workbook-photos/moni/moni-l8-q11-c.jpg",
-            "assets/workbook-photos/moni/moni-l8-q11-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l8-q11-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l8-q11-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l8-q11-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l8-q11-d.jpg"
           ],
           "picAlts": [
             "A: cô gái trẻ đang đọc sách",
@@ -6960,10 +6960,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l8-q11-a.jpg",
-            "assets/workbook-photos/moni/moni-l8-q11-b.jpg",
-            "assets/workbook-photos/moni/moni-l8-q11-c.jpg",
-            "assets/workbook-photos/moni/moni-l8-q11-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l8-q11-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l8-q11-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l8-q11-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l8-q11-d.jpg"
           ],
           "picAlts": [
             "A: cô gái trẻ đang đọc sách",
@@ -7467,9 +7467,9 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l9-q1-a.jpg",
-            "assets/workbook-photos/moni/moni-l9-q1-b.jpg",
-            "assets/workbook-photos/moni/moni-l9-q1-c.jpg"
+            "assets/workbook-photos/moni-ai/moni-l9-q1-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l9-q1-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l9-q1-c.jpg"
           ],
           "picAlts": [
             "A: mọi người đá bóng trên sân cỏ",
@@ -7507,9 +7507,9 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l9-q2-a.jpg",
-            "assets/workbook-photos/moni/moni-l9-q2-b.jpg",
-            "assets/workbook-photos/moni/moni-l9-q2-c.jpg"
+            "assets/workbook-photos/moni-ai/moni-l9-q2-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l9-q2-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l9-q2-c.jpg"
           ],
           "picAlts": [
             "A: hai quyển sách xếp chồng",
@@ -7546,9 +7546,9 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l9-q3-a.jpg",
-            "assets/workbook-photos/moni/moni-l9-q3-b.jpg",
-            "assets/workbook-photos/moni/moni-l9-q3-c.jpg"
+            "assets/workbook-photos/moni-ai/moni-l9-q3-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l9-q3-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l9-q3-c.jpg"
           ],
           "picAlts": [
             "A: phụ nữ đọc sách ở bàn",
@@ -7651,10 +7651,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l9-q6-a.jpg",
-            "assets/workbook-photos/moni/moni-l9-q6-b.jpg",
-            "assets/workbook-photos/moni/moni-l9-q6-c.jpg",
-            "assets/workbook-photos/moni/moni-l9-q6-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l9-q6-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l9-q6-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l9-q6-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l9-q6-d.jpg"
           ],
           "picAlts": [
             "A: hai doanh nhân bắt tay",
@@ -7696,10 +7696,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l9-q6-a.jpg",
-            "assets/workbook-photos/moni/moni-l9-q6-b.jpg",
-            "assets/workbook-photos/moni/moni-l9-q6-c.jpg",
-            "assets/workbook-photos/moni/moni-l9-q6-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l9-q6-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l9-q6-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l9-q6-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l9-q6-d.jpg"
           ],
           "picAlts": [
             "A: hai doanh nhân bắt tay",
@@ -7741,10 +7741,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l9-q6-a.jpg",
-            "assets/workbook-photos/moni/moni-l9-q6-b.jpg",
-            "assets/workbook-photos/moni/moni-l9-q6-c.jpg",
-            "assets/workbook-photos/moni/moni-l9-q6-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l9-q6-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l9-q6-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l9-q6-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l9-q6-d.jpg"
           ],
           "picAlts": [
             "A: hai doanh nhân bắt tay",
@@ -7938,10 +7938,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l9-q11-a.jpg",
-            "assets/workbook-photos/moni/moni-l9-q11-b.jpg",
-            "assets/workbook-photos/moni/moni-l9-q11-c.jpg",
-            "assets/workbook-photos/moni/moni-l9-q11-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l9-q11-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l9-q11-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l9-q11-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l9-q11-d.jpg"
           ],
           "picAlts": [
             "A: cô gái trẻ đang đọc sách",
@@ -8006,10 +8006,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l9-q11-a.jpg",
-            "assets/workbook-photos/moni/moni-l9-q11-b.jpg",
-            "assets/workbook-photos/moni/moni-l9-q11-c.jpg",
-            "assets/workbook-photos/moni/moni-l9-q11-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l9-q11-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l9-q11-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l9-q11-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l9-q11-d.jpg"
           ],
           "picAlts": [
             "A: cô gái trẻ đang đọc sách",
@@ -8075,10 +8075,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l9-q11-a.jpg",
-            "assets/workbook-photos/moni/moni-l9-q11-b.jpg",
-            "assets/workbook-photos/moni/moni-l9-q11-c.jpg",
-            "assets/workbook-photos/moni/moni-l9-q11-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l9-q11-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l9-q11-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l9-q11-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l9-q11-d.jpg"
           ],
           "picAlts": [
             "A: cô gái trẻ đang đọc sách",
@@ -8582,9 +8582,9 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l10-q1-a.jpg",
-            "assets/workbook-photos/moni/moni-l10-q1-b.jpg",
-            "assets/workbook-photos/moni/moni-l10-q1-c.jpg"
+            "assets/workbook-photos/moni-ai/moni-l10-q1-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l10-q1-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l10-q1-c.jpg"
           ],
           "picAlts": [
             "A: một cây cải thảo",
@@ -8618,9 +8618,9 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l10-q2-a.jpg",
-            "assets/workbook-photos/moni/moni-l10-q2-b.jpg",
-            "assets/workbook-photos/moni/moni-l10-q2-c.jpg"
+            "assets/workbook-photos/moni-ai/moni-l10-q2-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l10-q2-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l10-q2-c.jpg"
           ],
           "picAlts": [
             "A: đôi giày thể thao màu trắng",
@@ -8657,9 +8657,9 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l10-q3-a.jpg",
-            "assets/workbook-photos/moni/moni-l10-q3-b.jpg",
-            "assets/workbook-photos/moni/moni-l10-q3-c.jpg"
+            "assets/workbook-photos/moni-ai/moni-l10-q3-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l10-q3-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l10-q3-c.jpg"
           ],
           "picAlts": [
             "A: bát sa-lát rau",
@@ -8756,10 +8756,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l10-q6-a.jpg",
-            "assets/workbook-photos/moni/moni-l10-q6-b.jpg",
-            "assets/workbook-photos/moni/moni-l10-q6-c.jpg",
-            "assets/workbook-photos/moni/moni-l10-q6-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l10-q6-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l10-q6-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l10-q6-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l10-q6-d.jpg"
           ],
           "picAlts": [
             "A: hai doanh nhân bắt tay",
@@ -8802,10 +8802,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l10-q6-a.jpg",
-            "assets/workbook-photos/moni/moni-l10-q6-b.jpg",
-            "assets/workbook-photos/moni/moni-l10-q6-c.jpg",
-            "assets/workbook-photos/moni/moni-l10-q6-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l10-q6-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l10-q6-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l10-q6-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l10-q6-d.jpg"
           ],
           "picAlts": [
             "A: hai doanh nhân bắt tay",
@@ -8848,10 +8848,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l10-q6-a.jpg",
-            "assets/workbook-photos/moni/moni-l10-q6-b.jpg",
-            "assets/workbook-photos/moni/moni-l10-q6-c.jpg",
-            "assets/workbook-photos/moni/moni-l10-q6-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l10-q6-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l10-q6-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l10-q6-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l10-q6-d.jpg"
           ],
           "picAlts": [
             "A: hai doanh nhân bắt tay",
@@ -9046,10 +9046,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l10-q11-a.jpg",
-            "assets/workbook-photos/moni/moni-l10-q11-b.jpg",
-            "assets/workbook-photos/moni/moni-l10-q11-c.jpg",
-            "assets/workbook-photos/moni/moni-l10-q11-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l10-q11-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l10-q11-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l10-q11-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l10-q11-d.jpg"
           ],
           "picAlts": [
             "A: cô gái trẻ đang đọc sách",
@@ -9114,10 +9114,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l10-q11-a.jpg",
-            "assets/workbook-photos/moni/moni-l10-q11-b.jpg",
-            "assets/workbook-photos/moni/moni-l10-q11-c.jpg",
-            "assets/workbook-photos/moni/moni-l10-q11-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l10-q11-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l10-q11-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l10-q11-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l10-q11-d.jpg"
           ],
           "picAlts": [
             "A: cô gái trẻ đang đọc sách",
@@ -9184,10 +9184,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l10-q11-a.jpg",
-            "assets/workbook-photos/moni/moni-l10-q11-b.jpg",
-            "assets/workbook-photos/moni/moni-l10-q11-c.jpg",
-            "assets/workbook-photos/moni/moni-l10-q11-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l10-q11-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l10-q11-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l10-q11-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l10-q11-d.jpg"
           ],
           "picAlts": [
             "A: cô gái trẻ đang đọc sách",
@@ -9683,9 +9683,9 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l11-q1-a.jpg",
-            "assets/workbook-photos/moni/moni-l11-q1-b.jpg",
-            "assets/workbook-photos/moni/moni-l11-q1-c.jpg"
+            "assets/workbook-photos/moni-ai/moni-l11-q1-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l11-q1-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l11-q1-c.jpg"
           ],
           "picAlts": [
             "A: phụ nữ ngồi ghế phụ đọc sách trong xe",
@@ -9721,9 +9721,9 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l11-q2-a.jpg",
-            "assets/workbook-photos/moni/moni-l11-q2-b.jpg",
-            "assets/workbook-photos/moni/moni-l11-q2-c.jpg"
+            "assets/workbook-photos/moni-ai/moni-l11-q2-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l11-q2-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l11-q2-c.jpg"
           ],
           "picAlts": [
             "A: đàn ông ôm đầu tỏ vẻ buồn bực",
@@ -9766,9 +9766,9 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l11-q3-a.jpg",
-            "assets/workbook-photos/moni/moni-l11-q3-b.jpg",
-            "assets/workbook-photos/moni/moni-l11-q3-c.jpg"
+            "assets/workbook-photos/moni-ai/moni-l11-q3-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l11-q3-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l11-q3-c.jpg"
           ],
           "picAlts": [
             "A: hai trẻ em vẽ ở bàn",
@@ -9873,10 +9873,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l11-q6-a.jpg",
-            "assets/workbook-photos/moni/moni-l11-q6-b.jpg",
-            "assets/workbook-photos/moni/moni-l11-q6-c.jpg",
-            "assets/workbook-photos/moni/moni-l11-q6-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l11-q6-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l11-q6-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l11-q6-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l11-q6-d.jpg"
           ],
           "picAlts": [
             "A: hai doanh nhân bắt tay",
@@ -9918,10 +9918,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l11-q6-a.jpg",
-            "assets/workbook-photos/moni/moni-l11-q6-b.jpg",
-            "assets/workbook-photos/moni/moni-l11-q6-c.jpg",
-            "assets/workbook-photos/moni/moni-l11-q6-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l11-q6-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l11-q6-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l11-q6-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l11-q6-d.jpg"
           ],
           "picAlts": [
             "A: hai doanh nhân bắt tay",
@@ -9963,10 +9963,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l11-q6-a.jpg",
-            "assets/workbook-photos/moni/moni-l11-q6-b.jpg",
-            "assets/workbook-photos/moni/moni-l11-q6-c.jpg",
-            "assets/workbook-photos/moni/moni-l11-q6-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l11-q6-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l11-q6-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l11-q6-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l11-q6-d.jpg"
           ],
           "picAlts": [
             "A: hai doanh nhân bắt tay",
@@ -10162,10 +10162,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l11-q11-a.jpg",
-            "assets/workbook-photos/moni/moni-l11-q11-b.jpg",
-            "assets/workbook-photos/moni/moni-l11-q11-c.jpg",
-            "assets/workbook-photos/moni/moni-l11-q11-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l11-q11-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l11-q11-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l11-q11-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l11-q11-d.jpg"
           ],
           "picAlts": [
             "A: cô gái trẻ đang đọc sách",
@@ -10230,10 +10230,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l11-q11-a.jpg",
-            "assets/workbook-photos/moni/moni-l11-q11-b.jpg",
-            "assets/workbook-photos/moni/moni-l11-q11-c.jpg",
-            "assets/workbook-photos/moni/moni-l11-q11-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l11-q11-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l11-q11-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l11-q11-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l11-q11-d.jpg"
           ],
           "picAlts": [
             "A: cô gái trẻ đang đọc sách",
@@ -10299,10 +10299,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l11-q11-a.jpg",
-            "assets/workbook-photos/moni/moni-l11-q11-b.jpg",
-            "assets/workbook-photos/moni/moni-l11-q11-c.jpg",
-            "assets/workbook-photos/moni/moni-l11-q11-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l11-q11-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l11-q11-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l11-q11-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l11-q11-d.jpg"
           ],
           "picAlts": [
             "A: cô gái trẻ đang đọc sách",
@@ -10822,9 +10822,9 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l12-q1-a.jpg",
-            "assets/workbook-photos/moni/moni-l12-q1-b.jpg",
-            "assets/workbook-photos/moni/moni-l12-q1-c.jpg"
+            "assets/workbook-photos/moni-ai/moni-l12-q1-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l12-q1-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l12-q1-c.jpg"
           ],
           "picAlts": [
             "A: bãi biển nắng đẹp, trời xanh",
@@ -10857,9 +10857,9 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l12-q2-a.jpg",
-            "assets/workbook-photos/moni/moni-l12-q2-b.jpg",
-            "assets/workbook-photos/moni/moni-l12-q2-c.jpg"
+            "assets/workbook-photos/moni-ai/moni-l12-q2-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l12-q2-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l12-q2-c.jpg"
           ],
           "picAlts": [
             "A: núi có sương mù",
@@ -10893,9 +10893,9 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l12-q3-a.jpg",
-            "assets/workbook-photos/moni/moni-l12-q3-b.jpg",
-            "assets/workbook-photos/moni/moni-l12-q3-c.jpg"
+            "assets/workbook-photos/moni-ai/moni-l12-q3-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l12-q3-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l12-q3-c.jpg"
           ],
           "picAlts": [
             "A: phụ nữ uống nước, lau mồ hôi vì nóng",
@@ -10998,10 +10998,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l12-q6-a.jpg",
-            "assets/workbook-photos/moni/moni-l12-q6-b.jpg",
-            "assets/workbook-photos/moni/moni-l12-q6-c.jpg",
-            "assets/workbook-photos/moni/moni-l12-q6-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l12-q6-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l12-q6-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l12-q6-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l12-q6-d.jpg"
           ],
           "picAlts": [
             "A: hai doanh nhân bắt tay",
@@ -11043,10 +11043,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l12-q6-a.jpg",
-            "assets/workbook-photos/moni/moni-l12-q6-b.jpg",
-            "assets/workbook-photos/moni/moni-l12-q6-c.jpg",
-            "assets/workbook-photos/moni/moni-l12-q6-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l12-q6-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l12-q6-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l12-q6-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l12-q6-d.jpg"
           ],
           "picAlts": [
             "A: hai doanh nhân bắt tay",
@@ -11088,10 +11088,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l12-q6-a.jpg",
-            "assets/workbook-photos/moni/moni-l12-q6-b.jpg",
-            "assets/workbook-photos/moni/moni-l12-q6-c.jpg",
-            "assets/workbook-photos/moni/moni-l12-q6-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l12-q6-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l12-q6-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l12-q6-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l12-q6-d.jpg"
           ],
           "picAlts": [
             "A: hai doanh nhân bắt tay",
@@ -11284,10 +11284,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l12-q11-a.jpg",
-            "assets/workbook-photos/moni/moni-l12-q11-b.jpg",
-            "assets/workbook-photos/moni/moni-l12-q11-c.jpg",
-            "assets/workbook-photos/moni/moni-l12-q11-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l12-q11-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l12-q11-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l12-q11-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l12-q11-d.jpg"
           ],
           "picAlts": [
             "A: cô gái trẻ đang đọc sách",
@@ -11354,10 +11354,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l12-q11-a.jpg",
-            "assets/workbook-photos/moni/moni-l12-q11-b.jpg",
-            "assets/workbook-photos/moni/moni-l12-q11-c.jpg",
-            "assets/workbook-photos/moni/moni-l12-q11-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l12-q11-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l12-q11-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l12-q11-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l12-q11-d.jpg"
           ],
           "picAlts": [
             "A: cô gái trẻ đang đọc sách",
@@ -11425,10 +11425,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l12-q11-a.jpg",
-            "assets/workbook-photos/moni/moni-l12-q11-b.jpg",
-            "assets/workbook-photos/moni/moni-l12-q11-c.jpg",
-            "assets/workbook-photos/moni/moni-l12-q11-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l12-q11-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l12-q11-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l12-q11-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l12-q11-d.jpg"
           ],
           "picAlts": [
             "A: cô gái trẻ đang đọc sách",
@@ -11905,9 +11905,9 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l13-q1-a.jpg",
-            "assets/workbook-photos/moni/moni-l13-q1-b.jpg",
-            "assets/workbook-photos/moni/moni-l13-q1-c.jpg"
+            "assets/workbook-photos/moni-ai/moni-l13-q1-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l13-q1-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l13-q1-c.jpg"
           ],
           "picAlts": [
             "A: bát mì",
@@ -11944,9 +11944,9 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l13-q2-a.jpg",
-            "assets/workbook-photos/moni/moni-l13-q2-b.jpg",
-            "assets/workbook-photos/moni/moni-l13-q2-c.jpg"
+            "assets/workbook-photos/moni-ai/moni-l13-q2-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l13-q2-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l13-q2-c.jpg"
           ],
           "picAlts": [
             "A: đàn ông đưa đồ cho bé trai",
@@ -11982,9 +11982,9 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l13-q3-a.jpg",
-            "assets/workbook-photos/moni/moni-l13-q3-b.jpg",
-            "assets/workbook-photos/moni/moni-l13-q3-c.jpg"
+            "assets/workbook-photos/moni-ai/moni-l13-q3-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l13-q3-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l13-q3-c.jpg"
           ],
           "picAlts": [
             "A: phụ nữ cầm chậu hoa",
@@ -12085,10 +12085,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l13-q6-a.jpg",
-            "assets/workbook-photos/moni/moni-l13-q6-b.jpg",
-            "assets/workbook-photos/moni/moni-l13-q6-c.jpg",
-            "assets/workbook-photos/moni/moni-l13-q6-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l13-q6-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l13-q6-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l13-q6-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l13-q6-d.jpg"
           ],
           "picAlts": [
             "A: hai doanh nhân bắt tay",
@@ -12130,10 +12130,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l13-q6-a.jpg",
-            "assets/workbook-photos/moni/moni-l13-q6-b.jpg",
-            "assets/workbook-photos/moni/moni-l13-q6-c.jpg",
-            "assets/workbook-photos/moni/moni-l13-q6-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l13-q6-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l13-q6-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l13-q6-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l13-q6-d.jpg"
           ],
           "picAlts": [
             "A: hai doanh nhân bắt tay",
@@ -12175,10 +12175,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l13-q6-a.jpg",
-            "assets/workbook-photos/moni/moni-l13-q6-b.jpg",
-            "assets/workbook-photos/moni/moni-l13-q6-c.jpg",
-            "assets/workbook-photos/moni/moni-l13-q6-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l13-q6-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l13-q6-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l13-q6-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l13-q6-d.jpg"
           ],
           "picAlts": [
             "A: hai doanh nhân bắt tay",
@@ -12378,10 +12378,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l13-q11-a.jpg",
-            "assets/workbook-photos/moni/moni-l13-q11-b.jpg",
-            "assets/workbook-photos/moni/moni-l13-q11-c.jpg",
-            "assets/workbook-photos/moni/moni-l13-q11-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l13-q11-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l13-q11-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l13-q11-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l13-q11-d.jpg"
           ],
           "picAlts": [
             "A: cô gái trẻ đang đọc sách",
@@ -12447,10 +12447,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l13-q11-a.jpg",
-            "assets/workbook-photos/moni/moni-l13-q11-b.jpg",
-            "assets/workbook-photos/moni/moni-l13-q11-c.jpg",
-            "assets/workbook-photos/moni/moni-l13-q11-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l13-q11-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l13-q11-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l13-q11-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l13-q11-d.jpg"
           ],
           "picAlts": [
             "A: cô gái trẻ đang đọc sách",
@@ -12515,10 +12515,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l13-q11-a.jpg",
-            "assets/workbook-photos/moni/moni-l13-q11-b.jpg",
-            "assets/workbook-photos/moni/moni-l13-q11-c.jpg",
-            "assets/workbook-photos/moni/moni-l13-q11-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l13-q11-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l13-q11-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l13-q11-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l13-q11-d.jpg"
           ],
           "picAlts": [
             "A: cô gái trẻ đang đọc sách",
@@ -13011,9 +13011,9 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l14-q1-a.jpg",
-            "assets/workbook-photos/moni/moni-l14-q1-b.jpg",
-            "assets/workbook-photos/moni/moni-l14-q1-c.jpg"
+            "assets/workbook-photos/moni-ai/moni-l14-q1-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l14-q1-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l14-q1-c.jpg"
           ],
           "picAlts": [
             "A: đàn ông viết ở bàn làm việc",
@@ -13050,9 +13050,9 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l14-q2-a.jpg",
-            "assets/workbook-photos/moni/moni-l14-q2-b.jpg",
-            "assets/workbook-photos/moni/moni-l14-q2-c.jpg"
+            "assets/workbook-photos/moni-ai/moni-l14-q2-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l14-q2-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l14-q2-c.jpg"
           ],
           "picAlts": [
             "A: phụ nữ chơi ukulele trên ghế sofa",
@@ -13090,9 +13090,9 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l14-q3-a.jpg",
-            "assets/workbook-photos/moni/moni-l14-q3-b.jpg",
-            "assets/workbook-photos/moni/moni-l14-q3-c.jpg"
+            "assets/workbook-photos/moni-ai/moni-l14-q3-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l14-q3-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l14-q3-c.jpg"
           ],
           "picAlts": [
             "A: hai người đạp xe trên đường",
@@ -13193,10 +13193,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l14-q6-a.jpg",
-            "assets/workbook-photos/moni/moni-l14-q6-b.jpg",
-            "assets/workbook-photos/moni/moni-l14-q6-c.jpg",
-            "assets/workbook-photos/moni/moni-l14-q6-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l14-q6-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l14-q6-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l14-q6-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l14-q6-d.jpg"
           ],
           "picAlts": [
             "A: hai doanh nhân bắt tay",
@@ -13238,10 +13238,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l14-q6-a.jpg",
-            "assets/workbook-photos/moni/moni-l14-q6-b.jpg",
-            "assets/workbook-photos/moni/moni-l14-q6-c.jpg",
-            "assets/workbook-photos/moni/moni-l14-q6-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l14-q6-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l14-q6-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l14-q6-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l14-q6-d.jpg"
           ],
           "picAlts": [
             "A: hai doanh nhân bắt tay",
@@ -13283,10 +13283,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l14-q6-a.jpg",
-            "assets/workbook-photos/moni/moni-l14-q6-b.jpg",
-            "assets/workbook-photos/moni/moni-l14-q6-c.jpg",
-            "assets/workbook-photos/moni/moni-l14-q6-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l14-q6-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l14-q6-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l14-q6-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l14-q6-d.jpg"
           ],
           "picAlts": [
             "A: hai doanh nhân bắt tay",
@@ -13488,10 +13488,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l14-q11-a.jpg",
-            "assets/workbook-photos/moni/moni-l14-q11-b.jpg",
-            "assets/workbook-photos/moni/moni-l14-q11-c.jpg",
-            "assets/workbook-photos/moni/moni-l14-q11-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l14-q11-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l14-q11-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l14-q11-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l14-q11-d.jpg"
           ],
           "picAlts": [
             "A: cô gái trẻ đang đọc sách",
@@ -13564,10 +13564,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l14-q11-a.jpg",
-            "assets/workbook-photos/moni/moni-l14-q11-b.jpg",
-            "assets/workbook-photos/moni/moni-l14-q11-c.jpg",
-            "assets/workbook-photos/moni/moni-l14-q11-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l14-q11-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l14-q11-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l14-q11-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l14-q11-d.jpg"
           ],
           "picAlts": [
             "A: cô gái trẻ đang đọc sách",
@@ -13637,10 +13637,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l14-q11-a.jpg",
-            "assets/workbook-photos/moni/moni-l14-q11-b.jpg",
-            "assets/workbook-photos/moni/moni-l14-q11-c.jpg",
-            "assets/workbook-photos/moni/moni-l14-q11-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l14-q11-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l14-q11-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l14-q11-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l14-q11-d.jpg"
           ],
           "picAlts": [
             "A: cô gái trẻ đang đọc sách",
@@ -14170,9 +14170,9 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l15-q1-a.jpg",
-            "assets/workbook-photos/moni/moni-l15-q1-b.jpg",
-            "assets/workbook-photos/moni/moni-l15-q1-c.jpg"
+            "assets/workbook-photos/moni-ai/moni-l15-q1-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l15-q1-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l15-q1-c.jpg"
           ],
           "picAlts": [
             "A: ấm trà với hai chén trà",
@@ -14212,9 +14212,9 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l15-q2-a.jpg",
-            "assets/workbook-photos/moni/moni-l15-q2-b.jpg",
-            "assets/workbook-photos/moni/moni-l15-q2-c.jpg"
+            "assets/workbook-photos/moni-ai/moni-l15-q2-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l15-q2-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l15-q2-c.jpg"
           ],
           "picAlts": [
             "A: trẻ em lên xe ô tô",
@@ -14250,9 +14250,9 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l15-q3-a.jpg",
-            "assets/workbook-photos/moni/moni-l15-q3-b.jpg",
-            "assets/workbook-photos/moni/moni-l15-q3-c.jpg"
+            "assets/workbook-photos/moni-ai/moni-l15-q3-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l15-q3-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l15-q3-c.jpg"
           ],
           "picAlts": [
             "A: mẹ và con cùng đọc sách",
@@ -14355,10 +14355,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l15-q6-a.jpg",
-            "assets/workbook-photos/moni/moni-l15-q6-b.jpg",
-            "assets/workbook-photos/moni/moni-l15-q6-c.jpg",
-            "assets/workbook-photos/moni/moni-l15-q6-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l15-q6-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l15-q6-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l15-q6-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l15-q6-d.jpg"
           ],
           "picAlts": [
             "A: hai doanh nhân bắt tay",
@@ -14400,10 +14400,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l15-q6-a.jpg",
-            "assets/workbook-photos/moni/moni-l15-q6-b.jpg",
-            "assets/workbook-photos/moni/moni-l15-q6-c.jpg",
-            "assets/workbook-photos/moni/moni-l15-q6-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l15-q6-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l15-q6-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l15-q6-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l15-q6-d.jpg"
           ],
           "picAlts": [
             "A: hai doanh nhân bắt tay",
@@ -14445,10 +14445,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l15-q6-a.jpg",
-            "assets/workbook-photos/moni/moni-l15-q6-b.jpg",
-            "assets/workbook-photos/moni/moni-l15-q6-c.jpg",
-            "assets/workbook-photos/moni/moni-l15-q6-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l15-q6-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l15-q6-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l15-q6-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l15-q6-d.jpg"
           ],
           "picAlts": [
             "A: hai doanh nhân bắt tay",
@@ -14649,10 +14649,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l15-q11-a.jpg",
-            "assets/workbook-photos/moni/moni-l15-q11-b.jpg",
-            "assets/workbook-photos/moni/moni-l15-q11-c.jpg",
-            "assets/workbook-photos/moni/moni-l15-q11-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l15-q11-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l15-q11-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l15-q11-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l15-q11-d.jpg"
           ],
           "picAlts": [
             "A: cô gái trẻ đang đọc sách",
@@ -14721,10 +14721,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l15-q11-a.jpg",
-            "assets/workbook-photos/moni/moni-l15-q11-b.jpg",
-            "assets/workbook-photos/moni/moni-l15-q11-c.jpg",
-            "assets/workbook-photos/moni/moni-l15-q11-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l15-q11-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l15-q11-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l15-q11-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l15-q11-d.jpg"
           ],
           "picAlts": [
             "A: cô gái trẻ đang đọc sách",
@@ -14799,10 +14799,10 @@ var workbook1 = {
             ]
           ],
           "pictures": [
-            "assets/workbook-photos/moni/moni-l15-q11-a.jpg",
-            "assets/workbook-photos/moni/moni-l15-q11-b.jpg",
-            "assets/workbook-photos/moni/moni-l15-q11-c.jpg",
-            "assets/workbook-photos/moni/moni-l15-q11-d.jpg"
+            "assets/workbook-photos/moni-ai/moni-l15-q11-a.jpg",
+            "assets/workbook-photos/moni-ai/moni-l15-q11-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l15-q11-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l15-q11-d.jpg"
           ],
           "picAlts": [
             "A: cô gái trẻ đang đọc sách",
