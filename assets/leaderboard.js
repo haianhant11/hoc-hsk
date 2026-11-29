@@ -420,17 +420,13 @@
         // Chưa đăng ký
         slot.innerHTML =
           '<button class="user-btn user-unjoined" type="button" data-user-btn aria-haspopup="dialog" aria-expanded="false" aria-label="Ghi danh Bảng vàng nhận 20 điểm">' +
-            '<span class="user-icon" aria-hidden="true">✨</span>' +
             '<span class="user-btn-txt">Nhập tên <strong class="user-bonus">+20đ</strong></span>' +
           '</button>' +
           '<div class="user-pop" role="dialog" aria-label="Ghi danh Bảng vàng HSK" hidden>' +
             '<div class="user-pop-card">' +
               '<div class="user-pop-head">' +
-                '<span class="seal-stamp" aria-hidden="true">金榜</span>' +
-                '<div>' +
-                  '<h4 class="user-pop-title">Ghi danh Bảng vàng HSK</h4>' +
-                  '<p class="user-pop-sub">Nhập tên để thi đua và nhận ngay <strong>+20 điểm</strong> chào mừng!</p>' +
-                '</div>' +
+                '<h4 class="user-pop-title">Ghi danh Bảng vàng HSK</h4>' +
+                '<p class="user-pop-sub">Nhập tên để thi đua và nhận ngay <strong>+20 điểm</strong> chào mừng!</p>' +
               '</div>' +
               '<form class="user-pop-form" data-user-join-form novalidate>' +
                 '<div class="user-pop-field">' +
@@ -438,7 +434,7 @@
                   '<input id="userJoinInput" class="user-pop-input" type="text" maxlength="40" placeholder="Ví dụ: Hải Anh, Minh Châu..." autocomplete="name" required>' +
                 '</div>' +
                 '<div class="user-pop-actions">' +
-                  '<button class="user-pop-submit" type="submit" disabled>✨ Tham gia (+20đ)</button>' +
+                  '<button class="user-pop-submit" type="submit" disabled>Tham gia (+20đ)</button>' +
                 '</div>' +
                 '<p class="user-pop-err" hidden></p>' +
                 '<p class="user-pop-note">Điểm được cộng tự động khi làm bài luyện tập (tối đa 30đ), trắc nghiệm (30đ), trò chơi (20đ) và <strong>tập viết chữ Hán chuẩn nét</strong> (+1 đến +3đ/từ).</p>' +
@@ -481,7 +477,7 @@
           submitBtn.disabled = true;
           submitBtn.textContent = 'Đang lưu…';
           joinUser(name, function (err, res) {
-            submitBtn.textContent = '✨ Tham gia (+20đ)';
+            submitBtn.textContent = 'Tham gia (+20đ)';
             submitBtn.disabled = false;
             closeAllUserPops();
             if (window.HaiYing3D && typeof HaiYing3D.say === 'function') {
@@ -493,14 +489,12 @@
         // Đã đăng ký
         slot.innerHTML =
           '<button class="user-btn user-joined" type="button" data-user-btn aria-haspopup="dialog" aria-expanded="false" title="' + esc(p.name) + '" aria-label="Hồ sơ: ' + esc(p.name) + '">' +
-            '<span class="user-avatar" aria-hidden="true">🧑‍🎓</span>' +
             '<span class="user-name">' + esc(p.name) + '</span>' +
             '<span class="user-pts">' + pts + 'đ</span>' +
           '</button>' +
           '<div class="user-pop" role="dialog" aria-label="Hồ sơ học viên" hidden>' +
             '<div class="user-pop-card">' +
               '<div class="user-prof-head">' +
-                '<span class="user-prof-avatar" aria-hidden="true">🧑‍🎓</span>' +
                 '<div class="user-prof-info">' +
                   '<h4 class="user-prof-name">' + esc(p.name) + '</h4>' +
                   '<p class="user-prof-rank">' + rankText + '</p>' +
@@ -517,8 +511,8 @@
                 '</div>' +
               '</div>' +
               '<div class="user-prof-actions">' +
-                '<a class="user-prof-link primary" href="bang-xep-hang">🏆 Xem Bảng xếp hạng</a>' +
-                '<button class="user-prof-link secondary" type="button" data-user-rename-toggle>✏️ Đổi tên</button>' +
+                '<a class="user-prof-link primary" href="bang-xep-hang">Xem Bảng xếp hạng</a>' +
+                '<button class="user-prof-link secondary" type="button" data-user-rename-toggle>Đổi tên</button>' +
               '</div>' +
               '<div class="user-rename-panel" data-user-rename-panel hidden>' +
                 '<label class="user-pop-lbl" for="userRenameInput">Nhập tên mới:</label>' +
@@ -604,7 +598,7 @@
           if (window.HaiYing3D && typeof HaiYing3D.say === 'function' && !profile()) {
             HaiYing3D.say(
               'Chào bạn mới!',
-              'Hãy bấm nút <strong>[✨ Nhập tên +20đ]</strong> ở góc trên cạnh ngọn lửa để nhận 20 điểm khởi đầu và ghi danh Bảng vàng nhé!',
+              'Hãy bấm nút <strong>[Nhập tên +20đ]</strong> ở góc trên cạnh ngọn lửa để nhận 20 điểm khởi đầu và ghi danh Bảng vàng nhé!',
               'cheer',
               12000
             );
@@ -943,7 +937,7 @@
       if (!p) {
         meEl.innerHTML =
           '<h2>Thứ hạng của bạn</h2>' +
-          '<p class="lb-me-note">Bạn chưa ghi danh. Nhập tên ngay để nhận <strong>+20 điểm</strong> chào mừng và leo bảng vàng! (Hoặc có thể bấm vào nút <strong>[✨ Nhập tên +20đ]</strong> ở góc trên cùng)</p>' +
+          '<p class="lb-me-note">Bạn chưa ghi danh. Nhập tên ngay để nhận <strong>+20 điểm</strong> chào mừng và leo bảng vàng! (Hoặc có thể bấm vào nút <strong>[Nhập tên +20đ]</strong> ở góc trên cùng)</p>' +
           '<form class="lb-join" id="lbJoinForm" novalidate>' +
             '<label for="lbName">Tên hiển thị của bạn</label>' +
             '<div class="lb-join-row">' +

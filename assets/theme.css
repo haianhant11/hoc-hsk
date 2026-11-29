@@ -951,20 +951,19 @@ body.hide-pinyin .v-row{grid-template-columns:2.4rem minmax(5.5rem,auto) auto mi
 /* ===== Khu vực thao tác Header: Người dùng + Chuỗi học ===== */
 .header-actions{display:inline-flex;align-items:center;gap:8px;flex:none}
 .user-slot{position:relative;display:inline-flex;flex:none}
-.user-btn{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 12px;min-height:40px;cursor:pointer;font:inherit;font-weight:700;color:var(--ink);font-size:.86rem;transition:border-color .18s,background .18s,transform .15s}
-.user-btn:hover{border-color:var(--ink);transform:translateY(-1px)}
+.user-btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:7px 14px;min-height:40px;cursor:pointer;font:inherit;font-weight:700;color:var(--ink);font-size:.86rem;transition:border-color .18s,background .18s}
+.user-btn:hover{border-color:var(--ink)}
 .user-btn.user-unjoined{background:rgba(46,125,107,.08);border-color:rgba(46,125,107,.35);color:var(--ok)}
 .user-btn.user-unjoined:hover{border-color:var(--ok);background:rgba(46,125,107,.15);color:var(--ink)}
 .user-bonus{background:var(--ok);color:#fff;padding:2px 7px;border-radius:999px;font-size:.74rem;font-weight:800;letter-spacing:.02em;margin-left:2px;box-shadow:0 1px 3px rgba(46,125,107,.3)}
-.user-avatar{font-size:1.05rem;line-height:1}
-.user-name{max-width:min(280px,38vw);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:700}
-.user-pts{background:rgba(52,163,137,.14);color:#1b6354;border:1px solid rgba(52,163,137,.28);padding:2px 7px;border-radius:999px;font-size:.76rem;font-weight:800}
+.user-name{max-width:min(280px,38vw);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:800;font-size:.95rem;color:var(--ink)}
+.user-pts{color:var(--muted);font-size:.78rem;font-weight:700;border-left:1px solid var(--line);padding-left:8px;white-space:nowrap}
 
 /* Popover người dùng chung */
 .user-pop{position:absolute;right:0;top:calc(100% + 8px);width:310px;background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:0 16px 38px rgba(25,59,57,.18);padding:16px;z-index:910;text-align:left;font-weight:400}
 .user-pop[hidden]{display:none}
-.user-pop-head{display:flex;align-items:center;gap:12px;margin-bottom:12px;padding-bottom:10px;border-bottom:1px solid var(--line)}
-.user-pop-title{margin:0 0 2px;font-size:1rem;color:var(--ink);font-weight:800}
+.user-pop-head{margin-bottom:12px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.user-pop-title{margin:0 0 4px;font-family:var(--font-display);font-size:1.25rem;line-height:1.3;color:var(--ink);font-weight:800}
 .user-pop-sub{margin:0;font-size:.84rem;color:var(--muted);line-height:1.4}
 .user-pop-field{margin-bottom:10px}
 .user-pop-lbl{display:block;font-size:.82rem;font-weight:700;color:var(--ink);margin-bottom:5px}
@@ -978,14 +977,14 @@ body.hide-pinyin .v-row{grid-template-columns:2.4rem minmax(5.5rem,auto) auto mi
 .user-pop-err{margin:8px 0 0;color:#C84B31;font-size:.82rem;font-weight:700}
 
 /* Popover khi đã đăng ký */
-.user-prof-head{display:flex;align-items:center;gap:12px;margin-bottom:12px;padding-bottom:10px;border-bottom:1px solid var(--line)}
-.user-prof-avatar{font-size:2rem;line-height:1}
+.user-prof-head{margin-bottom:12px;padding-bottom:12px;border-bottom:1px solid var(--line)}
 .user-prof-info{flex:1;min-width:0}
-.user-prof-name{margin:0 0 2px;font-size:1.05rem;font-weight:800;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.user-prof-name{margin:0 0 4px;font-family:var(--font-display);font-size:1.35rem;line-height:1.25;font-weight:800;color:var(--ink);overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow-wrap:break-word}
 .user-prof-rank{margin:0;font-size:.84rem;color:var(--ok);font-weight:700}
-.user-prof-stats{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}
-.user-stat-card{background:var(--selected);border:1px solid var(--line);border-radius:10px;padding:8px 10px;text-align:center}
-.user-stat-val{display:block;font-size:1.2rem;font-weight:900;color:var(--ink)}
+.user-prof-stats{display:grid;grid-template-columns:1fr 1fr;margin-bottom:12px}
+.user-stat-card{padding:2px 12px;text-align:center}
+.user-stat-card + .user-stat-card{border-left:1px solid var(--line)}
+.user-stat-val{display:block;font-family:var(--font-display);font-size:1.3rem;font-weight:900;color:var(--ink)}
 .user-stat-lbl{font-size:.72rem;color:var(--muted);font-weight:600}
 .user-prof-actions{display:flex;gap:8px}
 .user-prof-link{flex:1;display:inline-flex;align-items:center;justify-content:center;padding:9px 12px;border-radius:10px;text-decoration:none;font:inherit;font-size:.84rem;font-weight:700;cursor:pointer;text-align:center;white-space:nowrap;transition:background .15s,border-color .15s}
