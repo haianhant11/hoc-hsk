@@ -195,10 +195,10 @@ a.home-back{text-decoration:none}
 .example summary::-webkit-details-marker{display:none}
 .example[open] summary{background:var(--selected)}
 .example p{margin:8px 0 0}
-.example .han{font-family:var(--font-kai);font-size:1.5rem}
+.example .han{font-family:var(--font-kai);font-size:1.3rem}
 .example .han.ex-ruby{line-height:1.95}
 .example ruby rt{font-family:var(--font-ui);font-size:.6rem;font-weight:600;color:var(--muted)}
-.flash-back .han{font-family:var(--font-kai);font-size:1.5rem}
+.flash-back .han{font-family:var(--font-kai);font-size:1.3rem}
 .flash-back .han.ex-ruby{line-height:1.95}
 .flash-back ruby rt{font-family:var(--font-ui);font-size:.6rem;font-weight:600;color:var(--muted)}
 body.hide-pinyin .example rt,body.hide-pinyin .flash-back rt{visibility:hidden}
@@ -1066,8 +1066,6 @@ body.hide-pinyin .v-row{grid-template-columns:2.4rem minmax(5.5rem,auto) auto mi
 .lb-me{padding:18px 22px}
 .lb-me-head-row{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
 .lb-me-head-row h2{margin:0;font-size:1.15rem}
-.lb-me-rename-btn{background:none;border:1px solid var(--line);border-radius:999px;padding:4px 12px;font:inherit;font-size:.78rem;font-weight:700;color:var(--muted);cursor:pointer;transition:border-color .15s,color .15s}
-.lb-me-rename-btn:hover{color:var(--ink);border-color:var(--ink)}
 .lb-me h2{margin:0 0 10px;font-size:1.12rem}
 .lb-me-row{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
 .lb-me-name{font-weight:800;font-size:1.05rem}
