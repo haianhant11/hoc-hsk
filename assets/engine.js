@@ -731,7 +731,7 @@ function wbFindItem(d,key){
     if(!ex)return null;
     const it=ex.items.find(function(x){return x.no===+m[2];});
     if(!it)return null;
-    if(ex.type==='fill-tone')return{answer:it.answer,display:WB_TONE_MARKS[it.answer],type:ex.type};
+    if(ex.type==='fill-tone')return{answer:it.answer,display:'thanh '+it.answer,type:ex.type};
     if(ex.type==='fill-initial'||ex.type==='fill-final')return{answer:it.answer,display:it.full||it.answer,type:ex.type};
     if(ex.type==='picture-mcq'){
       const dlg=(ex.dialogues||[])[+it.answer-1]||'';
@@ -814,7 +814,7 @@ function wbAnswerTone(btn,key,val){
   const d=wbLessonData();if(!d)return;
   const found=wbFindItem(d,key);if(!found)return;
   const correct=String(val)===String(found.answer);
-  wbState.answers[key]={given:WB_TONE_MARKS[val],correct:correct,correctAnswer:WB_TONE_MARKS[found.answer]};
+  wbState.answers[key]={given:WB_TONE_MARKS[val],correct:correct,correctAnswer:'thanh '+found.answer};
   wbMarkAnswered(btn,key);
   wbUpdateScore();
 }
