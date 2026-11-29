@@ -195,10 +195,10 @@ a.home-back{text-decoration:none}
 .example summary::-webkit-details-marker{display:none}
 .example[open] summary{background:var(--selected)}
 .example p{margin:8px 0 0}
-.example .han{font-family:var(--font-kai);font-size:1.3rem}
+.example .han{font-family:var(--font-kai);font-size:1.5rem}
 .example .han.ex-ruby{line-height:1.95}
 .example ruby rt{font-family:var(--font-ui);font-size:.6rem;font-weight:600;color:var(--muted)}
-.flash-back .han{font-family:var(--font-kai);font-size:1.3rem}
+.flash-back .han{font-family:var(--font-kai);font-size:1.5rem}
 .flash-back .han.ex-ruby{line-height:1.95}
 .flash-back ruby rt{font-family:var(--font-ui);font-size:.6rem;font-weight:600;color:var(--muted)}
 body.hide-pinyin .example rt,body.hide-pinyin .flash-back rt{visibility:hidden}
