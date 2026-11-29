@@ -4110,6 +4110,7 @@ body.hide-pinyin .kk-char rt{visibility:hidden}
 .wb-tone-btn{border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:5px 8px;cursor:pointer;font:inherit;font-size:1.5rem;line-height:1.2;font-weight:700;min-width:34px;text-align:center}
 .wb-tone-btn svg{width:18px;height:18px;display:block;margin:0 auto}
 .wb-grid-tone .wb-printed{font-size:1.1rem}
+.wb-grid-dist .wb-text{font-size:1.1rem}
 .wb-opts{display:grid;gap:8px;margin-top:10px}
 .wb-opt{display:flex;align-items:center;gap:10px;text-align:left;border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:10px 12px;cursor:pointer;font-family:var(--font-han-sans);font-size:1.15rem}
 .wb-opt .ans-num{font-weight:800;color:var(--muted)}
