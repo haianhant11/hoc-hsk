@@ -195,7 +195,14 @@ a.home-back{text-decoration:none}
 .example summary::-webkit-details-marker{display:none}
 .example[open] summary{background:var(--selected)}
 .example p{margin:8px 0 0}
-.example .han{font-size:1.12rem}
+.example .han{font-family:var(--font-kai);font-size:1.15rem}
+.example .han.ex-ruby{line-height:1.95}
+.example ruby rt{font-family:var(--font-ui);font-size:.6rem;font-weight:600;color:var(--muted)}
+.flash-back .han.ex-ruby{font-family:var(--font-kai);font-size:1.15rem;line-height:1.95}
+.flash-back ruby rt{font-family:var(--font-ui);font-size:.6rem;font-weight:600;color:var(--muted)}
+body.hide-pinyin .example rt,body.hide-pinyin .flash-back rt{visibility:hidden}
+.ex-word{font-weight:700;text-decoration:underline;text-decoration-color:var(--verm);text-underline-offset:3px}
+.ex-word rt{text-decoration:none}
 .example .vi{font-size:.9rem}
 
 /* ---------- Bài khóa: cùng nền giấy, surface, border, màu chữ toàn web ---------- */

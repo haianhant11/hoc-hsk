@@ -72,7 +72,7 @@ document.addEventListener('click',e=>{if(e.target.closest('[data-lesson],[data-t
 function hySay(tag,html,mood){if(window.HaiYing3D&&typeof HaiYing3D.say==='function')HaiYing3D.say(tag,html,mood)}
 function renderNav(){lessonNav.innerHTML=lessons.map((l,i)=>`<button class="lesson-btn ${i===activeLesson?'active':''}" data-lesson="${i}"><span class="n">${l.num}</span><span>${esc(l.han)}</span></button>`).join('')}
 function renderHead(){const l=lessons[activeLesson];let src;if(is4()){src='<p class="source-line">Nội dung đối chiếu theo giáo trình 《新HSK教程4'+(isXia()?'下':'上')+'》 — quyển '+(isXia()?'hạ':'thượng')+'.</p>'}else if(currentLevel===1||currentLevel===2){src='<p class="source-line">Nội dung đối chiếu theo giáo trình 《新HSK教程'+currentLevel+'》.</p>'}else{const t=lessonTexts[l.num];src=(t&&t.url)?'<p class="source-line">Nội dung đối chiếu từ <a href="'+t.url+'" target="_blank" rel="noopener noreferrer">web Bài '+l.num+' của cô Hà Hằng ↗</a></p>':''}lessonHead.innerHTML=`<div class="lesson-kicker"><span class="seal-mini">课</span> Bài ${l.num} · ${esc(l.theme)}</div><h2>${esc(l.han)}</h2><div class="lesson-pinyin pinyin">${esc(l.pinyin)}</div><p>${esc(l.translation)}</p>${src}`;const cr=document.getElementById('studyCrumb');if(cr)cr.textContent=(is4()?('HSK 4 · Quyển '+(isXia()?'hạ':'thượng')):currentLevel===1?'HSK 1':currentLevel===2?'HSK 2':'HSK 3')+' · Bài '+l.num}
-function vocabCard(v,i){const photo=vocabPhoto(i);return `<article class="vocab-card${v.star?' vocab-beyond-card':''}"><div class="vocab-media"><img class="vocab-photo" src="${photo}" alt="Ảnh minh họa ${esc(v.word)} — ${esc(v.meaning)}" loading="lazy" decoding="async" onerror="this.classList.add('broken');this.parentElement.classList.add('no-photo')"><span class="vocab-photo-fallback" aria-hidden="true">${esc(v.word.charAt(0))}</span></div><div class="vocab-body"><div class="vocab-top"><div><div class="word">${esc(v.word)}${v.star?' <span class="vocab-beyond">Vượt cấp</span>':''}</div><div class="pinyin">${esc(v.pinyin)}</div><span class="pos">${esc(v.pos)}</span></div><button class="speak" data-speak="${i}" aria-label="Nghe ${esc(v.word)}">▶</button></div><p class="meaning">${esc(v.meaning)}</p></div><details class="example"><summary>Xem câu ví dụ</summary><p class="han">${esc(v.example)}</p><p class="example-pinyin pinyin">${esc(v.examplePinyin)}</p><p class="vi">${esc(v.exampleVi)}</p></details></article>`}
+function vocabCard(v,i){const photo=vocabPhoto(i);return `<article class="vocab-card${v.star?' vocab-beyond-card':''}"><div class="vocab-media"><img class="vocab-photo" src="${photo}" alt="Ảnh minh họa ${esc(v.word)} — ${esc(v.meaning)}" loading="lazy" decoding="async" onerror="this.classList.add('broken');this.parentElement.classList.add('no-photo')"><span class="vocab-photo-fallback" aria-hidden="true">${esc(v.word.charAt(0))}</span></div><div class="vocab-body"><div class="vocab-top"><div><div class="word">${esc(v.word)}${v.star?' <span class="vocab-beyond">Vượt cấp</span>':''}</div><div class="pinyin">${esc(v.pinyin)}</div><span class="pos">${esc(v.pos)}</span></div><button class="speak" data-speak="${i}" aria-label="Nghe ${esc(v.word)}">▶</button></div><p class="meaning">${esc(v.meaning)}</p></div>${exampleHTML(v)}</article>`}
 /* ===== Học từng từ (thí điểm: HSK3 Bài 10) — 2 màn hình cho tab Từ vựng =====
  * Màn Tổng quan: chọn nhóm + audio gốc của nhóm + bảng từ gọn + nút Bắt đầu học.
  * Màn Học từng từ: 1 từ/lần, dùng lại thẻ từ, ví dụ, bút thuận hiện có.
@@ -292,6 +292,90 @@ function renderQuiz(){quizPanel.innerHTML='<button class="back-to-zone" data-tab
 function renderDictationQuestion(){const shell=$('#dictationShell');if(!shell)return;const l=lessons[activeLesson],items=curDict()[l.num];if(dictationIndex>=items.length){shell.innerHTML=`<div class="score-card"><span class="level-badge">Hoàn thành ${items.length} câu</span><h3>Kết quả nghe chép</h3><div class="score">${dictationScore}/${items.length}</div><p>${dictationScore>=Math.ceil(items.length*.85)?'Tai nghe rất chắc! Hãy thử nghe lại ở tốc độ thường.':dictationScore>=Math.ceil(items.length*.6)?'Bạn đã nắm khá tốt. Hãy nghe lại các câu sai và chú ý hư từ.':'Hãy làm lại, mỗi câu nghe chậm một lần rồi nghe tốc độ thường.'}</p><button class="action" id="dictationRedo">Làm lại ${items.length} câu</button></div>`;return}const item=items[dictItemIdx()],done=dictationResults[dictationIndex],hzLen=(item[0].match(/[\u3400-\u9FFF]/g)||[]).length,level=hzLen<=15?'Trung bình':hzLen<=20?'Khá':'Khó';dictationRevealed=!!done;shell.innerHTML=`<div class="dictation-intro"><div><h3>Nghe và gõ lại câu tiếng Trung</h3><p class="count">Câu ${dictationIndex+1}/${items.length} · Có thể nghe nhiều lần trước khi kiểm tra.</p></div><span class="level-badge">${level}</span></div><div class="quiz-progress"><i style="width:${dictationIndex/items.length*100}%"></i></div><div class="listen-stage"><button class="listen-button" id="listenSentence" aria-label="Nghe câu ${dictationIndex+1}">▶</button><p class="listen-hint">Bấm để nghe tốc độ thường</p></div><div class="dictation-form"><label for="dictationInput"><strong>Gõ lại câu bạn nghe được</strong></label><input id="dictationInput" class="dictation-input" lang="zh-CN" autocomplete="off" placeholder="在这里输入中文…" value="${done?esc(done.typed):''}" ${done?'disabled':''}><div class="dictation-actions"><button id="listenSlow">Nghe chậm</button><button id="showAnswer">Xem đáp án</button><button class="check" id="checkDictation" ${done?'disabled':''}>Kiểm tra</button></div></div><div id="dictationFeedback">${done?feedbackMarkup(item,done):''}</div><div class="dictation-nav"><button id="dictationPrev" ${dictationIndex===0?'disabled':''}>← Câu trước</button><div class="dictation-dots">${items.map((_,i)=>`<i class="dictation-dot ${dictationResults[i]?'done':''} ${i===dictationIndex?'current':''}"></i>`).join('')}</div><button id="dictationNext">${dictationIndex===items.length-1?'Xem kết quả':'Câu sau →'}</button></div>`}
 function curDictPy(){try{return isXia()?(typeof dictPyX!=="undefined"?dictPyX:null):currentLevel===4?(typeof dictPy4!=="undefined"?dictPy4:null):currentLevel===1?(typeof dictPy1!=="undefined"?dictPy1:null):currentLevel===2?(typeof dictPy2!=="undefined"?dictPy2:null):(typeof dictPy3!=="undefined"?dictPy3:null)}catch(err){return null}}
 function rubyLine(text,syl){if(!syl||!syl.length)return esc(text);let i=0,out="";for(const ch of text){if(/[\u3400-\u9FFF]/.test(ch)&&i<syl.length){out+="<ruby>"+esc(ch)+"<rt>"+esc(syl[i])+"</rt></ruby>";i++}else out+=esc(ch)}return out}
+/* ===== Câu ví dụ từ vựng: pinyin ruby trên đầu chữ Hán + tô đậm gạch chân từ mới =====
+   Tách examplePinyin thành âm tiết theo từng từ (giữ nguyên nội dung câu và pinyin gốc).
+   Chỉ dùng ruby khi số âm tiết khớp đúng số chữ Hán; nếu không khớp (số, chữ Latin,
+   từ tiếng Anh...) thì trả null để giữ nguyên cách hiển thị cũ (chữ Hán + dòng pinyin riêng). */
+const EX_BASE_SYL="ba pa ma fa da ta na la ga ka ha zha cha sha za ca sa a bo po mo fo o me de te ne le ge ke he zhe che she re ze ce se e bi pi mi di ti ni li ji qi xi zhi chi shi ri zi ci si yi bu pu mu fu du tu nu lu gu ku hu zhu chu shu ru zu cu su wu nü lü ju qu xu yu bai pai mai dai tai nai lai gai kai hai zhai chai shai zai cai sai ai bei pei mei fei dei nei lei gei hei zhei shei zei ei bao pao mao dao tao nao lao gao kao hao zhao chao shao rao zao cao sao ao pou mou fou dou tou lou gou kou hou zhou chou shou rou zou cou sou ou ban pan man fan dan tan nan lan gan kan han zhan chan shan ran zan can san an ben pen men fen nen gen ken hen zhen chen shen ren zen cen sen en bang pang mang fang dang tang nang lang gang kang hang zhang chang shang rang zang cang sang ang beng peng meng feng deng teng neng leng geng keng heng zheng cheng sheng reng zeng ceng seng weng dong tong nong long gong kong hong zhong chong rong zong cong song lia jia qia xia ya bie pie mie die tie nie lie jie qie xie ye biao piao miao diao tiao niao liao jiao qiao xiao yao miu diu niu liu jiu qiu xiu you bian pian mian dian tian nian lian jian qian xian yan bin pin min nin lin jin qin xin yin niang liang jiang qiang xiang yang bing ping ming ding ting ning ling jing qing xing ying jiong qiong xiong yong gua kua hua zhua shua wa duo tuo nuo luo guo kuo huo zhuo chuo shuo ruo zuo cuo suo wo guai kuai huai zhuai chuai shuai wai dui tui gui kui hui zhui chui shui rui zui cui sui wei duan tuan nuan luan guan kuan huan zhuan chuan shuan ruan zuan cuan suan wan juan quan xuan yuan dun tun lun gun kun hun zhun chun shun run zun cun sun wen jun qun xun yun guang kuang huang zhuang chuang shuang wang nüe lüe jue que xue yue er";
+let _exSylSet=null;
+function exSylSet(){
+  if(_exSylSet) return _exSylSet;
+  const TM={a:['ā','á','ǎ','à'],o:['ō','ó','ǒ','ò'],e:['ē','é','ě','è'],i:['ī','í','ǐ','ì'],u:['ū','ú','ǔ','ù'],'ü':['ǖ','ǘ','ǚ','ǜ']};
+  const set=new Set(['r','ê']);
+  const add=x=>{set.add(x);set.add(x.replace(/[üǖǘǚǜ]/g,'v'))};
+  for(const b of EX_BASE_SYL.split(' ')){
+    add(b);
+    for(let t=1;t<=4;t++){
+      let idx=-1,vv='';
+      if(b.includes('a')){idx=b.indexOf('a');vv='a';}
+      else if(b.includes('o')){idx=b.indexOf('o');vv='o';}
+      else if(b.includes('e')){idx=b.indexOf('e');vv='e';}
+      else if(b.includes('iu')){idx=b.indexOf('u');vv='u';}
+      else if(b.includes('ui')){idx=b.indexOf('i');vv='i';}
+      else{for(let k=0;k<b.length;k++){if('iuü'.includes(b[k])){idx=k;vv=b[k];break;}} if(idx<0&&b==='er'){idx=1;vv='e';}}
+      if(idx>=0) add(b.slice(0,idx)+TM[vv][t-1]+b.slice(idx+1));
+    }
+  }
+  _exSylSet=set;
+  return set;
+}
+function exSplitToken(tok){
+  const set=exSylSet(),memo=new Map();
+  function rec(i){
+    if(i===tok.length) return [];
+    if(memo.has(i)) return memo.get(i);
+    for(let len=Math.min(6,tok.length-i);len>=1;len--){
+      const cand=tok.slice(i,i+len),key=cand.toLowerCase().replace(/[üǖǘǚǜ]/g,'v');
+      if(set.has(key)){
+        const rest=rec(i+len);
+        if(rest!==null){const r=[cand,...rest];memo.set(i,r);return r;}
+      }
+    }
+    memo.set(i,null);
+    return null;
+  }
+  return rec(0);
+}
+function exSplitPy(str){
+  const out=[];
+  const toks=String(str||'').split(/[\s，。、；：？！,.!?;:·""'']+/).filter(Boolean);
+  for(const raw of toks){
+    for(const part of raw.split(/['’\-–—]+/).filter(Boolean)){
+      const syl=exSplitToken(part);
+      if(!syl) return null;
+      out.push(...syl);
+    }
+  }
+  return out;
+}
+function exampleRubyHTML(v){
+  const syl=exSplitPy(v.examplePinyin||'');
+  if(!syl) return null;
+  const chars=[...v.example];
+  const hanCount=chars.filter(ch=>/[\u3400-\u9FFF]/.test(ch)).length;
+  if(syl.length!==hanCount) return null;
+  const wStart=v.example.indexOf(v.word),wEnd=wStart<0?-1:wStart+v.word.length;
+  let i=0,out='',inWord=false;
+  for(let ci=0;ci<chars.length;ci++){
+    const ch=chars[ci],isTarget=wStart>=0&&ci>=wStart&&ci<wEnd;
+    if(isTarget&&!inWord){out+='<span class="ex-word">';inWord=true;}
+    if(!isTarget&&inWord){out+='</span>';inWord=false;}
+    if(/[\u3400-\u9FFF]/.test(ch)&&i<syl.length){out+='<ruby>'+esc(ch)+'<rt>'+esc(syl[i])+'</rt></ruby>';i++;}
+    else out+=esc(ch);
+  }
+  if(inWord) out+='</span>';
+  return out;
+}
+function exampleHTML(v){
+  const rb=exampleRubyHTML(v);
+  if(rb) return '<details class="example"><summary>Xem câu ví dụ</summary><p class="han ex-ruby">'+rb+'</p><p class="vi">'+esc(v.exampleVi)+'</p></details>';
+  return '<details class="example"><summary>Xem câu ví dụ</summary><p class="han">'+esc(v.example)+'</p><p class="example-pinyin pinyin">'+esc(v.examplePinyin)+'</p><p class="vi">'+esc(v.exampleVi)+'</p></details>';
+}
+function flashExampleHTML(v){
+  const rb=exampleRubyHTML(v);
+  if(rb) return '<p class="han ex-ruby">'+rb+'</p><p class="vi">'+esc(v.exampleVi)+'</p>';
+  return '<p class="han">'+esc(v.example)+'</p><p class="example-pinyin pinyin">'+esc(v.examplePinyin)+'</p><p class="vi">'+esc(v.exampleVi)+'</p>';
+}
 function feedbackMarkup(item,result){const ok=result.correct;const _ps=curDictPy(),_pl=_ps?_ps[lessons[activeLesson].num]:null,_py=_pl?_pl[dictItemIdx()]:null;return `<div class="dictation-result ${ok?'correct':'wrong'}"><strong>${ok?'Chính xác!':'Chưa khớp hoàn toàn.'}</strong><div class="answer-line">${rubyLine(item[0],_py)}</div><div class="answer-meta">${esc(item[1])}</div><div class="focus-words">Trọng tâm ngữ pháp & từ vựng: ${esc(item[2])}</div>${!ok&&result.typed?`<div class="answer-meta">Bạn đã gõ: ${esc(result.typed)}</div>`:''}</div>`}
 function playDictation(rate){const item=curDict()[lessons[activeLesson].num][dictItemIdx()];if(!('speechSynthesis'in window))return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(item[0]);u.lang='zh-CN';u.rate=rate;speechSynthesis.speak(u)}
 function checkDictation(revealOnly){const input=$('#dictationInput'),item=curDict()[lessons[activeLesson].num][dictItemIdx()];if(!input)return;const typed=input.value.trim();if(!typed&&!revealOnly){input.focus();return}const correct=!revealOnly&&normalizeChinese(typed)===normalizeChinese(item[0]);if(!revealOnly&&!correct){dictationAttempts[dictationIndex]=(dictationAttempts[dictationIndex]||0)+1;const n=dictationAttempts[dictationIndex];$('#dictationFeedback').innerHTML=`<div class="dictation-result wrong"><strong>Chưa khớp${n>1?' — lần thử '+n:''}.</strong><div class="answer-meta">Nghe lại, sửa câu rồi bấm Kiểm tra lần nữa nhé.</div></div>`;input.focus();return}if(!dictationResults[dictationIndex]&&correct)dictationScore++;dictationResults[dictationIndex]={typed,correct,revealed:revealOnly};srsPracticeCheck();lbPracticeCheck();input.disabled=true;$('#dictationFeedback').innerHTML=feedbackMarkup(item,dictationResults[dictationIndex]);$('#checkDictation').disabled=true;dictationRevealed=true}
@@ -617,7 +701,7 @@ document.addEventListener('keydown',e=>{
   const map={'1':0,'2':1,'3':2,'4':3};
   if(e.key in map){e.preventDefault();towerAnswerLane(map[e.key],false);}
 });
-function renderFlash(){const l=lessons[activeLesson],v=flashDeck[flashIndex];flashTitle.textContent=`Bài ${l.num} · Chạm thẻ để lật`;flashCount.textContent=`${flashIndex+1} / ${flashDeck.length}`;flashCard.classList.remove('flipped');strokeRun++;strokePlaying=false;flashStroke.disabled=false;flashStroke.textContent='Bút thuận';flashCard.innerHTML=`<div class="flash-front"><div class="word">${esc(v.word)}</div></div><div class="flash-back"><div class="word">${esc(v.word)}</div><div class="pinyin">${esc(v.pinyin)}</div><p class="meaning">${esc(v.meaning)}</p><p class="han">${esc(v.example)}</p><p class="example-pinyin pinyin">${esc(v.examplePinyin)}</p><p class="vi">${esc(v.exampleVi)}</p></div>`;flashStroke.style.display='';}
+function renderFlash(){const l=lessons[activeLesson],v=flashDeck[flashIndex];flashTitle.textContent=`Bài ${l.num} · Chạm thẻ để lật`;flashCount.textContent=`${flashIndex+1} / ${flashDeck.length}`;flashCard.classList.remove('flipped');strokeRun++;strokePlaying=false;flashStroke.disabled=false;flashStroke.textContent='Bút thuận';flashCard.innerHTML=`<div class="flash-front"><div class="word">${esc(v.word)}</div></div><div class="flash-back"><div class="word">${esc(v.word)}</div><div class="pinyin">${esc(v.pinyin)}</div><p class="meaning">${esc(v.meaning)}</p>${flashExampleHTML(v)}</div>`;flashStroke.style.display='';}
 let auIdx=-1,auLessonNum=null;function auReset(){auIdx=-1;auLessonNum=null}function selectLesson(i){activeLesson=i;currentGame=null;resetVocabState(lessons[i].num);stopAllOrigAudio(true);auReset();renderAll();pushRoute();window.scrollTo({top:document.querySelector('.layout').offsetTop-10,behavior:'smooth'})}
 let cannon=null,cannonRaf=0,toneG=null;
 /* Tone maps moved to assets/tone-tools.js (FIX 1): use window.ToneTools. */
