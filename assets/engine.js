@@ -929,7 +929,7 @@ function wbItemHTML(d,ex,it,row){
     return '<div class="wb-cell"><span class="wb-item-no">'+it.no+'.</span> <span class="wb-text">'+esc(it.text)+'</span></div>';
   }
   if(ex.type==='distinguish'){
-    return '<div class="wb-cell"><span class="wb-item-no">'+it.no+'.</span> <span class="wb-text">'+esc(it.pair[0])+' / '+esc(it.pair[1])+'</span>'+(it.note?'<p class="wb-note">'+esc(it.note)+'</p>':'')+'</div>';
+    return '<div class="wb-cell"><span class="wb-item-no">'+it.no+'.</span> <span class="wb-text">'+esc(it.pair[0])+' / '+esc(it.pair[1])+'</span></div>';
   }
   let head='<div class="wb-item-head"><span class="wb-item-no">'+it.no+'.</span>';
   let body='';
@@ -969,7 +969,8 @@ function wbExerciseItemsHTML(d,ex){
     return '<div class="wb-grid wb-grid-read" data-cols="'+cols+'">'+items.map(function(it){return wbItemHTML(d,ex,it);}).join('')+'</div>';
   }
   if(ex.type==='distinguish'){
-    return '<div class="wb-grid wb-grid-dist" data-cols="'+wbCols(ex,2)+'">'+items.map(function(it){return wbItemHTML(d,ex,it);}).join('')+'</div>';
+    const notes=items.filter(function(it){return it.note;});
+    return '<div class="wb-grid wb-grid-dist" data-cols="'+wbCols(ex,2)+'">'+items.map(function(it){return wbItemHTML(d,ex,it);}).join('')+'</div>'+(notes.length?'<div>'+notes.map(function(it){return '<p class="wb-note">'+it.no+'. '+esc(it.note)+'</p>';}).join('')+'</div>':'');
   }
   if(ex.type==='fill-initial'||ex.type==='fill-final'){
     return '<div class="wb-grid wb-grid-fill" data-cols="'+wbCols(ex,5)+'">'+items.map(function(it){return wbItemHTML(d,ex,it);}).join('')+'</div>';

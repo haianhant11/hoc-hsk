@@ -4163,6 +4163,7 @@ body.hide-pinyin .kk-char rt{visibility:hidden}
 .wb-pic-opt img{width:100%;height:auto;display:block;border-radius:8px}
 .wb-pic-opt .ans-num{text-align:center}
 .wb-pic-lbl{text-align:center;font-weight:800;color:var(--muted);margin-top:4px}
+.wb-grid-pic .wb-pic img,.wb-grid-pic .wb-pic-opt img{width:100%;height:200px;object-fit:contain}
 .wb-grid .wb-feedback{min-height:0}
 @media(max-width:1100px){
   .wb-grid.wb-grid-tone{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -4174,4 +4175,5 @@ body.hide-pinyin .kk-char rt{visibility:hidden}
   .wb-grid.wb-grid-choose,.wb-grid.wb-grid-dist{grid-template-columns:minmax(0,1fr)}
   .wb-grid.wb-grid-picrow{grid-template-columns:minmax(0,1fr)}
   .wb-grid.wb-grid-pic[data-cols="4"]{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .wb-grid-pic .wb-pic img,.wb-grid-pic .wb-pic-opt img{height:160px}
 }
