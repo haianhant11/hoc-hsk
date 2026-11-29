@@ -150,7 +150,8 @@ a.home-back{text-decoration:none}
 .source-line{font-size:.8rem;margin-top:10px!important}
 .source-line a{color:var(--ink);font-weight:700}
 /* ---------- 5 tab chính: cùng thứ tự, cùng vị trí ---------- */
-.maintabs{display:flex;gap:4px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:4px;margin:0 0 16px;position:sticky;top:0;z-index:6}
+.maintabs{display:flex;gap:4px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:4px;margin:0 0 16px;position:sticky;top:0;z-index:6;transition:transform .25s ease}
+.maintabs.maintabs-hidden{transform:translateY(-120%)}
 .maintab{flex:1;border:0;background:transparent;color:var(--muted);font-weight:700;border-radius:8px;padding:12px 6px;min-height:44px}
 .maintab.active{background:var(--ink);color:var(--surface)}
 /* ---------- Thanh tìm từ: nằm TRONG tab Từ vựng, dưới thanh tab ---------- */
