@@ -50,10 +50,7 @@
       var u = new SpeechSynthesisUtterance(String(text));
       u.lang = 'zh-CN';
       u.rate = rate || 0.82;
-      var vs = window.speechSynthesis.getVoices ? window.speechSynthesis.getVoices() : [];
-      var zhVoice = vs.find(function (v) { return /^zh(-|_)?CN/i.test(v.lang); }) ||
-                    vs.find(function (v) { return /^zh/i.test(v.lang); });
-      if (zhVoice) u.voice = zhVoice;
+      // Khong set u.voice: de trinh duyet chon giong mac dinh zh-CN.
       window.speechSynthesis.speak(u);
     } catch (e) {}
   }

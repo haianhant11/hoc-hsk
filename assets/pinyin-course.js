@@ -19,8 +19,7 @@
       const u = new SpeechSynthesisUtterance(hanText);
       u.lang = 'zh-CN';
       u.rate = rate || 0.72;
-      const vs = speechSynthesis.getVoices();
-      u.voice = vs.find(v => /^zh(-|_)?CN/i.test(v.lang)) || vs.find(v => /^zh/i.test(v.lang)) || null;
+      // Khong set u.voice: de trinh duyet chon giong mac dinh zh-CN.
       speechSynthesis.speak(u);
       if (typeof Streak !== 'undefined' && typeof Streak.qualify === 'function') Streak.qualify();
     } catch (e) {}
