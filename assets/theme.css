@@ -17,7 +17,7 @@
   color-scheme:light;
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;touch-action:manipulation}
+html{scroll-behavior:smooth;touch-action:manipulation;scroll-padding-top:68px}
 body{margin:0;background:var(--bg);color:var(--body);font-family:var(--font-ui);font-size:16px;line-height:1.65}
 button,input{font:inherit}
 button{cursor:pointer}

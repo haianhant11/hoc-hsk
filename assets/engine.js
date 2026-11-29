@@ -90,7 +90,7 @@ function isVocabFlow(){const l=lessons[activeLesson];if(!l)return false;const d=
 function vocabGroupsCur(){const l=lessons[activeLesson];const d=vocabGroupsData();if(d&&d[l.num])return d[l.num];return [l.vocab.map((v,i)=>i)]}
 function resetVocabState(num){vLessonStamp=num;vGroup=0;vFocus={on:false,g:0,w:0}}
 function syncVocabFromUrl(view){const l=lessons[activeLesson];if(!l)return;if(vLessonStamp!==l.num)resetVocabState(l.num);if(view!=='tu-vung'||!isVocabFlow()){vFocus={on:false,g:vGroup,w:0};return}const sp=new URLSearchParams(location.search);const g=parseInt(sp.get('g'),10),w=parseInt(sp.get('w'),10);const groups=vocabGroupsCur();if(Number.isInteger(g)&&Number.isInteger(w)&&groups[g]&&w>=0&&w<groups[g].length){vGroup=g;vFocus={on:true,g:g,w:w}}else vFocus={on:false,g:vGroup,w:0}}
-function scrollVocabTop(){const el=document.getElementById('vocabPanel');if(!el)return;const y=el.getBoundingClientRect().top+window.scrollY-8;window.scrollTo({top:Math.max(0,y),behavior:'smooth'})}
+function scrollVocabTop(){const el=document.getElementById('vocabPanel');if(!el)return;const y=el.getBoundingClientRect().top+window.scrollY-68;window.scrollTo({top:Math.max(0,y),behavior:'smooth'})}
 function enterFocus(g,w){stopAllOrigAudio(false);cancelFocusWriting();vGroup=g;vFocus={on:true,g:g,w:w};markStreak();pushRoute();renderVocab();scrollVocabTop()}
 function exitFocus(){cancelFocusWriting();vGroup=vFocus.g;vFocus={on:false,g:vFocus.g,w:0};pushRoute();renderVocab();scrollVocabTop()}
 function moveFocus(d){const idxs=vocabGroupsCur()[vFocus.g];const w=Math.min(idxs.length-1,Math.max(0,vFocus.w+d));if(w===vFocus.w)return;stopAllOrigAudio(false);cancelFocusWriting();vFocus={on:true,g:vFocus.g,w:w};markStreak();pushRoute();renderVocab();scrollVocabTop()}
