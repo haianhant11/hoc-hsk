@@ -338,6 +338,7 @@ function applyRoute(r,normalize){
   if(activeLesson!==prevLesson){stopAllOrigAudio(true);auReset()}
   if(flashcardOpen())flashOverlay.classList.remove('open');
   const action=applyViewState(r.view);
+  if(activeTab!=='workbook'){const t=document.querySelector('.maintabs');if(t)t.classList.remove('maintabs-hidden')}
   syncVocabFromUrl(r.view);
   renderAll();
   afterRouteRender(action);
@@ -1267,4 +1268,4 @@ document.addEventListener('keydown',e=>{
     if(activeTab==='quiz'){clickId(d<0?'dictationPrev':'dictationNext');return}
     if(activeTab==='fill'){clickId(d<0?'fillPrev':'fillNext');return}
   }
-});const backTop=document.getElementById('backTop');if(backTop){window.addEventListener('scroll',()=>{backTop.classList.toggle('show',window.scrollY>600)},{passive:true});backTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));}let lastTabScrollY=0;const mainTabs=document.querySelector('.maintabs');if(mainTabs){window.addEventListener('scroll',()=>{const y=window.scrollY||0;if(y>lastTabScrollY&&y>80){mainTabs.classList.add('maintabs-hidden')}else if(y<lastTabScrollY){mainTabs.classList.remove('maintabs-hidden')}lastTabScrollY=y},{passive:true});}bootLevel();
+});const backTop=document.getElementById('backTop');if(backTop){window.addEventListener('scroll',()=>{backTop.classList.toggle('show',window.scrollY>600)},{passive:true});backTop.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));}let lastTabScrollY=0;const mainTabs=document.querySelector('.maintabs');if(mainTabs){window.addEventListener('scroll',()=>{const y=window.scrollY||0;if(activeTab!=='workbook'){mainTabs.classList.remove('maintabs-hidden');lastTabScrollY=y;return}if(y>lastTabScrollY&&y>80){mainTabs.classList.add('maintabs-hidden')}else if(y<lastTabScrollY){mainTabs.classList.remove('maintabs-hidden')}lastTabScrollY=y},{passive:true});}bootLevel();
