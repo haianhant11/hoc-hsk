@@ -817,7 +817,7 @@ function wbFindItem(d,key){
     const it=ex.items.find(function(x){return x.no===+m[2];});
     if(!it)return null;
     if(ex.type==='fill-tone')return{answer:it.answer,display:'thanh '+it.answer,type:ex.type};
-    if(ex.type==='fill-initial'||ex.type==='fill-final')return{answer:it.answer,display:it.full||it.answer,type:ex.type};
+    if(ex.type==='fill-initial'||ex.type==='fill-final')return{answer:it.answer,display:it.full||it.answer,type:ex.type,toneOptional:!!ex.toneOptional};
     if(ex.type==='picture-mcq'){
       const dlg=(ex.dialogues||[])[+it.answer-1]||'';
       return{answer:String(it.answer),display:dlg,type:ex.type};
@@ -912,6 +912,7 @@ function wbCheckFill(key){
   if(!val){if(inp)inp.focus();return;}
   let correct=false;
   if(found.type==='fill-initial'){correct=val.toLowerCase()===String(found.answer).toLowerCase();}
+  else if(found.toneOptional){correct=wbParsePinyin(val).base===wbParsePinyin(found.answer).base;}
   else{correct=wbPinyinEqual(val,found.answer);}
   wbState.answers[key]={given:val,correct:correct,correctAnswer:found.display};
   wbMarkAnswered(null,key);

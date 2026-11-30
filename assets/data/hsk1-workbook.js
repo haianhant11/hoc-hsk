@@ -159,7 +159,7 @@ var workbook1 = {
         "items": [
           {
             "no": 1,
-            "answer": "b",
+            "answer": "d",
             "confidence": "low",
             "printed": "__à"
           },
@@ -252,6 +252,7 @@ var workbook1 = {
       {
         "no": 3,
         "type": "fill-final",
+        "toneOptional": true,
         "title": "听录音，写出听到的韵母。",
         "titleVi": "Nghe ghi âm, viết ra vận mẫu nghe được.",
         "cols": 5,
@@ -268,7 +269,7 @@ var workbook1 = {
           },
           {
             "no": 2,
-            "answer": "ǎn",
+            "answer": "ěn",
             "confidence": "medium",
             "printed": "h___"
           },
@@ -298,7 +299,7 @@ var workbook1 = {
           },
           {
             "no": 7,
-            "answer": "āng",
+            "answer": "àn",
             "confidence": "low",
             "printed": "h___"
           },
@@ -316,7 +317,7 @@ var workbook1 = {
           },
           {
             "no": 10,
-            "answer": "ū",
+            "answer": "ē",
             "confidence": "medium",
             "printed": "g___"
           },
