@@ -1153,7 +1153,7 @@ function wbPanelHTML(l,d){
       h+='<div class="wb-part"><div class="wb-part-head"><div class="wb-part-ord">'+esc(wbPartOrd(part.partNo))+'</div><div class="wb-part-title">'+esc(part.instruction)+'</div><p class="wb-note">'+esc(part.instructionVi)+'</p>';
       if(sharedPics)h+=wbSharedPicsHTML(items[0].pictures,items[0].picAlts);
       else if(sharedPic)h+='<p class="wb-picdesc">'+esc(items[0].pictureDesc)+'</p>';
-      h+='<button class="py-mixer-listen is-primary" data-wb-play data-src="'+wbMoniAudioSrc(d)+'" data-start="'+part.audioRange[0]+'" data-end="'+part.audioRange[1]+'">▶ Nghe (Câu '+lo+'-'+hi+')</button></div>';
+      h+='<button class="py-mixer-listen is-primary" data-wb-play data-src="'+wbMoniAudioSrc(d)+'" data-start="'+part.audioRange[0]+'">▶ Nghe (Câu '+lo+'-'+hi+')</button></div>';
       h+=wbExampleHTML(part.example);
       items.forEach(function(it){h+=wbMoniListenHTML(d,it,!sharedPic);});
       h+='</div>';
