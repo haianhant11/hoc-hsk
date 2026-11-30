@@ -1136,7 +1136,7 @@ function wbPanelHTML(l,d){
         h+='<p class="wb-note">Nghe rồi đọc to theo, không tính điểm.</p>';
       }
       const rng=wbExerciseRange(d,ex);
-      h+='<button class="py-mixer-listen is-primary" data-wb-play data-src="'+wbAudioSrc()+'" data-start="'+rng[0]+'"'+(rng[1]===null?'':' data-end="'+rng[1]+'"')+'>▶ Nghe toàn bài tập</button>';
+      h+='<button class="py-mixer-listen is-primary" data-wb-play data-src="'+wbAudioSrc()+'" data-start="'+rng[0]+'">▶ Nghe toàn bài tập</button>';
       h+=wbExerciseItemsHTML(d,ex);
       h+='</div></article>';
     });
