@@ -909,18 +909,18 @@ function wbCheckFill(key){
   const found=wbFindItem(d,key);if(!found)return;
   const inp=document.getElementById('wb-in-'+key);
   const val=inp?inp.value.trim():'';
-  if(!val){if(inp)inp.focus();return;}
+  if(!val){if(wbState.answers[key]){delete wbState.answers[key];wbUpdateScore();}return;}
   let correct=false;
   if(found.type==='fill-initial'){correct=val.toLowerCase()===String(found.answer).toLowerCase();}
   else if(found.toneOptional){correct=wbParsePinyin(val).base===wbParsePinyin(found.answer).base;}
   else{correct=wbPinyinEqual(val,found.answer);}
   wbState.answers[key]={given:val,correct:correct,correctAnswer:found.display};
-  wbMarkAnswered(null,key);
   wbUpdateScore();
 }
 function wbCheckAll(){
   if(!wbState||wbState.checked)return;
   const d=wbLessonData();if(!d)return;
+  document.querySelectorAll('input.wb-input').forEach(function(inp){if(inp.id&&inp.id.indexOf('wb-in-')===0)wbCheckFill(inp.id.slice(6));});
   wbScorableItems(d).forEach(function(x){
     if(!wbState.answers[x.key]){
       const found=wbFindItem(d,x.key);
@@ -1021,7 +1021,7 @@ function wbItemHTML(d,ex,it,row){
   let body='';
   if(ex.type==='fill-initial'||ex.type==='fill-final'){
     head+='<span class="wb-printed">'+esc(it.printed)+'</span></div>';
-    body='<div class="wb-fill-row"><input id="wb-in-'+key+'" class="wb-input" placeholder="'+(ex.type==='fill-initial'?'thanh mẫu':'vận mẫu')+'" autocomplete="off"'+(ans?' value="'+esc(ans.given)+'"':'')+(wbState.checked?' disabled':'')+'><button class="action wb-check wb-check-mini" data-wb-check="'+key+'" aria-label="Xong"'+(wbState.checked?' disabled':'')+'>✓</button></div>';
+    body='<div class="wb-fill-row"><input id="wb-in-'+key+'" class="wb-input" placeholder="'+(ex.type==='fill-initial'?'thanh mẫu':'vận mẫu')+'" autocomplete="off"'+(ans?' value="'+esc(ans.given)+'"':'')+(wbState.checked?' disabled':'')+'></div>';
   }else if(ex.type==='fill-tone'){
     head+='<span class="wb-printed">'+esc(it.printed)+'</span></div>';
     body='<div class="wb-tone-row">'+[1,2,3,4].map(function(t){return '<button class="wb-tone-btn'+wbOptClass(ans,WB_TONE_MARKS[t])+'" data-wb-tone="'+key+'" data-val="'+t+'" title="Thanh '+t+'"'+(wbState.checked?' disabled':'')+'>'+wbToneSVG(t)+'</button>';}).join('')+'</div>';
@@ -1210,14 +1210,16 @@ document.addEventListener('click',e=>{
   if(opt&&!opt.disabled){wbAnswerOpt(opt,opt.dataset.wbOpt,opt.dataset.val);return;}
   const tn=e.target.closest('[data-wb-tone]');
   if(tn&&!tn.disabled){wbAnswerTone(tn,tn.dataset.wbTone,tn.dataset.val);return;}
-  const ck=e.target.closest('[data-wb-check]');
-  if(ck&&!ck.disabled){wbCheckFill(ck.dataset.wbCheck);return;}
   if(e.target.id==='wbCheck'){wbCheckAll();return;}
   if(e.target.id==='wbSubmit'){wbSubmit();return;}
   if(e.target.id==='wbRetry'){wbReset();return;}
 });
 document.addEventListener('keydown',e=>{
   if(e.key==='Enter'&&e.target.id&&e.target.id.indexOf('wb-in-')===0){e.preventDefault();wbCheckFill(e.target.id.slice(6));}
+});
+document.addEventListener('input',e=>{
+  const inp=e.target;
+  if(inp&&inp.id&&inp.id.indexOf('wb-in-')===0){wbCheckFill(inp.id.slice(6));}
 });
 
 function flashArtSVG(){return `<svg viewBox="0 0 120 84" role="img" aria-label="Flashcard"><rect width="120" height="84" fill="#e9eff6"/><rect x="38" y="10" width="52" height="58" rx="6" fill="#d9a441" transform="rotate(6 60 40)"/><rect x="28" y="14" width="52" height="58" rx="6" fill="#ffffff" stroke="#173f63" stroke-width="2"/><text x="54" y="48" text-anchor="middle" font-size="26" fill="#173f63" font-family="'Noto Sans SC',sans-serif">学</text><text x="54" y="63" text-anchor="middle" font-size="10" fill="#c8452c" font-family="'Noto Sans SC',sans-serif">xué</text></svg>`} function dictArtSVG(){return `<svg viewBox="0 0 120 84" role="img" aria-label="Nghe chép"><rect width="120" height="84" fill="#e2f0ec"/><path d="M36 58 V44 a24 24 0 0 1 48 0 V58" fill="none" stroke="#2e7d6b" stroke-width="5" stroke-linecap="round"/><rect x="30" y="54" width="12" height="16" rx="5" fill="#2e7d6b"/><rect x="78" y="54" width="12" height="16" rx="5" fill="#2e7d6b"/><rect x="52" y="64" width="16" height="5" rx="2.5" fill="#d9a441"/></svg>`} function fillArtSVG(){return `<svg viewBox="0 0 120 84" role="img" aria-label="Điền từ"><rect width="120" height="84" fill="#fbe9e4"/><rect x="18" y="38" width="24" height="6" rx="3" fill="#173f63"/><rect x="48" y="32" width="28" height="14" rx="3" fill="#ffffff" stroke="#c8452c" stroke-width="2" stroke-dasharray="4 3"/><rect x="82" y="38" width="20" height="6" rx="3" fill="#173f63"/><rect x="52" y="54" width="40" height="5" rx="2.5" fill="#9aa8b5"/></svg>`} function practiceCardsHTML(){const l=lessons[activeLesson];return `<div class="dictation-shell"><div class="gz-head"><span class="level-badge">Luyện tập</span><h3 class="game-title">Luyện tập · Bài ${l.num}</h3><p class="gz-sub">Chọn một dạng để luyện từ vựng và câu của bài.</p></div><div class="gz-grid">${wbHasData()?`<article class="gz-card"><div class="gz-art">${workbookArtSVG()}</div><div class="gz-cn">练习册</div><h4>Sách bài tập</h4><p class="gz-desc">Làm bài tập về nhà, gửi kết quả cho giáo viên</p><button class="action gz-play" data-tab="workbook">Luyện ngay</button></article>`:`<article class="gz-card"><div class="gz-art">${workbookArtSVG()}</div><div class="gz-cn">练习册</div><h4>Sách bài tập</h4><p class="gz-desc">Bài tập nghe, đọc trong sách bài tập, đang được biên soạn.</p><button class="action gz-play" disabled>Sắp ra mắt</button></article>`}<article class="gz-card"><div class="gz-art">${flashArtSVG()}</div><div class="gz-cn">闪卡</div><h4>Flashcard</h4><p class="gz-desc">Lật thẻ để nhớ chữ Hán, pinyin và nghĩa của từ.</p><button class="action gz-play" data-flashcard>Luyện ngay</button></article><article class="gz-card"><div class="gz-art">${dictArtSVG()}</div><div class="gz-cn">听写</div><h4>Nghe chép</h4><p class="gz-desc">Nghe câu rồi chép lại đúng chữ Hán.</p><button class="action gz-play" data-tab="quiz">Luyện ngay</button></article><article class="gz-card"><div class="gz-art">${fillArtSVG()}</div><div class="gz-cn">填空</div><h4>Điền từ</h4><p class="gz-desc">Điền từ đúng vào chỗ trống trong câu.</p><button class="action gz-play" data-tab="fill">Luyện ngay</button></article><article class="gz-card"><div class="gz-art">${toneArtSVG()}</div><div class="gz-cn">声调</div><h4>Luyện thanh điệu</h4><p class="gz-desc">Nghe từ rồi chọn đúng pinyin có dấu thanh. 10 câu một ván.</p><button class="action gz-play" data-tab="tone">Luyện ngay</button></article></div></div>`} function renderPracticeZone(){practicePanel.innerHTML=practiceCardsHTML()} function renderGallery(){stopGame();stopTower();stopCannon();stopKaraoke();guessPanel.innerHTML=gameCardsHTML()}
