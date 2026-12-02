@@ -587,6 +587,7 @@ var workbook1 = {
       {
         "no": 2,
         "type": "fill-final",
+        "toneOptional": true,
         "title": "听录音，写出听到的韵母。",
         "titleVi": "Nghe ghi âm, viết ra vận mẫu nghe được.",
         "cols": 5,
@@ -973,6 +974,7 @@ var workbook1 = {
       {
         "no": 2,
         "type": "fill-final",
+        "toneOptional": true,
         "title": "听录音，写出听到的韵母。",
         "titleVi": "Nghe ghi âm, viết ra vận mẫu nghe được.",
         "cols": 5,
