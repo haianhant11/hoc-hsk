@@ -180,7 +180,7 @@ a.home-back{text-decoration:none}
 .vocab-media.no-photo .vocab-photo-fallback{display:grid}
 .vocab-body{min-width:0}
 .vocab-top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
-.word{font-family:var(--font-han);font-size:2rem;line-height:1.15;color:var(--ink)}
+.word{font-family:var(--font-kai);font-size:2rem;line-height:1.15;color:var(--ink)}
 .vocab-beyond{display:inline-block;font-size:.72rem;font-weight:800;color:var(--warn);background:rgba(185,138,47,.14);border:1px solid rgba(185,138,47,.45);border-radius:999px;padding:2px 8px;margin-left:6px;vertical-align:.35em;white-space:nowrap}
 .vocab-card .pinyin{font-size:.98rem;margin-top:2px}
 .pos{display:inline-block;font-size:.72rem;padding:3px 8px;border-radius:999px;background:var(--selected);color:var(--muted);margin-top:8px}
@@ -794,8 +794,9 @@ body.hide-pinyin .v-row{grid-template-columns:2.4rem minmax(5.5rem,auto) auto mi
 @media(max-width:720px){body.hide-pinyin .v-row{grid-template-columns:1.7rem minmax(4.2rem,auto) minmax(0,1fr)}}
 .v-row:hover{background:var(--selected)}
 .v-num{color:var(--muted);font-weight:700;font-size:.9rem}
-.v-han{font-family:var(--font-han);font-size:1.2rem;font-weight:700;color:var(--ink)}
-.v-vi{color:var(--body)}
+.v-han{font-family:var(--font-kai);font-size:1.45rem;font-weight:400;color:var(--ink)}
+.v-row .pinyin{font-size:1.05rem}
+.v-vi{color:var(--body);font-size:1.05rem}
 .v-tag{color:var(--muted);font-size:.8rem;font-weight:700}
 .v-start-row{margin:2px 0 16px}
 .v-focus-wrap{max-width:640px;margin:0 auto}
