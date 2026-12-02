@@ -943,10 +943,10 @@ function wbSubmit(){
   if(!nick){if(msgEl)msgEl.innerHTML='Bạn chưa có tên nick. Vào <a href="/bang-xep-hang">Bảng xếp hạng</a> để đặt tên nick rồi quay lại nộp nhé.';return;}
   const d=wbLessonData();if(!d)return;
   const total=wbTotal(d),correct=wbCorrect(d);
-  const mins=Math.max(1,Math.round((Date.now()-wbState.startTs)/60000));
+  const secs=Math.max(1,Math.round((Date.now()-wbState.startTs)/1000));
   const score=correct+'/'+total;
   if(msgEl)msgEl.textContent='Đang gửi…';
-  fetch(WB_SUBMIT_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify({name:nick,lesson:'Bài '+wbState.lesson,time:mins+' phút',score:score})})
+  fetch(WB_SUBMIT_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify({name:nick,lesson:'Bài '+wbState.lesson,time:secs+' giây',score:score})})
   .then(function(){wbState.submitted=true;wbState.submitMsg='Đã gửi kết quả cho giáo viên. Cảm ơn bạn!';if(msgEl)msgEl.textContent=wbState.submitMsg;const b=document.getElementById('wbSubmit');if(b)b.disabled=true;})
   .catch(function(){if(msgEl)msgEl.textContent='Gửi chưa được, kiểm tra mạng rồi bấm gửi lại nhé.';});
 }
