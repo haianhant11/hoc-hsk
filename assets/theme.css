@@ -795,8 +795,8 @@ body.hide-pinyin .v-row{grid-template-columns:2.4rem minmax(5.5rem,auto) auto mi
 .v-row:hover{background:var(--selected)}
 .v-num{color:var(--muted);font-weight:700;font-size:.9rem}
 .v-han{font-family:var(--font-kai);font-size:1.7rem;font-weight:400;color:var(--ink)}
-.v-row .pinyin{font-size:1.15rem}
-.v-vi{color:var(--body);font-size:1.15rem}
+.v-row .pinyin{font-size:1.05rem}
+.v-vi{color:var(--body);font-size:1.05rem}
 .v-tag{color:var(--muted);font-size:.8rem;font-weight:700}
 .v-start-row{margin:2px 0 16px}
 .v-focus-wrap{max-width:640px;margin:0 auto}
