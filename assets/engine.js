@@ -933,6 +933,12 @@ function wbCheckAll(){
     wbMarkItem(null,x.key,a.correct,a.correctAnswer);
   });
   wbUpdateScore();
+  /* Sách bài tập cộng điểm xếp hạng bằng đúng số câu đúng (44/45 → +44),
+     không quy đổi thang 30 như luyện tập, và CHỈ CỘNG LẦN ĐẦU — làm lại bài
+     đó không cộng nữa, kể cả cao hơn (LB.award tự chặn, xem leaderboard.js).
+     Gọi LB.award trực tiếp (không qua lbAwardOnce) vì wbCheckAll đã chặn
+     chấm 2 lần trong 1 lượt làm. */
+  if(window.LB)LB.award('workbook','workbook:'+lbCourseKey()+':'+wbState.lesson,wbCorrect(d),wbTotal(d));
   const b=document.getElementById('wbCheck');if(b)b.disabled=true;
   const msg=document.getElementById('wbSubmitMsg');
   if(msg)msg.textContent='Bạn làm đúng '+wbCorrect(d)+'/'+wbTotal(d)+' câu!';

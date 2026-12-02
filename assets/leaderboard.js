@@ -16,6 +16,7 @@
     quiz: { max: 30, mode: 'best' },
     srs: { max: 30, mode: 'best' },
     grammar: { max: 20, mode: 'best', dbType: 'practice' },
+    workbook: { mode: 'once', dbType: 'practice' },
     game: { max: 20, mode: 'capped', dailyCap: 200 }
   };
 
@@ -157,9 +158,9 @@
     var p = profile();
     if (!p) return;
     var rule = POLICY[activityType];
-    var maxPts = rule && rule.max;
-    if (!maxPts || total < 1 || correct < 0 || correct > total) return;
-    var pts = Math.round(maxPts * correct / total);
+    if (!rule || total < 1 || correct < 0 || correct > total) return;
+    /* workbook: điểm thô bằng đúng số câu đúng (44/45 → 44), không quy đổi. */
+    var pts = rule.mode === 'once' ? correct : Math.round(rule.max * correct / total);
     if (pts <= 0) return;
 
     var db = loadLocalDB();
@@ -180,10 +181,18 @@
       db.daily[dKey] = used + delta;
     } else {
       var bKey = p.id + ':' + activityId;
-      var prev = db.best[bKey] || 0;
-      if (pts > prev) {
-        delta = pts - prev;
-        db.best[bKey] = pts;
+      if (rule.mode === 'once') {
+        /* Chỉ cộng lần đầu: đã có kỷ lục là không cộng nữa, kể cả làm lại cao hơn. */
+        if (!db.best[bKey] && pts > 0) {
+          delta = pts;
+          db.best[bKey] = pts;
+        }
+      } else {
+        var prev = db.best[bKey] || 0;
+        if (pts > prev) {
+          delta = pts - prev;
+          db.best[bKey] = pts;
+        }
       }
     }
     if (delta > 0) {
@@ -246,9 +255,21 @@
     });
   }
 
+  /* Đã từng được cộng điểm cho hoạt động này chưa (kỷ lục ở kho local,
+     theo trình duyệt này). Dùng để chặn loại 'once' (sách bài tập). */
+  function onceAwarded(activityId) {
+    var p = profile();
+    if (!p) return false;
+    var db = loadLocalDB();
+    return !!db.best[p.id + ':' + activityId];
+  }
+
   /* Gửi một lượt hoàn thành lên server + cập nhật kho local dự phòng */
   function award(activityType, activityId, correct, total) {
     if (typeof correct !== 'number' || typeof total !== 'number' || total < 1 || correct < 0 || correct > total) return;
+    /* Loại 'once' (sách bài tập): đã cộng lần đầu thì không gửi nữa — chặn cả
+       cộng local lẫn gọi server, kể cả khi làm lại được cao hơn. */
+    if (POLICY[activityType] && POLICY[activityType].mode === 'once' && onceAwarded(activityId)) return;
     localAward(activityType, activityId, correct, total);
     var p = profile();
     if (!p || typeof fetch !== 'function') return;
@@ -959,7 +980,7 @@
             '</div>' +
             '<p class="lb-join-preview" id="lbPreview" hidden>Tên sẽ hiển thị trên bảng: <strong></strong></p>' +
             '<p class="lb-err" id="lbErr" hidden></p>' +
-            '<p class="lb-me-note lb-join-note">Người mới được tặng 20 điểm chào mừng. Điểm cộng khi hoàn thành luyện tập (tối đa 30đ), trắc nghiệm bài khóa (30đ), trò chơi (20đ) và tập viết chữ Hán chuẩn nét (+1 đến +3đ mỗi từ).</p>' +
+            '<p class="lb-me-note lb-join-note">Người mới được tặng 20 điểm chào mừng. Điểm cộng khi hoàn thành luyện tập (tối đa 30đ), trắc nghiệm bài khóa (30đ), trò chơi (20đ), sách bài tập (cộng đúng số câu đúng, chỉ lần đầu) và tập viết chữ Hán chuẩn nét (+1 đến +3đ mỗi từ).</p>' +
           '</form>';
         wireJoinForm();
         return;
