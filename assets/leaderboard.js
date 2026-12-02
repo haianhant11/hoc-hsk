@@ -267,12 +267,21 @@
   /* Gửi một lượt hoàn thành lên server + cập nhật kho local dự phòng */
   function award(activityType, activityId, correct, total) {
     if (typeof correct !== 'number' || typeof total !== 'number' || total < 1 || correct < 0 || correct > total) return;
+    var isOnce = POLICY[activityType] && POLICY[activityType].mode === 'once';
     /* Loại 'once' (sách bài tập): đã cộng lần đầu thì không gửi nữa — chặn cả
        cộng local lẫn gọi server, kể cả khi làm lại được cao hơn. */
-    if (POLICY[activityType] && POLICY[activityType].mode === 'once' && onceAwarded(activityId)) return;
-    localAward(activityType, activityId, correct, total);
+    if (isOnce && onceAwarded(activityId)) return;
     var p = profile();
-    if (!p || typeof fetch !== 'function') return;
+    if (!p || typeof fetch !== 'function') {
+      /* Không có hồ sơ/mạng: loại thường vẫn ghi kho local dự phòng; loại
+         'once' thì KHÔNG ghi kỷ lục local, để lần sau có mạng còn gửi được. */
+      if (!isOnce) localAward(activityType, activityId, correct, total);
+      return;
+    }
+    /* Loại thường: cộng local lạc quan như cũ. Loại 'once': chỉ ghi kỷ lục
+       local SAU KHI server xác nhận (r.ok), để một lần gửi lỗi/bị từ chối
+       không chặn vĩnh viễn việc cộng điểm khi học sinh làm lại. */
+    if (!isOnce) localAward(activityType, activityId, correct, total);
     fetch('/api/score', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
@@ -286,7 +295,10 @@
         token: p.token
       })
     }).then(function (r) {
-      if (r.ok) refreshMe();
+      if (r.ok) {
+        if (isOnce) localAward(activityType, activityId, correct, total);
+        refreshMe();
+      }
     }).catch(function () {});
   }
 
