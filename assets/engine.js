@@ -722,25 +722,30 @@ function wbToneSVG(t){
   const paths={1:'<line x1="4" y1="12" x2="20" y2="12"/>',2:'<line x1="5" y1="18" x2="19" y2="6"/>',3:'<path d="M4 7 L12 18 L20 7"/>',4:'<line x1="5" y1="6" x2="19" y2="18"/>'};
   return '<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">'+paths[t]+'</svg>';
 }
-let wbTopStop=null;
-let wbTopArmed=false;
 function wbLessonData(){try{if(typeof workbook1==='undefined')return null;return workbook1[String(lessons[activeLesson].num)]||null;}catch(e){return null;}}
 function wbHasData(){return !!wbLessonData();}
 function wbAudioSrc(){const d=wbLessonData();return d?('assets/audio/h1/'+d.audio):'';}
 function wbMoniAudioSrc(d){return 'assets/audio/h1/'+((d.listening&&d.listening.audio)||d.audio);}
-function wbTopAudio(){try{var p=document.getElementById('workbookPanel');return p?p.querySelector('audio.orig-audio'):null;}catch(e){return null;}}
-function wbWireTopAudio(){
-  var a=wbTopAudio();
-  if(!a||a._wbWired)return;
-  a._wbWired=true;
-  a.addEventListener('timeupdate',function(){
-    if(wbTopStop!==null&&a.currentTime>=wbTopStop){wbTopStop=null;try{a.pause();}catch(e){}}
-  });
-  a.addEventListener('seeking',function(){
-    if(wbTopArmed){wbTopArmed=false;return;}
-    wbTopStop=null;
+function wbWorkbookAudios(){try{var p=document.getElementById('workbookPanel');return p?Array.prototype.slice.call(p.querySelectorAll('audio.orig-audio')):[];}catch(e){return[];}}
+function wbTopAudio(){var list=wbWorkbookAudios();return list.length?list[0]:null;}
+function wbAudioForSrc(src){var list=wbWorkbookAudios();for(var i=0;i<list.length;i++){if(list[i].getAttribute('src')===src)return list[i];}return null;}
+function wbWireWorkbookAudios(){
+  wbWorkbookAudios().forEach(function(a){
+    if(a._wbWired)return;
+    a._wbWired=true;
+    a._wbStop=null;
+    a._wbArmed=false;
+    a._wbPlayToken=0;
+    a.addEventListener('timeupdate',function(){
+      if(a._wbStop!==null&&a.currentTime>=a._wbStop){a._wbStop=null;try{a.pause();}catch(e){}}
+    });
+    a.addEventListener('seeking',function(){
+      if(a._wbArmed){a._wbArmed=false;return;}
+      a._wbStop=null;
+    });
   });
 }
+function wbWireTopAudio(){wbWireWorkbookAudios();}
 function wbExerciseRange(d,ex){
   const start=(ex.instructionRange||ex.audioRange)[0];
   if(ex.audioRange)return [start,ex.audioRange[1]];
@@ -753,13 +758,23 @@ function wbExerciseRange(d,ex){
 }
 function wbPlaySegment(src,start,end){
   try{
-    var a=wbTopAudio();
+    var a=wbAudioForSrc(src)||wbTopAudio();
     if(!a)return;
-    wbTopStop=(end===null||end===undefined||isNaN(end))?null:end+0.10;
+    wbWireWorkbookAudios();
+    wbWorkbookAudios().forEach(function(o){
+      if(o!==a){
+        o._wbPlayToken=(o._wbPlayToken||0)+1;
+        o._wbStop=null;
+        if(!o.paused){try{o.pause();}catch(e){}}
+      }
+    });
+    var token=(a._wbPlayToken=(a._wbPlayToken||0)+1);
+    a._wbStop=(end===null||end===undefined||isNaN(end))?null:end+0.10;
     var playFrom=function(){
-      if(wbTopAudio()!==a)return;
+      if(a._wbPlayToken!==token)return;
+      if(a.getAttribute('src')!==src)return;
       try{a.currentTime=Math.max(0,start-0.05);}catch(e){}
-      wbTopArmed=true;
+      a._wbArmed=true;
       var pr=null;
       try{pr=a.play();}catch(e){}
       if(pr&&pr.catch)pr.catch(function(){});
@@ -772,6 +787,7 @@ function wbPlaySegment(src,start,end){
       try{a.load();}catch(e){}
     }else if(a.readyState<1){
       a.addEventListener('loadedmetadata',playFrom,{once:true});
+      try{a.load();}catch(e){}
     }else{playFrom();}
   }catch(e){}
 }
@@ -1133,7 +1149,10 @@ function wbPanelHTML(l,d){
   h+='<div class="gz-head"><span class="level-badge">Sách bài tập</span><h3 class="game-title">Sách bài tập · Bài '+l.num+'</h3><p class="gz-sub">'+esc(d.section)+' · '+esc(d.sectionVi)+(d.track?' · ♪ '+esc(d.track):'')+' · '+total+' câu chấm điểm</p></div>';
   const answered=wbAnswered(d);
   h+='<div class="wb-score"><span id="wbScore">'+(wbState.checked?('Đúng '+correct+'/'+total+' câu'):('Đã làm '+answered+'/'+total+' câu'))+'</span><div class="quiz-progress"><i id="wbScoreBar" style="width:'+(total?Math.round((wbState.checked?correct:answered)/total*100):0)+'%"></i></div></div>';
-  h+=origAudioHTML(wbAudioSrc(),'Nghe toàn bài · '+d.audio);
+  const wbMainSrc=wbAudioSrc();
+  const wbMoniSrc=d.listening?wbMoniAudioSrc(d):'';
+  const wbHasTwoAudio=!!(d.exercises&&d.listening&&wbMoniSrc&&wbMoniSrc!==wbMainSrc);
+  h+=origAudioHTML(wbMainSrc,wbHasTwoAudio?('Nghe 听读练 · '+d.audio):('Nghe toàn bài · '+d.audio));
   if(d.exercises){
     d.exercises.forEach(function(ex){
       h+='<article class="grammar-card wb-ex"><div class="grammar-title"><span class="g-num">'+ex.no+'.</span> '+esc(ex.title)+'</div><div class="grammar-body">';
@@ -1149,6 +1168,7 @@ function wbPanelHTML(l,d){
   }
   if(d.listening){
     if(d.exercises)h+='<div class="wb-part"><div class="wb-part-title">模拟测练 · Luyện tập mô phỏng</div></div>';
+    if(wbHasTwoAudio)h+=origAudioHTML(wbMoniSrc,'Nghe mô phỏng · '+((d.listening&&d.listening.audio)||d.audio));
     h+='<article class="grammar-card wb-ex"><div class="grammar-title">'+esc(d.listening.part)+' <span style="font-weight:600;color:var(--muted);font-size:.95rem">('+esc(d.listening.partVi)+')</span>'+(d.listening.track?' <span style="font-weight:600;color:var(--muted);font-size:.95rem">♪ '+esc(d.listening.track)+'</span>':'')+'</div><div class="grammar-body">';
     d.listening.parts.forEach(function(part){
       const items=d.listening.items.filter(function(it){return it.partNo===part.partNo;});
@@ -1200,8 +1220,6 @@ function renderWorkbook(){
   if(!wbState||wbState.lesson!==l.num){
     wbState={lesson:l.num,startTs:Date.now(),answers:{},submitted:false,submitMsg:'',checked:false};
   }
-  wbTopStop=null;
-  wbTopArmed=false;
   panel.innerHTML=wbPanelHTML(l,d);
   wbWireTopAudio();
 }
