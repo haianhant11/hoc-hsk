@@ -1024,12 +1024,6 @@ function wbPicOptsHTML(key,ans,it){
     return '<button class="wb-opt wb-pic-opt'+wbOptClass(ans,it.options[i])+'" data-wb-opt="'+key+'" data-val="'+esc(it.options[i])+'"'+(wbState.checked?' disabled':'')+'><img src="'+src+'" alt="'+esc(((it.picAlts||[])[i])||('Hình '+L))+'" loading="lazy"><span class="ans-num">'+L+'</span></button>';
   }).join('')+'</div>';
 }
-function wbSharedPicsHTML(pictures,picAlts){
-  return '<div class="wb-grid wb-grid-pic" data-cols="'+pictures.length+'">'+pictures.map(function(src,i){
-    const L='ABCD'[i];
-    return '<div class="wb-pic"><img src="'+src+'" alt="'+esc(((picAlts||[])[i])||('Hình '+L))+'" loading="lazy"><div class="wb-pic-lbl">'+L+'</div></div>';
-  }).join('')+'</div>';
-}
 function wbLetterOptsHTML(key,ans,it){
   return '<div class="wb-tone-row">'+it.options.map(function(o,i){
     const L='ABCD'[i];
@@ -1186,8 +1180,7 @@ function wbPanelHTML(l,d){
       const sharedPic=items.length>0&&items.every(function(it){return it.pictureDesc&&it.pictureDesc===items[0].pictureDesc;});
       const sharedPics=items.length>0&&items.every(function(it){return it.pictures&&items[0].pictures&&it.pictures.join('|')===items[0].pictures.join('|');});
       h+='<div class="wb-part"><div class="wb-part-head"><div class="wb-part-ord">'+esc(wbPartOrd(part.partNo))+'</div><div class="wb-part-title">'+esc(part.instruction)+'</div><p class="wb-note">'+esc(part.instructionVi)+'</p>';
-      if(sharedPics)h+=wbSharedPicsHTML(items[0].pictures,items[0].picAlts);
-      else if(sharedPic)h+='<p class="wb-picdesc">'+esc(items[0].pictureDesc)+'</p>';
+      if(!sharedPics&&sharedPic)h+='<p class="wb-picdesc">'+esc(items[0].pictureDesc)+'</p>';
       h+='<button class="py-mixer-listen is-primary" data-wb-play data-src="'+wbMoniAudioSrc(d)+'" data-start="'+part.audioRange[0]+'">▶ Nghe (Câu '+lo+'-'+hi+')</button></div>';
       h+=wbExampleHTML(part.example,part.example.pictures||(sharedPics?items[0].pictures:null),part.example.picAlts||(sharedPics?items[0].picAlts:null));
       items.forEach(function(it){h+=wbMoniListenHTML(d,it,!sharedPic);});
@@ -1203,8 +1196,7 @@ function wbPanelHTML(l,d){
       const sharedDesc=items.length>0&&items.every(function(it){return it.optionsDesc&&it.optionsDesc===items[0].optionsDesc;});
       const sharedPics=items.length>0&&items.every(function(it){return it.pictures&&items[0].pictures&&it.pictures.join('|')===items[0].pictures.join('|');});
       h+='<div class="wb-part"><div class="wb-part-head"><div class="wb-part-ord">'+esc(wbPartOrd(part.partNo))+'</div><div class="wb-part-title">'+esc(part.instruction)+'</div><p class="wb-note">'+esc(part.instructionVi)+'</p>';
-      if(sharedPics)h+=wbSharedPicsHTML(items[0].pictures,items[0].picAlts);
-      else if(sharedDesc)h+='<p class="wb-picdesc">'+esc(items[0].optionsDesc)+'</p>';
+      if(!sharedPics&&sharedDesc)h+='<p class="wb-picdesc">'+esc(items[0].optionsDesc)+'</p>';
       h+='</div>';
       h+=wbExampleHTML(part.example,part.example.pictures||(sharedPics?items[0].pictures:null),part.example.picAlts||(sharedPics?items[0].picAlts:null));
       items.forEach(function(it){h+=wbMoniReadHTML(d,it,groupBody,!sharedDesc);});
