@@ -199,6 +199,7 @@
       player.points += delta;
       saveLocalDB(db);
     }
+    return delta;
   }
 
   function localSortedPlayers() {
@@ -275,13 +276,14 @@
     if (!p || typeof fetch !== 'function') {
       /* Không có hồ sơ/mạng: loại thường vẫn ghi kho local dự phòng; loại
          'once' thì KHÔNG ghi kỷ lục local, để lần sau có mạng còn gửi được. */
-      if (!isOnce) localAward(activityType, activityId, correct, total);
+      if (!isOnce) return localAward(activityType, activityId, correct, total);
       return;
     }
     /* Loại thường: cộng local lạc quan như cũ. Loại 'once': chỉ ghi kỷ lục
        local SAU KHI server xác nhận (r.ok), để một lần gửi lỗi/bị từ chối
        không chặn vĩnh viễn việc cộng điểm khi học sinh làm lại. */
-    if (!isOnce) localAward(activityType, activityId, correct, total);
+    var delta = 0;
+    if (!isOnce) delta = localAward(activityType, activityId, correct, total);
     fetch('/api/score', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
@@ -300,6 +302,10 @@
         refreshMe();
       }
     }).catch(function () {});
+    /* Loại thường: trả về số điểm thực cộng ở lượt này (0 nếu đã đạt kỷ lục),
+       để chỗ gọi hiển thị đúng. Loại 'once' trả về undefined vì điểm local
+       chỉ ghi sau khi server xác nhận. */
+    if (!isOnce) return delta;
   }
 
   /* Cache người chơi hiện tại */

@@ -209,21 +209,31 @@ async function startFocusQuiz(){
   markStreak();
   const vi=vocabGroupsCur()[vFocus.g][vFocus.w];
   const writePts=totalMistakes===0?3:totalMistakes<=2?2:totalMistakes===3?1:0;
+  /* Số điểm THỰC cộng ở lượt này: LB.award trả về phần vượt kỷ lục của từ
+     (0 nếu từ này đã đạt tối đa 3đ). Không phải số điểm của lần viết. */
+  let gained=writePts;
   if(writePts>0&&window.LB){
-    LB.award('practice','write:'+lbCourseKey()+':'+l.num+':'+vi,writePts,30);
+    const d=LB.award('practice','write:'+lbCourseKey()+':'+l.num+':'+vi,writePts,30);
+    if(typeof d==='number')gained=d;
   }
   const stEl=$('#vWriteStatus');
   if(writePts>0){
-    const badge=` <span class="v-write-bonus">+${writePts} điểm BXH ⭐</span> · <a class="v-write-lblink" href="bang-xep-hang">Xem Bảng xếp hạng →</a>`;
+    const badge=gained>0
+      ?` <span class="v-write-bonus">+${gained} điểm BXH ⭐</span> · <a class="v-write-lblink" href="bang-xep-hang">Xem Bảng xếp hạng →</a>`
+      :` <span class="v-write-bonus">Đã đạt tối đa 3 điểm ⭐</span> · <a class="v-write-lblink" href="bang-xep-hang">Xem Bảng xếp hạng →</a>`;
     const msgDone=totalMistakes===0
       ?`Xuất sắc — bạn viết đúng hết “${esc(v.word)}”, không sai nét nào!`+badge
       :`Giỏi lắm! Bạn viết xong “${esc(v.word)}” chỉ với ${totalMistakes} nét sai.`+badge;
     if(stEl)stEl.innerHTML=msgDone;
     hySay(
-      `+${writePts} điểm · ${esc(v.word)}`,
+      gained>0?`+${gained} điểm · ${esc(v.word)}`:`Đã đạt tối đa · ${esc(v.word)}`,
       totalMistakes===0
-        ?`Tuyệt đỉnh! Bạn viết chuẩn <strong>“${esc(v.word)}”</strong> không sai nét nào và được cộng <strong>+${writePts} điểm</strong> vào tổng điểm! Ghé <a href="bang-xep-hang" class="hy3d-link">Bảng xếp hạng →</a> xem thứ hạng nhé!`
-        :`Hoan hô! Bạn viết <strong>“${esc(v.word)}”</strong> rất ít nét sai (${totalMistakes} nét) và được cộng <strong>+${writePts} điểm</strong>! Vào <a href="bang-xep-hang" class="hy3d-link">Bảng xếp hạng →</a> xem ngay nhé!`,
+        ?(gained>0
+          ?`Tuyệt đỉnh! Bạn viết chuẩn <strong>“${esc(v.word)}”</strong> không sai nét nào và được cộng <strong>+${gained} điểm</strong> vào tổng điểm! Ghé <a href="bang-xep-hang" class="hy3d-link">Bảng xếp hạng →</a> xem thứ hạng nhé!`
+          :`Tuyệt đỉnh! Bạn viết chuẩn <strong>“${esc(v.word)}”</strong> không sai nét nào. Từ này bạn đã đạt tối đa 3 điểm rồi nên lần này không cộng thêm — thử từ khác để leo <a href="bang-xep-hang" class="hy3d-link">Bảng xếp hạng →</a> nhé!`)
+        :(gained>0
+          ?`Hoan hô! Bạn viết <strong>“${esc(v.word)}”</strong> rất ít nét sai (${totalMistakes} nét) và được cộng <strong>+${gained} điểm</strong>! Vào <a href="bang-xep-hang" class="hy3d-link">Bảng xếp hạng →</a> xem ngay nhé!`
+          :`Hoan hô! Bạn viết <strong>“${esc(v.word)}”</strong> rất ít nét sai (${totalMistakes} nét). Từ này bạn đã đạt tối đa 3 điểm rồi nên lần này không cộng thêm — thử từ khác để leo <a href="bang-xep-hang" class="hy3d-link">Bảng xếp hạng →</a> nhé!`),
       'cheer'
     );
   }else{
