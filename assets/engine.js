@@ -1010,7 +1010,8 @@ function wbFeedbackHTML(ans){
   return ans.correct?'<span class="wb-ok">✓ Đúng rồi!</span>':'<span class="wb-bad">✗ Chưa đúng. Đáp án: <strong>'+esc(ans.correctAnswer)+'</strong></span>';
 }
 function wbOptsHTML(key,ans,options,optPy){
-  return '<div class="wb-opts">'+options.map(function(o,i){return '<button class="wb-opt'+wbOptClass(ans,o)+'" data-wb-opt="'+key+'" data-val="'+esc(o)+'"'+(wbState.checked?' disabled':'')+'><span class="ans-num">'+String.fromCharCode(65+i)+'</span><span>'+(optPy&&optPy[i]?rubyLine(o,optPy[i]):esc(o))+'</span></button>';}).join('')+'</div>';
+  const row=options.length>=2&&options.every(function(o){return [...String(o)].length<=8&&!/[。？！；]/.test(o);});
+  return '<div class="wb-opts'+(row?' wb-opts-row':'')+'"'+(row?' data-count="'+options.length+'"':'')+'>'+options.map(function(o,i){return '<button class="wb-opt'+wbOptClass(ans,o)+'" data-wb-opt="'+key+'" data-val="'+esc(o)+'"'+(wbState.checked?' disabled':'')+'><span class="ans-num">'+String.fromCharCode(65+i)+'</span><span>'+(optPy&&optPy[i]?rubyLine(o,optPy[i]):esc(o))+'</span></button>';}).join('')+'</div>';
 }
 var WB_NUM_MARKS=['①','②','③','④'];
 function wbDialoguesHTML(ex){
