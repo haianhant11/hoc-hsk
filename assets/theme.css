@@ -305,6 +305,7 @@ body.hide-pinyin .example rt,body.hide-pinyin .flash-back rt{visibility:hidden}
 .scene-zh-ruby ruby{margin:0 1px}
 ruby{ruby-align:center}
 ruby rt{font-family:var(--font-han-sans);text-align:center}
+.rt-syl{display:inline-block}
 .scene-zh-ruby rt{font-size:.34em;font-weight:600;color:var(--muted)}
 body.hide-pinyin .scene-zh-ruby rt{visibility:hidden}
 .scene-py{font-size:1rem;line-height:1.5;margin-top:4px}
