@@ -12,7 +12,7 @@ var workbook1 = {
         "titleVi": "Nghe ghi âm, đọc âm tiết.",
         "cols": 4,
         "audioRange": [
-          10.29,
+          1.16,
           107.27
         ],
         "items": [
@@ -1312,8 +1312,8 @@ var workbook1 = {
           "instruction": "第1—3题：听短语，选择正确图片。每题听两次。",
           "instructionVi": "Câu 1-3: Nghe và chọn hình ảnh phù hợp với nội dung nghe được. Mỗi câu nghe hai lần。",
           "audioRange": [
-            46.32,
-            86.28
+            4.89,
+            96.09
           ],
           "example": {
             "question": "三个苹果",
@@ -1341,8 +1341,8 @@ var workbook1 = {
           "instruction": "第4—5题：听问题，选择正确回答。每题听两次。",
           "instructionVi": "Câu 4-5: Nghe câu hỏi, chọn câu trả lời đúng. Mỗi câu nghe hai lần。",
           "audioRange": [
-            144.22,
-            175.37
+            95.99,
+            190.27
           ],
           "example": {
             "question": "今天天气怎么样？",
@@ -1360,8 +1360,8 @@ var workbook1 = {
           "instruction": "第6—8题：听对话，选择最匹配的图片。每题听两次。",
           "instructionVi": "Câu 6-8: Nghe và chọn hình ảnh phù hợp nhất với hội thoại nghe được. Mỗi câu nghe hai lần。",
           "audioRange": [
-            244.79,
-            332.35
+            190.17,
+            347.52
           ],
           "example": {
             "question": "女：你好！男：你好！很高兴认识你。",
@@ -1380,8 +1380,8 @@ var workbook1 = {
           "instruction": "第9—10题：听句子和问题，选择正确答案。每题听两次。",
           "instructionVi": "Câu 9-10: Nghe và chọn đáp án đúng. Mỗi câu nghe hai lần。",
           "audioRange": [
-            414.09,
-            474.31
+            347.42,
+            474.61
           ],
           "example": {
             "question": "下午我去超市，我想买一些水果。问：说话人下午去哪里？",
@@ -1595,7 +1595,7 @@ var workbook1 = {
           "answer": "D",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: bé gái đang gục cằm lên hai tay trên bàn; C: một nam một nữ trẻ đang đứng cười, nói chuyện với một người phụ nữ khác; D: thầy giáo đứng trước bảng đen trong lớp học",
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: bé gái đang cười vui, cầm bút viết vào vở; C: một nam một nữ trẻ đang đứng cười, nói chuyện với một người phụ nữ khác; D: thầy giáo đứng trước bảng đen trong lớp học",
           "optPy": [
             [
               "wò",
@@ -1619,13 +1619,13 @@ var workbook1 = {
           ],
           "pictures": [
             "assets/workbook-photos/moni-ai/moni-l4-q6-a.jpg",
-            "assets/workbook-photos/moni-ai/moni-l4-q6-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l4-q6-b-v2.jpg",
             "assets/workbook-photos/moni-ai/moni-l4-q6-c.jpg",
             "assets/workbook-photos/moni-ai/moni-l4-q6-d.jpg"
           ],
           "picAlts": [
             "A: hai doanh nhân bắt tay",
-            "B: bé gái đang gục cằm lên hai tay trên bàn",
+            "B: bé gái đang cười vui, cầm bút viết vào vở",
             "C: một nam một nữ trẻ đang đứng cười, nói chuyện với một người phụ nữ khác",
             "D: thầy giáo đứng trước bảng đen trong lớp học"
           ]
@@ -1643,7 +1643,7 @@ var workbook1 = {
           "answer": "C",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: bé gái đang gục cằm lên hai tay trên bàn; C: một nam một nữ trẻ đang đứng cười, nói chuyện với một người phụ nữ khác; D: thầy giáo đứng trước bảng đen trong lớp học",
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: bé gái đang cười vui, cầm bút viết vào vở; C: một nam một nữ trẻ đang đứng cười, nói chuyện với một người phụ nữ khác; D: thầy giáo đứng trước bảng đen trong lớp học",
           "optPy": [
             [
               "wò",
@@ -1667,13 +1667,13 @@ var workbook1 = {
           ],
           "pictures": [
             "assets/workbook-photos/moni-ai/moni-l4-q6-a.jpg",
-            "assets/workbook-photos/moni-ai/moni-l4-q6-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l4-q6-b-v2.jpg",
             "assets/workbook-photos/moni-ai/moni-l4-q6-c.jpg",
             "assets/workbook-photos/moni-ai/moni-l4-q6-d.jpg"
           ],
           "picAlts": [
             "A: hai doanh nhân bắt tay",
-            "B: bé gái đang gục cằm lên hai tay trên bàn",
+            "B: bé gái đang cười vui, cầm bút viết vào vở",
             "C: một nam một nữ trẻ đang đứng cười, nói chuyện với một người phụ nữ khác",
             "D: thầy giáo đứng trước bảng đen trong lớp học"
           ]
@@ -1691,7 +1691,7 @@ var workbook1 = {
           "answer": "B",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: bé gái đang gục cằm lên hai tay trên bàn; C: một nam một nữ trẻ đang đứng cười, nói chuyện với một người phụ nữ khác; D: thầy giáo đứng trước bảng đen trong lớp học",
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: bé gái đang cười vui, cầm bút viết vào vở; C: một nam một nữ trẻ đang đứng cười, nói chuyện với một người phụ nữ khác; D: thầy giáo đứng trước bảng đen trong lớp học",
           "optPy": [
             [
               "wò",
@@ -1715,13 +1715,13 @@ var workbook1 = {
           ],
           "pictures": [
             "assets/workbook-photos/moni-ai/moni-l4-q6-a.jpg",
-            "assets/workbook-photos/moni-ai/moni-l4-q6-b.jpg",
+            "assets/workbook-photos/moni-ai/moni-l4-q6-b-v2.jpg",
             "assets/workbook-photos/moni-ai/moni-l4-q6-c.jpg",
             "assets/workbook-photos/moni-ai/moni-l4-q6-d.jpg"
           ],
           "picAlts": [
             "A: hai doanh nhân bắt tay",
-            "B: bé gái đang gục cằm lên hai tay trên bàn",
+            "B: bé gái đang cười vui, cầm bút viết vào vở",
             "C: một nam một nữ trẻ đang đứng cười, nói chuyện với một người phụ nữ khác",
             "D: thầy giáo đứng trước bảng đen trong lớp học"
           ]
@@ -2410,8 +2410,8 @@ var workbook1 = {
           "instruction": "第1—3题：听短语，选择正确图片。每题听两次。",
           "instructionVi": "Câu 1-3: Nghe và chọn hình ảnh phù hợp với nội dung nghe được. Mỗi câu nghe hai lần。",
           "audioRange": [
-            43.9,
-            67.76
+            4.06,
+            69.5
           ],
           "example": {
             "question": "三个苹果",
@@ -2439,8 +2439,8 @@ var workbook1 = {
           "instruction": "第4—5题：听问题，选择正确回答。每题听两次。",
           "instructionVi": "Câu 4-5: Nghe câu hỏi, chọn câu trả lời đúng. Mỗi câu nghe hai lần。",
           "audioRange": [
-            116.46,
-            146.33
+            69.4,
+            161.52
           ],
           "example": {
             "question": "今天天气怎么样？",
@@ -2458,8 +2458,8 @@ var workbook1 = {
           "instruction": "第6—8题：听对话，选择最匹配的图片。每题听两次。",
           "instructionVi": "Câu 6-8: Nghe và chọn hình ảnh phù hợp nhất với hội thoại nghe được. Mỗi câu nghe hai lần。",
           "audioRange": [
-            216.23,
-            289.62
+            161.42,
+            305.21
           ],
           "example": {
             "question": "女：你好！男：你好！很高兴认识你。",
@@ -2478,8 +2478,8 @@ var workbook1 = {
           "instruction": "第9—10题：听句子和问题，选择正确答案。每题听两次。",
           "instructionVi": "Câu 9-10: Nghe và chọn đáp án đúng. Mỗi câu nghe hai lần。",
           "audioRange": [
-            373.39,
-            427.64
+            305.11,
+            427.94
           ],
           "example": {
             "question": "下午我去超市，我想买一些水果。问：说话人下午去哪里？",
@@ -3504,8 +3504,8 @@ var workbook1 = {
           "instruction": "第1—3题：听短语，选择正确图片。每题听两次。",
           "instructionVi": "Câu 1-3: Nghe và chọn hình ảnh phù hợp với nội dung nghe được. Mỗi câu nghe hai lần。",
           "audioRange": [
-            44.61,
-            86.89
+            4.21,
+            97.08
           ],
           "example": {
             "question": "三个苹果",
@@ -3533,8 +3533,8 @@ var workbook1 = {
           "instruction": "第4—5题：听问题，选择正确回答。每题听两次。",
           "instructionVi": "Câu 4-5: Nghe câu hỏi, chọn câu trả lời đúng. Mỗi câu nghe hai lần。",
           "audioRange": [
-            141.5,
-            174.27
+            96.98,
+            189.56
           ],
           "example": {
             "question": "今天天气怎么样？",
@@ -3552,8 +3552,8 @@ var workbook1 = {
           "instruction": "第6—8题：听对话，选择最匹配的图片。每题听两次。",
           "instructionVi": "Câu 6-8: Nghe và chọn hình ảnh phù hợp nhất với hội thoại nghe được. Mỗi câu nghe hai lần。",
           "audioRange": [
-            243.38,
-            338.91
+            189.46,
+            353.98
           ],
           "example": {
             "question": "女：你好！男：你好！很高兴认识你。",
@@ -3572,8 +3572,8 @@ var workbook1 = {
           "instruction": "第9—10题：听句子和问题，选择正确答案。每题听两次。",
           "instructionVi": "Câu 9-10: Nghe và chọn đáp án đúng. Mỗi câu nghe hai lần。",
           "audioRange": [
-            418.84,
-            487.61
+            353.88,
+            487.91
           ],
           "example": {
             "question": "下午我去超市，我想买一些水果。问：说话人下午去哪里？",
@@ -4602,8 +4602,8 @@ var workbook1 = {
           "instruction": "第1—3题：听短语，选择正确图片。每题听两次。",
           "instructionVi": "Câu 1-3: Nghe và chọn hình ảnh phù hợp với nội dung nghe được. Mỗi câu nghe hai lần。",
           "audioRange": [
-            44.38,
-            86.45
+            3.62,
+            96.35
           ],
           "example": {
             "question": "三个苹果",
@@ -4631,8 +4631,8 @@ var workbook1 = {
           "instruction": "第4—5题：听问题，选择正确回答。每题听两次。",
           "instructionVi": "Câu 4-5: Nghe câu hỏi, chọn câu trả lời đúng. Mỗi câu nghe hai lần。",
           "audioRange": [
-            145.14,
-            176.74
+            96.25,
+            191.76
           ],
           "example": {
             "question": "今天天气怎么样？",
@@ -4650,8 +4650,8 @@ var workbook1 = {
           "instruction": "第6—8题：听对话，选择最匹配的图片。每题听两次。",
           "instructionVi": "Câu 6-8: Nghe và chọn hình ảnh phù hợp nhất với hội thoại nghe được. Mỗi câu nghe hai lần。",
           "audioRange": [
-            246.02,
-            326.53
+            191.66,
+            341.48
           ],
           "example": {
             "question": "女：你好！男：你好！很高兴认识你。",
@@ -4670,8 +4670,8 @@ var workbook1 = {
           "instruction": "第9—10题：听句子和问题，选择正确答案。每题听两次。",
           "instructionVi": "Câu 9-10: Nghe và chọn đáp án đúng. Mỗi câu nghe hai lần。",
           "audioRange": [
-            407.29,
-            464.05
+            341.38,
+            464.35
           ],
           "example": {
             "question": "下午我去超市，我想买一些水果。问：说话人下午去哪里？",
@@ -5718,8 +5718,8 @@ var workbook1 = {
           "instruction": "第1—3题：听短语，选择正确图片。每题听两次。",
           "instructionVi": "Câu 1-3: Nghe và chọn hình ảnh phù hợp với nội dung nghe được. Mỗi câu nghe hai lần。",
           "audioRange": [
-            43.78,
-            85.78
+            3.78,
+            95.51
           ],
           "example": {
             "question": "三个苹果",
@@ -5747,8 +5747,8 @@ var workbook1 = {
           "instruction": "第4—5题：听问题，选择正确回答。每题听两次。",
           "instructionVi": "Câu 4-5: Nghe câu hỏi, chọn câu trả lời đúng. Mỗi câu nghe hai lần。",
           "audioRange": [
-            142.37,
-            175.29
+            95.41,
+            190.19
           ],
           "example": {
             "question": "今天天气怎么样？",
@@ -5766,8 +5766,8 @@ var workbook1 = {
           "instruction": "第6—8题：听对话，选择最匹配的图片。每题听两次。",
           "instructionVi": "Câu 6-8: Nghe và chọn hình ảnh phù hợp nhất với hội thoại nghe được. Mỗi câu nghe hai lần。",
           "audioRange": [
-            243.86,
-            322.93
+            190.09,
+            338.14
           ],
           "example": {
             "question": "女：你好！男：你好！很高兴认识你。",
@@ -5786,8 +5786,8 @@ var workbook1 = {
           "instruction": "第9—10题：听句子和问题，选择正确答案。每题听两次。",
           "instructionVi": "Câu 9-10: Nghe và chọn đáp án đúng. Mỗi câu nghe hai lần。",
           "audioRange": [
-            401.66,
-            468.22
+            338.04,
+            468.52
           ],
           "example": {
             "question": "下午我去超市，我想买一些水果。问：说话人下午去哪里？",
@@ -6859,8 +6859,8 @@ var workbook1 = {
           "instruction": "第1—3题：听短语，选择正确图片。每题听两次。",
           "instructionVi": "Câu 1-3: Nghe và chọn hình ảnh phù hợp với nội dung nghe được. Mỗi câu nghe hai lần。",
           "audioRange": [
-            42.91,
-            84.04
+            3.58,
+            93.76
           ],
           "example": {
             "question": "三个苹果",
@@ -6888,8 +6888,8 @@ var workbook1 = {
           "instruction": "第4—5题：听问题，选择正确回答。每题听两次。",
           "instructionVi": "Câu 4-5: Nghe câu hỏi, chọn câu trả lời đúng. Mỗi câu nghe hai lần。",
           "audioRange": [
-            140.12,
-            172.38
+            93.66,
+            187.37
           ],
           "example": {
             "question": "今天天气怎么样？",
@@ -6907,8 +6907,8 @@ var workbook1 = {
           "instruction": "第6—8题：听对话，选择最匹配的图片。每题听两次。",
           "instructionVi": "Câu 6-8: Nghe và chọn hình ảnh phù hợp nhất với hội thoại nghe được. Mỗi câu nghe hai lần。",
           "audioRange": [
-            239.2,
-            320.08
+            187.27,
+            334.83
           ],
           "example": {
             "question": "女：你好！男：你好！很高兴认识你。",
@@ -6927,8 +6927,8 @@ var workbook1 = {
           "instruction": "第9—10题：听句子和问题，选择正确答案。每题听两次。",
           "instructionVi": "Câu 9-10: Nghe và chọn đáp án đúng. Mỗi câu nghe hai lần。",
           "audioRange": [
-            397.12,
-            465.03
+            334.73,
+            465.33
           ],
           "example": {
             "question": "下午我去超市，我想买一些水果。问：说话人下午去哪里？",
@@ -7986,8 +7986,8 @@ var workbook1 = {
           "instruction": "第1—3题：听短语，选择正确图片。每题听两次。",
           "instructionVi": "Câu 1-3: Nghe và chọn hình ảnh phù hợp với nội dung nghe được. Mỗi câu nghe hai lần。",
           "audioRange": [
-            45.21,
-            87.11
+            4.77,
+            96.99
           ],
           "example": {
             "question": "三个苹果",
@@ -8015,8 +8015,8 @@ var workbook1 = {
           "instruction": "第4—5题：听问题，选择正确回答。每题听两次。",
           "instructionVi": "Câu 4-5: Nghe câu hỏi, chọn câu trả lời đúng. Mỗi câu nghe hai lần。",
           "audioRange": [
-            143.05,
-            175.92
+            96.89,
+            190.87
           ],
           "example": {
             "question": "今天天气怎么样？",
@@ -8034,8 +8034,8 @@ var workbook1 = {
           "instruction": "第6—8题：听对话，选择最匹配的图片。每题听两次。",
           "instructionVi": "Câu 6-8: Nghe và chọn hình ảnh phù hợp nhất với hội thoại nghe được. Mỗi câu nghe hai lần。",
           "audioRange": [
-            244.76,
-            324.76
+            190.77,
+            339.97
           ],
           "example": {
             "question": "女：你好！男：你好！很高兴认识你。",
@@ -8054,8 +8054,8 @@ var workbook1 = {
           "instruction": "第9—10题：听句子和问题，选择正确答案。每题听两次。",
           "instructionVi": "Câu 9-10: Nghe và chọn đáp án đúng. Mỗi câu nghe hai lần。",
           "audioRange": [
-            404.44,
-            468.09
+            339.87,
+            468.39
           ],
           "example": {
             "question": "下午我去超市，我想买一些水果。问：说话人下午去哪里？",
@@ -9097,8 +9097,8 @@ var workbook1 = {
           "instruction": "第1—3题：听短语，选择正确图片。每题听两次。",
           "instructionVi": "Câu 1-3: Nghe và chọn hình ảnh phù hợp với nội dung nghe được. Mỗi câu nghe hai lần。",
           "audioRange": [
-            44.2,
-            83.84
+            3.76,
+            93.64
           ],
           "example": {
             "question": "三个苹果",
@@ -9126,8 +9126,8 @@ var workbook1 = {
           "instruction": "第4—5题：听问题，选择正确回答。每题听两次。",
           "instructionVi": "Câu 4-5: Nghe câu hỏi, chọn câu trả lời đúng. Mỗi câu nghe hai lần。",
           "audioRange": [
-            141.89,
-            179.15
+            93.54,
+            194.24
           ],
           "example": {
             "question": "今天天气怎么样？",
@@ -9145,8 +9145,8 @@ var workbook1 = {
           "instruction": "第6—8题：听对话，选择最匹配的图片。每题听两次。",
           "instructionVi": "Câu 6-8: Nghe và chọn hình ảnh phù hợp nhất với hội thoại nghe được. Mỗi câu nghe hai lần。",
           "audioRange": [
-            246.68,
-            333.4
+            194.14,
+            348.24
           ],
           "example": {
             "question": "女：你好！男：你好！很高兴认识你。",
@@ -9165,8 +9165,8 @@ var workbook1 = {
           "instruction": "第9—10题：听句子和问题，选择正确答案。每题听两次。",
           "instructionVi": "Câu 9-10: Nghe và chọn đáp án đúng. Mỗi câu nghe hai lần。",
           "audioRange": [
-            412.28,
-            469.75
+            348.14,
+            470.05
           ],
           "example": {
             "question": "下午我去超市，我想买一些水果。问：说话人下午去哪里？",
@@ -10247,8 +10247,8 @@ var workbook1 = {
           "instruction": "第1—3题：听短语，选择正确图片。每题听两次。",
           "instructionVi": "Câu 1-3: Nghe và chọn hình ảnh phù hợp với nội dung nghe được. Mỗi câu nghe hai lần。",
           "audioRange": [
-            43.37,
-            83.58
+            3.78,
+            93.5
           ],
           "example": {
             "question": "三个苹果",
@@ -10276,8 +10276,8 @@ var workbook1 = {
           "instruction": "第4—5题：听问题，选择正确回答。每题听两次。",
           "instructionVi": "Câu 4-5: Nghe câu hỏi, chọn câu trả lời đúng. Mỗi câu nghe hai lần。",
           "audioRange": [
-            139.78,
-            170.09
+            93.4,
+            185.01
           ],
           "example": {
             "question": "今天天气怎么样？",
@@ -10295,8 +10295,8 @@ var workbook1 = {
           "instruction": "第6—8题：听对话，选择最匹配的图片。每题听两次。",
           "instructionVi": "Câu 6-8: Nghe và chọn hình ảnh phù hợp nhất với hội thoại nghe được. Mỗi câu nghe hai lần。",
           "audioRange": [
-            238.03,
-            322.39
+            184.91,
+            337.34
           ],
           "example": {
             "question": "女：你好！男：你好！很高兴认识你。",
@@ -10315,8 +10315,8 @@ var workbook1 = {
           "instruction": "第9—10题：听句子和问题，选择正确答案。每题听两次。",
           "instructionVi": "Câu 9-10: Nghe và chọn đáp án đúng. Mỗi câu nghe hai lần。",
           "audioRange": [
-            402.33,
-            477.48
+            337.24,
+            477.78
           ],
           "example": {
             "question": "下午我去超市，我想买一些水果。问：说话人下午去哪里？",
@@ -11340,8 +11340,8 @@ var workbook1 = {
           "instruction": "第1—3题：听短语，选择正确图片。每题听两次。",
           "instructionVi": "Câu 1-3: Nghe và chọn hình ảnh phù hợp với nội dung nghe được. Mỗi câu nghe hai lần。",
           "audioRange": [
-            43.76,
-            83.68
+            3.43,
+            93.54
           ],
           "example": {
             "question": "三个苹果",
@@ -11369,8 +11369,8 @@ var workbook1 = {
           "instruction": "第4—5题：听问题，选择正确回答。每题听两次。",
           "instructionVi": "Câu 4-5: Nghe câu hỏi, chọn câu trả lời đúng. Mỗi câu nghe hai lần。",
           "audioRange": [
-            141.25,
-            172.76
+            93.44,
+            187.79
           ],
           "example": {
             "question": "今天天气怎么样？",
@@ -11388,8 +11388,8 @@ var workbook1 = {
           "instruction": "第6—8题：听对话，选择最匹配的图片。每题听两次。",
           "instructionVi": "Câu 6-8: Nghe và chọn hình ảnh phù hợp nhất với hội thoại nghe được. Mỗi câu nghe hai lần。",
           "audioRange": [
-            239.26,
-            322.23
+            187.69,
+            336.89
           ],
           "example": {
             "question": "女：你好！男：你好！很高兴认识你。",
@@ -11408,8 +11408,8 @@ var workbook1 = {
           "instruction": "第9—10题：听句子和问题，选择正确答案。每题听两次。",
           "instructionVi": "Câu 9-10: Nghe và chọn đáp án đúng. Mỗi câu nghe hai lần。",
           "audioRange": [
-            402.42,
-            468.95
+            336.79,
+            469.25
           ],
           "example": {
             "question": "下午我去超市，我想买一些水果。问：说话人下午去哪里？",
@@ -12455,8 +12455,8 @@ var workbook1 = {
           "instruction": "第1—3题：听短语，选择正确图片。每题听两次。",
           "instructionVi": "Câu 1-3: Nghe và chọn hình ảnh phù hợp với nội dung nghe được. Mỗi câu nghe hai lần。",
           "audioRange": [
-            42.77,
-            82.88
+            3.73,
+            92.91
           ],
           "example": {
             "question": "三个苹果",
@@ -12484,8 +12484,8 @@ var workbook1 = {
           "instruction": "第4—5题：听问题，选择正确回答。每题听两次。",
           "instructionVi": "Câu 4-5: Nghe câu hỏi, chọn câu trả lời đúng. Mỗi câu nghe hai lần。",
           "audioRange": [
-            138.56,
-            171.97
+            92.81,
+            187.25
           ],
           "example": {
             "question": "今天天气怎么样？",
@@ -12503,8 +12503,8 @@ var workbook1 = {
           "instruction": "第6—8题：听对话，选择最匹配的图片。每题听两次。",
           "instructionVi": "Câu 6-8: Nghe và chọn hình ảnh phù hợp nhất với hội thoại nghe được. Mỗi câu nghe hai lần。",
           "audioRange": [
-            240.54,
-            329.89
+            187.15,
+            344.85
           ],
           "example": {
             "question": "女：你好！男：你好！很高兴认识你。",
@@ -12523,8 +12523,8 @@ var workbook1 = {
           "instruction": "第9—10题：听句子和问题，选择正确答案。每题听两次。",
           "instructionVi": "Câu 9-10: Nghe và chọn đáp án đúng. Mỗi câu nghe hai lần。",
           "audioRange": [
-            409.74,
-            474.79
+            344.75,
+            475.09
           ],
           "example": {
             "question": "下午我去超市，我想买一些水果。问：说话人下午去哪里？",
@@ -13626,8 +13626,8 @@ var workbook1 = {
           "instruction": "第1—3题：听短语，选择正确图片。每题听两次。",
           "instructionVi": "Câu 1-3: Nghe và chọn hình ảnh phù hợp với nội dung nghe được. Mỗi câu nghe hai lần。",
           "audioRange": [
-            43.39,
-            82.97
+            3.56,
+            92.88
           ],
           "example": {
             "question": "三个苹果",
@@ -13655,8 +13655,8 @@ var workbook1 = {
           "instruction": "第4—5题：听问题，选择正确回答。每题听两次。",
           "instructionVi": "Câu 4-5: Nghe câu hỏi, chọn câu trả lời đúng. Mỗi câu nghe hai lần。",
           "audioRange": [
-            139.39,
-            178.0
+            92.78,
+            192.99
           ],
           "example": {
             "question": "今天天气怎么样？",
@@ -13674,8 +13674,8 @@ var workbook1 = {
           "instruction": "第6—8题：听对话，选择最匹配的图片。每题听两次。",
           "instructionVi": "Câu 6-8: Nghe và chọn hình ảnh phù hợp nhất với hội thoại nghe được. Mỗi câu nghe hai lần。",
           "audioRange": [
-            244.6,
-            342.1
+            192.89,
+            356.66
           ],
           "example": {
             "question": "女：你好！男：你好！很高兴认识你。",
@@ -13694,8 +13694,8 @@ var workbook1 = {
           "instruction": "第9—10题：听句子和问题，选择正确答案。每题听两次。",
           "instructionVi": "Câu 9-10: Nghe và chọn đáp án đúng. Mỗi câu nghe hai lần。",
           "audioRange": [
-            421.06,
-            485.82
+            356.56,
+            486.12
           ],
           "example": {
             "question": "下午我去超市，我想买一些水果。问：说话人下午去哪里？",
