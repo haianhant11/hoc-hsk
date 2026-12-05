@@ -304,7 +304,8 @@ body.hide-pinyin .example rt,body.hide-pinyin .flash-back rt{visibility:hidden}
 .scene-zh-ruby{line-height:1.85}
 .scene-zh-ruby ruby{margin:0 1px}
 ruby{ruby-align:center}
-.scene-zh-ruby rt{font-family:var(--font-ui);font-size:.34em;font-weight:600;color:var(--muted);letter-spacing:.01em}
+ruby rt{font-family:var(--font-han-sans);text-align:center}
+.scene-zh-ruby rt{font-size:.34em;font-weight:600;color:var(--muted)}
 body.hide-pinyin .scene-zh-ruby rt{visibility:hidden}
 .scene-py{font-size:1rem;line-height:1.5;margin-top:4px}
 .scene-vi{color:var(--muted);border-top:1px solid var(--line);margin-top:14px;padding-top:12px;font-size:1rem;font-style:italic}
