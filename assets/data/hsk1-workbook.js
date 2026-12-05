@@ -1870,7 +1870,7 @@ var workbook1 = {
           ],
           "answer": "C",
           "confidence": "high",
-          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: nam thanh niên mặc áo hoodie xanh, ôm sách; C: hai người đàn ông đang chào nhau, một người giơ tay; D: ảnh gia đình bốn người ngoài trời",
+          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: nam thanh niên mặc áo hoodie xanh, ôm sách; C: học sinh chào thầy giáo lớn tuổi trong lớp học; D: ảnh gia đình bốn người ngoài trời",
           "py": [
             "lǎo",
             "shī",
@@ -1913,13 +1913,13 @@ var workbook1 = {
           "pictures": [
             "assets/workbook-photos/moni-ai/moni-l4-q11-a.jpg",
             "assets/workbook-photos/moni-ai/moni-l4-q11-b.jpg",
-            "assets/workbook-photos/moni-ai/moni-l4-q11-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l4-q11-c-v2.jpg",
             "assets/workbook-photos/moni-ai/moni-l4-q11-d.jpg"
           ],
           "picAlts": [
             "A: cô gái trẻ đang đọc sách",
             "B: nam thanh niên mặc áo hoodie xanh, ôm sách",
-            "C: hai người đàn ông đang chào nhau, một người giơ tay",
+            "C: học sinh chào thầy giáo lớn tuổi trong lớp học",
             "D: ảnh gia đình bốn người ngoài trời"
           ]
         },
@@ -1936,7 +1936,7 @@ var workbook1 = {
           ],
           "answer": "D",
           "confidence": "high",
-          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: nam thanh niên mặc áo hoodie xanh, ôm sách; C: hai người đàn ông đang chào nhau, một người giơ tay; D: ảnh gia đình bốn người ngoài trời",
+          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: nam thanh niên mặc áo hoodie xanh, ôm sách; C: học sinh chào thầy giáo lớn tuổi trong lớp học; D: ảnh gia đình bốn người ngoài trời",
           "py": [
             "wǒ",
             "jiā",
@@ -1981,13 +1981,13 @@ var workbook1 = {
           "pictures": [
             "assets/workbook-photos/moni-ai/moni-l4-q11-a.jpg",
             "assets/workbook-photos/moni-ai/moni-l4-q11-b.jpg",
-            "assets/workbook-photos/moni-ai/moni-l4-q11-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l4-q11-c-v2.jpg",
             "assets/workbook-photos/moni-ai/moni-l4-q11-d.jpg"
           ],
           "picAlts": [
             "A: cô gái trẻ đang đọc sách",
             "B: nam thanh niên mặc áo hoodie xanh, ôm sách",
-            "C: hai người đàn ông đang chào nhau, một người giơ tay",
+            "C: học sinh chào thầy giáo lớn tuổi trong lớp học",
             "D: ảnh gia đình bốn người ngoài trời"
           ]
         },
@@ -2004,7 +2004,7 @@ var workbook1 = {
           ],
           "answer": "B",
           "confidence": "high",
-          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: nam thanh niên mặc áo hoodie xanh, ôm sách; C: hai người đàn ông đang chào nhau, một người giơ tay; D: ảnh gia đình bốn người ngoài trời",
+          "optionsDesc": "Bốn hình dùng chung cho câu 11-13. A: cô gái trẻ đang đọc sách; B: nam thanh niên mặc áo hoodie xanh, ôm sách; C: học sinh chào thầy giáo lớn tuổi trong lớp học; D: ảnh gia đình bốn người ngoài trời",
           "py": [
             "wǒ",
             "gē",
@@ -2049,13 +2049,13 @@ var workbook1 = {
           "pictures": [
             "assets/workbook-photos/moni-ai/moni-l4-q11-a.jpg",
             "assets/workbook-photos/moni-ai/moni-l4-q11-b.jpg",
-            "assets/workbook-photos/moni-ai/moni-l4-q11-c.jpg",
+            "assets/workbook-photos/moni-ai/moni-l4-q11-c-v2.jpg",
             "assets/workbook-photos/moni-ai/moni-l4-q11-d.jpg"
           ],
           "picAlts": [
             "A: cô gái trẻ đang đọc sách",
             "B: nam thanh niên mặc áo hoodie xanh, ôm sách",
-            "C: hai người đàn ông đang chào nhau, một người giơ tay",
+            "C: học sinh chào thầy giáo lớn tuổi trong lớp học",
             "D: ảnh gia đình bốn người ngoài trời"
           ]
         },
@@ -2177,8 +2177,8 @@ var workbook1 = {
           "confidence": "high",
           "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: được, cảm ơn!; B: anh ấy năm nay 5 tuổi; C: bạn gái của tôi; D: đúng vậy",
           "py": [
-            "ní",
-            "nér",
+            "nín",
+            "ér",
             "zi",
             "duō",
             "dà"
@@ -14410,8 +14410,8 @@ var workbook1 = {
           "optPy": [
             [
               "wǒ",
-              "nǚr",
-              ""
+              "nǚ",
+              "ér"
             ],
             [
               "shí",
@@ -14459,8 +14459,8 @@ var workbook1 = {
           "optPy": [
             [
               "wǒ",
-              "nǚr",
-              ""
+              "nǚ",
+              "ér"
             ],
             [
               "shí",
@@ -14508,8 +14508,8 @@ var workbook1 = {
           "optPy": [
             [
               "wǒ",
-              "nǚr",
-              ""
+              "nǚ",
+              "ér"
             ],
             [
               "shí",
@@ -14640,8 +14640,8 @@ var workbook1 = {
             "tiān",
             "xīng",
             "qī",
-            "tiā",
-            "nér",
+            "tiān",
+            "ér",
             "zi",
             "xiǎng",
             "qù",

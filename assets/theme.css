@@ -144,7 +144,7 @@ a.home-back{text-decoration:none}
 .lesson-btn{border:0;border-left:3px solid transparent;text-align:left;border-radius:10px;padding:10px 10px;background:transparent;color:var(--body);display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:center}
 .lesson-btn:hover{background:var(--selected)}
 .lesson-btn .n{width:34px;height:34px;border-radius:9px;background:var(--selected);display:grid;place-items:center;font-weight:800;color:var(--ink);font-size:.92rem}
-.lesson-btn span:last-child{font-weight:600;line-height:1.35;font-size:.95rem}
+.lesson-btn span:last-child{font-weight:600;line-height:1.35;font-size:.95rem;text-wrap:balance}
 .lesson-btn small{display:block;color:var(--muted);font-weight:500;margin-top:2px}
 .lesson-btn.active{background:var(--selected);border-left-color:var(--verm);color:var(--ink)}
 .lesson-btn.active .n{background:var(--ink);color:var(--surface)}
@@ -158,7 +158,7 @@ a.home-back{text-decoration:none}
 .source-line{font-size:.8rem;margin-top:10px!important}
 .source-line a{color:var(--ink);font-weight:700}
 /* ---------- 5 tab chính: cùng thứ tự, cùng vị trí ---------- */
-.maintabs{display:flex;gap:4px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:4px;margin:0 0 16px;position:sticky;top:0;z-index:6;transition:transform .25s ease}
+.maintabs{display:flex;gap:4px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:4px;margin:0 0 16px;position:sticky;top:8px;z-index:6;transition:transform .25s ease}
 .maintabs.maintabs-hidden{transform:translateY(-120%)}
 .maintab{flex:1;border:0;background:transparent;color:var(--muted);font-weight:700;border-radius:8px;padding:12px 6px;min-height:44px}
 .maintab.active{background:var(--ink);color:var(--surface)}
@@ -4124,7 +4124,9 @@ body.hide-pinyin .kk-char rt{visibility:hidden}
 .wb-fill-row{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
 .wb-input{flex:1;min-width:160px;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font:inherit;background:var(--surface)}
 .wb-input:disabled{background:var(--selected)}
+.wb-input::placeholder{color:var(--muted);opacity:.9}
 .wb-tone-row{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.wb-tone-row .wb-opt{flex:1 1 0;justify-content:center;text-align:center}
 .wb-tone-btn{border:1px solid var(--line);background:var(--surface);border-radius:10px;padding:5px 8px;cursor:pointer;font:inherit;font-size:1.5rem;line-height:1.2;font-weight:700;min-width:34px;text-align:center}
 .wb-tone-btn svg{width:18px;height:18px;display:block;margin:0 auto}
 .wb-grid-tone .wb-printed{font-size:1.1rem}
@@ -4145,7 +4147,9 @@ body.hide-pinyin .kk-char rt{visibility:hidden}
 .wb-ex .grammar-body{padding-top:6px}
 .wb-ex .grammar-body>p:first-child{margin-top:0}
 .wb-question{font-family:var(--font-han-sans);font-size:1.15rem;margin:8px 0}
-.wb-ex ruby rt{font-family:var(--font-ui);font-size:.62rem;font-weight:600;color:var(--muted)}
+.wb-ex ruby{margin:0 1px}
+.wb-ex ruby rt{font-family:var(--font-ui);font-size:.68rem;font-weight:600;color:var(--muted);letter-spacing:.01em}
+.wb-ex .wb-passage,.wb-ex .wb-question{line-height:1.95}
 .wb-picdesc{color:var(--muted);font-size:.95rem;margin:6px 0}
 .wb-note{color:var(--muted);font-size:.95rem;margin:6px 0}
 .wb-feedback{margin-top:8px;min-height:1.2em}
@@ -4184,7 +4188,7 @@ body.hide-pinyin .kk-char rt{visibility:hidden}
 .wb-example-pic img{width:100%;height:150px;object-fit:contain;display:block;border-radius:8px;background:#fff}
 .wb-example-pic figcaption{text-align:center;font-weight:800;color:var(--muted);margin-top:4px}
 .wb-example-pic.is-answer{border-color:#2E7D6B;box-shadow:0 0 0 2px rgba(46,125,107,.18)}
-.wb-example-tick{position:absolute;top:6px;right:6px;width:26px;height:26px;border-radius:50%;background:#2E7D6B;color:#fff;font-weight:900;line-height:26px;text-align:center}
+.wb-example-tick{position:absolute;top:6px;right:6px;width:26px;height:26px;border-radius:50%;background:#2E7D6B;color:#fff;font-weight:900;line-height:22px;text-align:center;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.25)}
 @media(max-width:720px){.wb-example-pics[data-count="4"]{grid-template-columns:repeat(2,minmax(0,1fr))}.wb-example-pic img{height:110px}}
 .wb-check-mini{padding:6px 10px;border-radius:8px;flex:none}
 .wb-grid .wb-input{min-width:0}
