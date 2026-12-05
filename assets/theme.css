@@ -303,6 +303,7 @@ body.hide-pinyin .example rt,body.hide-pinyin .flash-back rt{visibility:hidden}
 .scene-zh{font-family:var(--font-kai);font-size:clamp(2.2rem,3.6vw,2.7rem);font-weight:400;color:var(--ink);line-height:1.45}
 .scene-zh-ruby{line-height:1.85}
 .scene-zh-ruby ruby{margin:0 1px}
+ruby{ruby-align:center}
 .scene-zh-ruby rt{font-family:var(--font-ui);font-size:.34em;font-weight:600;color:var(--muted);letter-spacing:.01em}
 body.hide-pinyin .scene-zh-ruby rt{visibility:hidden}
 .scene-py{font-size:1rem;line-height:1.5;margin-top:4px}
