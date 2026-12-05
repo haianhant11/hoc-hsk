@@ -987,10 +987,18 @@ var WB_PART_ORD=['第一部分','第二部分','第三部分','第四部分'];
 function wbPartOrd(n){
   return WB_PART_ORD[n-1]+' · Phần '+n;
 }
-function wbExampleHTML(ex){
+function wbExampleHTML(ex,pics,alts){
   if(!ex)return '';
   let h='<div class="wb-example"><div class="wb-example-q">例如：'+esc(ex.question)+'</div>';
   if(ex.pinyin)h+='<div class="wb-example-py">'+esc(ex.pinyin)+'</div>';
+  if(pics&&pics.length===ex.options.length){
+    h+='<div class="wb-example-pics" data-count="'+pics.length+'">'+pics.map(function(src,i){
+      const L='ABCD'[i];
+      const isAns=ex.answer===L;
+      return '<figure class="wb-example-pic'+(isAns?' is-answer':'')+'"><img src="'+esc(src)+'" alt="'+esc((alts&&alts[i])||ex.options[i])+'" loading="lazy">'+(isAns?'<span class="wb-example-tick">✓</span>':'')+'<figcaption>'+L+(isAns?' ✓':'')+'</figcaption></figure>';
+    }).join('')+'</div></div>';
+    return h;
+  }
   h+='<div class="wb-example-opts">'+ex.options.map(function(o,i){
     const L='ABCD'[i];
     return '<span class="wb-example-opt"><span class="ans-num">'+L+'.</span> '+esc(o)+(ex.answer===L?'<span class="wb-ok"> ✓</span>':'')+'</span>';
@@ -1180,7 +1188,7 @@ function wbPanelHTML(l,d){
       if(sharedPics)h+=wbSharedPicsHTML(items[0].pictures,items[0].picAlts);
       else if(sharedPic)h+='<p class="wb-picdesc">'+esc(items[0].pictureDesc)+'</p>';
       h+='<button class="py-mixer-listen is-primary" data-wb-play data-src="'+wbMoniAudioSrc(d)+'" data-start="'+part.audioRange[0]+'">▶ Nghe (Câu '+lo+'-'+hi+')</button></div>';
-      h+=wbExampleHTML(part.example);
+      h+=wbExampleHTML(part.example,part.example.pictures||(sharedPics?items[0].pictures:null),part.example.picAlts||(sharedPics?items[0].picAlts:null));
       items.forEach(function(it){h+=wbMoniListenHTML(d,it,!sharedPic);});
       h+='</div>';
     });
@@ -1197,7 +1205,7 @@ function wbPanelHTML(l,d){
       if(sharedPics)h+=wbSharedPicsHTML(items[0].pictures,items[0].picAlts);
       else if(sharedDesc)h+='<p class="wb-picdesc">'+esc(items[0].optionsDesc)+'</p>';
       h+='</div>';
-      h+=wbExampleHTML(part.example);
+      h+=wbExampleHTML(part.example,part.example.pictures||(sharedPics?items[0].pictures:null),part.example.picAlts||(sharedPics?items[0].picAlts:null));
       items.forEach(function(it){h+=wbMoniReadHTML(d,it,groupBody,!sharedDesc);});
       h+='</div>';
     });
