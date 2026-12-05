@@ -1299,264 +1299,13 @@ var workbook1 = {
     ]
   },
   "4": {
-    "section": "听读练",
-    "sectionVi": "Nghe, đọc và luyện tập",
-    "audio": "h1-td-4.mp3",
-    "track": "4-2",
-    "exercises": [
-      {
-        "no": 1,
-        "type": "choose-syllable",
-        "title": "听录音，选择听到的音节。",
-        "titleVi": "Nghe ghi âm, chọn âm tiết nghe được.",
-        "cols": 4,
-        "instructionRange": [
-          4.83,
-          10.69
-        ],
-        "items": [
-          {
-            "no": 1,
-            "answer": "pā",
-            "confidence": "medium",
-            "options": [
-              "pā",
-              "bā"
-            ]
-          },
-          {
-            "no": 2,
-            "answer": "cì",
-            "confidence": "low",
-            "options": [
-              "zì",
-              "cì"
-            ]
-          },
-          {
-            "no": 3,
-            "answer": "láng",
-            "confidence": "high",
-            "options": [
-              "náng",
-              "láng"
-            ]
-          },
-          {
-            "no": 4,
-            "answer": "jǔ",
-            "confidence": "medium",
-            "options": [
-              "jǔ",
-              "qǔ"
-            ]
-          },
-          {
-            "no": 5,
-            "answer": "mén",
-            "confidence": "medium",
-            "options": [
-              "mén",
-              "méng"
-            ]
-          },
-          {
-            "no": 6,
-            "answer": "rù",
-            "confidence": "medium",
-            "options": [
-              "rù",
-              "lù"
-            ]
-          },
-          {
-            "no": 7,
-            "answer": "kè",
-            "confidence": "medium",
-            "options": [
-              "kè",
-              "rè"
-            ]
-          },
-          {
-            "no": 8,
-            "answer": "qǐng",
-            "confidence": "medium",
-            "options": [
-              "qǐn",
-              "qǐng"
-            ]
-          }
-        ]
-      },
-      {
-        "no": 2,
-        "type": "read-aloud",
-        "title": "听录音，先跟读。注意三声变调。",
-        "titleVi": "Nghe ghi âm, nhắc lại. Chú ý biến điệu của thanh 3.",
-        "cols": 4,
-        "audioRange": [
-          70.8,
-          137.95
-        ],
-        "items": [
-          {
-            "no": 1,
-            "text": "nǐ hǎo"
-          },
-          {
-            "no": 2,
-            "text": "kěyǐ"
-          },
-          {
-            "no": 3,
-            "text": "nǎlǐ"
-          },
-          {
-            "no": 4,
-            "text": "shuǐguǒ"
-          },
-          {
-            "no": 5,
-            "text": "shǒubiǎo"
-          },
-          {
-            "no": 6,
-            "text": "suǒyǐ"
-          },
-          {
-            "no": 7,
-            "text": "pěngchǎng"
-          },
-          {
-            "no": 8,
-            "text": "hǎojiǔ"
-          },
-          {
-            "no": 9,
-            "text": "wǎndiǎn"
-          },
-          {
-            "no": 10,
-            "text": "liǎojiě"
-          },
-          {
-            "no": 11,
-            "text": "xǐzǎo"
-          },
-          {
-            "no": 12,
-            "text": "zhǐyǒu"
-          }
-        ]
-      },
-      {
-        "no": 3,
-        "type": "read-aloud",
-        "title": "听录音，先跟读。注意轻声发音。",
-        "titleVi": "Nghe ghi âm, nhắc lại. Chú ý cách phát âm thanh nhẹ.",
-        "cols": 4,
-        "audioRange": [
-          151.25,
-          186.28
-        ],
-        "items": [
-          {
-            "no": 1,
-            "text": "bāozi"
-          },
-          {
-            "no": 2,
-            "text": "xièxie"
-          },
-          {
-            "no": 3,
-            "text": "piányi"
-          },
-          {
-            "no": 4,
-            "text": "dìdi"
-          },
-          {
-            "no": 5,
-            "text": "piàoliang"
-          },
-          {
-            "no": 6,
-            "text": "méi guānxi"
-          },
-          {
-            "no": 7,
-            "text": "duìbuqǐ"
-          },
-          {
-            "no": 8,
-            "text": "rènshi"
-          }
-        ]
-      },
-      {
-        "no": 4,
-        "type": "distinguish",
-        "title": "听录音，分辨轻声与非轻声，再跟读。",
-        "titleVi": "Nghe ghi âm, phân biệt thanh nhẹ và thanh điệu khác, sau đó nhắc lại.",
-        "cols": 3,
-        "instructionRange": [
-          189.87,
-          197.66
-        ],
-        "items": [
-          {
-            "no": 1,
-            "pair": [
-              "Sūnzǐ",
-              "sūnzi"
-            ]
-          },
-          {
-            "no": 2,
-            "pair": [
-              "dōngxī",
-              "dōngxi"
-            ]
-          },
-          {
-            "no": 3,
-            "pair": [
-              "yùnqì",
-              "yùnqi"
-            ]
-          },
-          {
-            "no": 4,
-            "pair": [
-              "Lǎozǐ",
-              "lǎozi"
-            ]
-          },
-          {
-            "no": 5,
-            "pair": [
-              "dìfāng",
-              "dìfang"
-            ],
-            "note": "Sách in cả hai đều là dìfang; chỉ khác nhau ở thanh điệu (fāng đủ thanh rồi đến fang thanh nhẹ)."
-          },
-          {
-            "no": 6,
-            "pair": [
-              "mǎmǎhūhū",
-              "mǎhu"
-            ]
-          }
-        ]
-      }
-    ],
+    "section": "模拟测练",
+    "sectionVi": "Luyện tập mô phỏng kiểm tra",
+    "audio": "h1-mn-4.mp3",
     "listening": {
       "part": "一、听力",
       "partVi": "Phần nghe",
       "track": "4-3",
-      "audio": "h1-mn-4.mp3",
       "parts": [
         {
           "partNo": 1,
@@ -1574,7 +1323,17 @@ var workbook1 = {
               "笔记本电脑",
               "三个苹果"
             ],
-            "answer": "C"
+            "answer": "C",
+            "pictures": [
+              "assets/workbook-photos/moni-ai/moni-ex1-a.jpg",
+              "assets/workbook-photos/moni-ai/moni-ex1-b.jpg",
+              "assets/workbook-photos/moni-ai/moni-ex1-c.jpg"
+            ],
+            "picAlts": [
+              "A: một chồng sách",
+              "B: máy tính xách tay",
+              "C: ba quả táo đỏ"
+            ]
           }
         },
         {
@@ -2638,192 +2397,13 @@ var workbook1 = {
     }
   },
   "5": {
-    "section": "听读练",
-    "sectionVi": "Nghe, đọc và luyện tập",
-    "audio": "h1-td-5.mp3",
-    "track": "5-2",
-    "exercises": [
-      {
-        "no": 1,
-        "type": "choose-syllable",
-        "title": "听录音，选择听到的音节。",
-        "titleVi": "Nghe ghi âm, chọn âm tiết nghe được.",
-        "cols": 4,
-        "instructionRange": [
-          5.57,
-          11.75
-        ],
-        "items": [
-          {
-            "no": 1,
-            "answer": "gē",
-            "confidence": "medium",
-            "options": [
-              "gē",
-              "kē"
-            ]
-          },
-          {
-            "no": 2,
-            "answer": "qiāng",
-            "confidence": "high",
-            "options": [
-              "jiāng",
-              "qiāng"
-            ]
-          },
-          {
-            "no": 3,
-            "answer": "sóng",
-            "confidence": "high",
-            "options": [
-              "cóng",
-              "sóng"
-            ]
-          },
-          {
-            "no": 4,
-            "answer": "nìng",
-            "confidence": "medium",
-            "options": [
-              "nìng",
-              "lìng"
-            ]
-          },
-          {
-            "no": 5,
-            "answer": "jiǎ",
-            "confidence": "medium",
-            "options": [
-              "jiǎ",
-              "xiǎ"
-            ]
-          },
-          {
-            "no": 6,
-            "answer": "cuàn",
-            "confidence": "low",
-            "options": [
-              "zuàn",
-              "cuàn"
-            ]
-          },
-          {
-            "no": 7,
-            "answer": "tōu",
-            "confidence": "high",
-            "options": [
-              "tōu",
-              "gōu"
-            ]
-          },
-          {
-            "no": 8,
-            "answer": "shí",
-            "confidence": "medium",
-            "options": [
-              "zhí",
-              "shí"
-            ]
-          }
-        ]
-      },
-      {
-        "no": 2,
-        "type": "read-aloud",
-        "title": "听录音，先跟读。注意“不”的变调。",
-        "titleVi": "Nghe ghi âm, nhắc lại. Chú ý biến điệu của “不”.",
-        "cols": 4,
-        "audioRange": [
-          73.25,
-          124.07
-        ],
-        "items": [
-          {
-            "no": 1,
-            "text": "búyào"
-          },
-          {
-            "no": 2,
-            "text": "bú kèqi"
-          },
-          {
-            "no": 3,
-            "text": "bù hē"
-          },
-          {
-            "no": 4,
-            "text": "bù lái"
-          },
-          {
-            "no": 5,
-            "text": "bù lèng"
-          },
-          {
-            "no": 6,
-            "text": "bù zhīdào"
-          },
-          {
-            "no": 7,
-            "text": "bù xuéxí"
-          },
-          {
-            "no": 8,
-            "text": "bù hǎotīng"
-          }
-        ]
-      },
-      {
-        "no": 3,
-        "type": "read-aloud",
-        "title": "听录音，先跟读。注意“一”的变调。",
-        "titleVi": "Nghe ghi âm, nhắc lại. Chú ý biến điệu của “一”.",
-        "cols": 4,
-        "audioRange": [
-          139.91,
-          180.57
-        ],
-        "items": [
-          {
-            "no": 1,
-            "text": "yìtiān"
-          },
-          {
-            "no": 2,
-            "text": "yí yuàn"
-          },
-          {
-            "no": 3,
-            "text": "yìdiǎnr"
-          },
-          {
-            "no": 4,
-            "text": "yíbàn"
-          },
-          {
-            "no": 5,
-            "text": "yì chē"
-          },
-          {
-            "no": 6,
-            "text": "yí rén"
-          },
-          {
-            "no": 7,
-            "text": "yí wàn"
-          },
-          {
-            "no": 8,
-            "text": "yíxià"
-          }
-        ]
-      }
-    ],
+    "section": "模拟测练",
+    "sectionVi": "Luyện tập mô phỏng kiểm tra",
+    "audio": "h1-mn-5.mp3",
     "listening": {
       "part": "一、听力",
       "partVi": "Phần nghe",
       "track": "5-3",
-      "audio": "h1-mn-5.mp3",
       "parts": [
         {
           "partNo": 1,
@@ -2841,7 +2421,17 @@ var workbook1 = {
               "笔记本电脑",
               "三个苹果"
             ],
-            "answer": "C"
+            "answer": "C",
+            "pictures": [
+              "assets/workbook-photos/moni-ai/moni-ex1-a.jpg",
+              "assets/workbook-photos/moni-ai/moni-ex1-b.jpg",
+              "assets/workbook-photos/moni-ai/moni-ex1-c.jpg"
+            ],
+            "picAlts": [
+              "A: một chồng sách",
+              "B: máy tính xách tay",
+              "C: ba quả táo đỏ"
+            ]
           }
         },
         {
@@ -3901,139 +3491,13 @@ var workbook1 = {
     }
   },
   "6": {
-    "section": "听读练",
-    "sectionVi": "Nghe, đọc và luyện tập",
-    "audio": "h1-td-6.mp3",
-    "track": "6-2",
-    "exercises": [
-      {
-        "no": 1,
-        "type": "choose-word",
-        "title": "听录音，选择听到的双音节。",
-        "titleVi": "Nghe ghi âm, chọn từ hai âm tiết nghe được.",
-        "cols": 3,
-        "instructionRange": [
-          5.39,
-          11.78
-        ],
-        "items": [
-          {
-            "no": 1,
-            "answer": "nàbiān",
-            "confidence": "high",
-            "options": [
-              "nà piàn",
-              "nàbiān"
-            ]
-          },
-          {
-            "no": 2,
-            "answer": "dōngxi",
-            "confidence": "medium",
-            "options": [
-              "dōngxi",
-              "dōngxī"
-            ]
-          },
-          {
-            "no": 3,
-            "answer": "chāoshì",
-            "confidence": "high",
-            "options": [
-              "chāoshì",
-              "cháoshì"
-            ]
-          },
-          {
-            "no": 4,
-            "answer": "wǎnfàn",
-            "confidence": "medium",
-            "options": [
-              "wǎnfàn",
-              "wǎnfēng"
-            ]
-          },
-          {
-            "no": 5,
-            "answer": "shǒujī",
-            "confidence": "medium",
-            "options": [
-              "shǒujī",
-              "shǒujì"
-            ]
-          },
-          {
-            "no": 6,
-            "answer": "diànhuà",
-            "confidence": "high",
-            "options": [
-              "diànhuà",
-              "biànhuà"
-            ]
-          }
-        ]
-      },
-      {
-        "no": 2,
-        "type": "distinguish",
-        "title": "听录音，分辨儿化与非儿化发音的不同，再跟读。",
-        "titleVi": "Nghe ghi âm, phân biệt sự khác nhau giữa phát âm 儿化 và không 儿化, sau đó nhắc lại.",
-        "cols": 3,
-        "instructionRange": [
-          52.6,
-          61.14
-        ],
-        "items": [
-          {
-            "no": 1,
-            "pair": [
-              "nà",
-              "nàr"
-            ]
-          },
-          {
-            "no": 2,
-            "pair": [
-              "cí",
-              "cír"
-            ]
-          },
-          {
-            "no": 3,
-            "pair": [
-              "huàr",
-              "huà"
-            ]
-          },
-          {
-            "no": 4,
-            "pair": [
-              "yíkuàir",
-              "yí kuài"
-            ]
-          },
-          {
-            "no": 5,
-            "pair": [
-              "jiàyóu",
-              "jiàyóur"
-            ]
-          },
-          {
-            "no": 6,
-            "pair": [
-              "chàng gēr",
-              "chàng gē"
-            ]
-          }
-        ]
-      }
-    ],
+    "section": "模拟测练",
+    "sectionVi": "Luyện tập mô phỏng kiểm tra",
+    "audio": "h1-mn-6.mp3",
     "listening": {
       "part": "一、听力",
       "partVi": "Phần nghe",
       "track": "6-3",
-      "audio": "h1-mn-6.mp3",
       "parts": [
         {
           "partNo": 1,
@@ -4051,7 +3515,17 @@ var workbook1 = {
               "笔记本电脑",
               "三个苹果"
             ],
-            "answer": "C"
+            "answer": "C",
+            "pictures": [
+              "assets/workbook-photos/moni-ai/moni-ex1-a.jpg",
+              "assets/workbook-photos/moni-ai/moni-ex1-b.jpg",
+              "assets/workbook-photos/moni-ai/moni-ex1-c.jpg"
+            ],
+            "picAlts": [
+              "A: một chồng sách",
+              "B: máy tính xách tay",
+              "C: ba quả táo đỏ"
+            ]
           }
         },
         {
@@ -5139,7 +4613,17 @@ var workbook1 = {
               "笔记本电脑",
               "三个苹果"
             ],
-            "answer": "C"
+            "answer": "C",
+            "pictures": [
+              "assets/workbook-photos/moni-ai/moni-ex1-a.jpg",
+              "assets/workbook-photos/moni-ai/moni-ex1-b.jpg",
+              "assets/workbook-photos/moni-ai/moni-ex1-c.jpg"
+            ],
+            "picAlts": [
+              "A: một chồng sách",
+              "B: máy tính xách tay",
+              "C: ba quả táo đỏ"
+            ]
           }
         },
         {
@@ -6245,7 +5729,17 @@ var workbook1 = {
               "笔记本电脑",
               "三个苹果"
             ],
-            "answer": "C"
+            "answer": "C",
+            "pictures": [
+              "assets/workbook-photos/moni-ai/moni-ex1-a.jpg",
+              "assets/workbook-photos/moni-ai/moni-ex1-b.jpg",
+              "assets/workbook-photos/moni-ai/moni-ex1-c.jpg"
+            ],
+            "picAlts": [
+              "A: một chồng sách",
+              "B: máy tính xách tay",
+              "C: ba quả táo đỏ"
+            ]
           }
         },
         {
@@ -7376,7 +6870,17 @@ var workbook1 = {
               "笔记本电脑",
               "三个苹果"
             ],
-            "answer": "C"
+            "answer": "C",
+            "pictures": [
+              "assets/workbook-photos/moni-ai/moni-ex1-a.jpg",
+              "assets/workbook-photos/moni-ai/moni-ex1-b.jpg",
+              "assets/workbook-photos/moni-ai/moni-ex1-c.jpg"
+            ],
+            "picAlts": [
+              "A: một chồng sách",
+              "B: máy tính xách tay",
+              "C: ba quả táo đỏ"
+            ]
           }
         },
         {
@@ -8493,7 +7997,17 @@ var workbook1 = {
               "笔记本电脑",
               "三个苹果"
             ],
-            "answer": "C"
+            "answer": "C",
+            "pictures": [
+              "assets/workbook-photos/moni-ai/moni-ex1-a.jpg",
+              "assets/workbook-photos/moni-ai/moni-ex1-b.jpg",
+              "assets/workbook-photos/moni-ai/moni-ex1-c.jpg"
+            ],
+            "picAlts": [
+              "A: một chồng sách",
+              "B: máy tính xách tay",
+              "C: ba quả táo đỏ"
+            ]
           }
         },
         {
@@ -9594,7 +9108,17 @@ var workbook1 = {
               "笔记本电脑",
               "三个苹果"
             ],
-            "answer": "C"
+            "answer": "C",
+            "pictures": [
+              "assets/workbook-photos/moni-ai/moni-ex1-a.jpg",
+              "assets/workbook-photos/moni-ai/moni-ex1-b.jpg",
+              "assets/workbook-photos/moni-ai/moni-ex1-c.jpg"
+            ],
+            "picAlts": [
+              "A: một chồng sách",
+              "B: máy tính xách tay",
+              "C: ba quả táo đỏ"
+            ]
           }
         },
         {
@@ -10734,7 +10258,17 @@ var workbook1 = {
               "笔记本电脑",
               "三个苹果"
             ],
-            "answer": "C"
+            "answer": "C",
+            "pictures": [
+              "assets/workbook-photos/moni-ai/moni-ex1-a.jpg",
+              "assets/workbook-photos/moni-ai/moni-ex1-b.jpg",
+              "assets/workbook-photos/moni-ai/moni-ex1-c.jpg"
+            ],
+            "picAlts": [
+              "A: một chồng sách",
+              "B: máy tính xách tay",
+              "C: ba quả táo đỏ"
+            ]
           }
         },
         {
@@ -11817,7 +11351,17 @@ var workbook1 = {
               "笔记本电脑",
               "三个苹果"
             ],
-            "answer": "C"
+            "answer": "C",
+            "pictures": [
+              "assets/workbook-photos/moni-ai/moni-ex1-a.jpg",
+              "assets/workbook-photos/moni-ai/moni-ex1-b.jpg",
+              "assets/workbook-photos/moni-ai/moni-ex1-c.jpg"
+            ],
+            "picAlts": [
+              "A: một chồng sách",
+              "B: máy tính xách tay",
+              "C: ba quả táo đỏ"
+            ]
           }
         },
         {
@@ -12922,7 +12466,17 @@ var workbook1 = {
               "笔记本电脑",
               "三个苹果"
             ],
-            "answer": "C"
+            "answer": "C",
+            "pictures": [
+              "assets/workbook-photos/moni-ai/moni-ex1-a.jpg",
+              "assets/workbook-photos/moni-ai/moni-ex1-b.jpg",
+              "assets/workbook-photos/moni-ai/moni-ex1-c.jpg"
+            ],
+            "picAlts": [
+              "A: một chồng sách",
+              "B: máy tính xách tay",
+              "C: ba quả táo đỏ"
+            ]
           }
         },
         {
@@ -14083,7 +13637,17 @@ var workbook1 = {
               "笔记本电脑",
               "三个苹果"
             ],
-            "answer": "C"
+            "answer": "C",
+            "pictures": [
+              "assets/workbook-photos/moni-ai/moni-ex1-a.jpg",
+              "assets/workbook-photos/moni-ai/moni-ex1-b.jpg",
+              "assets/workbook-photos/moni-ai/moni-ex1-c.jpg"
+            ],
+            "picAlts": [
+              "A: một chồng sách",
+              "B: máy tính xách tay",
+              "C: ba quả táo đỏ"
+            ]
           }
         },
         {
