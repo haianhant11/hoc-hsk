@@ -2,11 +2,6 @@
    Frontend chỉ gửi kết quả thô (số đúng / tổng số); số điểm luôn do server tính ở đây.
    - practice / quiz / srs: tối đa 30 điểm theo tỉ lệ đúng, cộng theo cơ chế "kỷ lục bài"
      (chỉ thưởng phần vượt điểm cao nhất từng đạt của chính bài đó, chống farm).
-   - workbook: điểm thô bằng đúng số câu đúng (44/45 → +44), CHỈ CỘNG LẦN ĐẦU
-     (làm lại bài đó không cộng nữa, kể cả khi được cao hơn). Chặn chính ở
-     frontend (LB.award kiểm tra kỷ lục local trước khi gửi); server không có
-     RPC đọc kỷ lục theo bài nên vẫn dùng award_best làm lưới chặn sau — lần
-     gửi nào lọt qua cũng chỉ được phần vượt kỷ lục, không farm lại điểm cũ.
    - game: tối đa 20 điểm/ván theo tỉ lệ đúng, trần 200 điểm cho mỗi game mỗi ngày.
    FIX 3 (ii): activityId phải khớp whitelist theo từng activityType (isValidActivityId).
    Trước đây chỉ kiểm tra định dạng chung nên attacker bịa activityId mới là có thêm
@@ -17,11 +12,15 @@
 'use strict';
 
 const POLICY = {
+  /* workbook (Sách bài tập): điểm thô bằng đúng số câu đúng, không quy đổi theo max.
+     Client chặn 'once' theo trình duyệt; server award_best là lưới chặn (chỉ thưởng
+     phần vượt kỷ lục của chính bài đó). Thiếu rule này thì score.js trả 400
+     invalid_type và không ai được cộng điểm sách bài tập (lỗi phát hiện 05/12/2026). */
+  workbook: { mode: 'best', dbType: 'practice' },
   practice: { max: 30, mode: 'best' },
   quiz: { max: 30, mode: 'best' },
   srs: { max: 30, mode: 'best' },
   grammar: { max: 20, mode: 'best', dbType: 'practice' },
-  workbook: { mode: 'once', dbType: 'practice' },
   game: { max: 20, mode: 'capped', dailyCap: 200 }
 };
 
@@ -31,7 +30,7 @@ function computePoints(activityType, correct, total) {
   if (typeof correct !== 'number' || typeof total !== 'number') return null;
   if (!Number.isFinite(correct) || !Number.isFinite(total)) return null;
   if (total < 1 || total > 500 || correct < 0 || correct > total) return null;
-  if (rule.mode === 'once') return correct;
+  if (activityType === 'workbook') return correct;
   return Math.round(rule.max * correct / total);
 }
 
@@ -54,9 +53,6 @@ function normalizeName(raw) {
      /on-tap theo ngày (assets/custom-review.js:959). Cả hai đều gửi type 'srs'.
    - grammar: bài tập đặt câu, gi = chỉ số chủ điểm trong bài, pi = 0/1
      (engine.js:1105 submitGrammarPractice qua grKey ở engine.js:329).
-   - workbook: sách bài tập theo bài (engine.js: wbCheckAll) — điểm thô bằng
-     đúng số câu đúng, CHỈ LẦN ĐẦU, id 'workbook:<course>:<num>'
-     (course theo lbCourseKey).
    - game: đúng 5 game có thật (engine.js:459 game-fall, :639 game-tower,
      :1038 game-cannon, :1049 game-tone, :1080 game-karaoke). Không có game nào
      khác; thêm game mới ở frontend thì PHẢI thêm tên vào đây trước khi live.
@@ -65,6 +61,9 @@ const COURSE_RE = '(?:hsk1|hsk2|hsk3|hsk4-thuong|hsk4-ha)';
 const NUM_RE = '(?:[1-9][0-9]?)';
 const DATE_RE = '(?:\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12][0-9]|3[01]))';
 const ACTIVITY_PATTERNS = {
+  workbook: [
+    new RegExp('^workbook:hsk1:' + NUM_RE + '$')
+  ],
   practice: [
     new RegExp('^(?:dictation|fill):' + COURSE_RE + ':' + NUM_RE + '$'),
     new RegExp('^write:' + COURSE_RE + ':' + NUM_RE + ':\\d{1,3}$')
@@ -78,9 +77,6 @@ const ACTIVITY_PATTERNS = {
   ],
   grammar: [
     new RegExp('^grammar:' + COURSE_RE + ':' + NUM_RE + ':\\d{1,2}:\\d$')
-  ],
-  workbook: [
-    new RegExp('^workbook:' + COURSE_RE + ':' + NUM_RE + '$')
   ],
   game: [
     new RegExp('^game-(?:fall|tower|cannon|tone|karaoke)$')
