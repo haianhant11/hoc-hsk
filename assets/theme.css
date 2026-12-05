@@ -296,12 +296,12 @@ body.hide-pinyin .example rt,body.hide-pinyin .flash-back rt{visibility:hidden}
 .fulltext-page .fulltext-name-b{background:rgba(185,138,47,.14);color:var(--warn)}
 .fulltext-page .fulltext-name-c{background:rgba(165,68,50,.12);color:var(--verm)}
 @media(max-width:720px){.fulltext-page{padding:12px 18px}.fulltext-page .fulltext-line{flex-direction:column;gap:2px}.fulltext-page .fulltext-speaker{min-width:0}.fulltext-page .fulltext-line:nth-of-type(even){margin-left:-18px;margin-right:-18px;padding-left:18px;padding-right:18px}.fulltext-page .fulltext-line,.fulltext-page .fulltext-para{font-size:1.3rem}}
-.scene-ava .sname{font-weight:800;margin-top:7px;color:var(--ink);font-family:var(--font-han)}
+.scene-ava .sname{font-weight:400;font-size:1.2rem;margin-top:7px;color:var(--ink);font-family:var(--font-kai)}
 .scene-ava .spy{font-size:.76rem;color:var(--muted)}
 .scene-card{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:24px 26px;min-height:230px;display:flex;flex-direction:column;justify-content:center}
-.scene-speaker{font-weight:800;color:var(--ink);font-size:.95rem;margin-bottom:8px}
-.scene-zh{font-family:var(--font-han);font-size:clamp(1.5rem,2.5vw,1.75rem);font-weight:700;color:var(--ink);line-height:1.5}
-.scene-py{font-size:1rem;line-height:1.5;margin-top:4px}
+.scene-speaker{font-weight:400;color:var(--ink);font-size:1.3rem;margin-bottom:8px;font-family:var(--font-kai)}
+.scene-zh{font-family:var(--font-kai);font-size:clamp(2.2rem,3.6vw,2.7rem);font-weight:400;color:var(--ink);line-height:1.45}
+.scene-py{font-family:var(--font-kai);font-size:1.5rem;line-height:1.5;margin-top:6px}
 .scene-vi{color:var(--muted);border-top:1px solid var(--line);margin-top:14px;padding-top:12px;font-size:1rem;font-style:italic}
 .scene-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;align-items:center}
 .scene-listen{border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:var(--r-control);padding:11px 16px;font-weight:700;min-height:44px}
@@ -756,7 +756,7 @@ body.hide-pinyin .example rt,body.hide-pinyin .flash-back rt{visibility:hidden}
   .scene-stage{grid-template-columns:60px minmax(0,1fr) 60px;gap:8px}
   .scene-ava .face{width:52px;height:52px;font-size:1.55rem}
   .scene-ava .spy{display:none}
-  .scene-ava .sname{font-size:.8rem}
+  .scene-ava .sname{font-size:.95rem}
   .scene-card{padding:16px;min-height:210px}
   .scene-controls{flex-wrap:wrap;justify-content:center}
   .scene-auto{order:-1;width:100%}
