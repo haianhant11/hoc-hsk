@@ -922,7 +922,7 @@
       setTimeout(function () {
         HaiYing3D.say(
           'Bảng xếp hạng',
-          'Chào mừng bạn tới <strong>Điện Vinh Danh 三甲</strong>! Hoàn thành bài tập, trò chơi và <strong>Tập viết chữ Hán ít nét sai</strong> để tích điểm vinh danh nhé!',
+          'Chào mừng bạn tới <strong>Điện Vinh Danh 三甲</strong>! Mọi hoạt động đều tích điểm: bài luyện tập, trắc nghiệm, trò chơi, sách bài tập và tập viết chữ Hán. Càng làm nhiều loại bài, điểm càng tăng nhanh nhé!',
           'cheer',
           12000
         );
@@ -1009,7 +1009,7 @@
           '<span class="lb-me-rank">' + rankText(me) + '</span>' +
         '</div>' +
         (gap ? '<p class="lb-me-gap">' + esc(gap) + '</p>' : '') +
-        '<p class="lb-me-note">Điểm được cộng tự động khi bạn hoàn thành bài luyện tập, trắc nghiệm, các ván game và tập viết chữ Hán ít nét sai (+1 đến +3 điểm/từ).</p>';
+        '<p class="lb-me-note">Mọi hoạt động đều được cộng điểm tự động: bài luyện tập và trắc nghiệm tối đa 30 điểm/bài, mỗi ván game tối đa 20 điểm, sách bài tập cộng đúng số câu đúng, tập viết chữ Hán ít nét sai cộng thêm 1 đến 3 điểm/từ. Làm càng nhiều loại bài, điểm càng tăng nhanh.</p>';
 
     }
 
