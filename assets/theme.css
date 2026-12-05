@@ -301,6 +301,10 @@ body.hide-pinyin .example rt,body.hide-pinyin .flash-back rt{visibility:hidden}
 .scene-card{background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:24px 26px;min-height:230px;display:flex;flex-direction:column;justify-content:center}
 .scene-speaker{font-weight:800;color:var(--ink);font-size:.95rem;margin-bottom:8px}
 .scene-zh{font-family:var(--font-kai);font-size:clamp(2.2rem,3.6vw,2.7rem);font-weight:400;color:var(--ink);line-height:1.45}
+.scene-zh-ruby{line-height:1.85}
+.scene-zh-ruby ruby{margin:0 1px}
+.scene-zh-ruby rt{font-family:var(--font-ui);font-size:.34em;font-weight:600;color:var(--muted);letter-spacing:.01em}
+body.hide-pinyin .scene-zh-ruby rt{visibility:hidden}
 .scene-py{font-size:1rem;line-height:1.5;margin-top:4px}
 .scene-vi{color:var(--muted);border-top:1px solid var(--line);margin-top:14px;padding-top:12px;font-size:1rem;font-style:italic}
 .scene-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;align-items:center}
