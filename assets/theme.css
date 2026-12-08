@@ -4239,3 +4239,32 @@ body.hide-pinyin .kk-char rt{visibility:hidden}
   .exam-desktop{display:none!important}
   .exam-mobile-block{display:block}
 }
+
+
+/* ===== Card Phân tích & Mẹo nhớ chữ Hán (chỉ HSK 3 & HSK 4) ===== */
+.v-memo{margin-top:20px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;box-shadow:var(--shadow)}
+.v-memo-head{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.v-memo-title{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:1rem;color:var(--ink)}
+.v-memo-ico{width:28px;height:28px;border-radius:8px;background:var(--ink);color:var(--surface);font-family:var(--font-kai);font-size:.95rem;display:inline-grid;place-items:center;flex:none}
+.v-memo-hv{background:var(--selected);border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:.82rem;color:var(--muted);font-weight:600}
+.v-memo-hv strong{color:var(--verm);font-weight:800}
+.v-memo-story{background:var(--selected);border:1px solid var(--line);border-left:3px solid var(--verm);border-radius:10px;padding:11px 13px;margin-bottom:14px}
+.v-memo-lbl{display:block;font-size:.72rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--verm);margin-bottom:4px}
+.v-memo-story p{margin:0;color:var(--ink);font-size:.95rem;line-height:1.65}
+.v-memo-han{display:inline-block;font-family:var(--font-kai);font-size:1.12em;line-height:1.15;padding:1px 5px;margin:0 1px;border-radius:6px;background:var(--surface);border:1px solid var(--line);color:var(--verm);font-weight:700}
+.v-memo-chars{display:grid;gap:10px}
+.v-memo-row{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:start;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.v-memo-glyph{display:flex;flex-direction:column;align-items:center;gap:3px}
+.v-memo-big{font-family:var(--font-kai);font-size:2.2rem;line-height:1.05;color:var(--ink)}
+.v-memo-chv{font-size:.7rem;font-weight:800;letter-spacing:.03em;color:var(--verm);text-align:center}
+.v-memo-detail{min-width:0}
+.v-memo-parts{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.v-memo-part{display:inline-flex;align-items:center;gap:5px;padding:3px 8px;border-radius:8px;background:var(--surface);border:1px solid var(--line);font-size:.84rem}
+.v-memo-comp{font-family:var(--font-kai);font-size:1.15rem;color:var(--ink);line-height:1}
+.v-memo-cdesc{color:var(--body);font-weight:600;font-size:.82rem}
+.v-memo-plus{color:var(--muted);font-weight:800;font-size:.88rem}
+.v-memo-cstory{margin:7px 0 0;font-size:.88rem;line-height:1.55;color:var(--body)}
+@media(max-width:560px){
+  .v-memo-row{grid-template-columns:52px minmax(0,1fr);gap:10px;padding:9px 10px}
+  .v-memo-big{font-size:1.85rem}
+}

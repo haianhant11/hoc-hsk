@@ -136,6 +136,25 @@ function lbPracticeCheck(){if(!window.LB)return;const num=lessons[activeLesson].
 function lbQuizCheck(num){if(!window.LB)return;const data=currentLevel===1?(typeof textQuiz1!=="undefined"?textQuiz1[num]:null):currentLevel===2?(typeof textQuiz2!=="undefined"?textQuiz2[num]:null):currentLevel===3?(typeof textQuiz3!=="undefined"?textQuiz3[num]:null):(typeof textQuiz4!=="undefined")?textQuiz4[num]:(typeof textQuizX!=="undefined")?textQuizX[num]:null;if(!data)return;let total=0,correct=0,answered=0;data.forEach((scene,si)=>scene.qs.forEach((q,qi)=>{total++;const a=mcqAnswers[num+'-'+si+'-'+qi];if(a!==undefined){answered++;if(a===q.answer)correct++}}));if(total>0&&answered>=total)lbAwardOnce('quiz','quiz:'+lbCourseKey()+':'+num,correct,total)}
 function srsPracticeCheck(){if(typeof Streak==="undefined")return;const cnt=o=>{let n=0;for(const k in o){const r=o[k];if(r&&(r.correct||(r.typed&&String(r.typed).trim())))n++}return n};const n=Math.max(cnt(dictationResults),cnt(fillResults));if(n>=1)Streak.notePractice(n)}
 function srsCtaHTML(){if(typeof SRS==="undefined")return "";const n=SRS.dueCount();return n?`<div class="srs-cta"><span>Hiện có <strong>${n}</strong> từ cần ôn</span><a class="action" href="/on-tap">Ôn các từ này</a></div>`:""}
+function highlightMemoText(t){
+  return esc(t).replace(/([\u2E80-\u2EFF\u2F00-\u2FDF\u3400-\u4DBF\u4E00-\u9FFF]+)/g,'<span class="v-memo-han">$1</span>');
+}
+function vocabMemoHTML(v){
+  if((currentLevel!==3&&currentLevel!==4&&currentLevel!=='4x')||typeof HSK34_MEMO==='undefined'||!HSK34_MEMO||!v||!v.word)return '';
+  const hanChars=[];
+  for(const ch of v.word){if(/[\u4e00-\u9fff]/.test(ch)&&!hanChars.includes(ch))hanChars.push(ch);}
+  const wm=HSK34_MEMO.words&&HSK34_MEMO.words[v.word];
+  const cList=hanChars.map(ch=>({ch,d:HSK34_MEMO.chars&&HSK34_MEMO.chars[ch]})).filter(x=>x.d);
+  if(!wm&&!cList.length)return '';
+  const hvBadge=(wm&&wm.hv)||(!wm&&cList.length===1?cList[0].d.hv:'');
+  const mainStory=(wm&&wm.s)||(!wm&&cList.length===1?cList[0].d.s:'');
+  const rowsHTML=cList.map(({ch,d})=>{
+    const partsHTML=(d.p||[]).map(([comp,desc])=>`<span class="v-memo-part"><span class="v-memo-comp">${esc(comp)}</span><span class="v-memo-cdesc">${esc(desc)}</span></span>`).join('<span class="v-memo-plus">+</span>');
+    const cStoryHTML=(wm||cList.length>1)&&d.s?`<p class="v-memo-cstory">${highlightMemoText(d.s)}</p>`:'';
+    return `<div class="v-memo-row"><div class="v-memo-glyph"><span class="v-memo-big">${esc(ch)}</span>${d.hv?`<span class="v-memo-chv">${esc(d.hv)}</span>`:''}</div><div class="v-memo-detail"><div class="v-memo-parts">${partsHTML}</div>${cStoryHTML}</div></div>`;
+  }).join('');
+  return `<section class="v-memo" aria-label="Phân tích và mẹo nhớ chữ Hán"><div class="v-memo-head"><div class="v-memo-title"><span class="v-memo-ico" aria-hidden="true">拆</span><span>Phân tích &amp; Mẹo nhớ</span></div>${hvBadge?`<span class="v-memo-hv">Hán-Việt: <strong>${esc(hvBadge)}</strong></span>`:''}</div>${mainStory?`<div class="v-memo-story"><span class="v-memo-lbl">Mẹo nhớ nhanh</span><p>${highlightMemoText(mainStory)}</p></div>`:''}<div class="v-memo-chars">${rowsHTML}</div></section>`;
+}
 function renderVocabFocus(l){
   const groups=vocabGroupsCur();
   const g=Math.min(groups.length-1,Math.max(0,vFocus.g));const idxs=groups[g];
@@ -154,6 +173,7 @@ function renderVocabFocus(l){
     +card
     +`<div class="v-write"><div class="group-title">Luyện viết chữ Hán</div><div class="v-seg" role="group" aria-label="Chế độ luyện viết"><button class="v-seg-btn" id="vWriteBtn" aria-pressed="false">`+V_ICON_LIST+`<span>Thứ tự nét</span></button><button class="v-seg-btn" id="vQuizBtn" aria-pressed="false">`+V_ICON_PENCIL+`<span>Tập viết</span></button></div><div class="v-write-stage" id="vWriteStage">${chars.map(ch=>`<span class="v-char">${esc(ch)}</span>`).join('')}</div><p class="game-note" id="vWriteStatus">Chọn “Thứ tự nét” để xem nét bút mẫu, hoặc “Tập viết” để tự vẽ từng nét nhé!</p></div>`
     +`<div class="v-nav"><button class="game-other" id="vPrev" ${w===0?'disabled':''}>← Từ trước</button>${last?'':`<button class="action" id="vNext">Từ tiếp theo →</button>`}</div>`
+    +vocabMemoHTML(v)
     +(last?`<div class="score-card v-end"><span class="level-badge">${groups.length>1?`Hoàn thành nhóm ${g+1}`:`Hoàn thành bài ${l.num}`}</span><h3>Bạn đã học hết ${idxs.length} từ của ${groups.length>1?`nhóm ${g+1}`:`bài ${l.num}`}</h3><div class="v-end-actions"><button class="action" id="vAgain">${groups.length>1?'Học lại nhóm này':'Học lại bài này'}</button>${g<groups.length-1?`<button class="action" id="vNextGroup">Sang nhóm ${g+2} →</button>`:''}<button class="game-other" id="vList">Danh sách từ</button></div></div>`:'')
     +`</div>`;
 }
