@@ -154,7 +154,7 @@
 .lb3d-arena:active{cursor:grabbing;}
 .lb3d-celestial-bg{position:absolute;
   inset:0;
-  background:url("celestial-bg.jpg") center 42% / cover no-repeat;
+  background:url("../celestial-bg.jpg") center 42% / cover no-repeat;
   z-index:0;
   pointer-events:none;}
 .lb3d-celestial-bg::after{content:"";
