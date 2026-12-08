@@ -241,11 +241,12 @@ body.hide-pinyin .example rt,body.hide-pinyin .flash-back rt{visibility:hidden;o
 .fulltext-page .fulltext-name-b{background:rgba(185,138,47,.14);color:var(--warn)}
 .fulltext-page .fulltext-name-c{background:rgba(165,68,50,.12);color:var(--verm)}
 @media(max-width:720px){
-  .fulltext-page{padding:12px 18px}
-  .fulltext-page .fulltext-line{flex-direction:column;gap:2px}
-  .fulltext-page .fulltext-speaker{min-width:0}
-  .fulltext-page .fulltext-line:nth-of-type(even){margin-left:-18px;margin-right:-18px;padding-left:18px;padding-right:18px}
+  .fulltext-page.info-card{padding:12px 16px}
+  .fulltext-page .fulltext-line,.fulltext-card-hand .fulltext-line{flex-direction:column;gap:2px}
+  .fulltext-page .fulltext-speaker,.fulltext-card-hand .fulltext-speaker{min-width:0}
+  .fulltext-page .fulltext-line:nth-of-type(even){margin-left:-16px;margin-right:-16px;padding-left:16px;padding-right:16px}
   .fulltext-page .fulltext-line,.fulltext-page .fulltext-para{font-size:1.3rem}
+  .fulltext-card-hand .fulltext-line,.fulltext-card-hand .fulltext-para{font-size:1.35rem;line-height:1.7}
 }
 .fulltext-text{flex:1;min-width:0}
 .fulltext-has-ruby .fulltext-scene-head{margin-bottom:6px}
@@ -511,14 +512,17 @@ body.hide-pinyin .scene-zh-ruby rt,body.hide-pinyin .scene-zh-ruby .rt-syl{visib
   .home-levels{grid-template-columns:1fr}
   .levels-head{flex-wrap:wrap}
   .layout{display:block;margin-top:14px}
-  .rail{position:sticky;top:0;z-index:4;border-radius:12px;padding:8px;margin-bottom:12px;max-height:none}
+  .main,.panel,.stack,.info-card,.scene-wrap,.scene-card{min-width:0;max-width:100%}
+  .info-card{padding:16px}
+  .rail{position:sticky;top:0;z-index:4;border-radius:12px;padding:8px;margin-bottom:12px;max-height:none;overflow:hidden}
   .rail-title{display:none}
-  .lesson-nav{grid-template-columns:repeat(6,1fr);gap:5px}
-  .lesson-btn{display:block;text-align:center;padding:8px 3px;border-left:0;border-bottom:3px solid transparent}
+  .lesson-nav{grid-template-columns:repeat(6,minmax(0,1fr));gap:5px}
+  .lesson-btn{display:block;text-align:center;padding:6px 2px;min-width:0;border-left:0;border-bottom:3px solid transparent}
   .lesson-btn .n{margin:auto;width:31px;height:31px}
   .lesson-btn span:last-child{display:none}
   .lesson-btn.active{border-bottom-color:var(--verm)}
   .lesson-head{padding:18px}
+  .lesson-head h2{word-break:break-word}
   .maintabs{display:none}
   .bottom-nav{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:8;background:var(--surface);border-top:1px solid var(--line);padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
   .bottom-nav button{border:0;background:transparent;display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 2px;color:var(--muted);font-weight:700;font-size:.78rem;box-shadow:inset 0 3px 0 transparent}
@@ -540,16 +544,21 @@ body.hide-pinyin .scene-zh-ruby rt,body.hide-pinyin .scene-zh-ruby .rt-syl{visib
   .dictation-dots{max-width:130px}
   .listen-stage{padding:22px 12px}
   .scene-wrap{padding:14px}
+  .scene-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .scene-tab{width:100%;max-width:none;min-width:0;padding:10px 8px;font-size:.84rem;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .scene-context{font-size:.84rem;padding:6px 10px;max-width:100%;word-break:break-word}
   .scene-stage{grid-template-columns:60px minmax(0,1fr) 60px;gap:8px}
   .scene-ava .face{width:52px;height:52px;font-size:1.55rem}
   .scene-ava .spy{display:none}
   .scene-ava .sname{font-size:.8rem}
   .scene-card{padding:16px;min-height:210px}
-  .scene-controls{flex-wrap:wrap;justify-content:center}
+  .scene-zh{font-size:1.75rem;word-break:break-word}
+  .scene-controls{flex-wrap:nowrap;gap:8px}
+  .scene-navbtn{flex:1;padding:10px 10px;font-size:.9rem}
   .scene-side{display:none}
   .scene-stage{grid-template-columns:minmax(0,1fr)}
   .scene-vi{display:none}
-  .scene-tab{max-width:calc(50% - 4px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .mcq-opt{width:100%;word-break:break-word}
   .attrib-grid{grid-template-columns:1fr}
 }
 @media(max-width:440px){
