@@ -38,7 +38,7 @@ button{cursor:pointer}
 .count{color:var(--muted);font-size:.9rem}
 /* Pinyin: nhỏ hơn chữ Hán, weight thường, cùng màu phụ xuyên suốt */
 .pinyin,.scene-py,.example-pinyin,.chip-py,.lesson-pinyin{color:var(--muted);font-weight:400}
-body.hide-pinyin .pinyin,body.hide-pinyin .example-pinyin,body.hide-pinyin .chip-py{display:none}
+body.hide-pinyin .pinyin,body.hide-pinyin .scene-py,body.hide-pinyin .example-pinyin,body.hide-pinyin .chip-py,body.hide-pinyin .lesson-pinyin{display:none}
 .han{font-family:var(--font-han);color:var(--ink)}
 .vi{color:var(--muted)}
 /* ---------- Header trang chủ ---------- */
@@ -210,7 +210,7 @@ a.home-back{text-decoration:none}
 .flash-back .han.ex-ruby{line-height:1.55}
 .flash-back .vi{margin-top:0}
 .flash-back ruby rt{font-family:var(--font-ui);font-size:.6rem;font-weight:600;color:var(--muted)}
-body.hide-pinyin .example rt,body.hide-pinyin .flash-back rt{visibility:hidden}
+body.hide-pinyin .example rt,body.hide-pinyin .flash-back rt,body.hide-pinyin .wb-ex ruby rt{visibility:hidden;opacity:0}
 .ex-word{color:var(--verm);text-decoration:underline;text-decoration-color:var(--verm);text-underline-offset:3px}
 .ex-word rt{text-decoration:none}
 .example .vi{font-size:.9rem;margin-top:0}
@@ -303,7 +303,10 @@ body.hide-pinyin .example rt,body.hide-pinyin .flash-back rt{visibility:hidden}
 .fulltext-ruby{line-height:2.15}
 .fulltext-ruby ruby{margin:0 1.5px}
 .fulltext-ruby rt{font-family:var(--font-ui);font-size:.46em;font-weight:600;color:var(--muted);letter-spacing:.01em}
-body.hide-pinyin .fulltext-ruby rt{visibility:hidden}
+body.hide-pinyin .fulltext-ruby rt,body.hide-pinyin .fulltext-ruby .rt-syl{display:none!important;visibility:hidden;opacity:0}
+body.hide-pinyin .fulltext-ruby{line-height:1.7}
+body.hide-pinyin .fulltext-has-ruby .fulltext-line{padding:8px 0}
+body.hide-pinyin .fulltext-py{display:none!important}
 .fulltext-py{display:block;font-family:var(--font-ui);font-size:.92rem;line-height:1.45;color:var(--muted);margin-top:2px}
 @media(max-width:720px){.fulltext-ruby{line-height:2.0}.fulltext-ruby rt{font-size:.52em}.fulltext-py{font-size:.82rem}}
 .scene-ava .sname{font-weight:800;margin-top:7px;color:var(--ink);font-family:var(--font-han)}
@@ -317,7 +320,7 @@ ruby{ruby-align:center}
 ruby rt{font-family:var(--font-han-sans);text-align:center}
 .rt-syl{display:inline-block}
 .scene-zh-ruby rt{font-size:.34em;font-weight:600;color:var(--muted)}
-body.hide-pinyin .scene-zh-ruby rt{visibility:hidden}
+body.hide-pinyin .scene-zh-ruby rt,body.hide-pinyin .scene-zh-ruby .rt-syl{visibility:hidden;opacity:0}
 .scene-py{font-size:1rem;line-height:1.5;margin-top:4px}
 .scene-vi{color:var(--muted);border-top:1px solid var(--line);margin-top:14px;padding-top:12px;font-size:1rem;font-style:italic}
 .scene-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;align-items:center}
