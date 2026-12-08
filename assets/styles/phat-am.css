@@ -1,0 +1,71 @@
+/* Styles cho Khóa Phát âm chuẩn Pinyin (/phat-am) */
+.py-group-tip{margin:0;color:var(--ink);font-size:.92rem;line-height:1.45}
+.py-tone-svg{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:12px}
+.py-sym{font-size:1.4rem;font-weight:900;color:var(--ink);font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+.py-air-tag{font-size:.74rem;font-weight:700;padding:2px 8px;border-radius:999px;background:rgba(46,125,107,.11);color:var(--ok)}
+.py-ex-han{font-size:1.15rem;font-weight:700;color:var(--ok)}
+.py-sound-warn{margin:0;font-size:.84rem;line-height:1.45;color:var(--muted)}
+.py-sound-warn strong{color:var(--verm)}
+.py-tone-hero{display:grid;grid-template-columns:minmax(260px,360px) 1fr;gap:16px;align-items:center}
+.py-tone-guide h3{margin:0 0 6px}
+.py-tone-guide p{margin:0 0 10px;font-size:.9rem;color:var(--muted)}
+.py-tone-demo-row{display:flex;gap:8px;flex-wrap:wrap}
+.py-tone-pill{border:1px solid var(--line-2);background:var(--bg);border-radius:10px;padding:6px 10px;font:inherit;font-size:.84rem;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.py-tone-pill:hover{border-color:var(--ok);background:var(--selected)}
+.py-tone-ex-row{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.py-tone-ex-row:last-child{margin-bottom:0}
+.py-tone-ex-label{flex:none;width:26px;font-weight:800;color:var(--ok);font-size:1rem}
+.py-tone-card-ex{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-bottom:6px;border-bottom:1px dashed var(--line)}
+.py-sym-sm{font-size:1.1rem;font-weight:800;color:var(--ok)}
+.py-mixer-stage{display:flex;flex-direction:column;gap:16px}
+.py-mixer-result{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:16px;border-radius:14px;border:1.5px solid var(--ok);background:var(--selected)}
+.py-mixer-result.is-bad{border-color:rgba(165,68,50,.4);background:rgba(165,68,50,.06)}
+.py-res-formula{font-size:.84rem;font-weight:700;color:var(--muted)}
+.py-res-syl{font-size:2.3rem;font-weight:900;color:var(--ink);line-height:1.15;margin:4px 0}
+.py-res-meta{font-size:.9rem;color:var(--ink)}
+.py-res-actions{display:flex;gap:8px;flex-wrap:wrap}
+.py-picker-block h4{margin:0 0 8px;font-size:.92rem;color:var(--ink)}
+.py-picker-block h4 small{font-weight:500;color:var(--muted)}
+.py-chip-grid{display:flex;gap:6px;flex-wrap:wrap}
+.py-chip{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:9px;padding:6px 11px;font:inherit;font-size:.88rem;font-weight:700;cursor:pointer;transition:all .14s ease}
+.py-chip:hover{border-color:var(--ok)}
+.py-chip.active{background:var(--ink);color:var(--surface);border-color:var(--ink)}
+.py-chip.is-invalid{opacity:.38}
+.py-quick-syl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(115px,1fr));gap:7px}
+.py-qsyl-btn{border:1px solid var(--line);background:var(--surface);border-radius:9px;padding:7px 9px;font:inherit;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:2px}
+.py-qsyl-btn:hover{border-color:var(--ok);background:var(--selected)}
+.py-qsyl-btn strong{font-size:.96rem;color:var(--ink)}
+.py-qsyl-btn span{font-size:.76rem;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:720px){
+  .py-tone-hero{grid-template-columns:1fr}
+}
+.py-matrix-wrap{overflow-x:auto;margin-bottom:14px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px}
+.py-matrix{width:100%;border-collapse:collapse;min-width:540px}
+.py-matrix th,.py-matrix td{padding:7px 8px;text-align:center;border-bottom:1px solid var(--line);font-size:.86rem}
+.py-matrix thead th{font-size:.78rem;font-weight:800;color:var(--muted);text-transform:uppercase;letter-spacing:.02em;background:var(--bg)}
+.py-matrix tbody th{text-align:left;font-weight:700;color:var(--ink);white-space:nowrap}
+.py-td-empty{color:var(--line-2)}
+.py-matrix-btn{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:9px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;cursor:pointer;transition:all .14s ease}
+.py-matrix-btn strong{font-size:1.05rem;font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+.py-matrix-btn span{font-size:.86rem;color:var(--muted)}
+.py-matrix-btn:hover{border-color:var(--ok)}
+.py-matrix-btn.active{background:var(--ink);border-color:var(--ink);color:var(--surface)}
+.py-matrix-btn.active span{color:rgba(255,255,255,.8)}
+.py-detail-card{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+.py-detail-left{flex:1;min-width:260px;display:flex;flex-direction:column;gap:8px}
+.py-detail-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.py-listen-btn{margin-left:auto}
+.py-detail-line{margin:0;font-size:.9rem;line-height:1.5;color:var(--ink)}
+.py-detail-img-box{width:230px;flex:none;text-align:center}
+.py-detail-img-box img{width:100%;height:auto;border:1px solid var(--line);border-radius:12px;background:#fff;display:block}
+.py-img-cap{display:block;margin-top:5px;font-size:.76rem;color:var(--muted)}
+.py-final-btn{display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border-radius:9px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;cursor:pointer}
+.py-final-btn strong{font-size:1rem}
+.py-final-btn span{font-size:.86rem;color:var(--muted)}
+.py-final-btn:hover{border-color:var(--ok)}
+.py-final-btn.active{background:var(--ink);border-color:var(--ink);color:var(--surface)}
+.py-final-btn.active span{color:rgba(255,255,255,.82)}
+.py-res-han{font-size:1.8rem;font-weight:700;color:var(--ok);margin-left:8px}
+@media (max-width:680px){
+  .py-detail-img-box{width:100%;max-width:260px;margin:0 auto}
+}
