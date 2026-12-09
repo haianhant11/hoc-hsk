@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>Từ điển HSK — Hải Anh Ant</title>
+<link rel="stylesheet" href="assets/theme.css?v=20261209c">
+<link rel="stylesheet" href="assets/styles/tu-dien.css?v=20261209c">
+</head>
+<body>
+<div class="app">
+<header class="site-header">
+<a class="brand" href="./"><span class="brand-mark">海英</span><span>Học HSK — Hải Anh Ant<small>Thư viện tiếng Trung theo giáo trình</small></span></a>
+<nav class="site-nav" aria-label="Điều hướng chính"><a href="on-tap">Ôn tập <span class="srs-badge" data-srs-badge hidden></span></a><a href="kiem-tra" class="nav-desktop-only">Kiểm tra</a><a href="./#khoa-hoc">Các khóa học</a><a href="tu-dien" aria-current="page">Từ điển</a><a href="bang-xep-hang">Bảng xếp hạng</a></nav><div class="header-actions"><span class="user-slot" data-user-slot></span><span class="streak-slot" data-streak-slot></span></div>
+</header>
+
+<main class="dict-wrap">
+  <section class="dict-hero" aria-label="Tra cứu từ điển HSK">
+    <div class="dict-eyebrow"><span class="seal-mini">典</span> Từ điển giáo trình HSK 1–4</div>
+    <h1>Từ điển HSK</h1>
+    <p class="dict-sub">Tra cứu nhanh toàn bộ từ vựng trong các khóa học HSK 1, HSK 2, HSK 3 và HSK 4 bằng <strong>tiếng Việt</strong>, <strong>chữ Hán</strong> hoặc <strong>Pinyin</strong> (có dấu hay không dấu).</p>
+    <div class="dict-search-box">
+      <svg class="dict-search-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7.5"/><path d="M20 20l-4.1-4.1"/></svg>
+      <input id="dictInput" class="dict-input" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search" placeholder="Nhập chữ Hán, pinyin (vd: yiwei, ni hao) hoặc nghĩa tiếng Việt…" aria-label="Tra cứu từ vựng HSK">
+      <button id="dictClear" class="dict-clear" type="button" aria-label="Xóa từ khóa" hidden>×</button>
+      <kbd class="dict-kbd" aria-hidden="true">/</kbd>
+    </div>
+    <div class="dict-quick" id="dictQuickRow" aria-label="Gợi ý tra cứu"></div>
+    <div class="dict-filters" id="dictCourseTabs" role="tablist" aria-label="Lọc theo khóa học"></div>
+  </section>
+
+  <div class="dict-toolbar">
+    <p class="dict-status" id="dictStatus" role="status" aria-live="polite">Đang tải dữ liệu từ điển…</p>
+    <div class="dict-tools-right">
+      <select id="dictLessonSelect" class="dict-lesson-select" aria-label="Lọc theo bài học" hidden></select>
+    </div>
+  </div>
+
+  <section class="dict-grid" id="dictGrid" aria-label="Kết quả từ điển"></section>
+  <div class="dict-more-wrap" id="dictMoreWrap" hidden>
+    <button class="dict-more-btn" id="dictMoreBtn" type="button">Xem thêm kết quả</button>
+  </div>
+
+  <section class="dict-empty" id="dictEmpty" hidden aria-live="polite">
+    <div class="dict-empty-seal han" aria-hidden="true">典</div>
+    <h2 id="dictEmptyTitle">Không tìm thấy từ phù hợp</h2>
+    <p class="dict-empty-sub">Thử gõ Pinyin không dấu (ví dụ <code>yiwei</code>, <code>ni hao</code>), bỏ dấu tiếng Việt, gõ chữ Hán ngắn hơn hoặc chuyển về <strong>Tất cả</strong> khóa học.</p>
+    <button class="dict-reset-btn" id="dictResetBtn" type="button">Xóa bộ lọc &amp; từ khóa</button>
+  </section>
+</main>
+
+<p class="home-owner-line">Hải Anh Ant</p>
+</div>
+
+<div class="dict-modal" id="dictModal" hidden>
+  <div class="dict-sheet" role="dialog" aria-modal="true" aria-labelledby="dictModalTitle">
+    <button class="dict-modal-close" id="dictModalClose" type="button" aria-label="Đóng chi tiết từ">×</button>
+    <div id="dictModalBody"></div>
+  </div>
+</div>
+
+<nav class="site-mnav" aria-label="Điều hướng dưới đáy"><a href="on-tap"><span class="han">复</span>Ôn tập <span class="srs-badge" data-srs-badge hidden></span></a><a href="./#khoa-hoc"><span class="han">课</span>Khóa học</a><a href="tu-dien" class="active" aria-current="page"><span class="han">典</span>Từ điển</a><a href="bang-xep-hang"><span class="han">榜</span>Bảng xếp hạng</a></nav>
+
+<script src="assets/tone-tools.js?v=20261209"></script>
+<script src="assets/data/hsk1.js?v=20261209"></script>
+<script src="assets/data/hsk2.js?v=20261209"></script>
+<script src="assets/data/hsk3.js?v=20261209"></script>
+<script src="assets/data/hsk4-shang.js?v=20261209"></script>
+<script src="assets/data/hsk4-xia.js?v=20261209"></script>
+<script src="assets/data/hsk34-mnemonics.js?v=20261209"></script>
+<script src="assets/tu-dien.js?v=20261209c"></script>
+<script src="assets/srs.js?v=20261209"></script>
+<script src="assets/streak.js?v=20261209"></script>
+<script src="assets/leaderboard.js?v=20261209"></script>
+<script src="assets/haiying-3d.js?v=20261209"></script>
+</body>
+</html>
