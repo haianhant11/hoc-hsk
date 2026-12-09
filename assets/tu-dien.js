@@ -55,7 +55,9 @@
   }
 
   /* ---------- Build Index ---------- */
-  var memoChars = (typeof window !== 'undefined' && window.HSK34_MEMO && window.HSK34_MEMO.chars) || {};
+  var memoObj = (typeof window !== 'undefined' && window.HSK34_MEMO) || {};
+  var memoChars = memoObj.chars || {};
+  var memoWords = memoObj.words || {};
   var ENTRIES = [];
   var BY_ID = Object.create(null);
   var BY_WORD = Object.create(null);
@@ -83,7 +85,8 @@
             if (m.hv) hvParts.push(m.hv);
           }
         }
-        var hanViet = hvParts.join(' ');
+        var wm = memoWords[v.word];
+        var hanViet = (wm && wm.hv) || hvParts.join(' ');
         var meaningRaw = String(v.meaning || '');
         var pinyinRaw = String(v.pinyin || '');
         var exampleRaw = String(v.example || '');
@@ -117,6 +120,7 @@
           exampleViNorm: stripVi(exampleViRaw),
           hanViet: hanViet,
           hanVietNorm: stripVi(hanViet),
+          wordStory: (wm && wm.s) || '',
           memoChars: chars,
           photo: 'assets/vocab-photos/' + c.photoSub + '/' + pfx + '-' + String(vi).padStart(2, '0') + '.jpg',
           lessonUrl: '/' + c.id + '/' + l.num + '/tu-vung'
@@ -527,7 +531,7 @@
         '</div>' +
         '<div class="dict-card-badges">' +
           '<span class="dict-badge c-' + esc(e.courseId) + '">' + esc(e.courseLabel) + ' · Bài ' + e.lessonNum + '</span>' +
-          '<button class="dict-spk" type="button" data-speak="' + esc(e.word) + '" aria-label="Nghe phát âm ' + esc(e.word) + '" title="Nghe phát âm">🔊</button>' +
+          '<button class="dict-spk" type="button" data-speak="' + esc(e.word) + '" aria-label="Nghe phát âm ' + esc(e.word) + '">Nghe</button>' +
         '</div>' +
       '</div>' +
       '<div class="dict-card-mid">' +
@@ -542,7 +546,7 @@
       ) : '') +
       '<div class="dict-card-foot">' +
         matchBadge +
-        '<span class="dict-open-hint">Chi tiết &amp; chiết tự →</span>' +
+        '<span class="dict-open-hint">Xem chi tiết →</span>' +
       '</div>' +
     '</article>';
   }
@@ -594,18 +598,23 @@
     }).join('');
 
     var alsoList = (BY_WORD[e.word] || []).filter(function (x) { return x.id !== e.id; });
-    var memoHtml = e.memoChars.length ? (
+    var wordMemoText = e.wordStory || (e.memoChars.length === 1 ? e.memoChars[0].story : '');
+    var hasCharBreakdown = e.memoChars.length && (e.wordStory || e.memoChars.length > 1 || e.memoChars[0].parts.length);
+    var memoHtml = (wordMemoText || hasCharBreakdown) ? (
       '<div class="dict-detail-box">' +
         '<div class="dict-detail-box-head"><span class="dict-detail-box-title">Chiết tự &amp; Hán-Việt</span></div>' +
-        '<div class="dict-memo-list">' +
-          e.memoChars.map(function (mc) {
-            return '<div class="dict-memo-item">' +
-              '<div class="dict-memo-head"><span class="dict-memo-ch">' + esc(mc.ch) + '</span>' +
-              (mc.hv ? '<span class="dict-memo-hv">' + esc(mc.hv) + '</span>' : '') + '</div>' +
-              (mc.story ? '<p class="dict-memo-story">' + esc(mc.story) + '</p>' : '') +
-            '</div>';
-          }).join('') +
-        '</div>' +
+        (wordMemoText ? '<p class="dict-memo-lead">' + esc(wordMemoText) + '</p>' : '') +
+        (e.memoChars.length ? (
+          '<div class="dict-memo-list">' +
+            e.memoChars.map(function (mc) {
+              return '<div class="dict-memo-item">' +
+                '<div class="dict-memo-head"><span class="dict-memo-ch">' + esc(mc.ch) + '</span>' +
+                (mc.hv ? '<span class="dict-memo-hv">' + esc(mc.hv) + '</span>' : '') + '</div>' +
+                (mc.story && mc.story !== wordMemoText ? '<p class="dict-memo-story">' + esc(mc.story) + '</p>' : '') +
+              '</div>';
+            }).join('') +
+          '</div>'
+        ) : '') +
       '</div>'
     ) : '';
 
@@ -622,21 +631,21 @@
       '</div>'
     ) : '';
 
+    var metaParts = [esc(e.courseLabel) + ' · Bài ' + e.lessonNum + (e.lessonHan ? ' (' + esc(e.lessonHan) + ')' : '')];
+    if (e.pos) metaParts.push(esc(e.pos));
+    if (e.hanViet) metaParts.push('Hán-Việt: ' + esc(e.hanViet));
+
     modalBodyEl.innerHTML =
       '<div class="dict-detail-head" id="dictModalTitle">' +
         '<div class="dict-chars-row" aria-label="Từ tiếng Trung ' + esc(e.word) + '">' + charBoxes + '</div>' +
         '<div class="dict-detail-py">' + esc(e.pinyin) + '</div>' +
         '<p class="dict-detail-meaning">' + esc(e.meaning) + '</p>' +
-        '<div class="dict-detail-meta">' +
-          '<span class="dict-badge c-' + esc(e.courseId) + '">' + esc(e.courseLabel) + ' · Bài ' + e.lessonNum + (e.lessonHan ? ' · ' + esc(e.lessonHan) : '') + '</span>' +
-          (e.pos ? '<span class="dict-pos">' + esc(e.pos) + '</span>' : '') +
-          (e.hanViet ? '<span class="dict-hv-pill">Hán-Việt: ' + esc(e.hanViet) + '</span>' : '') +
-        '</div>' +
+        '<p class="dict-detail-meta">' + metaParts.join(' · ') + '</p>' +
       '</div>' +
       '<div class="dict-detail-actions">' +
-        '<button class="dict-act-btn" type="button" data-speak="' + esc(e.word) + '" data-rate="0.85">🔊 Nghe</button>' +
-        '<button class="dict-act-btn" type="button" data-speak="' + esc(e.word) + '" data-rate="0.55">🐢 Nghe chậm</button>' +
-        '<button class="dict-act-btn" type="button" id="dictCopyBtn" data-copy="' + esc(e.word) + '">📋 Sao chép</button>' +
+        '<button class="dict-act-btn" type="button" data-speak="' + esc(e.word) + '" data-rate="0.85">Nghe</button>' +
+        '<button class="dict-act-btn" type="button" data-speak="' + esc(e.word) + '" data-rate="0.55">Nghe chậm</button>' +
+        '<button class="dict-act-btn" type="button" id="dictCopyBtn" data-copy="' + esc(e.word) + '">Sao chép</button>' +
         '<a class="dict-act-link primary" href="' + esc(e.lessonUrl) + '">Vào bài học →</a>' +
       '</div>' +
       '<div class="dict-detail-photo-wrap">' +
@@ -646,7 +655,7 @@
         '<div class="dict-detail-box">' +
           '<div class="dict-detail-box-head">' +
             '<span class="dict-detail-box-title">Câu ví dụ</span>' +
-            '<button class="dict-spk" type="button" data-speak="' + esc(e.example) + '" data-rate="0.82" aria-label="Nghe câu ví dụ">🔊</button>' +
+            '<button class="dict-spk" type="button" data-speak="' + esc(e.example) + '" data-rate="0.82" aria-label="Nghe câu ví dụ">Nghe câu</button>' +
           '</div>' +
           '<div class="dict-ex-main-han">' + esc(e.example) + '</div>' +
           (e.examplePinyin ? '<div class="dict-ex-main-py">' + esc(e.examplePinyin) + '</div>' : '') +
@@ -795,8 +804,8 @@
       var val = cp.getAttribute('data-copy') || '';
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(val).then(function () {
-          cp.textContent = 'Đã chép ✓';
-          setTimeout(function () { cp.textContent = '📋 Sao chép'; }, 1400);
+          cp.textContent = 'Đã chép';
+          setTimeout(function () { cp.textContent = 'Sao chép'; }, 1400);
         }).catch(function () { });
       }
       return;

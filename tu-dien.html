@@ -7,7 +7,7 @@
 <link rel="icon" href="data:,">
 <title>Từ điển HSK — Hải Anh Ant</title>
 <link rel="stylesheet" href="assets/theme.css?v=20261209c">
-<link rel="stylesheet" href="assets/styles/tu-dien.css?v=20261209c">
+<link rel="stylesheet" href="assets/styles/tu-dien.css?v=20261209d">
 </head>
 <body>
 <div class="app">
@@ -18,13 +18,12 @@
 
 <main class="dict-wrap">
   <section class="dict-hero" aria-label="Tra cứu từ điển HSK">
-    <div class="dict-eyebrow"><span class="seal-mini">典</span> Từ điển giáo trình HSK 1–4</div>
+    <div class="dict-eyebrow">Từ điển giáo trình · HSK 1–4</div>
     <h1>Từ điển HSK</h1>
     <p class="dict-sub">Tra cứu nhanh toàn bộ từ vựng trong các khóa học HSK 1, HSK 2, HSK 3 và HSK 4 bằng <strong>tiếng Việt</strong>, <strong>chữ Hán</strong> hoặc <strong>Pinyin</strong> (có dấu hay không dấu).</p>
     <div class="dict-search-box">
-      <svg class="dict-search-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7.5"/><path d="M20 20l-4.1-4.1"/></svg>
       <input id="dictInput" class="dict-input" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search" placeholder="Nhập chữ Hán, pinyin (vd: yiwei, ni hao) hoặc nghĩa tiếng Việt…" aria-label="Tra cứu từ vựng HSK">
-      <button id="dictClear" class="dict-clear" type="button" aria-label="Xóa từ khóa" hidden>×</button>
+      <button id="dictClear" class="dict-clear" type="button" aria-label="Xóa từ khóa" hidden>Xóa</button>
       <kbd class="dict-kbd" aria-hidden="true">/</kbd>
     </div>
     <div class="dict-quick" id="dictQuickRow" aria-label="Gợi ý tra cứu"></div>
@@ -44,7 +43,6 @@
   </div>
 
   <section class="dict-empty" id="dictEmpty" hidden aria-live="polite">
-    <div class="dict-empty-seal han" aria-hidden="true">典</div>
     <h2 id="dictEmptyTitle">Không tìm thấy từ phù hợp</h2>
     <p class="dict-empty-sub">Thử gõ Pinyin không dấu (ví dụ <code>yiwei</code>, <code>ni hao</code>), bỏ dấu tiếng Việt, gõ chữ Hán ngắn hơn hoặc chuyển về <strong>Tất cả</strong> khóa học.</p>
     <button class="dict-reset-btn" id="dictResetBtn" type="button">Xóa bộ lọc &amp; từ khóa</button>
@@ -56,7 +54,7 @@
 
 <div class="dict-modal" id="dictModal" hidden>
   <div class="dict-sheet" role="dialog" aria-modal="true" aria-labelledby="dictModalTitle">
-    <button class="dict-modal-close" id="dictModalClose" type="button" aria-label="Đóng chi tiết từ">×</button>
+    <button class="dict-modal-close" id="dictModalClose" type="button" aria-label="Đóng chi tiết từ">Đóng</button>
     <div id="dictModalBody"></div>
   </div>
 </div>
@@ -70,7 +68,7 @@
 <script src="assets/data/hsk4-shang.js?v=20261209"></script>
 <script src="assets/data/hsk4-xia.js?v=20261209"></script>
 <script src="assets/data/hsk34-mnemonics.js?v=20261209"></script>
-<script src="assets/tu-dien.js?v=20261209c"></script>
+<script src="assets/tu-dien.js?v=20261209d"></script>
 <script src="assets/srs.js?v=20261209"></script>
 <script src="assets/streak.js?v=20261209"></script>
 <script src="assets/leaderboard.js?v=20261209"></script>
