@@ -201,6 +201,7 @@ footer a{color:var(--ink);font-weight:700}
 .flash-back .vi{margin-top:0}
 .flash-back ruby rt{font-family:var(--font-ui);font-size:.6rem;font-weight:600;color:var(--muted)}
 body.hide-pinyin .example rt,body.hide-pinyin .flash-back rt{opacity:0}
+body.hide-pinyin .example .vi,body.hide-pinyin .flash-back .vi{display:none}
 .ex-word{color:var(--verm);text-decoration:underline;text-decoration-color:var(--verm);text-underline-offset:3px}
 .ex-word rt{text-decoration:none}
 .example .vi{font-size:.9rem;margin-top:0}
