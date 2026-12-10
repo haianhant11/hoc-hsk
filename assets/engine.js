@@ -324,12 +324,33 @@ function renderDictationQuestion(){const shell=$('#dictationShell');if(!shell)re
 function curDictPy(){try{return isXia()?(typeof dictPyX!=="undefined"?dictPyX:null):currentLevel===4?(typeof dictPy4!=="undefined"?dictPy4:null):currentLevel===1?(typeof dictPy1!=="undefined"?dictPy1:null):currentLevel===2?(typeof dictPy2!=="undefined"?dictPy2:null):(typeof dictPy3!=="undefined"?dictPy3:null)}catch(err){return null}}
 const NO_BREAK_BEFORE=/^[，。、；：？！,.;:!?）)》」』”’]$/;
 function rubyLine(text,syl){if(!syl||!syl.length)return esc(text);const chars=[...String(text||'')];let i=0,out="";for(let ci=0;ci<chars.length;ci++){const ch=chars[ci];if(/[\u3400-\u9FFF]/.test(ch)&&i<syl.length){out+="<ruby>"+esc(ch)+"<rt><span class=\"rt-syl\">"+esc(syl[i])+"</span></rt></ruby>"+(ci+1<chars.length&&!NO_BREAK_BEFORE.test(chars[ci+1])?"<wbr>":"");i++}else out+=esc(ch)}return out}
+function digitReadingCount(run,prevCh,nextCh){
+  const n=run.length;
+  if(prevCh==='+'||n>=5||(n===4&&nextCh==='年')) return n;
+  const d=[...run].map(Number);
+  const dig=['líng','yī','èr','sān','sì','wǔ','liù','qī','bā','jiǔ'];
+  if(n===1) return 1;
+  let out=[];
+  const units=['','shí','bǎi','qiān','wàn'];
+  let zero=false;
+  for(let i=0;i<n;i++){
+    const v=d[i], u=n-1-i;
+    if(v===0){ zero=true; continue; }
+    if(zero&&out.length) out.push('líng');
+    zero=false;
+    if(!(u===1&&v===1&&i===0)) out.push(dig[v]);
+    if(u>0) out.push(units[u]);
+  }
+  return out.length||1;
+}
 function sceneRubyHTML(zh,py){
   const toks=String(py||'').split(/\s+/).filter(Boolean).filter(t=>{const core=t.replace(/[^A-Za-z]/g,'');return !(core&&core===t.replace(/[^A-Za-z]/g,'')&&/^[A-Za-z]+$/.test(t.replace(/[，。、；：？！,.!?;:]/g,''))&&String(zh).toUpperCase().includes(core.toUpperCase()))});
   const clean=toks.map(t=>t.replace(/[“”‘’《》〈〉「」『』]/g,''));
   const syl=[];
   for(const t of clean){
-    if(/^[Ǹńňǹ]g[，。、；：？！,.!?;:]*$/i.test(t)){syl.push(t.replace(/[，。、；：？！,.!?;:]/g,''));continue}
+    if(/^[Ǹńňǹ]g?[，。、；：？！,.!?;:]*$/i.test(t)){syl.push(t.replace(/[，。、；：？！,.!?;:]/g,''));continue}
+    const dm=t.match(/^([0-9][0-9A-Za-z]*)[，。、；：？！,.!?;:]*$/);
+    if(dm){syl.push('\u0001'+dm[1]);continue}
     const part=exSplitPy(t);
     if(!part) return null;
     syl.push(...part);
@@ -340,6 +361,14 @@ function sceneRubyHTML(zh,py){
   let j=0,out='';
   for(let ci=0;ci<chars.length;ci++){
     const ch=chars[ci];
+    if(/[0-9]/.test(ch)){
+      let run=ch; while(ci+1<chars.length&&/[0-9A-Za-z]/.test(chars[ci+1])){ci++;run+=chars[ci]}
+      if(syl[j]==='\u0001'+run){out+=esc(run);j++;continue}
+      const cnt=digitReadingCount(run,ci-run.length>=0?chars[ci-run.length]:'',chars[ci+1]||'');
+      if(j+cnt>syl.length||syl.slice(j,j+cnt).some(x=>x.charCodeAt(0)===1)) return null;
+      out+='<ruby>'+esc(run)+'<rt><span class="rt-syl">'+esc(syl.slice(j,j+cnt).join(' '))+'</span></rt></ruby>';
+      j+=cnt; continue;
+    }
     if(!/[\u3400-\u9FFF]/.test(ch)){out+=esc(ch);continue}
     if(ch==='儿'&&j>0&&j<=syl.length){const pb=baseOf(syl[j-1]);if(pb.endsWith('r')&&pb!=='er'){out+=esc(ch);continue}}
     if(j>=syl.length) return null;
@@ -412,21 +441,33 @@ function exSplitPy(str){
 }
 function exampleRubyHTML(v,ex,py){
   ex=ex==null?v.example:ex; py=py==null?v.examplePinyin:py;
-  const syl=exSplitPy(py||'');
-  if(!syl) return null;
+  const syl=[];
+  for(const t of String(py||'').split(/\s+/).flatMap(x=>x.split(/(?<=[？。！])(?=[A-Za-z][：:])/)).filter(Boolean)){
+    const dm=t.match(/^([0-9][0-9A-Za-z]*)[，。、；：？！,.!?;:]*$/)||t.match(/^([A-Za-z]+)[：:]$/);
+    if(dm){syl.push('\u0001'+dm[1]);continue}
+    const part=exSplitPy(t); if(!part) return null; syl.push(...part);
+  }
   const chars=[...ex];
-  const hanCount=chars.filter(ch=>/[\u3400-\u9FFF]/.test(ch)).length;
-  if(syl.length!==hanCount) return null;
   const wRanges=[]; if(v.word){ let p=ex.indexOf(v.word); while(p>=0){ wRanges.push([p,p+v.word.length]); p=ex.indexOf(v.word,p+v.word.length); } }
   let i=0,out='',inWord=false;
   for(let ci=0;ci<chars.length;ci++){
     const ch=chars[ci],isTarget=wRanges.some(r=>ci>=r[0]&&ci<r[1]);
     if(isTarget&&!inWord){out+='<span class="ex-word">';inWord=true;}
     if(!isTarget&&inWord){out+='</span>';inWord=false;}
+    if(/[0-9]/.test(ch)||(/[A-Za-z]/.test(ch)&&syl[i]&&syl[i].charCodeAt(0)===1)){
+      let run=ch; while(ci+1<chars.length&&/[0-9A-Za-z]/.test(chars[ci+1])){ci++;run+=chars[ci]}
+      if(syl[i]==='\u0001'+run){out+=esc(run);i++;continue}
+      if(!/^[0-9]+$/.test(run)) return null;
+      const cnt=digitReadingCount(run,ci-run.length>=0?chars[ci-run.length]:'',chars[ci+1]||'');
+      if(i+cnt>syl.length||syl.slice(i,i+cnt).some(x=>x.charCodeAt(0)===1)) return null;
+      out+='<ruby>'+esc(run)+'<rt><span class="rt-syl">'+esc(syl.slice(i,i+cnt).join(' '))+'</span></rt></ruby>';
+      i+=cnt; continue;
+    }
     if(/[\u3400-\u9FFF]/.test(ch)&&i<syl.length){out+='<ruby>'+esc(ch)+'<rt><span class="rt-syl">'+esc(syl[i])+'</span></rt></ruby>'+(ci+1<chars.length&&!NO_BREAK_BEFORE.test(chars[ci+1])?'<wbr>':'');i++;}
     else out+=esc(ch);
   }
   if(inWord) out+='</span>';
+  if(i!==syl.length) return null;
   return out;
 }
 function examplesOf(v){
