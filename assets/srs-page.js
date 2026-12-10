@@ -183,10 +183,19 @@
   function listenRow(word) {
     return '<div class="srs-listen"><button class="action" id="srsListen" type="button">Nghe từ này</button><span class="srs-note">âm thanh máy (TTS)</span></div>';
   }
+  function srsExamplesHTML(e) {
+    var items = [];
+    if (e.example) items.push({ zh: e.example, py: e.examplePinyin || '', vi: e.exampleVi || '' });
+    if (e.example2) items.push({ zh: e.example2, py: e.examplePinyin2 || '', vi: e.exampleVi2 || '' });
+    if (e.example3) items.push({ zh: e.example3, py: e.examplePinyin3 || '', vi: e.exampleVi3 || '' });
+    return items.map(function (it, i) {
+      return '<div class="srs-example"><p class="han">' + (items.length > 1 ? '<span class="ex-num">' + (i + 1) + '.</span> ' : '') + esc(it.zh) + '</p><p class="pinyin">' + esc(it.py) + '</p><p class="vi">' + esc(it.vi) + '</p></div>';
+    }).join('');
+  }
   function answerBlock(e) {
     return '<div class="srs-answer"><div class="srs-answer-word"><span class="han">' + esc(e.word) + '</span><span class="pinyin">' + esc(e.pinyin) + '</span>' + (e.pos ? '<span class="pos">' + esc(e.pos) + '</span>' : '') + '</div>' +
       '<p class="meaning">' + esc(e.meaning) + '</p>' +
-      (e.example ? '<div class="srs-example"><p class="han">' + esc(e.example) + '</p><p class="pinyin">' + esc(e.examplePinyin) + '</p><p class="vi">' + esc(e.exampleVi) + '</p></div>' : '') +
+      srsExamplesHTML(e) +
       '<div class="srs-answer-row"><button class="game-other" id="srsListen2" type="button">Nghe lại</button><a class="game-other srs-linklike" href="' + esc(sourceLink(e)) + '">Về bài gốc</a></div></div>';
   }
 

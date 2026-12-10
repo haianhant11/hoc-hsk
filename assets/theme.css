@@ -191,6 +191,11 @@ footer a{color:var(--ink);font-weight:700}
 .example .han{font-family:var(--font-kai);font-size:1.7rem}
 .example .han.ex-ruby{line-height:1.55}
 .example ruby rt{font-family:var(--font-ui);font-size:.6rem;font-weight:600;color:var(--muted)}
+.example .ex-item{margin-top:14px}
+.example .ex-item:first-of-type{margin-top:4px}
+.ex-num{color:var(--verm);font-weight:700;font-size:.95rem;margin-right:4px}
+.flash-back .ex-item{margin-top:12px}
+.flash-back .ex-item:first-of-type{margin-top:0}
 .flash-back .han{font-family:var(--font-kai);font-size:1.7rem}
 .flash-back .han.ex-ruby{line-height:1.55}
 .flash-back .vi{margin-top:0}

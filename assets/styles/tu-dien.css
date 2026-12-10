@@ -288,6 +288,9 @@
   font-size:.74rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);
 }
 .dict-ex-main-han{font-family:var(--font-han-sans);font-size:1.12rem;font-weight:600;color:var(--ink);line-height:1.5}
+.dict-ex-item{margin-top:14px}
+.dict-ex-item:first-of-type{margin-top:6px}
+.dict-ex-num{color:var(--verm);font-weight:700}
 .dict-ex-main-py{font-size:.9rem;color:var(--verm);margin-top:3px}
 .dict-ex-main-vi{font-size:.94rem;color:var(--body);margin-top:4px;line-height:1.5}
 

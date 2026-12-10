@@ -63,7 +63,7 @@
   function snapshotOf(v) {
     return {
       word: v.word || '', pinyin: v.pinyin || '', meaning: v.meaning || '', pos: v.pos || '',
-      example: v.example || '', examplePinyin: v.examplePinyin || '', exampleVi: v.exampleVi || ''
+      example: v.example || '', examplePinyin: v.examplePinyin || '', exampleVi: v.exampleVi || '', example2: v.example2 || '', examplePinyin2: v.examplePinyin2 || '', exampleVi2: v.exampleVi2 || '', example3: v.example3 || '', examplePinyin3: v.examplePinyin3 || '', exampleVi3: v.exampleVi3 || ''
     };
   }
   function addSource(e, course, lesson) {
@@ -81,7 +81,7 @@
     if (!e) {
       e = {
         id: id, word: snap.word, pinyin: snap.pinyin, meaning: snap.meaning, pos: snap.pos || '',
-        example: snap.example || '', examplePinyin: snap.examplePinyin || '', exampleVi: snap.exampleVi || '',
+        example: snap.example || '', examplePinyin: snap.examplePinyin || '', exampleVi: snap.exampleVi || '', example2: snap.example2 || '', examplePinyin2: snap.examplePinyin2 || '', exampleVi2: snap.exampleVi2 || '', example3: snap.example3 || '', examplePinyin3: snap.examplePinyin3 || '', exampleVi3: snap.exampleVi3 || '',
         sources: [], loc: null, status: 'active', addedAt: Date.now(), skills: {}
       };
       d.entries[id] = e;
@@ -238,7 +238,7 @@
       if (d.entries[id]) { skipped++; return; }
       var e = {
         id: id, word: x.word, pinyin: x.pinyin, meaning: x.meaning, pos: x.pos || '',
-        example: x.example || '', examplePinyin: x.examplePinyin || '', exampleVi: x.exampleVi || '',
+        example: x.example || '', examplePinyin: x.examplePinyin || '', exampleVi: x.exampleVi || '', example2: x.example2 || '', examplePinyin2: x.examplePinyin2 || '', exampleVi2: x.exampleVi2 || '', example3: x.example3 || '', examplePinyin3: x.examplePinyin3 || '', exampleVi3: x.exampleVi3 || '',
         sources: [], loc: x.loc || null, status: x.status === 'suspended' ? 'suspended' : 'active',
         addedAt: x.addedAt || Date.now(), skills: {}
       };

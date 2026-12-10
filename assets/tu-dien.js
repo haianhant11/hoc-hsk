@@ -92,6 +92,10 @@
         var exampleRaw = String(v.example || '');
         var examplePyRaw = String(v.examplePinyin || '');
         var exampleViRaw = String(v.exampleVi || '');
+        var examplesArr = [];
+        if (v.example) examplesArr.push({ han: exampleRaw, py: examplePyRaw, vi: exampleViRaw });
+        if (v.example2) examplesArr.push({ han: String(v.example2), py: String(v.examplePinyin2 || ''), vi: String(v.exampleVi2 || '') });
+        if (v.example3) examplesArr.push({ han: String(v.example3), py: String(v.examplePinyin3 || ''), vi: String(v.exampleVi3 || '') });
 
         var entry = {
           id: id,
@@ -118,6 +122,8 @@
           examplePyCompact: normPyCompact(examplePyRaw),
           exampleVi: exampleViRaw,
           exampleViNorm: stripVi(exampleViRaw),
+          examples: examplesArr,
+          examplesNorm: examplesArr.map(function (x) { return { han: x.han, pySpaced: normPySpaced(x.py), pyCompact: normPyCompact(x.py), viNorm: stripVi(x.vi) }; }),
           hanViet: hanViet,
           hanVietNorm: stripVi(hanViet),
           wordStory: (wm && wm.s) || '',
@@ -178,7 +184,9 @@
     if (q.hasHan) {
       if (entry.word.indexOf(q.raw) === 0) return { score: 860 - entry.word.length, matchIn: 'word' };
       if (entry.word.indexOf(q.raw) !== -1) return { score: 620 - entry.word.length, matchIn: 'word' };
-      if (entry.example.indexOf(q.raw) !== -1) return { score: 260, matchIn: 'example' };
+      for (var xi = 0; xi < entry.examplesNorm.length; xi++) {
+        if (entry.examplesNorm[xi].han.indexOf(q.raw) !== -1) return { score: 260, matchIn: 'example', exIndex: xi };
+      }
       return null;
     }
 
@@ -249,13 +257,13 @@
 
     /* 5. Example sentence fallback */
     if (score === 0) {
-      if (q.vi && (entry.exampleViNorm.indexOf(q.vi) !== -1 || (q.viWords.length >= 2 && allWordsMatch(entry.exampleViNorm, q.viWords)))) {
-        score = 240;
-        matchIn = 'example';
-      } else if (q.pyCompact && q.pyCompact.length >= 2 && (entry.examplePySpaced.indexOf(q.pySpaced) !== -1 || entry.examplePyCompact.indexOf(q.pyCompact) !== -1)) {
-        score = 210;
-        matchIn = 'example';
+      var exIdx = -1;
+      for (var xj = 0; xj < entry.examplesNorm.length; xj++) {
+        var en = entry.examplesNorm[xj];
+        if (q.vi && (en.viNorm.indexOf(q.vi) !== -1 || (q.viWords.length >= 2 && allWordsMatch(en.viNorm, q.viWords)))) { exIdx = xj; score = 240; break; }
+        if (q.pyCompact && q.pyCompact.length >= 2 && (en.pySpaced.indexOf(q.pySpaced) !== -1 || en.pyCompact.indexOf(q.pyCompact) !== -1)) { exIdx = xj; score = 210; break; }
       }
+      if (exIdx >= 0) { matchIn = 'example'; return { score: score, matchIn: matchIn, exIndex: exIdx }; }
     }
 
     if (!score) return null;
@@ -513,8 +521,9 @@
     var wordHtml = highlightSimple(e.word, qRaw, null);
     var pyHtml = highlightSimple(e.pinyin, qRaw, 'py');
     var meaningHtml = highlightSimple(e.meaning, qRaw, 'vi');
-    var exHanHtml = item.matchIn === 'example' ? highlightSimple(e.example, qRaw, null) : esc(e.example);
-    var exViHtml = item.matchIn === 'example' ? highlightSimple(e.exampleVi, qRaw, 'vi') : esc(e.exampleVi);
+    var cardEx = (e.examples && e.examples.length) ? e.examples[Math.min(item.exIndex || 0, e.examples.length - 1)] : { han: e.example, vi: e.exampleVi };
+    var exHanHtml = item.matchIn === 'example' ? highlightSimple(cardEx.han, qRaw, null) : esc(cardEx.han);
+    var exViHtml = item.matchIn === 'example' ? highlightSimple(cardEx.vi, qRaw, 'vi') : esc(cardEx.vi);
 
     var matchBadge = '';
     if (item.matchIn === 'example') {
@@ -538,10 +547,10 @@
         (e.pos ? '<span class="dict-pos">' + esc(e.pos) + '</span>' : '') +
         '<span class="dict-meaning">' + meaningHtml + '</span>' +
       '</div>' +
-      (e.example ? (
+      (cardEx.han ? (
         '<div class="dict-card-ex">' +
           '<div class="dict-ex-han">' + exHanHtml + '</div>' +
-          (e.exampleVi ? '<div class="dict-ex-vi">' + exViHtml + '</div>' : '') +
+          (cardEx.vi ? '<div class="dict-ex-vi">' + exViHtml + '</div>' : '') +
         '</div>'
       ) : '') +
       '<div class="dict-card-foot">' +
@@ -651,15 +660,18 @@
       '<div class="dict-detail-photo-wrap">' +
         '<img class="dict-detail-photo" src="' + esc(e.photo) + '" alt="Minh họa từ ' + esc(e.word) + '" loading="lazy" onerror="this.parentElement.hidden=true">' +
       '</div>' +
-      (e.example ? (
+      ((e.examples && e.examples.length) ? (
         '<div class="dict-detail-box">' +
           '<div class="dict-detail-box-head">' +
             '<span class="dict-detail-box-title">Câu ví dụ</span>' +
-            '<button class="dict-spk" type="button" data-speak="' + esc(e.example) + '" data-rate="0.82" aria-label="Nghe câu ví dụ">Nghe câu</button>' +
           '</div>' +
-          '<div class="dict-ex-main-han">' + esc(e.example) + '</div>' +
-          (e.examplePinyin ? '<div class="dict-ex-main-py">' + esc(e.examplePinyin) + '</div>' : '') +
-          (e.exampleVi ? '<div class="dict-ex-main-vi">' + esc(e.exampleVi) + '</div>' : '') +
+          e.examples.map(function (x, xi) {
+            return '<div class="dict-ex-item">' +
+              '<div class="dict-ex-main-han">' + (e.examples.length > 1 ? '<span class="dict-ex-num">' + (xi + 1) + '.</span> ' : '') + esc(x.han) + ' <button class="dict-spk" type="button" data-speak="' + esc(x.han) + '" data-rate="0.82" aria-label="Nghe câu ví dụ ' + (xi + 1) + '">Nghe câu</button></div>' +
+              (x.py ? '<div class="dict-ex-main-py">' + esc(x.py) + '</div>' : '') +
+              (x.vi ? '<div class="dict-ex-main-vi">' + esc(x.vi) + '</div>' : '') +
+            '</div>';
+          }).join('') +
         '</div>'
       ) : '') +
       memoHtml +

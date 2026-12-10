@@ -355,7 +355,7 @@ let _exSylSet=null;
 function exSylSet(){
   if(_exSylSet) return _exSylSet;
   const TM={a:['ā','á','ǎ','à'],o:['ō','ó','ǒ','ò'],e:['ē','é','ě','è'],i:['ī','í','ǐ','ì'],u:['ū','ú','ǔ','ù'],'ü':['ǖ','ǘ','ǚ','ǜ']};
-  const set=new Set(['r','ê']);
+  const set=new Set(['r','ê','ńg','ňg','ǹg','ǹg']);
   const add=x=>{set.add(x);set.add(x.replace(/[üǖǘǚǜ]/g,'v'))};
   for(const b of EX_BASE_SYL.split(' ')){
     add(b);
@@ -392,7 +392,7 @@ function exSplitToken(tok){
 }
 function exSplitPy(str){
   const out=[];
-  const toks=String(str||'').split(/[\s，。、；：？！,.!?;:·""'']+/).filter(Boolean);
+  const toks=String(str||'').split(/[\s，。、；：？！,.!?;:·…""''“”‘’《》]+/).filter(Boolean);
   for(const raw of toks){
     for(const part of raw.split(/['’\-–—]+/).filter(Boolean)){
       const syl=exSplitToken(part);
@@ -402,13 +402,14 @@ function exSplitPy(str){
   }
   return out;
 }
-function exampleRubyHTML(v){
-  const syl=exSplitPy(v.examplePinyin||'');
+function exampleRubyHTML(v,ex,py){
+  ex=ex==null?v.example:ex; py=py==null?v.examplePinyin:py;
+  const syl=exSplitPy(py||'');
   if(!syl) return null;
-  const chars=[...v.example];
+  const chars=[...ex];
   const hanCount=chars.filter(ch=>/[\u3400-\u9FFF]/.test(ch)).length;
   if(syl.length!==hanCount) return null;
-  const wStart=v.example.indexOf(v.word),wEnd=wStart<0?-1:wStart+v.word.length;
+  const wStart=ex.indexOf(v.word),wEnd=wStart<0?-1:wStart+v.word.length;
   let i=0,out='',inWord=false;
   for(let ci=0;ci<chars.length;ci++){
     const ch=chars[ci],isTarget=wStart>=0&&ci>=wStart&&ci<wEnd;
@@ -420,15 +421,27 @@ function exampleRubyHTML(v){
   if(inWord) out+='</span>';
   return out;
 }
+function examplesOf(v){
+  const out=[];
+  if(v.example) out.push({zh:v.example,py:v.examplePinyin||'',vi:v.exampleVi||''});
+  if(v.example2) out.push({zh:v.example2,py:v.examplePinyin2||'',vi:v.exampleVi2||''});
+  if(v.example3) out.push({zh:v.example3,py:v.examplePinyin3||'',vi:v.exampleVi3||''});
+  return out;
+}
+function exampleBlockHTML(v,it,idx,total){
+  const num=total>1?'<span class="ex-num">'+(idx+1)+'.</span> ':'';
+  const rb=exampleRubyHTML(v,it.zh,it.py);
+  if(rb) return '<div class="ex-item"><p class="han ex-ruby">'+num+rb+'</p><p class="vi">'+esc(it.vi)+'</p></div>';
+  return '<div class="ex-item"><p class="han">'+num+esc(it.zh)+'</p><p class="example-pinyin pinyin">'+esc(it.py)+'</p><p class="vi">'+esc(it.vi)+'</p></div>';
+}
 function exampleHTML(v){
-  const rb=exampleRubyHTML(v);
-  if(rb) return '<details class="example"><summary>Xem câu ví dụ</summary><p class="han ex-ruby">'+rb+'</p><p class="vi">'+esc(v.exampleVi)+'</p></details>';
-  return '<details class="example"><summary>Xem câu ví dụ</summary><p class="han">'+esc(v.example)+'</p><p class="example-pinyin pinyin">'+esc(v.examplePinyin)+'</p><p class="vi">'+esc(v.exampleVi)+'</p></details>';
+  const items=examplesOf(v);
+  if(!items.length) return '';
+  return '<details class="example"><summary>Xem câu ví dụ</summary>'+items.map((it,i)=>exampleBlockHTML(v,it,i,items.length)).join('')+'</details>';
 }
 function flashExampleHTML(v){
-  const rb=exampleRubyHTML(v);
-  if(rb) return '<p class="han ex-ruby">'+rb+'</p><p class="vi">'+esc(v.exampleVi)+'</p>';
-  return '<p class="han">'+esc(v.example)+'</p><p class="example-pinyin pinyin">'+esc(v.examplePinyin)+'</p><p class="vi">'+esc(v.exampleVi)+'</p>';
+  const items=examplesOf(v);
+  return items.map((it,i)=>exampleBlockHTML(v,it,i,items.length)).join('');
 }
 function feedbackMarkup(item,result){const ok=result.correct;const _ps=curDictPy(),_pl=_ps?_ps[lessons[activeLesson].num]:null,_py=_pl?_pl[dictItemIdx()]:null;return `<div class="dictation-result ${ok?'correct':'wrong'}"><strong>${ok?'Chính xác!':'Chưa khớp hoàn toàn.'}</strong><div class="answer-line">${rubyLine(item[0],_py)}</div><div class="answer-meta">${esc(item[1])}</div><div class="focus-words">Trọng tâm ngữ pháp & từ vựng: ${esc(item[2])}</div>${!ok&&result.typed?`<div class="answer-meta">Bạn đã gõ: ${esc(result.typed)}</div>`:''}</div>`}
 function playDictation(rate){const item=curDict()[lessons[activeLesson].num][dictItemIdx()];if(!('speechSynthesis'in window))return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(item[0]);u.lang='zh-CN';u.rate=rate;speechSynthesis.speak(u)}
