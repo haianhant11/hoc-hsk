@@ -266,16 +266,17 @@ body.hide-pinyin .example .vi,body.hide-pinyin .flash-back .vi,body.hide-pinyin 
   .fulltext-card-hand .fulltext-line,.fulltext-card-hand .fulltext-para{font-size:1.35rem;line-height:1.7}
 }
 .fulltext-text{flex:1;min-width:0;overflow-wrap:anywhere}
-.fulltext-scene,.fulltext-para,.fulltext-line,.fulltext-ruby{min-width:0;max-width:100%;overflow-wrap:anywhere}
+.fulltext-scene,.fulltext-para,.fulltext-ruby{min-width:0;max-width:100%;overflow-wrap:anywhere}
+.fulltext-line{min-width:0;overflow-wrap:anywhere}
 .fulltext-has-ruby .fulltext-scene-head{margin-bottom:6px}
-.fulltext-has-ruby .fulltext-line{padding:12px 0 10px}
+.fulltext-has-ruby .fulltext-line{padding-top:12px;padding-bottom:10px}
 .fulltext-has-ruby .fulltext-scene-head+.fulltext-line,.fulltext-has-ruby .fulltext-scene-head+.fulltext-para{padding-top:8px}
 .fulltext-ruby{line-height:2.15}
 .fulltext-ruby ruby{margin:0 1.5px}
 .fulltext-ruby rt{font-family:var(--font-ui);font-size:.46em;font-weight:600;color:var(--muted);letter-spacing:.01em}
 body.hide-pinyin .fulltext-ruby rt,body.hide-pinyin .fulltext-ruby .rt-syl{display:none!important;visibility:hidden;opacity:0}
 body.hide-pinyin .fulltext-ruby{line-height:1.7}
-body.hide-pinyin .fulltext-has-ruby .fulltext-line{padding:8px 0}
+body.hide-pinyin .fulltext-has-ruby .fulltext-line{padding-top:8px;padding-bottom:8px}
 body.hide-pinyin .fulltext-py{display:none!important}
 .fulltext-py{display:block;font-family:var(--font-ui);font-size:.92rem;line-height:1.45;color:var(--muted);margin-top:2px}
 @media(max-width:720px){
