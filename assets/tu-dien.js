@@ -283,7 +283,7 @@
       counts[e.courseId]++;
       if (courseFilter && courseFilter !== 'all' && e.courseId !== courseFilter) continue;
       if (lessonFilter && Number(lessonFilter) !== e.lessonNum) continue;
-      matched.push({ entry: e, score: res.score, matchIn: res.matchIn });
+      matched.push({ entry: e, score: res.score, matchIn: res.matchIn, exIndex: res.exIndex || 0 });
     }
 
     if (q) {

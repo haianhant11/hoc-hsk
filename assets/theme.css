@@ -200,7 +200,7 @@ footer a{color:var(--ink);font-weight:700}
 .flash-back .han.ex-ruby{line-height:1.55}
 .flash-back .vi{margin-top:0}
 .flash-back ruby rt{font-family:var(--font-ui);font-size:.6rem;font-weight:600;color:var(--muted)}
-body.hide-pinyin .example rt,body.hide-pinyin .flash-back rt{visibility:hidden;opacity:0}
+body.hide-pinyin .example rt,body.hide-pinyin .flash-back rt{opacity:0}
 .ex-word{color:var(--verm);text-decoration:underline;text-decoration-color:var(--verm);text-underline-offset:3px}
 .ex-word rt{text-decoration:none}
 .example .vi{font-size:.9rem;margin-top:0}
@@ -292,7 +292,7 @@ ruby{ruby-align:center}
 ruby rt{font-family:var(--font-han-sans);text-align:center}
 .rt-syl{display:inline-block}
 .scene-zh-ruby rt{font-size:.34em;font-weight:600;color:var(--muted)}
-body.hide-pinyin .scene-zh-ruby rt,body.hide-pinyin .scene-zh-ruby .rt-syl{visibility:hidden;opacity:0}
+body.hide-pinyin .scene-zh-ruby rt,body.hide-pinyin .scene-zh-ruby .rt-syl{opacity:0}
 .scene-py{font-size:1rem;line-height:1.5;margin-top:4px}
 .scene-vi{color:var(--muted);border-top:1px solid var(--line);margin-top:14px;padding-top:12px;font-size:1rem;font-style:italic}
 .scene-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px;align-items:center}

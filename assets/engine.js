@@ -409,10 +409,10 @@ function exampleRubyHTML(v,ex,py){
   const chars=[...ex];
   const hanCount=chars.filter(ch=>/[\u3400-\u9FFF]/.test(ch)).length;
   if(syl.length!==hanCount) return null;
-  const wStart=ex.indexOf(v.word),wEnd=wStart<0?-1:wStart+v.word.length;
+  const wRanges=[]; if(v.word){ let p=ex.indexOf(v.word); while(p>=0){ wRanges.push([p,p+v.word.length]); p=ex.indexOf(v.word,p+v.word.length); } }
   let i=0,out='',inWord=false;
   for(let ci=0;ci<chars.length;ci++){
-    const ch=chars[ci],isTarget=wStart>=0&&ci>=wStart&&ci<wEnd;
+    const ch=chars[ci],isTarget=wRanges.some(r=>ci>=r[0]&&ci<r[1]);
     if(isTarget&&!inWord){out+='<span class="ex-word">';inWord=true;}
     if(!isTarget&&inWord){out+='</span>';inWord=false;}
     if(/[\u3400-\u9FFF]/.test(ch)&&i<syl.length){out+='<ruby>'+esc(ch)+'<rt><span class="rt-syl">'+esc(syl[i])+'</span></rt></ruby>';i++;}
