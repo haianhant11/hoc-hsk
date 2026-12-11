@@ -471,8 +471,10 @@ function exSplitPy(str){
 function exampleRubyHTML(v,ex,py){
   ex=ex==null?v.example:ex; py=py==null?v.examplePinyin:py;
   const syl=[];
-  for(const t of String(py||'').split(/\s+/).flatMap(x=>x.split(/(?<=[？。！])(?=[A-Za-z][：:])/)).filter(Boolean)){
-    const dm=t.match(/^([0-9][0-9A-Za-z]*)[，。、；：？！,.!?;:]*$/)||t.match(/^([A-Za-z]+)[：:]$/);
+  for(const t0 of String(py||'').split(/\s+/).flatMap(x=>x.split(/(?<=[？。！])(?=[A-Za-z][：:])/)).filter(Boolean)){
+    const t=t0.replace(/^\+/,'').replace(/[/=]+$/,'');
+    if(!t||/^[=+／/（）()×，。、；：？！,.!?;:]+$/.test(t)) continue;
+    const dm=t.match(/^([0-9][0-9A-Za-z]*)[，。、；：？！,.!?;:]*$/)||t.match(/^([A-Za-z]+)[：:]$/)||(/^([A-Za-z]+)[，。、；：？！,.!?;:]*$/.test(t)&&String(ex).includes(t.replace(/[^A-Za-z]/g,''))?t.match(/^([A-Za-z]+)/):null);
     if(dm){syl.push('\u0001'+dm[1]);continue}
     const part=exSplitPy(t); if(!part) return null; syl.push(...part);
   }
