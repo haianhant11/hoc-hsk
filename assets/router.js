@@ -10,7 +10,7 @@ const Router = (function(){
   'use strict';
   const TAB_SLUGS = {vocab:'tu-vung', analysis:'bai-khoa', grammar:'ngu-phap', practice:'luyen-tap', guess:'tro-choi'};
   const SLUG_TABS = {'tu-vung':'vocab', 'bai-khoa':'analysis', 'ngu-phap':'grammar', 'luyen-tap':'practice', 'tro-choi':'guess'};
-  const SLUG_ACTS = {'flashcard':'flashcard', 'nghe-chep':'quiz', 'dien-tu':'fill', 'luyen-thanh-dieu':'tone'};
+  const SLUG_ACTS = {'flashcard':'flashcard', 'nghe-chep':'quiz', 'dien-tu':'fill', 'luyen-thanh-dieu':'tone', 'doan-van':'cloze', 'nhin-tranh-dat-cau':'pic', 'nhiem-vu':'task'};
   const GAME_SLUGS = {cannon:'phao-dai-pinyin', karaoke:'karaoke-doc-duoi', fall:'tu-roi', carp:'ca-chep-hoa-rong'};
   const SLUG_GAMES = {'phao-dai-pinyin':'cannon', 'karaoke-doc-duoi':'karaoke', 'tu-roi':'fall', 'ca-chep-hoa-rong':'carp'};
   function cleanParts(path){
