@@ -982,16 +982,9 @@ function bookEx(){if(!is4()||typeof bookEx4==="undefined")return null;const l=le
 function xiaoyuCardHTML(num){
   const d=(typeof bookEx4!=="undefined")?bookEx4[num]:null;
   if(!d||!Array.isArray(d.xiaoyu)||!d.xiaoyu.length)return '';
-  const si=(sceneState&&sceneLesson===num)?sceneState.scene:0;
-  const xy=d.xiaoyu[Math.min(si,d.xiaoyu.length-1)];
-  if(!xy)return '';
-  const exHtml=(xy.examples||[]).map(ex=>{
-    const r=exampleRubyHTML({word:''},ex.zh,ex.py);
-    const zh=r?`<div class="ex-ruby">${r}</div>`:`<div class="han-sans">${esc(ex.zh)}</div>`;
-    return `<div class="xy-ex">${zh}<div class="xy-ex-vi">${esc(ex.vi)}</div></div>`;
-  }).join('');
-  const tip=xy.tipVi?`<div class="xy-tip"><strong>Mẹo của Tiểu Ngữ</strong><div class="han-sans">${esc(xy.tipZh||'')}</div><div>${esc(xy.tipVi)}</div></div>`:'';
-  return `<article class="info-card xy-card"><h3>Tiểu Ngữ giảng đường</h3><div class="xy-title"><span class="han-sans">${esc(xy.titleZh)}</span><span class="xy-title-vi">${esc(xy.titleVi)}</span></div><p class="xy-explain">${esc(xy.explainVi)}</p>${exHtml}${tip}</article>`;
+  const boxes=d.xiaoyu.map(xy=>`<div class="structure"><div class="han">${esc(xy.titleZh)}</div><div class="pinyin">${esc(xy.titlePinyin||'')}</div><strong>${esc(xy.titleVi)}</strong><div class="note">${esc(xy.explainVi)}</div></div>`).join('');
+  const tips=d.xiaoyu.filter(xy=>xy.tipVi).map(xy=>`<div class="xy-tip"><strong>Mẹo của Tiểu Ngữ</strong><div class="han-sans">${esc(xy.tipZh||'')}</div><div>${esc(xy.tipVi)}</div></div>`).join('');
+  return `<article class="info-card"><h3>Cấu trúc hay nên nhớ</h3><div class="structure-list">${boxes}</div>${tips}</article>`;
 }
 let clozeSel=[],clozeActive=0,clozeChecked=false;
 function clozeSave(){const l=lessons[activeLesson];if(l)progSave('cloze',l.num,{sel:clozeSel,checked:clozeChecked})}
@@ -1023,7 +1016,7 @@ function renderClozeBody(){
   });
   const opts=cz.options.map((o,i)=>{
     const usedBy=clozeSel.indexOf(i);
-    return `<button type="button" class="cloze-opt${usedBy>=0?' used':''}" data-cloze-opt="${i}"><strong>${'ABCD'[i]}</strong> ${esc(o.zh)}<span class="cloze-opt-vi">${esc(o.vi)}</span></button>`;
+    return `<button type="button" class="cloze-opt${usedBy>=0?' used':''}" data-cloze-opt="${i}"><strong>${'ABCD'[i]}</strong> ${esc(o.zh)}</button>`;
   }).join('');
   let foot='';
   if(clozeChecked){
