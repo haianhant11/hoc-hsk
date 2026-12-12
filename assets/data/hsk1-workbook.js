@@ -311,8 +311,8 @@ var workbook1 = {
           },
           {
             "no": 9,
-            "answer": "áng",
-            "confidence": "medium",
+            "answer": "éng",
+            "confidence": "high",
             "printed": "p___"
           },
           {
@@ -380,10 +380,10 @@ var workbook1 = {
           },
           {
             "no": 3,
-            "answer": "1",
-            "confidence": "medium",
+            "answer": "4",
+            "confidence": "high",
             "printed": "ge",
-            "full": "gē"
+            "full": "gè"
           },
           {
             "no": 4,
@@ -408,10 +408,10 @@ var workbook1 = {
           },
           {
             "no": 7,
-            "answer": "1",
-            "confidence": "medium",
+            "answer": "2",
+            "confidence": "high",
             "printed": "bai",
-            "full": "bāi"
+            "full": "bái"
           },
           {
             "no": 8,
@@ -634,8 +634,8 @@ var workbook1 = {
           },
           {
             "no": 7,
-            "answer": "iào",
-            "confidence": "medium",
+            "answer": "iǎo",
+            "confidence": "high",
             "printed": "j___"
           },
           {
@@ -676,8 +676,8 @@ var workbook1 = {
           },
           {
             "no": 14,
-            "answer": "iù",
-            "confidence": "medium",
+            "answer": "iū",
+            "confidence": "high",
             "printed": "x___"
           },
           {
@@ -985,7 +985,7 @@ var workbook1 = {
         "items": [
           {
             "no": 1,
-            "answer": "ǔ",
+            "answer": "ū",
             "confidence": "high",
             "printed": "z___"
           },
@@ -1015,8 +1015,8 @@ var workbook1 = {
           },
           {
             "no": 6,
-            "answer": "én",
-            "confidence": "medium",
+            "answer": "èn",
+            "confidence": "high",
             "printed": "r___"
           },
           {
@@ -5465,7 +5465,7 @@ var workbook1 = {
             "电影院。",
             "好的，谢谢！"
           ],
-          "answer": "D",
+          "answer": "B",
           "confidence": "high",
           "optionsDesc": "Bốn câu trả lời dùng chung cho câu 14-16. A: buổi sáng 7 giờ rưỡi; B: xin lỗi, tôi có tiết học; C: rạp chiếu phim; D: được, cảm ơn!",
           "py": [
