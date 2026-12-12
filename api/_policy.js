@@ -65,7 +65,7 @@ const ACTIVITY_PATTERNS = {
     new RegExp('^workbook:hsk1:' + NUM_RE + '$')
   ],
   practice: [
-    new RegExp('^(?:dictation|fill):' + COURSE_RE + ':' + NUM_RE + '$'),
+    new RegExp('^(?:dictation|fill|cloze):' + COURSE_RE + ':' + NUM_RE + '$'),
     new RegExp('^write:' + COURSE_RE + ':' + NUM_RE + ':\\d{1,3}$')
   ],
   quiz: [

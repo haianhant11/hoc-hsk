@@ -1055,3 +1055,33 @@ body.hide-pinyin .v-row{grid-template-columns:2.4rem minmax(5.5rem,auto) auto mi
   .v-memo-row{grid-template-columns:52px minmax(0,1fr);gap:10px;padding:9px 10px}
   .v-memo-big{font-size:1.85rem}
 }
+
+/* Bài tập cuối bài HSK4 theo sách */
+.xy-card .xy-title{display:flex;flex-wrap:wrap;gap:.5rem;align-items:baseline;margin:.3rem 0 .5rem}
+.xy-card .xy-title .han-sans{font-size:1.25rem;color:var(--ink)}
+.xy-title-vi{color:var(--muted);font-size:.95rem}
+.xy-explain{margin:.4rem 0 .8rem;line-height:1.6}
+.xy-ex{margin:.55rem 0}
+.xy-ex-vi{color:var(--muted);font-size:.95rem;margin-top:.15rem}
+.xy-tip{margin-top:.9rem;padding:.7rem .9rem;background:var(--selected);border:1px solid var(--line);border-radius:10px;line-height:1.6}
+.xy-tip .han-sans{font-size:1.05rem;margin:.25rem 0}
+.cloze-passage{font-size:1.15rem;line-height:2.1;margin:1rem 0}
+.cloze-blank{font:inherit;font-size:1.05rem;background:#fff;border:2px dashed var(--verm);border-radius:8px;padding:.05rem .5rem;margin:0 .15rem;cursor:pointer;color:var(--ink)}
+.cloze-blank.active{border-style:solid;background:#fdf3ee}
+.cloze-blank.ok{border-color:#2e7d6b;background:#e7f3ee}
+.cloze-blank.bad{border-color:var(--verm);background:#fbe9e4}
+.cloze-num{display:inline-block;min-width:1.1em;height:1.1em;line-height:1.1em;text-align:center;border-radius:50%;background:var(--ink);color:#fff;font-size:.75em;margin-right:.35em;vertical-align:middle}
+.cloze-opts{display:flex;flex-direction:column;gap:.5rem;margin:.8rem 0}
+.cloze-opt{font:inherit;text-align:left;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.55rem .8rem;cursor:pointer;color:var(--ink)}
+.cloze-opt.used{opacity:.55}
+.cloze-opt-vi{display:block;color:var(--muted);font-size:.9rem;margin-top:.15rem}
+.cloze-full-vi{margin:.7rem 0;line-height:1.6;color:var(--muted)}
+.pic-img{width:100%;max-width:560px;border-radius:12px;display:block;margin:.8rem auto}
+.pic-word{display:flex;gap:.6rem;align-items:baseline;justify-content:center;margin:.5rem 0 .8rem}
+.pic-word .han-sans{font-size:1.6rem}
+.pic-word-py{color:var(--verm)}
+.pic-word-vi{color:var(--muted)}
+.pic-input{width:100%;resize:vertical}
+.pic-sample{margin-top:.8rem;padding:.7rem .9rem;background:var(--selected);border:1px solid var(--line);border-radius:10px;line-height:1.6}
+.task-zh{font-size:1.08rem;line-height:1.7;white-space:pre-wrap}
+.han-sans{font-family:var(--font-han-sans)}
