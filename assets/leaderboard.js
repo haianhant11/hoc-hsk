@@ -8,6 +8,59 @@
   var LOCAL_DB_KEY = 'hoc-hsk-lb-local-db-v1';
   var CACHE_TOP = 'hoc-hsk-lb-cache-top';
   var CACHE_ME = 'hoc-hsk-lb-cache-me';
+  var FONT_KEY = 'hoc-hsk-font-size';
+
+  function getFontSize() {
+    try {
+      var v = localStorage.getItem(FONT_KEY);
+      if (v === 'large' || v === 'xlarge') return v;
+    } catch (e) {}
+    return 'normal';
+  }
+
+  function applyFontSize(size) {
+    var val = (size === 'large' || size === 'xlarge') ? size : 'normal';
+    try { localStorage.setItem(FONT_KEY, val); } catch (e) {}
+    if (typeof document !== 'undefined' && document.documentElement) {
+      if (val === 'normal') document.documentElement.removeAttribute('data-font-size');
+      else document.documentElement.setAttribute('data-font-size', val);
+    }
+    var btns = document.querySelectorAll('[data-font-size-opt]');
+    for (var i = 0; i < btns.length; i++) {
+      var active = btns[i].getAttribute('data-font-size-opt') === val;
+      btns[i].classList.toggle('active', active);
+      btns[i].setAttribute('aria-pressed', active ? 'true' : 'false');
+    }
+    return val;
+  }
+
+  function renderFontSettingHtml() {
+    var cur = getFontSize();
+    return (
+      '<div class="user-settings">' +
+        '<div class="user-settings-head">Cài đặt hiển thị</div>' +
+        '<div class="user-set-row">' +
+          '<span class="user-set-lbl">Cỡ chữ</span>' +
+          '<div class="user-set-seg" role="group" aria-label="Chọn cỡ chữ">' +
+            '<button type="button" class="user-set-btn' + (cur === 'normal' ? ' active' : '') + '" data-font-size-opt="normal" aria-pressed="' + (cur === 'normal' ? 'true' : 'false') + '">Bình thường</button>' +
+            '<button type="button" class="user-set-btn' + (cur === 'large' ? ' active' : '') + '" data-font-size-opt="large" aria-pressed="' + (cur === 'large' ? 'true' : 'false') + '">To</button>' +
+            '<button type="button" class="user-set-btn' + (cur === 'xlarge' ? ' active' : '') + '" data-font-size-opt="xlarge" aria-pressed="' + (cur === 'xlarge' ? 'true' : 'false') + '">Rất to</button>' +
+          '</div>' +
+        '</div>' +
+      '</div>'
+    );
+  }
+
+  function bindFontSetting(slot) {
+    var btns = slot.querySelectorAll('[data-font-size-opt]');
+    for (var i = 0; i < btns.length; i++) {
+      btns[i].addEventListener('click', function () {
+        applyFontSize(this.getAttribute('data-font-size-opt'));
+      });
+    }
+  }
+
+  applyFontSize(getFontSize());
 
   /* Điểm tối đa theo loại hoạt động: nguồn duy nhất, khớp server api/_policy.js
      (không còn rule 'write': điểm tập viết đi qua 'practice', xem engine.js). */
@@ -491,8 +544,11 @@
                 '<p class="user-pop-err" hidden></p>' +
                 '<p class="user-pop-note">Điểm được cộng tự động khi làm bài luyện tập (tối đa 30đ), trắc nghiệm (30đ), trò chơi (20đ) và <strong>tập viết chữ Hán chuẩn nét</strong> (+1 đến +3đ/từ).</p>' +
               '</form>' +
+              renderFontSettingHtml() +
             '</div>' +
           '</div>';
+
+        bindFontSetting(slot);
 
         var btn = slot.querySelector('[data-user-btn]');
         var pop = slot.querySelector('.user-pop');
@@ -575,8 +631,11 @@
                 '</div>' +
                 '<p class="user-pop-err" hidden></p>' +
               '</div>' +
+              renderFontSettingHtml() +
             '</div>' +
           '</div>';
+
+        bindFontSetting(slot);
 
         var jBtn = slot.querySelector('[data-user-btn]');
         var jPop = slot.querySelector('.user-pop');
