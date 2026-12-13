@@ -243,7 +243,7 @@ body.hide-pinyin .example .vi,body.hide-pinyin .flash-back .vi,body.hide-pinyin 
 .fulltext-card-hand h3{font-family:var(--font-ui)}
 .fulltext-card-hand .fulltext-line,.fulltext-card-hand .fulltext-para{font-size:1.8rem}
 .fulltext-scene-head{font-weight:800;color:var(--ink);margin-bottom:8px}
-.fulltext-line,.fulltext-para{font-size:1.7rem;line-height:1.9;margin:0 0 6px;color:var(--ink)}
+.fulltext-line,.fulltext-para{font-size:1.9rem;line-height:1.9;margin:0 0 6px;color:var(--ink)}
 .fulltext-line{display:flex}
 .fulltext-speaker{font-weight:800;flex:none;min-width:4.5em}
 .fulltext-page.info-card{border-top:3px solid var(--ink);padding:14px 24px}
@@ -264,7 +264,7 @@ body.hide-pinyin .example .vi,body.hide-pinyin .flash-back .vi,body.hide-pinyin 
   .fulltext-page .fulltext-line,.fulltext-card-hand .fulltext-line{flex-direction:column;gap:2px}
   .fulltext-page .fulltext-speaker,.fulltext-card-hand .fulltext-speaker{min-width:0}
   .fulltext-page .fulltext-line:nth-of-type(even){margin-left:-16px;margin-right:-16px;padding-left:16px;padding-right:16px}
-  .fulltext-page .fulltext-line,.fulltext-page .fulltext-para{font-size:1.3rem}
+  .fulltext-page .fulltext-line,.fulltext-page .fulltext-para{font-size:1.45rem}
   .fulltext-card-hand .fulltext-line,.fulltext-card-hand .fulltext-para{font-size:1.35rem;line-height:1.7}
 }
 .fulltext-text{flex:1;min-width:0;overflow-wrap:anywhere}
@@ -395,10 +395,10 @@ body.hide-pinyin .scene-zh-ruby rt,body.hide-pinyin .scene-zh-ruby .rt-syl{opaci
 .mcq-score{margin:12px 0;font-weight:700;color:var(--ink)}
 .mcq-scene h4{color:var(--ink);margin:14px 0 10px}
 .mcq-q{margin-bottom:16px}
-.mcq-qtext{font-size:1.05rem;color:var(--ink)}
+.mcq-qtext{font-size:1.25rem;color:var(--ink)}
 .mcq-qtext .pinyin{font-size:.92rem}
 .mcq-opts{display:grid;grid-template-columns:minmax(0,1fr);gap:9px;margin-top:10px}
-.mcq-opt{border:1px solid var(--line);background:var(--surface);color:var(--body);border-radius:12px;padding:12px 14px;text-align:left;font-weight:600;min-height:48px}
+.mcq-opt{border:1px solid var(--line);background:var(--surface);color:var(--body);border-radius:12px;padding:12px 14px;text-align:left;font-weight:600;min-height:48px;font-size:1.15rem;font-family:inherit}
 .mcq-opt:hover:not(:disabled){border-color:var(--ink)}
 .mcq-opt.answer{border-color:var(--ink);background:var(--selected)}
 .mcq-opt.correct{border-color:var(--ok);background:rgba(46,125,107,.12)}
@@ -421,7 +421,7 @@ body.hide-pinyin .scene-zh-ruby rt,body.hide-pinyin .scene-zh-ruby .rt-syl{opaci
 .orig-audio-box audio,.orig-audio{width:100%}
 .quiz-progress{height:8px;background:var(--selected);border-radius:99px;overflow:hidden;margin:14px 0 22px}
 .quiz-progress i{display:block;height:100%;background:var(--ok);width:0;transition:width .2s}
-.quiz-option{border:1px solid var(--line);background:var(--surface);color:var(--body);border-radius:12px;padding:13px;text-align:left;font-weight:600;min-height:52px}
+.quiz-option{border:1px solid var(--line);background:var(--surface);color:var(--body);border-radius:12px;padding:13px;text-align:left;font-weight:600;min-height:52px;font-size:1.15rem;font-family:inherit}
 .quiz-option:hover{border-color:var(--ink)}
 .quiz-option.correct{border-color:var(--ok);background:rgba(46,125,107,.12)}
 .quiz-option.correct::after{content:' ✓';color:var(--ok);font-weight:800}
@@ -1086,14 +1086,14 @@ html[data-font-size="large"] .study-bar .study-crumb,html[data-font-size="xlarge
 .xy-ex-vi{color:var(--muted);font-size:.95rem;margin-top:.15rem}
 .xy-tip{margin-top:.9rem;padding:.7rem .9rem;background:var(--selected);border:1px solid var(--line);border-radius:10px;line-height:1.6}
 .xy-tip .han-sans{font-size:1.05rem;margin:.25rem 0}
-.cloze-passage{font-size:1.15rem;line-height:2.1;margin:1rem 0}
+.cloze-passage{font-size:1.35rem;line-height:2.1;margin:1rem 0}
 .cloze-blank{font:inherit;font-size:1.05rem;background:#fff;border:2px dashed var(--verm);border-radius:8px;padding:.05rem .5rem;margin:0 .15rem;cursor:pointer;color:var(--ink)}
 .cloze-blank.active{border-style:solid;background:#fdf3ee}
 .cloze-blank.ok{border-color:#2e7d6b;background:#e7f3ee}
 .cloze-blank.bad{border-color:var(--verm);background:#fbe9e4}
 .cloze-num{display:inline-block;min-width:1.1em;height:1.1em;line-height:1.1em;text-align:center;border-radius:50%;background:var(--ink);color:#fff;font-size:.75em;margin-right:.35em;vertical-align:middle}
 .cloze-opts{display:flex;flex-direction:column;gap:.5rem;margin:.8rem 0}
-.cloze-opt{font:inherit;text-align:left;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.55rem .8rem;cursor:pointer;color:var(--ink)}
+.cloze-opt{font:inherit;font-size:1.15rem;text-align:left;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.55rem .8rem;cursor:pointer;color:var(--ink)}
 .cloze-opt.used{opacity:.55}
 .cloze-opt-vi{display:block;color:var(--muted);font-size:.9rem;margin-top:.15rem}
 .cloze-full-vi{margin:.7rem 0;line-height:1.6;color:var(--muted)}
@@ -1104,5 +1104,20 @@ html[data-font-size="large"] .study-bar .study-crumb,html[data-font-size="xlarge
 .pic-word-vi{color:var(--muted)}
 .pic-input{width:100%;resize:vertical}
 .pic-sample{margin-top:.8rem;padding:.7rem .9rem;background:var(--selected);border:1px solid var(--line);border-radius:10px;line-height:1.6}
-.task-zh{font-size:1.08rem;line-height:1.7;white-space:pre-wrap}
+.task-zh{font-size:1.25rem;line-height:1.7;white-space:pre-wrap}
 .han-sans{font-family:var(--font-han-sans)}
+
+/* Cỡ chữ to/rất to: chữ bài khóa, câu hỏi và tính năng mới to thêm ngoài mức phóng gốc */
+html[data-font-size="large"] .fulltext-line,html[data-font-size="large"] .fulltext-para{font-size:2.05rem}
+html[data-font-size="xlarge"] .fulltext-line,html[data-font-size="xlarge"] .fulltext-para{font-size:2.25rem}
+html[data-font-size="large"] .mcq-qtext{font-size:1.35rem}
+html[data-font-size="xlarge"] .mcq-qtext{font-size:1.5rem}
+html[data-font-size="large"] .mcq-opt,html[data-font-size="large"] .quiz-option,html[data-font-size="large"] .cloze-opt{font-size:1.25rem}
+html[data-font-size="xlarge"] .mcq-opt,html[data-font-size="xlarge"] .quiz-option,html[data-font-size="xlarge"] .cloze-opt{font-size:1.4rem}
+html[data-font-size="large"] .cloze-passage{font-size:1.5rem}
+html[data-font-size="xlarge"] .cloze-passage{font-size:1.65rem}
+html[data-font-size="large"] .task-zh{font-size:1.35rem}
+html[data-font-size="xlarge"] .task-zh{font-size:1.5rem}
+html[data-font-size="large"] .pic-sample,html[data-font-size="large"] .xy-explain,html[data-font-size="large"] .xy-tip{font-size:1.12rem}
+html[data-font-size="xlarge"] .pic-sample,html[data-font-size="xlarge"] .xy-explain,html[data-font-size="xlarge"] .xy-tip{font-size:1.25rem}
+.pic-input,.task-write{font-size:1.1rem;font-family:inherit}
