@@ -247,7 +247,7 @@ body.hide-pinyin .example .vi,body.hide-pinyin .flash-back .vi,body.hide-pinyin 
 .fulltext-line{display:flex}
 .fulltext-speaker{font-weight:800;flex:none;min-width:4.5em}
 .fulltext-page.info-card{border-top:3px solid var(--ink);padding:14px 24px}
-.fulltext-page .fulltext-line{display:flex;align-items:baseline;margin:0;padding:8px 0;border-bottom:1px solid var(--line)}
+.fulltext-page .fulltext-line{display:flex;align-items:center;margin:0;padding:8px 0;border-bottom:1px solid var(--line)}
 .fulltext-page .fulltext-line:last-child{border-bottom:0}
 .fulltext-page .fulltext-para{margin:0;padding:8px 0;border-bottom:1px solid var(--line)}
 .fulltext-page .fulltext-para:last-child{border-bottom:0}
