@@ -14,6 +14,7 @@ function curVocabAudio(){if(currentLevel===1&&typeof vocabAudio1!=="undefined")r
 function stopVocabClip(){vocabClipRun++;if(vocabClipTimer){clearInterval(vocabClipTimer);vocabClipTimer=0}if(vocabClipAudio){try{vocabClipAudio.pause()}catch(err){}}if(vocabClipBtn){vocabClipBtn.classList.remove('playing');vocabClipBtn=null}}
 function playVocabClip(lessonNum,vi,btn){
   const l=lessons[activeLesson],v=l&&l.vocab[vi];if(!v)return;
+  markStreak();
   const va=curVocabAudio(),clip=va&&va[String(lessonNum)]&&va[String(lessonNum)][vi];
   if(!clip){speak(v.word);return}
   const tracks=vocabTracksData(),file=tracks&&tracks[lessonNum]&&tracks[lessonNum][2*clip[0]+1];
@@ -34,7 +35,7 @@ function playVocabClip(lessonNum,vi,btn){
   else if(vocabClipAudio.readyState>=1){startPlay()}
   else{vocabClipAudio.addEventListener('loadedmetadata',startPlay,{once:true})}
 }
-function speak(text){if(!('speechSynthesis'in window))return; stopAllOrigAudio(false);speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang='zh-CN';u.rate=.78;speechSynthesis.speak(u)}
+function speak(text){markStreak();if(!('speechSynthesis'in window))return; stopAllOrigAudio(false);speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang='zh-CN';u.rate=.78;speechSynthesis.speak(u)}
 const origAudios=new Set();
 function registerOrigAudio(a){if(a&&!origAudios.has(a))origAudios.add(a)}
 function stopAllOrigAudio(reset){stopVocabClip();origAudios.forEach(a=>{try{a.pause();if(reset)a.currentTime=0}catch(err){}});document.querySelectorAll('audio.orig-audio').forEach(a=>{registerOrigAudio(a);try{a.pause();if(reset)a.currentTime=0}catch(err){}})}
@@ -48,7 +49,7 @@ function sceneSyncAudio(){const box=document.getElementById('sceneBox');if(!box)
 function syncSceneToAudio(a){const starts=sceneSyncStarts();if(!starts)return;if(a!==sceneSyncAudio())return;const idx=sceneSyncIndex(starts,a.currentTime||0);if(idx!==sceneState.step){sceneState.step=idx;updateScene()}}
 document.addEventListener('timeupdate',e=>{const a=e.target;if(a&&a.classList&&a.classList.contains('orig-audio'))syncSceneToAudio(a)},true);
 document.addEventListener('seeked',e=>{const a=e.target;if(a&&a.classList&&a.classList.contains('orig-audio'))syncSceneToAudio(a)},true);
-document.addEventListener('play',e=>{const a=e.target;if(!a||!a.classList||!a.classList.contains('orig-audio'))return;stopVocabClip();registerOrigAudio(a);origAudios.forEach(o=>{if(o!==a&&!o.paused){try{o.pause()}catch(err){}}});document.querySelectorAll('audio.orig-audio').forEach(o=>{if(o!==a&&!o.paused){try{o.pause()}catch(err){}}});if('speechSynthesis'in window)speechSynthesis.cancel()},true);
+document.addEventListener('play',e=>{const a=e.target;if(!a||!a.classList||!a.classList.contains('orig-audio'))return;markStreak();stopVocabClip();registerOrigAudio(a);origAudios.forEach(o=>{if(o!==a&&!o.paused){try{o.pause()}catch(err){}}});document.querySelectorAll('audio.orig-audio').forEach(o=>{if(o!==a&&!o.paused){try{o.pause()}catch(err){}}});if('speechSynthesis'in window)speechSynthesis.cancel()},true);
 const sceneSpeakers={"李老师":{py:"Lǐ lǎoshī"},"同学":{"py":"Tóngxué"},"杨同乐":{py:"Yáng Tónglè"},"王一雪":{py:"Wáng Yīxuě"},"同事":{py:"Tóngshì"},"刘明":{py:"Liú Míng"},"刘小明":{py:"Liú Xiǎomíng"},"李文":{py:"Lǐ Wén"},"白家月":{py:"Bái Jiāyuè"},"安妮":{py:"Ānnī"},"陈老师":{py:"Chén lǎoshī"},"王小文":{py:"Wáng Xiǎowén"},"李大伟":{py:"Lǐ Dàwěi"},"赵经理":{py:"Zhào jīnglǐ"},"林小雨":{py:"Lín Xiǎoyǔ"},"张小强":{py:"Zhāng Xiǎoqiáng"},"王一飞":{py:"Wáng Yīfēi"},"刘小雪":{"py":"Liú Xiǎoxuě"},"服务员":{"py":"Fúwùyuán"},"陈天中":{"py":"Chén Tiānzhōng"},"张阿姨":{"py":"Zhāng āyí"},"李叔叔":{"py":"Lǐ shūshu"},"小李":{"py":"Xiǎo Lǐ"},"店员":{"py":"Diànyuán"}};
 const sceneSpeakersAlt={"15":{"杨同乐":{py:"Yáng Tónglè"},"刘小明":{py:"Liú Xiǎomíng"}}};
 Object.assign(sceneSpeakers,{"妈妈":{"py":"Māma"},"爸爸":{"py":"Bàba"},"爷爷":{"py":"Yéye"},"奶奶":{"py":"Nǎinai"},"老师":{"py":"Lǎoshī"},"教练":{"py":"Jiàoliàn"},"顾客":{"py":"Gùkè"},"售货员":{"py":"Shòuhuòyuán"},"司机":{"py":"Sījī"},"导游":{"py":"Dǎoyóu"},"姐姐":{"py":"Jiějie"}});

@@ -257,7 +257,7 @@
       added++;
     });
     if (parsed.streak && typeof window !== 'undefined' && window.Streak && window.Streak.importData) {
-      try { window.Streak.importData(parsed.streak.days); } catch (e) {}
+      try { window.Streak.importData(parsed.streak); } catch (e) {}
     }
     save();
     return { added: added, skipped: skipped };
