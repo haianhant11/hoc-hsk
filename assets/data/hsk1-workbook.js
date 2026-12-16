@@ -5720,19 +5720,13 @@ var workbook1 = {
       ],
       "pics": [
         {
-          "img": "assets/workbook-extra/clock-0720.svg",
-          "frame": "现在是____点____分。",
-          "hint": "Nhìn đồng hồ, đặt câu nói giờ hiện tại."
+          "img": "assets/workbook-extra/pic-time.svg"
         },
         {
-          "img": "assets/workbook-extra/clock-0900.svg",
-          "frame": "我今天晚上____还____呢。",
-          "hint": "Nhìn đồng hồ, đặt câu nói tối nay giờ đó bạn còn đang làm gì."
+          "img": "assets/workbook-extra/pic-cinema.svg"
         },
         {
-          "img": "assets/workbook-extra/clock-0200.svg",
-          "frame": "妹妹____有课。",
-          "hint": "Nhìn đồng hồ, đặt câu nói em gái có tiết lúc mấy giờ."
+          "img": "assets/workbook-extra/pic-shop.svg"
         }
       ]
     }

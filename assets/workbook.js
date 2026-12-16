@@ -253,7 +253,7 @@ function wbSubmit(){
   const secs=Math.max(1,Math.round((Date.now()-wbState.startTs)/1000));
   const score=correct+'/'+total;
   if(msgEl)msgEl.textContent='Đang gửi…';
-  fetch(WB_SUBMIT_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify({name:nick,lesson:'Bài '+wbState.lesson,time:secs+' giây',score:score,extra:wbExtraText(d)})})
+  fetch(WB_SUBMIT_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify({name:nick,lesson:'Bài '+wbState.lesson,time:secs+' giây',score:score,extra:wbExtraCols(d)})})
   .then(function(){wbState.submitted=true;wbState.submitMsg='Đã gửi kết quả cho giáo viên. Cảm ơn bạn!';wbSave();if(msgEl)msgEl.textContent=wbState.submitMsg;const b=document.getElementById('wbSubmit');if(b)b.disabled=true;})
   .catch(function(){if(msgEl)msgEl.textContent='Gửi chưa được, kiểm tra mạng rồi bấm gửi lại nhé.';});
 }
@@ -420,12 +420,12 @@ function wbMoniReadHTML(d,it,groupBody,ownPics){
   return h;
 }
 
-function wbExtraText(d){
-  if(!d||!d.extra||!wbState||!wbState.extra)return '';
-  const parts=[];
-  (d.extra.translate||[]).forEach(function(t,i){const v=(wbState.extra['t'+i]||'').trim();if(v)parts.push('Dịch '+(i+1)+': '+v);});
-  (d.extra.pics||[]).forEach(function(p,i){const v=(wbState.extra['p'+i]||'').trim();if(v)parts.push('Tranh '+(i+1)+': '+v);});
-  return parts.join(' | ');
+function wbExtraCols(d){
+  const cols=['','','','','',''];
+  if(!d||!d.extra||!wbState||!wbState.extra)return cols;
+  (d.extra.translate||[]).forEach(function(t,i){if(i<3)cols[i]=(wbState.extra['t'+i]||'').trim();});
+  (d.extra.pics||[]).forEach(function(p,i){if(i<3)cols[3+i]=(wbState.extra['p'+i]||'').trim();});
+  return cols;
 }
 function wbExtraHTML(d){
   if(!d||!d.extra)return '';
@@ -434,15 +434,14 @@ function wbExtraHTML(d){
   h+='<p class="wb-note">Phần này không chấm điểm. Câu bạn viết sẽ gửi kèm cho giáo viên khi bấm Nộp cho giáo viên.</p>';
   h+='<div class="wb-part-title">Dịch câu từ tiếng Việt sang tiếng Trung</div>';
   (d.extra.translate||[]).forEach(function(t,i){
-    h+='<div class="wb-extra-item"><p class="wb-extra-q">'+(i+1)+'. <span class="wb-extra-scene">('+esc(t.scene)+')</span> '+esc(t.vi)+'</p>'
+    h+='<div class="wb-extra-item"><p class="wb-extra-q">'+(i+1)+'. '+esc(t.vi)+'</p>'
       +'<textarea class="wb-extra-input" id="wb-extra-t'+i+'" rows="2" placeholder="Viết câu tiếng Trung của bạn…">'+esc(ex['t'+i]||'')+'</textarea></div>';
   });
   h+='<div class="wb-part-title">Nhìn tranh đặt câu</div>';
   (d.extra.pics||[]).forEach(function(p,i){
-    h+='<div class="wb-extra-item wb-extra-pic"><img class="wb-extra-img" src="'+esc(p.img)+'" alt="Tranh '+(i+1)+'">'
-      +'<div class="wb-extra-pic-body"><p class="wb-extra-q">'+(i+1)+'. '+esc(p.hint)+'</p>'
-      +'<p class="wb-extra-frame">'+esc(p.frame)+'</p>'
-      +'<textarea class="wb-extra-input" id="wb-extra-p'+i+'" rows="2" placeholder="Đặt câu theo tranh…">'+esc(ex['p'+i]||'')+'</textarea></div></div>';
+    h+='<div class="wb-extra-item wb-extra-pic"><div class="wb-extra-pic-body">'
+      +'<textarea class="wb-extra-input" id="wb-extra-p'+i+'" rows="3" placeholder="Đặt câu theo tranh…">'+esc(ex['p'+i]||'')+'</textarea></div>'
+      +'<img class="wb-extra-img" src="'+esc(p.img)+'" alt="Tranh '+(i+1)+'"></div>';
   });
   h+='</div></article>';
   return h;
