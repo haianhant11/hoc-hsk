@@ -4601,13 +4601,13 @@ var workbook1 = {
       ],
       "pics": [
         {
-          "img": "assets/workbook-extra/pic-b6-1.svg"
+          "img": "assets/workbook-extra/pic-b6-1.jpg"
         },
         {
-          "img": "assets/workbook-extra/pic-b6-2.svg"
+          "img": "assets/workbook-extra/pic-b6-2.jpg"
         },
         {
-          "img": "assets/workbook-extra/pic-b6-3.svg"
+          "img": "assets/workbook-extra/pic-b6-3.jpg"
         }
       ]
     }
@@ -5744,13 +5744,13 @@ var workbook1 = {
       ],
       "pics": [
         {
-          "img": "assets/workbook-extra/pic-time.svg"
+          "img": "assets/workbook-extra/pic-b7-1.jpg"
         },
         {
-          "img": "assets/workbook-extra/pic-cinema.svg"
+          "img": "assets/workbook-extra/pic-b7-2.jpg"
         },
         {
-          "img": "assets/workbook-extra/pic-shop.svg"
+          "img": "assets/workbook-extra/pic-b7-3.jpg"
         }
       ]
     }
@@ -6909,13 +6909,13 @@ var workbook1 = {
       ],
       "pics": [
         {
-          "img": "assets/workbook-extra/pic-b8-1.svg"
+          "img": "assets/workbook-extra/pic-b8-1.jpg"
         },
         {
-          "img": "assets/workbook-extra/pic-b8-2.svg"
+          "img": "assets/workbook-extra/pic-b8-2.jpg"
         },
         {
-          "img": "assets/workbook-extra/pic-b8-3.svg"
+          "img": "assets/workbook-extra/pic-b8-3.jpg"
         }
       ]
     }
@@ -8060,13 +8060,13 @@ var workbook1 = {
       ],
       "pics": [
         {
-          "img": "assets/workbook-extra/pic-b9-1.svg"
+          "img": "assets/workbook-extra/pic-b9-1.jpg"
         },
         {
-          "img": "assets/workbook-extra/pic-b9-2.svg"
+          "img": "assets/workbook-extra/pic-b9-2.jpg"
         },
         {
-          "img": "assets/workbook-extra/pic-b9-3.svg"
+          "img": "assets/workbook-extra/pic-b9-3.jpg"
         }
       ]
     }
@@ -9195,13 +9195,13 @@ var workbook1 = {
       ],
       "pics": [
         {
-          "img": "assets/workbook-extra/pic-b10-1.svg"
+          "img": "assets/workbook-extra/pic-b10-1.jpg"
         },
         {
-          "img": "assets/workbook-extra/pic-b10-2.svg"
+          "img": "assets/workbook-extra/pic-b10-2.jpg"
         },
         {
-          "img": "assets/workbook-extra/pic-b10-3.svg"
+          "img": "assets/workbook-extra/pic-b10-3.jpg"
         }
       ]
     }
@@ -10369,13 +10369,13 @@ var workbook1 = {
       ],
       "pics": [
         {
-          "img": "assets/workbook-extra/pic-b11-1.svg"
+          "img": "assets/workbook-extra/pic-b11-1.jpg"
         },
         {
-          "img": "assets/workbook-extra/pic-b11-2.svg"
+          "img": "assets/workbook-extra/pic-b11-2.jpg"
         },
         {
-          "img": "assets/workbook-extra/pic-b11-3.svg"
+          "img": "assets/workbook-extra/pic-b11-3.jpg"
         }
       ]
     }
@@ -11486,13 +11486,13 @@ var workbook1 = {
       ],
       "pics": [
         {
-          "img": "assets/workbook-extra/pic-b12-1.svg"
+          "img": "assets/workbook-extra/pic-b12-1.jpg"
         },
         {
-          "img": "assets/workbook-extra/pic-b12-2.svg"
+          "img": "assets/workbook-extra/pic-b12-2.jpg"
         },
         {
-          "img": "assets/workbook-extra/pic-b12-3.svg"
+          "img": "assets/workbook-extra/pic-b12-3.jpg"
         }
       ]
     }
@@ -12625,13 +12625,13 @@ var workbook1 = {
       ],
       "pics": [
         {
-          "img": "assets/workbook-extra/pic-b13-1.svg"
+          "img": "assets/workbook-extra/pic-b13-1.jpg"
         },
         {
-          "img": "assets/workbook-extra/pic-b13-2.svg"
+          "img": "assets/workbook-extra/pic-b13-2.jpg"
         },
         {
-          "img": "assets/workbook-extra/pic-b13-3.svg"
+          "img": "assets/workbook-extra/pic-b13-3.jpg"
         }
       ]
     }
@@ -13820,13 +13820,13 @@ var workbook1 = {
       ],
       "pics": [
         {
-          "img": "assets/workbook-extra/pic-b14-1.svg"
+          "img": "assets/workbook-extra/pic-b14-1.jpg"
         },
         {
-          "img": "assets/workbook-extra/pic-b14-2.svg"
+          "img": "assets/workbook-extra/pic-b14-2.jpg"
         },
         {
-          "img": "assets/workbook-extra/pic-b14-3.svg"
+          "img": "assets/workbook-extra/pic-b14-3.jpg"
         }
       ]
     }
@@ -14964,13 +14964,13 @@ var workbook1 = {
       ],
       "pics": [
         {
-          "img": "assets/workbook-extra/pic-b15-1.svg"
+          "img": "assets/workbook-extra/pic-b15-1.jpg"
         },
         {
-          "img": "assets/workbook-extra/pic-b15-2.svg"
+          "img": "assets/workbook-extra/pic-b15-2.jpg"
         },
         {
-          "img": "assets/workbook-extra/pic-b15-3.svg"
+          "img": "assets/workbook-extra/pic-b15-3.jpg"
         }
       ]
     }
