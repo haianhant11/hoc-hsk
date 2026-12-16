@@ -1130,3 +1130,15 @@ html[data-font-size="xlarge"] .task-zh{font-size:1.5rem}
 html[data-font-size="large"] .pic-sample,html[data-font-size="large"] .xy-explain,html[data-font-size="large"] .xy-tip{font-size:1.12rem}
 html[data-font-size="xlarge"] .pic-sample,html[data-font-size="xlarge"] .xy-explain,html[data-font-size="xlarge"] .xy-tip{font-size:1.25rem}
 .pic-input,.task-write{font-size:1.1rem;font-family:inherit}
+
+/* Bài tập thêm không bắt buộc (sách bài tập, từ Bài 7) */
+.wb-extra .wb-part-title{margin-top:1rem}
+.wb-extra-item{margin:.8rem 0}
+.wb-extra-q{margin:.2rem 0 .4rem;font-size:1.05rem;color:var(--ink)}
+.wb-extra-scene{color:var(--muted);font-weight:700}
+.wb-extra-input{width:100%;box-sizing:border-box;border:1px solid var(--line);border-radius:12px;padding:.6rem .8rem;font:inherit;font-size:1.1rem;background:var(--surface);color:var(--ink);resize:vertical}
+.wb-extra-pic{display:flex;gap:1rem;align-items:flex-start}
+.wb-extra-img{width:140px;height:140px;flex:none;border-radius:12px;border:1px solid var(--line);object-fit:cover}
+.wb-extra-pic-body{flex:1;min-width:0}
+.wb-extra-frame{font-family:var(--font-kai);font-size:1.3rem;color:var(--ink);margin:.1rem 0 .4rem}
+@media(max-width:560px){.wb-extra-img{width:104px;height:104px}}

@@ -185,7 +185,7 @@ function wbMarkItem(btn,key,correct,correctAnswer){
   }
   if(btn)btn.classList.add(correct?'wb-chosen-ok':'wb-chosen-bad');
 }
-function wbSave(){if(!wbState)return;progSave('workbook',wbState.lesson,{answers:wbState.answers,checked:wbState.checked,submitted:wbState.submitted,submitMsg:wbState.submitMsg,elapsedMs:Date.now()-wbState.startTs})}
+function wbSave(){if(!wbState)return;progSave('workbook',wbState.lesson,{answers:wbState.answers,extra:wbState.extra||{},checked:wbState.checked,submitted:wbState.submitted,submitMsg:wbState.submitMsg,elapsedMs:Date.now()-wbState.startTs})}
 function wbAnswerOpt(btn,key,val){
   if(!wbState||wbState.checked)return;
   const d=wbLessonData();if(!d)return;
@@ -253,14 +253,14 @@ function wbSubmit(){
   const secs=Math.max(1,Math.round((Date.now()-wbState.startTs)/1000));
   const score=correct+'/'+total;
   if(msgEl)msgEl.textContent='Đang gửi…';
-  fetch(WB_SUBMIT_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify({name:nick,lesson:'Bài '+wbState.lesson,time:secs+' giây',score:score})})
+  fetch(WB_SUBMIT_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain'},body:JSON.stringify({name:nick,lesson:'Bài '+wbState.lesson,time:secs+' giây',score:score,extra:wbExtraText(d)})})
   .then(function(){wbState.submitted=true;wbState.submitMsg='Đã gửi kết quả cho giáo viên. Cảm ơn bạn!';wbSave();if(msgEl)msgEl.textContent=wbState.submitMsg;const b=document.getElementById('wbSubmit');if(b)b.disabled=true;})
   .catch(function(){if(msgEl)msgEl.textContent='Gửi chưa được, kiểm tra mạng rồi bấm gửi lại nhé.';});
 }
 function wbReset(){
   if(!wbState)return;
   progClear('workbook',wbState.lesson);
-  wbState.answers={};wbState.startTs=Date.now();wbState.submitted=false;wbState.submitMsg='';wbState.checked=false;
+  wbState.answers={};wbState.extra={};wbState.startTs=Date.now();wbState.submitted=false;wbState.submitMsg='';wbState.checked=false;
   renderWorkbook();
 }
 function wbStripPartPrefix(s){
@@ -419,6 +419,34 @@ function wbMoniReadHTML(d,it,groupBody,ownPics){
   h+='</div>';
   return h;
 }
+
+function wbExtraText(d){
+  if(!d||!d.extra||!wbState||!wbState.extra)return '';
+  const parts=[];
+  (d.extra.translate||[]).forEach(function(t,i){const v=(wbState.extra['t'+i]||'').trim();if(v)parts.push('Dịch '+(i+1)+': '+v);});
+  (d.extra.pics||[]).forEach(function(p,i){const v=(wbState.extra['p'+i]||'').trim();if(v)parts.push('Tranh '+(i+1)+': '+v);});
+  return parts.join(' | ');
+}
+function wbExtraHTML(d){
+  if(!d||!d.extra)return '';
+  const ex=wbState.extra||{};
+  let h='<article class="grammar-card wb-ex wb-extra"><div class="grammar-title">Bài tập thêm (không bắt buộc)</div><div class="grammar-body">';
+  h+='<p class="wb-note">Phần này không chấm điểm. Câu bạn viết sẽ gửi kèm cho giáo viên khi bấm Nộp cho giáo viên.</p>';
+  h+='<div class="wb-part-title">Dịch câu từ tiếng Việt sang tiếng Trung</div>';
+  (d.extra.translate||[]).forEach(function(t,i){
+    h+='<div class="wb-extra-item"><p class="wb-extra-q">'+(i+1)+'. <span class="wb-extra-scene">('+esc(t.scene)+')</span> '+esc(t.vi)+'</p>'
+      +'<textarea class="wb-extra-input" id="wb-extra-t'+i+'" rows="2" placeholder="Viết câu tiếng Trung của bạn…">'+esc(ex['t'+i]||'')+'</textarea></div>';
+  });
+  h+='<div class="wb-part-title">Nhìn tranh đặt câu</div>';
+  (d.extra.pics||[]).forEach(function(p,i){
+    h+='<div class="wb-extra-item wb-extra-pic"><img class="wb-extra-img" src="'+esc(p.img)+'" alt="Tranh '+(i+1)+'">'
+      +'<div class="wb-extra-pic-body"><p class="wb-extra-q">'+(i+1)+'. '+esc(p.hint)+'</p>'
+      +'<p class="wb-extra-frame">'+esc(p.frame)+'</p>'
+      +'<textarea class="wb-extra-input" id="wb-extra-p'+i+'" rows="2" placeholder="Đặt câu theo tranh…">'+esc(ex['p'+i]||'')+'</textarea></div></div>';
+  });
+  h+='</div></article>';
+  return h;
+}
 function wbSubmitHTML(l,d){
   const total=wbTotal(d),correct=wbCorrect(d),answered=wbAnswered(d);
   const nick=wbNick();
@@ -490,6 +518,7 @@ function wbPanelHTML(l,d){
     });
     h+='</div></article>';
   }
+  h+=wbExtraHTML(d);
   h+=wbSubmitHTML(l,d);
   h+='</div>';
   return h;
@@ -506,7 +535,7 @@ function renderWorkbook(){
   }
   if(!wbState||wbState.lesson!==l.num){
     const _sv=progLoad('workbook',l.num);
-    wbState=_sv?{lesson:l.num,startTs:Date.now()-(_sv.elapsedMs||0),answers:_sv.answers||{},submitted:!!_sv.submitted,submitMsg:_sv.submitMsg||'',checked:!!_sv.checked}:{lesson:l.num,startTs:Date.now(),answers:{},submitted:false,submitMsg:'',checked:false};
+    wbState=_sv?{lesson:l.num,startTs:Date.now()-(_sv.elapsedMs||0),answers:_sv.answers||{},extra:_sv.extra||{},submitted:!!_sv.submitted,submitMsg:_sv.submitMsg||'',checked:!!_sv.checked}:{lesson:l.num,startTs:Date.now(),answers:{},extra:{},submitted:false,submitMsg:'',checked:false};
   }
   panel.innerHTML=wbPanelHTML(l,d);
   wbWireTopAudio();
@@ -531,4 +560,5 @@ document.addEventListener('keydown',e=>{
 document.addEventListener('input',e=>{
   const inp=e.target;
   if(inp&&inp.id&&inp.id.indexOf('wb-in-')===0){wbCheckFill(inp.id.slice(6));}
+  if(inp&&inp.id&&inp.id.indexOf('wb-extra-')===0&&wbState){wbState.extra=wbState.extra||{};wbState.extra[inp.id.slice(9)]=inp.value;wbSave();}
 });

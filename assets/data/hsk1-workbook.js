@@ -5702,6 +5702,39 @@ var workbook1 = {
           ]
         }
       ]
+    },
+    "extra": {
+      "translate": [
+        {
+          "scene": "Bài khóa 1",
+          "vi": "Sáng nay mười giờ mười phút tôi có tiết học, chiều nay hai giờ chúng ta gặp nhau nhé."
+        },
+        {
+          "scene": "Bài khóa 2",
+          "vi": "Chiều nay tôi muốn đi rạp chiếu phim xem phim, nhưng tôi còn có việc. Chiều mai bốn giờ rưỡi tôi mới tan học."
+        },
+        {
+          "scene": "Bài khóa 3",
+          "vi": "Tối nay sáu giờ rưỡi tôi tan làm, mười phút nữa bạn đi cửa hàng mua ít rau nhé."
+        }
+      ],
+      "pics": [
+        {
+          "img": "assets/workbook-extra/clock-0720.svg",
+          "frame": "现在是____点____分。",
+          "hint": "Nhìn đồng hồ, đặt câu nói giờ hiện tại."
+        },
+        {
+          "img": "assets/workbook-extra/clock-0900.svg",
+          "frame": "我今天晚上____还____呢。",
+          "hint": "Nhìn đồng hồ, đặt câu nói tối nay giờ đó bạn còn đang làm gì."
+        },
+        {
+          "img": "assets/workbook-extra/clock-0200.svg",
+          "frame": "妹妹____有课。",
+          "hint": "Nhìn đồng hồ, đặt câu nói em gái có tiết lúc mấy giờ."
+        }
+      ]
     }
   },
   "8": {
