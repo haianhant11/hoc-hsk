@@ -4586,6 +4586,30 @@ var workbook1 = {
           ]
         }
       ]
+    },
+    "extra": {
+      "translate": [
+        {
+          "vi": "Số điện thoại di động của mẹ tôi là 13552721160."
+        },
+        {
+          "vi": "Ngày mai tôi muốn đi siêu thị mua một ít sữa bò."
+        },
+        {
+          "vi": "Chủ nhật chúng ta đi taxi đến nhà hàng Tây An ăn tối nhé!"
+        }
+      ],
+      "pics": [
+        {
+          "img": "assets/workbook-extra/pic-b6-1.svg"
+        },
+        {
+          "img": "assets/workbook-extra/pic-b6-2.svg"
+        },
+        {
+          "img": "assets/workbook-extra/pic-b6-3.svg"
+        }
+      ]
     }
   },
   "7": {
@@ -6870,6 +6894,30 @@ var workbook1 = {
           ]
         }
       ]
+    },
+    "extra": {
+      "translate": [
+        {
+          "vi": "Con mèo nhỏ ở dưới bàn, rất xinh."
+        },
+        {
+          "vi": "Chiều nay ba giờ chúng ta gặp nhau trước hiệu sách của trường nhé!"
+        },
+        {
+          "vi": "Bố tôi là bác sĩ, ông ấy làm việc ở bệnh viện lớn."
+        }
+      ],
+      "pics": [
+        {
+          "img": "assets/workbook-extra/pic-b8-1.svg"
+        },
+        {
+          "img": "assets/workbook-extra/pic-b8-2.svg"
+        },
+        {
+          "img": "assets/workbook-extra/pic-b8-3.svg"
+        }
+      ]
     }
   },
   "9": {
@@ -7997,6 +8045,30 @@ var workbook1 = {
           ]
         }
       ]
+    },
+    "extra": {
+      "translate": [
+        {
+          "vi": "Tối nay tám giờ chúng ta gặp nhau ngoài rạp chiếu phim nhé!"
+        },
+        {
+          "vi": "Đây là quyển sách tiếng Trung thứ ba của tôi."
+        },
+        {
+          "vi": "Chủ nhật tôi ở nhà xem ti vi và chơi với chú chó nhỏ."
+        }
+      ],
+      "pics": [
+        {
+          "img": "assets/workbook-extra/pic-b9-1.svg"
+        },
+        {
+          "img": "assets/workbook-extra/pic-b9-2.svg"
+        },
+        {
+          "img": "assets/workbook-extra/pic-b9-3.svg"
+        }
+      ]
     }
   },
   "10": {
@@ -9106,6 +9178,30 @@ var workbook1 = {
               "guì"
             ]
           ]
+        }
+      ]
+    },
+    "extra": {
+      "translate": [
+        {
+          "vi": "Những cái cốc này mười đồng một cái, những cái kia năm đồng một cái."
+        },
+        {
+          "vi": "Tôi muốn mua ba cân táo, táo ở đây rất rẻ."
+        },
+        {
+          "vi": "Chiếc quần áo này tám mươi đồng, đẹp mà không đắt."
+        }
+      ],
+      "pics": [
+        {
+          "img": "assets/workbook-extra/pic-b10-1.svg"
+        },
+        {
+          "img": "assets/workbook-extra/pic-b10-2.svg"
+        },
+        {
+          "img": "assets/workbook-extra/pic-b10-3.svg"
         }
       ]
     }
@@ -10258,6 +10354,30 @@ var workbook1 = {
           ]
         }
       ]
+    },
+    "extra": {
+      "translate": [
+        {
+          "vi": "Nhà hàng có phải ở phía sau siêu thị không?"
+        },
+        {
+          "vi": "Anh ấy đang học đại học và học y, anh ấy rất bận."
+        },
+        {
+          "vi": "Em trai tôi vẫn đang ngủ, hôm nay nó muốn chơi với các bạn nhỏ."
+        }
+      ],
+      "pics": [
+        {
+          "img": "assets/workbook-extra/pic-b11-1.svg"
+        },
+        {
+          "img": "assets/workbook-extra/pic-b11-2.svg"
+        },
+        {
+          "img": "assets/workbook-extra/pic-b11-3.svg"
+        }
+      ]
     }
   },
   "12": {
@@ -11349,6 +11469,30 @@ var workbook1 = {
               "shuǐ"
             ]
           ]
+        }
+      ]
+    },
+    "extra": {
+      "translate": [
+        {
+          "vi": "Hôm nay trời mưa hơi to, tôi thấy rất lạnh."
+        },
+        {
+          "vi": "Hôm qua trời tuyết rơi, lạnh quá, tôi không đến công ty."
+        },
+        {
+          "vi": "Về nhà rồi uống một ít nước nóng và uống thuốc nhé."
+        }
+      ],
+      "pics": [
+        {
+          "img": "assets/workbook-extra/pic-b12-1.svg"
+        },
+        {
+          "img": "assets/workbook-extra/pic-b12-2.svg"
+        },
+        {
+          "img": "assets/workbook-extra/pic-b12-3.svg"
         }
       ]
     }
@@ -12464,6 +12608,30 @@ var workbook1 = {
               "sī"
             ]
           ]
+        }
+      ]
+    },
+    "extra": {
+      "translate": [
+        {
+          "vi": "Tôi có thể gọi điện hỏi cửa hàng nhỏ kia một chút không?"
+        },
+        {
+          "vi": "Cho tôi một ly sữa, thêm bánh mì và trứng nữa nhé."
+        },
+        {
+          "vi": "Tôi muốn nửa cân sủi cảo và một ly trà."
+        }
+      ],
+      "pics": [
+        {
+          "img": "assets/workbook-extra/pic-b13-1.svg"
+        },
+        {
+          "img": "assets/workbook-extra/pic-b13-2.svg"
+        },
+        {
+          "img": "assets/workbook-extra/pic-b13-3.svg"
         }
       ]
     }
@@ -13637,6 +13805,30 @@ var workbook1 = {
           ]
         }
       ]
+    },
+    "extra": {
+      "translate": [
+        {
+          "vi": "Trên tàu hỏa tôi đã xem một bộ phim."
+        },
+        {
+          "vi": "Chúng em đều biết viết chữ Hán rồi, cô xem này!"
+        },
+        {
+          "vi": "Sang năm con trai tôi vào tiểu học, con gái tôi lên trung học."
+        }
+      ],
+      "pics": [
+        {
+          "img": "assets/workbook-extra/pic-b14-1.svg"
+        },
+        {
+          "img": "assets/workbook-extra/pic-b14-2.svg"
+        },
+        {
+          "img": "assets/workbook-extra/pic-b14-3.svg"
+        }
+      ]
     }
   },
   "15": {
@@ -14755,6 +14947,30 @@ var workbook1 = {
               "xuě"
             ]
           ]
+        }
+      ]
+    },
+    "extra": {
+      "translate": [
+        {
+          "vi": "Món này rất ngon, tôi thích ăn, bạn cũng ăn nhiều vào nhé!"
+        },
+        {
+          "vi": "Năm ngoái tôi đi Bắc Kinh, năm nay tôi muốn đi Tây An."
+        },
+        {
+          "vi": "Sáng chủ nhật chín giờ chúng em đến sân bay Đại Hưng, hẹn gặp chị gái cô ở đó nhé!"
+        }
+      ],
+      "pics": [
+        {
+          "img": "assets/workbook-extra/pic-b15-1.svg"
+        },
+        {
+          "img": "assets/workbook-extra/pic-b15-2.svg"
+        },
+        {
+          "img": "assets/workbook-extra/pic-b15-3.svg"
         }
       ]
     }
