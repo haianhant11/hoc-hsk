@@ -5707,15 +5707,15 @@ var workbook1 = {
       "translate": [
         {
           "scene": "Bài khóa 1",
-          "vi": "Sáng nay mười giờ mười phút tôi có tiết học, chiều nay hai giờ chúng ta gặp nhau nhé."
+          "vi": "Chiều nay hai giờ chúng ta gặp nhau nhé."
         },
         {
           "scene": "Bài khóa 2",
-          "vi": "Chiều nay tôi muốn đi rạp chiếu phim xem phim, nhưng tôi còn có việc. Chiều mai bốn giờ rưỡi tôi mới tan học."
+          "vi": "Chiều nay tôi muốn đi rạp chiếu phim xem phim."
         },
         {
           "scene": "Bài khóa 3",
-          "vi": "Tối nay sáu giờ rưỡi tôi tan làm, mười phút nữa bạn đi cửa hàng mua ít rau nhé."
+          "vi": "Tối nay sáu giờ rưỡi tôi tan làm."
         }
       ],
       "pics": [
