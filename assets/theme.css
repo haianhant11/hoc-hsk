@@ -499,6 +499,16 @@ body.hide-pinyin .scene-zh-ruby rt,body.hide-pinyin .scene-zh-ruby .rt-syl{opaci
 .gz-play{margin:16px 18px 18px;margin-top:auto;border:0;border-radius:var(--r-control);padding:13px 16px;background:var(--ink);color:var(--surface);font-weight:800;min-height:48px}
 .gz-card:hover{border-color:var(--ink)}
 .game-title{font-family:var(--font-han);font-size:1.75rem;color:var(--ink);margin:12px 0 14px}
+.gm-speed-box{margin:18px auto 20px;max-width:600px;text-align:left}
+.gm-speed-head{font-size:.78rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;text-align:center}
+.gm-speed-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.gm-speed-card{display:flex;flex-direction:column;align-items:flex-start;gap:4px;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--surface);color:var(--body);text-align:left;cursor:pointer;transition:border-color .15s ease,background-color .15s ease,box-shadow .15s ease}
+.gm-speed-card:hover{border-color:var(--ink)}
+.gm-speed-card.active{border-color:var(--ink);background:var(--selected);box-shadow:0 3px 10px rgba(25,59,57,.1)}
+.gm-speed-name{font-size:.96rem;font-weight:800;color:var(--ink)}
+.gm-speed-desc{font-size:.78rem;line-height:1.4;color:var(--muted)}
+.gm-speed-card.active .gm-speed-desc{color:var(--body)}
+@media(max-width:560px){.gm-speed-grid{grid-template-columns:1fr;gap:8px}.gm-speed-card{padding:10px 12px}}
 .game-other{display:block;margin:12px auto 0;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:11px 20px;font-weight:700;min-height:44px}
 .cn-track{height:8px;border-radius:999px;background:var(--selected);margin-top:14px;overflow:hidden}
 .cn-fill{height:100%;border-radius:999px;background:var(--ok);transition:width .3s ease}
