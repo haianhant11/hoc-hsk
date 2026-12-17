@@ -430,19 +430,35 @@ function wbExtraCols(d){
 function wbExtraHTML(d){
   if(!d||!d.extra)return '';
   const ex=wbState.extra||{};
-  let h='<article class="grammar-card wb-ex wb-extra"><div class="grammar-title">Bài tập thêm (không bắt buộc)</div><div class="grammar-body">';
-  h+='<p class="wb-note">Phần này không chấm điểm. Câu bạn viết sẽ gửi kèm cho giáo viên khi bấm Nộp cho giáo viên.</p>';
-  h+='<div class="wb-part-title">Dịch câu từ tiếng Việt sang tiếng Trung</div>';
-  (d.extra.translate||[]).forEach(function(t,i){
-    h+='<div class="wb-extra-item"><p class="wb-extra-q">'+(i+1)+'. '+esc(t.vi)+'</p>'
-      +'<textarea class="wb-extra-input" id="wb-extra-t'+i+'" rows="2" placeholder="Viết câu tiếng Trung của bạn…">'+esc(ex['t'+i]||'')+'</textarea></div>';
-  });
-  h+='<div class="wb-part-title">Nhìn tranh đặt câu</div>';
-  (d.extra.pics||[]).forEach(function(p,i){
-    h+='<div class="wb-extra-item wb-extra-pic"><div class="wb-extra-pic-body">'
-      +'<textarea class="wb-extra-input" id="wb-extra-p'+i+'" rows="3" placeholder="Đặt câu theo tranh…">'+esc(ex['p'+i]||'')+'</textarea></div>'
-      +'<img class="wb-extra-img" src="'+esc(p.img)+'" alt="Tranh '+(i+1)+'"></div>';
-  });
+  const trList=d.extra.translate||[];
+  const picList=d.extra.pics||[];
+  let h='<article class="grammar-card wb-ex wb-extra">';
+  h+='<div class="wb-extra-head"><div class="grammar-title">Bài tập làm thêm</div><span class="wb-extra-badge">Không bắt buộc · Gửi kèm giáo viên</span></div>';
+  h+='<div class="grammar-body">';
+  h+='<p class="wb-extra-lead">Phần này không chấm điểm tự động. Bài viết của bạn được lưu tự động và gửi kèm cho giáo viên khi bấm <strong>Nộp cho giáo viên</strong>.</p>';
+  if(trList.length){
+    h+='<section class="wb-extra-sec"><div class="wb-extra-sec-head"><span class="wb-extra-tag">Phần 1</span><h4 class="wb-extra-sec-title">Dịch câu từ tiếng Việt sang tiếng Trung</h4></div><div class="wb-extra-list">';
+    trList.forEach(function(t,i){
+      h+='<div class="wb-extra-card">'
+        +'<label class="wb-extra-qrow" for="wb-extra-t'+i+'"><span class="wb-extra-idx">'+(i+1)+'</span><span class="wb-extra-q">'+esc(t.vi)+'</span></label>'
+        +'<textarea class="wb-extra-input" id="wb-extra-t'+i+'" rows="2" placeholder="Nhập câu tiếng Trung của bạn…">'+esc(ex['t'+i]||'')+'</textarea>'
+        +'</div>';
+    });
+    h+='</div></section>';
+  }
+  if(picList.length){
+    h+='<section class="wb-extra-sec"><div class="wb-extra-sec-head"><span class="wb-extra-tag">Phần 2</span><h4 class="wb-extra-sec-title">Nhìn tranh đặt câu</h4></div><div class="wb-extra-list">';
+    picList.forEach(function(p,i){
+      h+='<div class="wb-extra-card wb-extra-pic-card">'
+        +'<div class="wb-extra-pic-media"><img class="wb-extra-img" src="'+esc(p.img)+'" alt="Tranh '+(i+1)+'" loading="lazy"></div>'
+        +'<div class="wb-extra-pic-body">'
+          +'<label class="wb-extra-pic-lbl" for="wb-extra-p'+i+'"><span class="wb-extra-idx">'+(i+1)+'</span><span>Đặt câu mô tả tranh '+(i+1)+'</span></label>'
+          +'<textarea class="wb-extra-input" id="wb-extra-p'+i+'" rows="3" placeholder="Viết câu tiếng Trung theo nội dung tranh…">'+esc(ex['p'+i]||'')+'</textarea>'
+        +'</div>'
+        +'</div>';
+    });
+    h+='</div></section>';
+  }
   h+='</div></article>';
   return h;
 }

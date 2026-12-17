@@ -115,6 +115,24 @@ const V_ICON_BOOK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" st
 const V_ICON_CHEV='<svg class="ex-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
 const V_ICON_LIST='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 6h11"/><path d="M10 12h11"/><path d="M10 18h11"/><path d="M4 6h1v4"/><path d="M4 10h2"/><path d="M6 18H4c0-1 2-2 2-3s-1-1.5-2-1"/></svg>';
 const V_ICON_PENCIL='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg>';
+function writeOutlineEnabled(){
+  if(window.HYSettings&&typeof window.HYSettings.getWriteOutline==='function')return window.HYSettings.getWriteOutline()!=='hide';
+  try{return localStorage.getItem('hoc-hsk-write-outline')!=='hide'}catch(e){return true}
+}
+function setWriteOutlineEnabled(show){
+  const mode=show?'show':'hide';
+  if(window.HYSettings&&typeof window.HYSettings.applyWriteOutline==='function'){window.HYSettings.applyWriteOutline(mode);return}
+  try{localStorage.setItem('hoc-hsk-write-outline',mode)}catch(e){}
+  syncWriteOutlineUI(show);
+}
+function syncWriteOutlineUI(show){
+  const b=$('#vOutlineToggle');
+  if(b){b.textContent=show?'Nét mờ: Hiện':'Nét mờ: Ẩn';b.classList.toggle('is-off',!show);b.setAttribute('aria-pressed',show?'true':'false')}
+  if(vQuiz&&vQuiz.writers){
+    vQuiz.writers.forEach(w=>{try{if(show&&w.showOutline)w.showOutline();else if(!show&&w.hideOutline)w.hideOutline()}catch(err){}});
+  }
+}
+window.addEventListener('hy-write-outline-change',e=>{syncWriteOutlineUI(e&&e.detail?!!e.detail.show:writeOutlineEnabled())});
 function setWriteMode(id){['vWriteBtn','vQuizBtn'].forEach(x=>{const b=$('#'+x);if(b){const on=x===id;b.classList.toggle('active',on);b.setAttribute('aria-pressed',on?'true':'false')}})}
 function vocabGroupsData(){return currentLevel===1?(typeof vocabGroups1!=="undefined"?vocabGroups1:null):currentLevel===2?(typeof vocabGroups2!=="undefined"?vocabGroups2:null):currentLevel===3?(typeof vocabGroups3!=="undefined"?vocabGroups3:null):isXia()?(typeof vocabGroupsX!=="undefined"?vocabGroupsX:null):(typeof vocabGroups4!=="undefined"?vocabGroups4:null)}
 function vocabTracksData(){return currentLevel===1?(typeof audioTracks1!=="undefined"?audioTracks1:null):currentLevel===2?(typeof audioTracks2!=="undefined"?audioTracks2:null):currentLevel===3?(typeof audioTracks3!=="undefined"?audioTracks3:null):isXia()?(typeof audioTracksX!=="undefined"?audioTracksX:null):(typeof audioTracks4!=="undefined"?audioTracks4:null)}
@@ -203,7 +221,7 @@ function renderVocabFocus(l){
     +`<div class="cn-track v-progress"><div class="cn-fill" style="width:${(w+1)/idxs.length*100}%"></div></div>`
     +`<div class="v-srs-row"><button class="v-srs${srsHas(v)?' added':''}" id="vSrsBtn" type="button"${srsHas(v)?' disabled':''}>${srsHas(v)?'Đã thêm vào Ôn tập':'Thêm vào ôn tập'}</button></div>`
     +card
-    +`<div class="v-write"><div class="group-title">Luyện viết chữ Hán</div><div class="v-seg" role="group" aria-label="Chế độ luyện viết"><button class="v-seg-btn" id="vWriteBtn" aria-pressed="false">`+V_ICON_LIST+`<span>Thứ tự nét</span></button><button class="v-seg-btn" id="vQuizBtn" aria-pressed="false">`+V_ICON_PENCIL+`<span>Tập viết</span></button></div><div class="v-write-stage" id="vWriteStage">${chars.map(ch=>`<span class="v-char">${esc(ch)}</span>`).join('')}</div><p class="game-note" id="vWriteStatus">Chọn “Thứ tự nét” để xem nét bút mẫu, hoặc “Tập viết” để tự vẽ từng nét nhé!</p></div>`
+    +`<div class="v-write"><div class="v-write-head"><div class="group-title">Luyện viết chữ Hán</div><button type="button" class="v-outline-pill${writeOutlineEnabled()?'':' is-off'}" id="vOutlineToggle" aria-pressed="${writeOutlineEnabled()?'true':'false'}" title="Bật hoặc tắt nét mờ hướng dẫn khi tập viết">${writeOutlineEnabled()?'Nét mờ: Hiện':'Nét mờ: Ẩn'}</button></div><div class="v-seg" role="group" aria-label="Chế độ luyện viết"><button class="v-seg-btn" id="vWriteBtn" aria-pressed="false">`+V_ICON_LIST+`<span>Thứ tự nét</span></button><button class="v-seg-btn" id="vQuizBtn" aria-pressed="false">`+V_ICON_PENCIL+`<span>Tập viết</span></button></div><div class="v-write-stage" id="vWriteStage">${chars.map(ch=>`<span class="v-char">${esc(ch)}</span>`).join('')}</div><p class="game-note" id="vWriteStatus">Chọn “Thứ tự nét” để xem nét bút mẫu, hoặc “Tập viết” để tự vẽ từng nét nhé!</p></div>`
     +`<div class="v-nav"><button class="game-other" id="vPrev" ${w===0?'disabled':''}>← Từ trước</button>${last?'':`<button class="action" id="vNext">Từ tiếp theo →</button>`}</div>`
     +vocabMemoHTML(v)
     +(last?`<div class="score-card v-end"><span class="level-badge">${groups.length>1?`Hoàn thành nhóm ${g+1}`:`Hoàn thành bài ${l.num}`}</span><h3>Bạn đã học hết ${idxs.length} từ của ${groups.length>1?`nhóm ${g+1}`:`bài ${l.num}`}</h3><div class="v-end-actions"><button class="action" id="vAgain">${groups.length>1?'Học lại nhóm này':'Học lại bài này'}</button>${g<groups.length-1?`<button class="action" id="vNextGroup">Sang nhóm ${g+2} →</button>`:''}<button class="game-other" id="vList">Danh sách từ</button></div></div>`:'')
@@ -246,12 +264,12 @@ async function startFocusQuiz(){
     const el=document.createElement('div');el.className='v-hw-cell';stage.appendChild(el);
     let w;
     try{
-      w=HanziWriter.create(el,chars[ci],{width:size,height:size,padding:6,strokeColor:'#15334d',outlineColor:'rgba(21,51,77,.18)',drawingColor:'#A54432',drawingWidth:6});
+      w=HanziWriter.create(el,chars[ci],{width:size,height:size,padding:6,strokeColor:'#15334d',outlineColor:'rgba(21,51,77,.18)',showOutline:writeOutlineEnabled(),drawingColor:'#A54432',drawingWidth:6});
     }catch(err){
       el.innerHTML=`<span class="v-char">${esc(chars[ci])}</span>`;continue;
     }
     vQuiz.writers.push(w);
-    setStatus(`Tập viết chữ ${ci+1}/${chars.length} “${chars[ci]}” — bạn cứ đưa nét theo đúng thứ tự nhé.`);
+    setStatus(writeOutlineEnabled()?`Tập viết chữ ${ci+1}/${chars.length} “${chars[ci]}” — bạn cứ đưa nét theo đúng thứ tự nhé.`:`Tập viết tự nhớ chữ ${ci+1}/${chars.length} “${chars[ci]}” — viết đúng nét thì nét sẽ hiện ra nhé.`);
     hySay(`Tập viết · ${chars[ci]}`,`Đưa nét theo thứ tự cho chữ <strong>“${chars[ci]}”</strong> (${ci+1}/${chars.length}) nhé!`,'teach');
     await new Promise(res=>{
       w.quiz({
@@ -311,6 +329,7 @@ document.addEventListener('click',e=>{
   if(_id==='vNext'){moveFocus(1);return}
   if(_id==='vAgain'){enterFocus(vFocus.g,0);return}
   if(_id==='vNextGroup'){enterFocus(vFocus.g+1,0);return}
+  if(_id==='vOutlineToggle'){setWriteOutlineEnabled(!writeOutlineEnabled());return}
   if(_id==='vWriteBtn'){setWriteMode('vWriteBtn');animateFocusStrokes();return}
   if(_id==='vQuizBtn'){setWriteMode('vQuizBtn');startFocusQuiz();return}
 });

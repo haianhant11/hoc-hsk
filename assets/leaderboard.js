@@ -9,6 +9,7 @@
   var CACHE_TOP = 'hoc-hsk-lb-cache-top';
   var CACHE_ME = 'hoc-hsk-lb-cache-me';
   var FONT_KEY = 'hoc-hsk-font-size';
+  var WRITE_OUTLINE_KEY = 'hoc-hsk-write-outline';
 
   function getFontSize() {
     try {
@@ -34,8 +35,36 @@
     return val;
   }
 
+  function getWriteOutline() {
+    try {
+      var v = localStorage.getItem(WRITE_OUTLINE_KEY);
+      if (v === 'hide') return 'hide';
+    } catch (e) {}
+    return 'show';
+  }
+
+  function applyWriteOutline(mode) {
+    var val = (mode === 'hide') ? 'hide' : 'show';
+    try { localStorage.setItem(WRITE_OUTLINE_KEY, val); } catch (e) {}
+    if (typeof document !== 'undefined' && document.documentElement) {
+      if (val === 'show') document.documentElement.removeAttribute('data-write-outline');
+      else document.documentElement.setAttribute('data-write-outline', 'hide');
+    }
+    var btns = document.querySelectorAll('[data-write-outline-opt]');
+    for (var i = 0; i < btns.length; i++) {
+      var active = btns[i].getAttribute('data-write-outline-opt') === val;
+      btns[i].classList.toggle('active', active);
+      btns[i].setAttribute('aria-pressed', active ? 'true' : 'false');
+    }
+    try {
+      window.dispatchEvent(new CustomEvent('hy-write-outline-change', { detail: { mode: val, show: val !== 'hide' } }));
+    } catch (e) {}
+    return val;
+  }
+
   function renderFontSettingHtml() {
     var cur = getFontSize();
+    var wo = getWriteOutline();
     return (
       '<div class="user-settings">' +
         '<div class="user-settings-head">Cài đặt hiển thị</div>' +
@@ -45,6 +74,13 @@
             '<button type="button" class="user-set-btn' + (cur === 'normal' ? ' active' : '') + '" data-font-size-opt="normal" aria-pressed="' + (cur === 'normal' ? 'true' : 'false') + '">Bình thường</button>' +
             '<button type="button" class="user-set-btn' + (cur === 'large' ? ' active' : '') + '" data-font-size-opt="large" aria-pressed="' + (cur === 'large' ? 'true' : 'false') + '">To</button>' +
             '<button type="button" class="user-set-btn' + (cur === 'xlarge' ? ' active' : '') + '" data-font-size-opt="xlarge" aria-pressed="' + (cur === 'xlarge' ? 'true' : 'false') + '">Rất to</button>' +
+          '</div>' +
+        '</div>' +
+        '<div class="user-set-row">' +
+          '<span class="user-set-lbl">Tập viết chữ Hán</span>' +
+          '<div class="user-set-seg cols-2" role="group" aria-label="Chế độ nét mờ khi tập viết">' +
+            '<button type="button" class="user-set-btn' + (wo === 'show' ? ' active' : '') + '" data-write-outline-opt="show" aria-pressed="' + (wo === 'show' ? 'true' : 'false') + '">Hiện nét mờ</button>' +
+            '<button type="button" class="user-set-btn' + (wo === 'hide' ? ' active' : '') + '" data-write-outline-opt="hide" aria-pressed="' + (wo === 'hide' ? 'true' : 'false') + '">Ẩn nét mờ</button>' +
           '</div>' +
         '</div>' +
       '</div>'
@@ -58,9 +94,22 @@
         applyFontSize(this.getAttribute('data-font-size-opt'));
       });
     }
+    var wBtns = slot.querySelectorAll('[data-write-outline-opt]');
+    for (var j = 0; j < wBtns.length; j++) {
+      wBtns[j].addEventListener('click', function () {
+        applyWriteOutline(this.getAttribute('data-write-outline-opt'));
+      });
+    }
   }
 
   applyFontSize(getFontSize());
+  applyWriteOutline(getWriteOutline());
+  window.HYSettings = {
+    getFontSize: getFontSize,
+    applyFontSize: applyFontSize,
+    getWriteOutline: getWriteOutline,
+    applyWriteOutline: applyWriteOutline
+  };
 
   /* Điểm tối đa theo loại hoạt động: nguồn duy nhất, khớp server api/_policy.js
      (không còn rule 'write': điểm tập viết đi qua 'practice', xem engine.js). */
