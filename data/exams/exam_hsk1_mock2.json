@@ -63,6 +63,7 @@
      "part_number": 1,
      "title_zh": "第一部分",
      "instruction_zh": "第1-5题：听词语，选图片。",
+     "instruction_py": "Dì 1-5 tí: tīng cíyǔ, xuǎn túpiàn.",
      "instruction_vi": "Câu 1-5: Nghe cụm từ, chọn hình ảnh đúng.",
      "question_range": [
       1,
@@ -70,6 +71,7 @@
      ],
      "example": {
       "prompt": "例如：新手机",
+      "prompt_py": "Lìrú: xīn shǒujī",
       "answer": "B"
      },
      "questions": [
@@ -237,6 +239,7 @@
      "part_number": 2,
      "title_zh": "第二部分",
      "instruction_zh": "第6-10题：听问句，选回答。",
+     "instruction_py": "Dì 6-10 tí: tīng wènjù, xuǎn huídá.",
      "instruction_vi": "Câu 6-10: Nghe câu hỏi, chọn câu trả lời đúng.",
      "question_range": [
       6,
@@ -244,6 +247,7 @@
      ],
      "example": {
       "prompt": "例如：请问，你叫什么名字？ B 我叫白家月。",
+      "prompt_py": "Lìrú: Qǐngwèn, nǐ jiào shénme míngzi? B Wǒ jiào Bái Jiāyuè.",
       "answer": "B"
      },
      "questions": [
@@ -416,6 +420,7 @@
      "part_number": 3,
      "title_zh": "第三部分",
      "instruction_zh": "第11-15题：听对话，选图片。",
+     "instruction_py": "Dì 11-15 tí: tīng duìhuà, xuǎn túpiàn.",
      "instruction_vi": "Câu 11-15: Nghe hội thoại, chọn hình ảnh phù hợp A-F.",
      "question_range": [
       11,
@@ -423,6 +428,7 @@
      ],
      "example": {
       "prompt": "例如：女：王老师，再见！男：再见！ A",
+      "prompt_py": "Lìrú: Nǚ: Wáng lǎoshī, zàijiàn! Nán: Zàijiàn! A",
       "answer": "A"
      },
      "questions": [
@@ -670,6 +676,7 @@
      "part_number": 4,
      "title_zh": "第四部分",
      "instruction_zh": "第16-20题：听句子和问题，选答案。",
+     "instruction_py": "Dì 16-20 tí: tīng jùzi hé wèntí, xuǎn dá'àn.",
      "instruction_vi": "Câu 16-20: Nghe câu và câu hỏi, chọn đáp án đúng.",
      "question_range": [
       16,
@@ -677,6 +684,7 @@
      ],
      "example": {
       "prompt": "例如：我下午想去书店，不去超市。问：他下午去哪儿？ B 书店",
+      "prompt_py": "Lìrú: Wǒ xiàwǔ xiǎng qù shūdiàn, bù qù chāoshì. Wèn: Tā xiàwǔ qù nǎr? B shūdiàn",
       "answer": "B"
      },
      "questions": [
@@ -855,7 +863,8 @@
     {
      "part_number": 1,
      "title_zh": "第一部分",
-     "instruction_zh": "第21-25题：选图片。",
+     "instruction_zh": "第21-25题：读句子，选与句子内容相符的图片。",
+     "instruction_py": "Dì 21-25 tí: dú jùzi, xuǎn yǔ jùzi nèiróng xiāngfú de túpiàn.",
      "instruction_vi": "Câu 21-25: Chọn hình ảnh A-F phù hợp với mỗi câu.",
      "question_range": [
       21,
@@ -864,7 +873,8 @@
      "groups": [
       {
        "group_id": "reading-p1",
-       "instruction_zh": "第21-25题：选图片。",
+       "instruction_zh": "第21-25题：读句子，选与句子内容相符的图片。",
+       "instruction_py": "Dì 21-25 tí: dú jùzi, xuǎn yǔ jùzi nèiróng xiāngfú de túpiàn.",
        "word_bank": [
         {
          "key": "A",
@@ -904,7 +914,8 @@
         }
        ],
        "example": {
-        "prompt": "例如：房间外有一只小猫，真漂亮！ A"
+        "prompt": "例如：房间外有一只小猫，真漂亮！ A",
+        "prompt_py": "Lìrú: Fángjiān wài yǒu yì zhī xiǎo māo, zhēn piàoliang! A"
        },
        "questions": [
         {
@@ -977,7 +988,8 @@
     {
      "part_number": 2,
      "title_zh": "第二部分",
-     "instruction_zh": "第26-30题：选回答。",
+     "instruction_zh": "第26-30题：读问句，选合适的回答。",
+     "instruction_py": "Dì 26-30 tí: dú wènjù, xuǎn héshì de huídá.",
      "instruction_vi": "Câu 26-30: Ghép câu hỏi hoặc lời nói với câu trả lời A-F.",
      "question_range": [
       26,
@@ -986,7 +998,8 @@
      "groups": [
       {
        "group_id": "reading-p2",
-       "instruction_zh": "第26-30题：选回答。",
+       "instruction_zh": "第26-30题：读问句，选合适的回答。",
+       "instruction_py": "Dì 26-30 tí: dú wènjù, xuǎn héshì de huídá.",
        "word_bank": [
         {
          "key": "A",
@@ -1020,7 +1033,8 @@
         }
        ],
        "example": {
-        "prompt": "例如：你好，很高兴认识你！ E 我也很高兴认识你！"
+        "prompt": "例如：你好，很高兴认识你！ E 我也很高兴认识你！",
+        "prompt_py": "Lìrú: Nǐ hǎo, hěn gāoxìng rènshi nǐ! E Wǒ yě hěn gāoxìng rènshi nǐ!"
        },
        "questions": [
         {
@@ -1090,7 +1104,8 @@
     {
      "part_number": 3,
      "title_zh": "第三部分",
-     "instruction_zh": "第31-35题：选词填空。",
+     "instruction_zh": "第31-35题：选合适的词语填空。",
+     "instruction_py": "Dì 31-35 tí: xuǎn héshì de cíyǔ tiánkòng.",
      "instruction_vi": "Câu 31-35: Chọn từ thích hợp A-F điền vào chỗ trống.",
      "question_range": [
       31,
@@ -1099,7 +1114,8 @@
      "groups": [
       {
        "group_id": "reading-p3",
-       "instruction_zh": "第31-35题：选词填空。",
+       "instruction_zh": "第31-35题：选合适的词语填空。",
+       "instruction_py": "Dì 31-35 tí: xuǎn héshì de cíyǔ tiánkòng.",
        "word_bank": [
         {
          "key": "A",
@@ -1133,7 +1149,8 @@
         }
        ],
        "example": {
-        "prompt": "例如：我（ E ）去超市买些东西。"
+        "prompt": "例如：我（ E ）去超市买些东西。",
+        "prompt_py": "Lìrú: Wǒ ( E ) qù chāoshì mǎi xiē dōngxi."
        },
        "questions": [
         {
@@ -1201,7 +1218,8 @@
     {
      "part_number": 4,
      "title_zh": "第四部分",
-     "instruction_zh": "第36-40题：读短文，选答案。",
+     "instruction_zh": "第36-40题：读短文，选正确的答案。",
+     "instruction_py": "Dì 36-40 tí: dú duǎnwén, xuǎn zhèngquè de dá'àn.",
      "instruction_vi": "Câu 36-40: Đọc đoạn văn hoặc hội thoại và chọn đáp án đúng.",
      "question_range": [
       36,
@@ -1210,7 +1228,8 @@
      "groups": [
       {
        "group_id": "reading-p4",
-       "instruction_zh": "第36-40题：读短文，选答案。",
+       "instruction_zh": "第36-40题：读短文，选正确的答案。",
+       "instruction_py": "Dì 36-40 tí: dú duǎnwén, xuǎn zhèngquè de dá'àn.",
        "questions": [
         {
          "number": 36,

@@ -610,3 +610,20 @@ body.gd-open .hy3d-widget{display:none !important}
 .ibt-part-head p:has(.ibt-ruby),.ibt-group-subhead:has(.ibt-ruby),.ibt-wb-head:has(.ibt-ruby),.ibt-ex-body:has(.ibt-ruby){line-height:2}
 .ibt-explain-vi:has(.ibt-ruby),.ibt-explain-zh:has(.ibt-ruby){line-height:1.95}
 .ibt-explain-vi .ibt-ruby rt,.ibt-explain-zh .ibt-ruby rt{font-size:.58em}
+
+/* Doc HSK1 phan 1: cau de len dau, tranh A-F la phuong an bam chon */
+.ibt-q-zh.is-pic-stem{font-size:1.35rem;font-weight:600;background:#F8FAFC;border:1.5px solid #93C5FD;border-radius:8px;padding:14px 16px;margin-bottom:14px}
+.ibt-pic-opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.ibt-pic-opt{display:flex;flex-direction:column;align-items:stretch;gap:6px;padding:8px;border-radius:8px;border:2px solid #CBD5E1;background:#FFFFFF;cursor:pointer;font:inherit;transition:border-color .12s,background .12s}
+.ibt-pic-opt:hover:not(:disabled){border-color:#2563EB;background:#EBF3FF}
+.ibt-pic-opt.active{border-color:#2563EB;background:#DBEAFE;box-shadow:0 0 0 2px #2563EB inset}
+.ibt-pic-opt.is-right{border-color:#15803D;background:#DCFCE7;box-shadow:0 0 0 2px #15803D inset}
+.ibt-pic-opt.is-wrong{border-color:#DC2626;background:#FEE2E2;box-shadow:0 0 0 2px #DC2626 inset}
+.ibt-pic-opt:disabled{cursor:default}
+.ibt-pic-key{align-self:flex-start;min-width:26px;height:26px;line-height:26px;text-align:center;border-radius:50%;background:#E2E8F0;color:#1B4F9C;font-weight:800;font-size:.9rem}
+.ibt-pic-opt.active .ibt-pic-key{background:#2563EB;color:#FFFFFF}
+.ibt-pic-opt.is-right .ibt-pic-key{background:#15803D;color:#FFFFFF}
+.ibt-pic-opt.is-wrong .ibt-pic-key{background:#DC2626;color:#FFFFFF}
+.ibt-pic-img{width:100%;height:auto;border-radius:4px;display:block}
+.ibt-group>.ibt-ex-box{margin:0 0 14px}
+@media (max-width:640px){.ibt-pic-opts{grid-template-columns:repeat(2,minmax(0,1fr))}.ibt-q-zh.is-pic-stem{font-size:1.18rem}}

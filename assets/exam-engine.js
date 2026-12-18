@@ -483,7 +483,7 @@
         rootEl.hidden = false;
         rootEl.innerHTML = '<div class="ibt-loading">正在加载试卷…</div>';
       }
-      fetch(found.file + '?v=20261218n')
+      fetch(found.file + '?v=20261218r')
         .then(function (r) {
           if (!r.ok) throw new Error('HTTP ' + r.status);
           return r.json();
@@ -504,7 +504,7 @@
 
   function ensureManifest(cb) {
     if (manifest) { cb(manifest); return; }
-    fetch(MANIFEST_URL + '?v=20261218n')
+    fetch(MANIFEST_URL + '?v=20261218r')
       .then(function (r) { return r.json(); })
       .then(function (j) { manifest = j; cb(manifest); })
       .catch(function () { cb(null); });
@@ -827,6 +827,9 @@
       el.style.display = el.querySelector('#ibt-q-' + cur) ? '' : 'none';
     });
     $$('.ibt-sec-foot').forEach(function (el) { el.style.display = 'none'; });
+    $$('[data-ibt-example-first]').forEach(function (el) {
+      el.style.display = (String(cur) === el.getAttribute('data-ibt-example-first')) ? '' : 'none';
+    });
     var main = $('.ibt-main');
     if (main) main.scrollTop = 0;
   }
@@ -1153,6 +1156,7 @@
           });
           var wordMap = {};
           (g.word_bank || []).forEach(function (w) { wordMap[w.key] = w; });
+          var isImgBank = (g.word_bank || []).some(function (w) { return w.image_path; });
 
           var qsHtml = (g.questions || []).map(function (q) {
             if (!shouldShowReviewItem(q.number, q.answer)) return '';
@@ -1169,24 +1173,41 @@
                 return '<div class="ibt-dlg-line"><span class="ibt-dlg-spk">' + esc(ln.speaker) + '：</span><span>' + txt + '</span></div>';
               }).join('') + '</div>';
             } else {
-              stemHtml = '<p class="ibt-q-zh">' + rubyZh(q.prompt, q.prompt_py).replace(/（\s+）/g, fillTag) + '</p>';
+              stemHtml = '<p class="ibt-q-zh' + (isImgBank ? ' is-pic-stem' : '') + '">' + rubyZh(q.prompt, q.prompt_py).replace(/（\s+）/g, fillTag) + '</p>';
             }
 
-            var pills = (g.word_bank || []).map(function (w) {
-              var cls = 'ibt-key-btn';
-              if (isReview) {
-                if (w.key === q.answer) cls += ' is-right';
-                else if (w.key === picked && picked !== q.answer) cls += ' is-wrong';
-              } else if (w.key === picked) {
-                cls += ' active';
-              }
-              return '<button type="button" class="' + cls + '" data-ibt-ans="' + q.number + ':' + esc(w.key) + '"' + (isReview ? ' disabled' : '') + '>' + esc(w.key) + '</button>';
-            }).join('');
+            var optsHtml;
+            if (isImgBank) {
+              optsHtml = '<div class="ibt-pic-opts">' + (g.word_bank || []).map(function (w) {
+                var cls = 'ibt-pic-opt';
+                if (isReview) {
+                  if (w.key === q.answer) cls += ' is-right';
+                  else if (w.key === picked && picked !== q.answer) cls += ' is-wrong';
+                } else if (w.key === picked) {
+                  cls += ' active';
+                }
+                return '<button type="button" class="' + cls + '" data-ibt-ans="' + q.number + ':' + esc(w.key) + '"' + (isReview ? ' disabled' : '') + ' aria-label="' + esc(w.key) + '">' +
+                  '<span class="ibt-pic-key">' + esc(w.key) + '</span>' +
+                  '<img class="ibt-pic-img" src="' + esc(resolveImgPath(w.image_path)) + '" alt="' + esc(w.key) + '" loading="lazy">' +
+                '</button>';
+              }).join('') + '</div>';
+            } else {
+              optsHtml = '<div class="ibt-key-row">' + (g.word_bank || []).map(function (w) {
+                var cls = 'ibt-key-btn';
+                if (isReview) {
+                  if (w.key === q.answer) cls += ' is-right';
+                  else if (w.key === picked && picked !== q.answer) cls += ' is-wrong';
+                } else if (w.key === picked) {
+                  cls += ' active';
+                }
+                return '<button type="button" class="' + cls + '" data-ibt-ans="' + q.number + ':' + esc(w.key) + '"' + (isReview ? ' disabled' : '') + '>' + esc(w.key) + '</button>';
+              }).join('') + '</div>';
+            }
 
             return '<div class="ibt-qcard" id="ibt-q-' + q.number + '">' +
               '<div class="ibt-qcard-head"><span class="ibt-qnum">' + (isReview ? ('Câu ' + q.number) : ('第' + q.number + '题')) + '</span>' + renderFlagBtn(q.number) + '</div>' +
               stemHtml +
-              '<div class="ibt-key-row">' + pills + '</div>' +
+              optsHtml +
               renderReviewExplain(q.number, q.answer, q.explanation_vi, q.explanation_zh, q.source_lessons) +
             '</div>';
           }).join('');
@@ -1208,16 +1229,21 @@
           }).join('');
 
           var exHtml = '';
+          var exAttr = (isImgBank && (g.questions || []).length) ? ' data-ibt-example-first="' + g.questions[0].number + '"' : '';
           if (g.example) {
             if (g.example.dialogue) {
               exHtml = '<div class="ibt-ex-box"><span class="ibt-ex-lbl">例如</span><div class="ibt-ex-body">' +
                 g.example.dialogue.map(function (ln) { return '<div><strong>' + esc(ln.speaker) + '：</strong>' + esc(ln.text) + '</div>'; }).join('') +
               '</div></div>';
             } else if (g.example.prompt) {
-              exHtml = '<div class="ibt-ex-box"><span class="ibt-ex-lbl">例如</span><div class="ibt-ex-body">' + rubyZh(g.example.prompt, g.example.prompt_py) + '</div></div>';
+              exHtml = '<div class="ibt-ex-box"' + exAttr + '><span class="ibt-ex-lbl">例如</span><div class="ibt-ex-body">' + rubyZh(g.example.prompt, g.example.prompt_py) + '</div></div>';
             }
           }
 
+          if (isImgBank) {
+            partBody += '<div class="ibt-group">' + exHtml + '<div class="ibt-qlist">' + qsHtml + '</div></div>';
+            return;
+          }
           partBody += '<div class="ibt-group">' +
             '<div class="ibt-wb-sticky">' +
               '<div class="ibt-wb-head">' +

@@ -862,7 +862,7 @@
     {
      "part_number": 1,
      "title_zh": "第一部分",
-     "instruction_zh": "第21-25题：选图片。",
+     "instruction_zh": "第21-25题：读句子，选与句子内容相符的图片。",
      "instruction_vi": "Câu 21-25: Chọn hình ảnh A-F phù hợp với mỗi câu.",
      "question_range": [
       21,
@@ -871,7 +871,7 @@
      "groups": [
       {
        "group_id": "reading-p1",
-       "instruction_zh": "第21-25题：选图片。",
+       "instruction_zh": "第21-25题：读句子，选与句子内容相符的图片。",
        "word_bank": [
         {
          "key": "A",
@@ -981,15 +981,15 @@
          ]
         }
        ],
-       "instruction_py": "Dì 21-25 tí: xuǎn túpiàn."
+       "instruction_py": "Dì 21-25 tí: dú jùzi, xuǎn yǔ jùzi nèiróng xiāngfú de túpiàn."
       }
      ],
-     "instruction_py": "Dì 21-25 tí: xuǎn túpiàn."
+     "instruction_py": "Dì 21-25 tí: dú jùzi, xuǎn yǔ jùzi nèiróng xiāngfú de túpiàn."
     },
     {
      "part_number": 2,
      "title_zh": "第二部分",
-     "instruction_zh": "第26-30题：选回答。",
+     "instruction_zh": "第26-30题：读问句，选合适的回答。",
      "instruction_vi": "Câu 26-30: Ghép câu hỏi hoặc lời nói với câu trả lời A-F.",
      "question_range": [
       26,
@@ -998,7 +998,7 @@
      "groups": [
       {
        "group_id": "reading-p2",
-       "instruction_zh": "第26-30题：选回答。",
+       "instruction_zh": "第26-30题：读问句，选合适的回答。",
        "word_bank": [
         {
          "key": "A",
@@ -1095,15 +1095,15 @@
          ]
         }
        ],
-       "instruction_py": "Dì 26-30 tí: xuǎn huídá."
+       "instruction_py": "Dì 26-30 tí: dú wènjù, xuǎn héshì de huídá."
       }
      ],
-     "instruction_py": "Dì 26-30 tí: xuǎn huídá."
+     "instruction_py": "Dì 26-30 tí: dú wènjù, xuǎn héshì de huídá."
     },
     {
      "part_number": 3,
      "title_zh": "第三部分",
-     "instruction_zh": "第31-35题：选词填空。",
+     "instruction_zh": "第31-35题：选合适的词语填空。",
      "instruction_vi": "Câu 31-35: Chọn từ thích hợp A-F điền vào chỗ trống.",
      "question_range": [
       31,
@@ -1112,7 +1112,7 @@
      "groups": [
       {
        "group_id": "reading-p3",
-       "instruction_zh": "第31-35题：选词填空。",
+       "instruction_zh": "第31-35题：选合适的词语填空。",
        "word_bank": [
         {
          "key": "A",
@@ -1209,15 +1209,15 @@
          ]
         }
        ],
-       "instruction_py": "Dì 31-35 tí: xuǎn cí tiánkòng."
+       "instruction_py": "Dì 31-35 tí: xuǎn héshì de cíyǔ tiánkòng."
       }
      ],
-     "instruction_py": "Dì 31-35 tí: xuǎn cí tiánkòng."
+     "instruction_py": "Dì 31-35 tí: xuǎn héshì de cíyǔ tiánkòng."
     },
     {
      "part_number": 4,
      "title_zh": "第四部分",
-     "instruction_zh": "第36-40题：读短文，选答案。",
+     "instruction_zh": "第36-40题：读短文，选正确的答案。",
      "instruction_vi": "Câu 36-40: Đọc đoạn văn hoặc hội thoại và chọn đáp án đúng.",
      "question_range": [
       36,
@@ -1226,7 +1226,7 @@
      "groups": [
       {
        "group_id": "reading-p4",
-       "instruction_zh": "第36-40题：读短文，选答案。",
+       "instruction_zh": "第36-40题：读短文，选正确的答案。",
        "questions": [
         {
          "number": 36,
@@ -1385,10 +1385,10 @@
          ]
         }
        ],
-       "instruction_py": "Dì 36-40 tí: dú duǎnwén, xuǎn dá'àn."
+       "instruction_py": "Dì 36-40 tí: dú duǎnwén, xuǎn zhèngquè de dá'àn."
       }
      ],
-     "instruction_py": "Dì 36-40 tí: dú duǎnwén, xuǎn dá'àn."
+     "instruction_py": "Dì 36-40 tí: dú duǎnwén, xuǎn zhèngquè de dá'àn."
     }
    ]
   }
