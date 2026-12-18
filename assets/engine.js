@@ -7,7 +7,7 @@ let activeLesson=0,activeTab='vocab',lastPractice='guess',currentGame=null,pinyi
 const isHsk34=currentLevel===3||currentLevel===4||currentLevel==='4x';
 function pinyinGroup(tab){return tab==='analysis'?'analysis':tab==='grammar'?'grammar':tab==='vocab'?'vocab':'other'}
 const pinyinByGroup={vocab:true,grammar:true,analysis:!isHsk34,other:true};
-function syncPinyinUI(){const g=pinyinGroup(activeTab);pinyinVisible=pinyinByGroup[g];document.body.classList.toggle('hide-pinyin',!pinyinVisible);if(typeof pinyinToggle!=='undefined'&&pinyinToggle)pinyinToggle.textContent=pinyinVisible?'Pinyin · Ẩn':'Pinyin · Hiện'}
+function syncPinyinUI(){const g=pinyinGroup(activeTab);pinyinVisible=pinyinByGroup[g];document.body.classList.toggle('hide-pinyin',!pinyinVisible);document.body.classList.toggle('hsk34',isHsk34);if(typeof pinyinToggle!=='undefined'&&pinyinToggle)pinyinToggle.textContent=pinyinVisible?'Pinyin · Ẩn':'Pinyin · Hiện'}
 const $=s=>document.querySelector(s);const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let vocabClipAudio=null,vocabClipTimer=0,vocabClipBtn=null,vocabClipRun=0;
 function curVocabAudio(){if(currentLevel===1&&typeof vocabAudio1!=="undefined")return vocabAudio1;if(currentLevel===2&&typeof vocabAudio2!=="undefined")return vocabAudio2;if(currentLevel===3&&typeof vocabAudio3!=="undefined")return vocabAudio3;if(currentLevel===4&&typeof vocabAudio4!=="undefined")return vocabAudio4;if(isXia()&&typeof vocabAudioX!=="undefined")return vocabAudioX;return null}
