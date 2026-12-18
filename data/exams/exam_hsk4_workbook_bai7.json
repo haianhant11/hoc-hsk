@@ -1,0 +1,784 @@
+{
+  "exam_meta": {
+    "id": "hsk4-workbook-bai-07",
+    "title": "HSK（四级）3.0 课后综合练习 · 第七课《在工作中学习》",
+    "title_vi": "Sách bài tập HSK4 Thượng · Bài 7《在工作中学习》",
+    "hsk_version": "3.0",
+    "level": 4,
+    "scope": "HSK 1–3 + HSK 4 Thượng Bài 1–7 (trọng tâm 39 từ mới & 4 điểm ngữ pháp Bài 7)",
+    "scope_zh": "第七课",
+    "level_zh": "四级",
+    "total_questions": 28,
+    "active_questions": 28,
+    "pending_questions": 0,
+    "total_duration_minutes": 35,
+    "active_duration_minutes": 36.3,
+    "section_order": "as_listed",
+    "section_order_note": "Thứ tự làm bài theo đề: Nghe, Đọc, Viết. Phần Nghe phát một lần, mỗi câu có khoảng lặng đọc đề sẵn trong băng.",
+    "section_order_note_zh": "考试顺序：听力、阅读、写作。听力录音只播放一次，不能倒回。",
+    "lb": {
+      "type": "workbook",
+      "activity_id": "workbook:hsk4-thuong:7"
+    },
+    "sections_overview": [
+      {
+        "id": "listening",
+        "order": 1,
+        "name_zh": "一、听力",
+        "name_vi": "Phần I: Nghe hiểu",
+        "question_range": [
+          1,
+          12
+        ],
+        "question_count": 12,
+        "duration_minutes": 11.3,
+        "status": "active"
+      },
+      {
+        "id": "reading",
+        "order": 2,
+        "name_zh": "二、阅读",
+        "name_vi": "Phần II: Đọc hiểu",
+        "question_range": [
+          13,
+          25
+        ],
+        "question_count": 13,
+        "duration_minutes": 13,
+        "status": "active"
+      },
+      {
+        "id": "writing",
+        "order": 3,
+        "name_zh": "三、写作",
+        "name_vi": "Phần III: Viết",
+        "question_range": [
+          26,
+          28
+        ],
+        "question_count": 3,
+        "duration_minutes": 12,
+        "status": "active"
+      }
+    ]
+  },
+  "sections": {
+    "listening": {
+      "id": "listening",
+      "title_zh": "一、听力",
+      "title_vi": "Phần I: Nghe hiểu (12 câu)",
+      "question_range": [
+        1,
+        12
+      ],
+      "duration_minutes": 11.3,
+      "status": "active",
+      "audio_url": "/audio/hsk4-workbook-bai-07/hsk4_thuong_bai7_listening.mp3",
+      "audio_duration_seconds": 677.54,
+      "parts": [
+        {
+          "part_number": "1",
+          "title_zh": "第一部分",
+          "question_range": [
+            1,
+            6
+          ],
+          "instruction_zh": "第1-6题：请听对话，选出与对话内容一致的答案。",
+          "instruction_vi": "Câu 1 đến 6: Nghe hội thoại, chọn đáp án đúng với nội dung hội thoại.",
+          "questions": [
+            {
+              "number": 1,
+              "audio_start_sec": 28.24,
+              "audio_end_sec": 71.5,
+              "transcript": "女：经理，打扰您一下。市场调查计划书发到您邮箱了，在内容方面，是不是需要重写？\n男：不用重写，整体写得不错，就是调查地点只选了超市，再多加几家网店会更合适。\n问：经理对这份计划书有什么看法？",
+              "question_zh": "经理对这份计划书有什么看法？",
+              "options": {
+                "A": "内容不够好，需要重写",
+                "B": "基本满意，但调查地点还不够多",
+                "C": "应该把超市去掉，只调查网店",
+                "D": "不用改了，马上就能发给客户"
+              },
+              "answer": "B",
+              "explanation_vi": "[Bẫy khen trước – bổ sung sau + Paraphrase] Không cần viết lại (bẫy A), không bỏ siêu thị (bẫy C), chỉ cần thêm vài cửa hàng online → cơ bản hài lòng nhưng địa điểm khảo sát chưa đủ (B).",
+              "source_lessons": [
+                "B07"
+              ]
+            },
+            {
+              "number": 2,
+              "audio_start_sec": 71.5,
+              "audio_end_sec": 105.39,
+              "transcript": "男：这次市场调查我打算多找些人，越快做完越好。\n女：快当然好，但更重要的是细心，如果只图快，很难了解客户真正的想法。\n问：女的想告诉男的什么？",
+              "question_zh": "女的想告诉男的什么？",
+              "options": {
+                "A": "这次调查一定要越快做完越好",
+                "B": "尽量少找一些客户做调查",
+                "C": "不用了解客户真正的想法",
+                "D": "别只顾着快，做事要更细心"
+              },
+              "answer": "D",
+              "explanation_vi": "[Bẫy đồng ý nửa vế – chuyển ý vế sau] Nam muốn làm càng nhanh càng tốt (bẫy A), Nữ gật đầu nhẹ rồi nhấn mạnh '更重要的是细心' → đừng chỉ ham nhanh, cần tỉ mỉ hơn (D).",
+              "source_lessons": [
+                "B07"
+              ]
+            },
+            {
+              "number": 3,
+              "audio_start_sec": 105.39,
+              "audio_end_sec": 142.13,
+              "transcript": "女：这个任务下周五前交，时间有点儿紧，要是有困难一定要及时跟我说。\n男：您放心，我们这周已经把一半内容做完了，下周三前就能交上去。\n问：关于这个任务，可以知道什么？",
+              "question_zh": "关于这个任务，可以知道什么？",
+              "options": {
+                "A": "男的打算提前完成任务",
+                "B": "男的觉得时间不够，遇到了困难",
+                "C": "这个任务要到下周五才开始做",
+                "D": "女的想把任务交给别人来做"
+              },
+              "answer": "A",
+              "explanation_vi": "[Bẫy suy luận mốc thời gian] Hạn nộp là thứ Sáu tuần sau, Nam đã xong một nửa và sẽ nộp trước thứ Tư tuần sau → dự định hoàn thành sớm hơn hạn (提前完成) → A.",
+              "source_lessons": [
+                "B07"
+              ]
+            },
+            {
+              "number": 4,
+              "audio_start_sec": 142.13,
+              "audio_end_sec": 191.43,
+              "transcript": "女：杨哥，下周我去上海出差三天，采访一些客户，了解他们对新产品的看法。你有经验吗？\n男：你最好提前把问题写好，便于和客户交流。\n女：问题我已经准备好了，打算到了上海再去公司找他们。\n男：既然时间只有三天，还是提前约好时间吧，不然可能白跑一趟。\n问：杨哥最担心女的遇到什么情况？",
+              "question_zh": "杨哥最担心女的遇到什么情况？",
+              "options": {
+                "A": "还没准备好要问客户的问题",
+                "B": "在上海出差的时间太长了",
+                "C": "没提前联系，到了上海找不到客户",
+                "D": "客户对新产品没有什么看法"
+              },
+              "answer": "C",
+              "explanation_vi": "[Bẫy suy luận từ thành ngữ/ý ngầm '白跑一趟'] Nữ đã chuẩn bị xong câu hỏi (loại A) nhưng định đến Thượng Hải mới tới tìm khách; Anh Dương khuyên hẹn trước kẻo '白跑一趟' (đi uổng công vì không gặp được khách) → C.",
+              "source_lessons": [
+                "B07"
+              ]
+            },
+            {
+              "number": 5,
+              "audio_start_sec": 191.43,
+              "audio_end_sec": 241.81,
+              "transcript": "男：听说你昨天谈成了一笔大生意，是把价格降下来了吗？\n女：不是。刚开始我每次都用同样的话介绍产品的优点和缺点，实际效果并不好。\n男：那你后来改了什么？\n女：拿年轻人和老人来说，他们关心的点不一样，我后来按不同客户的需要来介绍，效果一下就好了很多。\n问：女的后来是怎么谈成这笔生意的？",
+              "question_zh": "女的后来是怎么谈成这笔生意的？",
+              "options": {
+                "A": "根据不同客户关心的点来介绍产品",
+                "B": "把产品的价格降了很多",
+                "C": "只讲产品的优点，不再提缺点",
+                "D": "一直用同样的话认真多讲了几遍"
+              },
+              "answer": "A",
+              "explanation_vi": "[Bẫy phủ định câu hỏi mở đầu + trước/sau] Nam đoán giảm giá (bẫy B bị phủ định '不是'); cách cũ nói giống hệt nhau (bẫy D không hiệu quả); cách mới giới thiệu theo điểm quan tâm của từng khách hàng → A.",
+              "source_lessons": [
+                "B07"
+              ]
+            },
+            {
+              "number": 6,
+              "audio_start_sec": 241.81,
+              "audio_end_sec": 294.4,
+              "transcript": "男：我刚进入社会半年，觉得现在这份工作工资不算高，想马上换一家公司。\n女：别急着换。如果老是换工作，不但很难积累经验，还会使你的发展受到影响。\n男：你的意思是让我先别换工作？\n女：对，先把基础打好，提高工作能力，今后自然会有更好的机会。\n问：女的为什么不赞成男的现在换工作？",
+              "question_zh": "女的为什么不赞成男的现在换工作？",
+              "options": {
+                "A": "因为男的现在的工资已经很高了",
+                "B": "因为男的已经在这家公司工作好几年了",
+                "C": "因为其他公司现在都不招人",
+                "D": "因为常换工作不利于积累经验和个人发展"
+              },
+              "answer": "D",
+              "explanation_vi": "[Bẫy Paraphrase] '不但很难积累经验，还会使你的发展受到影响' được diễn đạt lại gọn gàng thành '不利于积累经验和个人发展' → D.",
+              "source_lessons": [
+                "B07"
+              ]
+            }
+          ]
+        },
+        {
+          "part_number": "2",
+          "title_zh": "第二部分",
+          "question_range": [
+            7,
+            12
+          ],
+          "instruction_zh": "第7-12题：请听短文，选出与短文内容一致的答案。",
+          "instruction_vi": "Câu 7 đến 12: Nghe đoạn văn ngắn, chọn đáp án đúng.",
+          "questions": [
+            {
+              "number": 7,
+              "audio_start_sec": 306.19,
+              "audio_end_sec": 376.18,
+              "transcript": "小李虽然来公司才两年，比很多同事时间都短，但经理已经让他带新同事了。大家都很服气，因为他做事特别细心，每次拿到新任务都会先做计划，遇到困难也能及时和大家交流。在时间管理方面，他做得非常好，很少迟到，也一直不把今天的事留到明天。经理说，小李的管理能力很强，今后一定会有更大的发展。第七题，大家为什么都很服气经理让小李带新同事？",
+              "question_zh": "大家为什么都很服气经理让小李带新同事？",
+              "options": {
+                "A": "因为他在公司工作的时间最长",
+                "B": "因为他遇到困难总是自己解决，不麻烦别人",
+                "C": "因为他细心、善做计划，管理能力强",
+                "D": "因为他每天都把任务留到第二天再检查"
+              },
+              "answer": "C",
+              "explanation_vi": "[Bẫy ngược nghĩa chi tiết thật] A ngược với '比很多同事时间都短', B ngược với '及时和大家交流', D ngược với '不把今天的事留到明天' → C.",
+              "source_lessons": [
+                "B07"
+              ]
+            },
+            {
+              "number": 8,
+              "audio_start_sec": 376.18,
+              "audio_end_sec": 444.82,
+              "transcript": "一家手机公司做出新产品后，头两个月卖得并不好。公司一开始以为是价格太高，打算把价格降下来，后来还是先派人去做市场调查，采访了两百多位客户。大家发现，客户并不觉得贵，真正的问题是在电池时间方面有缺点。公司没有把价格降下来，而是很快改了设计，使电池能用得更久。没过多久，买这款手机的人一下就多了起来，实际效果让大家非常满意。第八题，这家手机公司最后是怎么解决问题的？",
+              "question_zh": "这家手机公司最后是怎么解决问题的？",
+              "options": {
+                "A": "把新手机的价格降了不少",
+                "B": "根据客户看法改进了手机电池",
+                "C": "又换了一批更年轻的客户",
+                "D": "把手机的外形改得更好看了"
+              },
+              "answer": "B",
+              "explanation_vi": "[Bẫy giải pháp ban đầu bị bác bỏ] Công ty ban đầu định giảm giá (bẫy A), nhưng sau khảo sát phát hiện khách không chê đắt mà chê pin → sửa thiết kế giúp pin dùng lâu hơn mà không giảm giá → B.",
+              "source_lessons": [
+                "B07"
+              ]
+            },
+            {
+              "number": 9,
+              "audio_start_sec": 444.82,
+              "audio_end_sec": 552.02,
+              "transcript": "请听下面一段话，回答第9到10题。上个月，我第一次一个人去成都出差，任务是跟一家新客户谈一笔合作生意。出发前我有点儿担心，因为我刚毕业一年，在谈生意方面经验还不多，一度想请经理陪我一起去。经理笑着说，既然准备了这么久，就相信自己。听完经理的话，我提前三天做了清楚的计划，把我们产品的优点和客户可能关心的问题都写了下来，便于见面时讲清楚。到了成都以后，我并没有一见面就忙着推销，而是先认真听客户介绍他们的实际需要，再结合他们的情况想出解决办法。客户觉得我很细心，也很了解市场，最后我们顺利谈成了这笔生意。这次出差使我积累了宝贵的经验，也让我更有信心了。第九题，出发去成都前，说话人一开始想怎么做？第十题，见了成都客户以后，说话人先做了什么？",
+              "question_zh": "出发去成都前，说话人一开始想怎么做？第十题，见了成都客户以后，说话人先做了什么？",
+              "options": {
+                "A": "请经理陪自己一起去出差",
+                "B": "让经理一个人飞去成都谈生意",
+                "C": "把这次出差推到下个月再去",
+                "D": "只带产品优点，不准备其他问题"
+              },
+              "answer": "A",
+              "explanation_vi": "[Bẫy ý định ban đầu bị thay đổi] Vì thiếu kinh nghiệm nên lúc đầu người nói từng muốn nhờ quản lý đi cùng (一度想请经理陪我一起去) → A.",
+              "source_lessons": [
+                "B07"
+              ]
+            },
+            {
+              "number": 10,
+              "audio_start_sec": 552.02,
+              "audio_end_sec": 564.02,
+              "transcript": "（同一段材料）问：见了成都客户以后，说话人先做了什么？",
+              "question_zh": "见了成都客户以后，说话人先做了什么？",
+              "options": {
+                "A": "马上把产品的优点都讲了一遍",
+                "B": "先给经理打电话问解决办法",
+                "C": "先把计划书拿给客户看",
+                "D": "先听客户介绍他们的实际需要"
+              },
+              "answer": "D",
+              "explanation_vi": "[Bẫy phủ định vế trước – khẳng định vế sau] '并没有一见面就忙着推销，而是先认真听客户介绍他们的实际需要' → bác bỏ A, chọn D.",
+              "source_lessons": [
+                "B07"
+              ]
+            },
+            {
+              "number": 11,
+              "audio_start_sec": 564.02,
+              "audio_end_sec": 655.37,
+              "transcript": "请听下面一段话，回答第11到12题。很多大学生刚进入社会的时候，常常只看工资高低，觉得一份工作干得不开心就马上换。其实，这样做并不一定好。拿我自己来说，毕业后的第一份工作工资不高，每天的任务也不少，刚开始我也遇到过很多困难，身边还有朋友劝我早点儿换家公司。但是我没有换工作，认真向有经验的同事学习，了解公司的管理方式，也学会了怎么和不同的人有效交流。两年下来，我不仅打好了工作基础，还积累了不少实际经验，解决问题的能力提高了很多。现在回头看，正是那两年的努力，使我今后有了更多更好的发展机会。第十一题，说话人做第一份工作时，身边的朋友给过什么建议？第十二题，说话人为什么觉得那两年的时间很有用？",
+              "question_zh": "说话人做第一份工作时，身边的朋友给过什么建议？第十二题，说话人为什么觉得那两年的时间很有用？",
+              "options": {
+                "A": "让他坚持留在这家公司干满两年",
+                "B": "劝他早点儿换一家公司",
+                "C": "帮他一起完成每天的任务",
+                "D": "让他多看课本，别急着找工作"
+              },
+              "answer": "B",
+              "explanation_vi": "[Bẫy ghép chéo nhân vật 'bạn bè' vs 'người nói'] Người nói ở lại 2 năm (bẫy A), nhưng câu hỏi hỏi lời khuyên của bạn bè xung quanh ('朋友劝我早点儿换家公司') → B.",
+              "source_lessons": [
+                "B07"
+              ]
+            },
+            {
+              "number": 12,
+              "audio_start_sec": 655.37,
+              "audio_end_sec": 667.37,
+              "transcript": "（同一段材料）问：说话人为什么觉得那两年的时间很有用？",
+              "question_zh": "说话人为什么觉得那两年的时间很有用？",
+              "options": {
+                "A": "因为那份工作刚开始工资就很高",
+                "B": "因为每天的任务很简单，没有困难",
+                "C": "因为打好了基础，积累了经验并提高了能力",
+                "D": "因为他在那里认识了很多换工作的朋友"
+              },
+              "answer": "C",
+              "explanation_vi": "[Bẫy tổng hợp lý do] Tuy lương đầu không cao và nhiều khó khăn (loại A, B), nhưng 2 năm đó giúp xây nền tảng, tích lũy kinh nghiệm và nâng cao năng lực → C.",
+              "source_lessons": [
+                "B07"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "reading": {
+      "id": "reading",
+      "title_zh": "二、阅读",
+      "title_vi": "Phần II: Đọc hiểu (13 câu · 13 phút)",
+      "question_range": [
+        13,
+        25
+      ],
+      "duration_minutes": 13,
+      "parts": [
+        {
+          "part_number": "1",
+          "title_zh": "第一部分",
+          "instruction_zh": "第13-17题：选词填空。",
+          "instruction_vi": "Câu 13 đến 17: Chọn từ thích hợp điền vào chỗ trống.",
+          "groups": [
+            {
+              "group_id": "wb7-reading-p1",
+              "question_range": [
+                13,
+                17
+              ],
+              "instruction_zh": "第13-17题：选词填空。",
+              "word_bank": [
+                {
+                  "key": "A",
+                  "word": "及时"
+                },
+                {
+                  "key": "B",
+                  "word": "细心"
+                },
+                {
+                  "key": "C",
+                  "word": "既然"
+                },
+                {
+                  "key": "D",
+                  "word": "提前"
+                },
+                {
+                  "key": "E",
+                  "word": "便于"
+                },
+                {
+                  "key": "F",
+                  "word": "实际"
+                }
+              ],
+              "example": {
+                "prompt": "例如：工作中如果遇到解决不了的问题，一定要（ A ）跟经理联系。",
+                "answer": "A"
+              },
+              "questions": [
+                {
+                  "number": 13,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "明天上午的会议很重要，我们最好（   ）十五分钟到会议室准备一下。",
+                  "answer": "D",
+                  "source_lessons": [
+                    "B07"
+                  ],
+                  "explanation_vi": "提前 (sớm hơn, trước thời hạn): đến phòng họp sớm hơn 15 phút để chuẩn bị → D."
+                },
+                {
+                  "number": 14,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "（   ）大家都同意这个新计划，那我们就从下周一开始按照计划来做吧。",
+                  "answer": "C",
+                  "source_lessons": [
+                    "B07"
+                  ],
+                  "explanation_vi": "Cấu trúc 既然……，就…… (đã… thì…): đã mọi người đều đồng ý kế hoạch mới thì tuần sau bắt đầu làm → C."
+                },
+                {
+                  "number": 15,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "王秘书做事一直非常（   ），每份文件发出去之前都会认真检查两遍。",
+                  "answer": "B",
+                  "source_lessons": [
+                    "B07"
+                  ],
+                  "explanation_vi": "细心 (tỉ mỉ, cẩn thận): kiểm tra kỹ 2 lần trước khi gửi tài liệu → B."
+                },
+                {
+                  "number": 16,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "请大家把表格里的电话和地址写清楚，（   ）我们以后跟您联系。",
+                  "answer": "E",
+                  "source_lessons": [
+                    "B07"
+                  ],
+                  "explanation_vi": "便于 (thuận tiện cho): viết rõ số điện thoại và địa chỉ để tiện liên hệ sau này → E."
+                },
+                {
+                  "number": 17,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "这个办法听起来不错，但还要试一试，看看它的（   ）效果真正怎么样。",
+                  "answer": "F",
+                  "source_lessons": [
+                    "B07"
+                  ],
+                  "explanation_vi": "实际 (thực tế): 实际效果 (hiệu quả thực tế) → F."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "part_number": "2",
+          "title_zh": "第二部分",
+          "instruction_zh": "第18-22题：请选出正确答案。",
+          "instruction_vi": "Câu 18 đến 22: Đọc đoạn văn và chọn đáp án đúng.",
+          "groups": [
+            {
+              "group_id": "wb7-reading-p2-single",
+              "question_range": [
+                18,
+                20
+              ],
+              "instruction_zh": "第18-20题：请选出正确答案。",
+              "questions": [
+                {
+                  "number": 18,
+                  "type": "single_passage_mcq",
+                  "passage": "小张把新产品的介绍材料写完以后，一开始打算直接发给客户，但想了想，还是先请几位同事帮忙看了一遍，问大家在内容方面还有哪些地方需要改。同事们说出了不少好看法，小张认真记了下来，马上改好了。第二天给客户介绍的时候，大家听得都很明白，效果比他想的还要好。",
+                  "question": "关于小张这份介绍材料，下面哪个是对的？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "他一写完就直接发给客户了"
+                    },
+                    {
+                      "key": "B",
+                      "text": "同事们觉得内容没问题，不用改"
+                    },
+                    {
+                      "key": "C",
+                      "text": "听取同事看法并修改后，效果很好"
+                    },
+                    {
+                      "key": "D",
+                      "text": "第二天是同事帮他给客户介绍的"
+                    }
+                  ],
+                  "answer": "C",
+                  "source_lessons": [
+                    "B07"
+                  ],
+                  "explanation_vi": "[Bẫy ý định ban đầu + ghép chéo] A là ý định ban đầu bị thay đổi, B ngược với việc đồng nghiệp góp ý nhiều điểm hay, D đổi nhầm người trình bày → C."
+                },
+                {
+                  "number": 19,
+                  "type": "single_passage_mcq",
+                  "passage": "不同的人对同一件产品，关心的点往往不一样。拿买电脑来说，年轻人可能更关心电脑用起来快不快、好不好看，而经常出差的人更在乎电脑轻不轻、带着方不方便。所以，介绍产品不能千篇一律，只有先了解客户真正的想法，才能把优点讲到他们心里去。",
+                  "question": "根据这段话，经常出差的人买电脑时更看重什么？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "电脑够不够轻、方便不方便携带"
+                    },
+                    {
+                      "key": "B",
+                      "text": "电脑看起来好不好看、颜色新不新"
+                    },
+                    {
+                      "key": "C",
+                      "text": "电脑的价格是不是比别的便宜"
+                    },
+                    {
+                      "key": "D",
+                      "text": "电脑运行速度是不是最快的"
+                    }
+                  ],
+                  "answer": "A",
+                  "source_lessons": [
+                    "B07"
+                  ],
+                  "explanation_vi": "[Bẫy ghép chéo 2 nhóm đối tượng] B và D là điểm quan tâm của người trẻ (年轻人); người hay đi công tác quan tâm máy nhẹ và tiện mang theo → A."
+                },
+                {
+                  "number": 20,
+                  "type": "single_passage_mcq",
+                  "passage": "很多人以为，离开了学校就不用再学习了。其实，在学校里我们主要通过课本和老师来学习；进入社会以后，工作本身就是最好的老师。每一次完成任务、解决困难，都能使我们积累新的经验，提高处理问题的能力。只要肯在工作中一直思考、打好基础，今后做什么工作，都能很快适应。",
+                  "question": "这段话最反对下面哪种想法？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "在学校里要认真向老师和课本学习"
+                    },
+                    {
+                      "key": "B",
+                      "text": "在工作中遇到困难也能积累经验"
+                    },
+                    {
+                      "key": "C",
+                      "text": "打好工作基础能帮助今后更快适应"
+                    },
+                    {
+                      "key": "D",
+                      "text": "毕业离开学校以后就不需要再学习了"
+                    }
+                  ],
+                  "answer": "D",
+                  "source_lessons": [
+                    "B07"
+                  ],
+                  "explanation_vi": "[Bẫy hỏi ý BỊ PHẢN ĐỐI ('最反对')] A, B, C đều đúng với bài nên học sinh đọc lướt dễ chọn nhầm; bài viết mở đầu bác bỏ quan điểm rời trường là không cần học nữa → D."
+                }
+              ]
+            },
+            {
+              "group_id": "wb7-reading-p2-multi",
+              "question_range": [
+                21,
+                22
+              ],
+              "instruction_zh": "第21-22题：根据下面一段话回答问题。",
+              "passages": [
+                {
+                  "passage_id": "wb7-p2-21-22",
+                  "question_range": [
+                    21,
+                    22
+                  ],
+                  "passage": "去年夏天，林芳大学毕业后进入一家公司，做市场调查工作。刚开始，她觉得这份工作很简单，以为只要在网上发一份调查表、等大家填完就行了。可一个星期过去，收到的回答不但很少，而且很多内容都不够具体，实际效果很不理想。林芳心里很着急，主动找有经验的杨经理请教。杨经理告诉她，做市场调查不能只坐在办公室里，还要走出去采访不同年龄的客户，面对面地谈一谈，才能了解大家真正的想法。听了经理的建议，林芳改了自己的工作方法。她先提前准备好简短清楚的问题，再去超市和商店采访客户。没想到，大家都很愿意跟她聊天，收到的信息一下就多了很多。现在，林芳不仅能自己完成调查任务，还把这些经验写成笔记，帮助新来的同事。",
+                  "source_lessons": [
+                    "B07"
+                  ],
+                  "questions": [
+                    {
+                      "number": 21,
+                      "type": "multi_passage_mcq",
+                      "question": "林芳刚开始做调查效果不理想，主要是因为什么？",
+                      "options": [
+                        {
+                          "key": "A",
+                          "text": "她没有听杨经理的话去写笔记"
+                        },
+                        {
+                          "key": "B",
+                          "text": "她只在网上发表格，没走出办公室了解客户"
+                        },
+                        {
+                          "key": "C",
+                          "text": "超市和商店里的客户不愿意跟她聊天"
+                        },
+                        {
+                          "key": "D",
+                          "text": "她准备的采访问题太长、太难懂了"
+                        }
+                      ],
+                      "answer": "B",
+                      "source_lessons": [
+                        "B07"
+                      ],
+                      "explanation_vi": "[Bẫy nguyên nhân + thời điểm] A và D nhầm giai đoạn sau; C ngược với '大家都很愿意跟她聊天'; nguyên nhân thật là chỉ ngồi văn phòng phát bảng hỏi online → B."
+                    },
+                    {
+                      "number": 22,
+                      "type": "multi_passage_mcq",
+                      "question": "从林芳的故事中，我们可以看出她是个什么样的人？",
+                      "options": [
+                        {
+                          "key": "A",
+                          "text": "遇到问题主动请教，肯改方法也乐于助人"
+                        },
+                        {
+                          "key": "B",
+                          "text": "遇到困难就着急，决定马上换一份工作"
+                        },
+                        {
+                          "key": "C",
+                          "text": "不愿意听经理建议，只相信自己的经验"
+                        },
+                        {
+                          "key": "D",
+                          "text": "工作一年后还是离不开经理的帮忙"
+                        }
+                      ],
+                      "answer": "A",
+                      "source_lessons": [
+                        "B07"
+                      ],
+                      "explanation_vi": "[Bẫy suy luận tính cách nhân vật] Không nói thẳng tính cách, người đọc tự tổng hợp từ '主动请教', '改了工作方法', '写成笔记帮助新来的同事' → A."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "part_number": "3",
+          "title_zh": "第三部分",
+          "instruction_zh": "第23-25题：请把给出的句子放到文章中合适的位置。",
+          "instruction_vi": "Câu 23 đến 25: Chọn vị trí A, B hoặc C phù hợp cho câu cho sẵn.",
+          "groups": [
+            {
+              "group_id": "wb7-reading-p3",
+              "question_range": [
+                23,
+                25
+              ],
+              "instruction_zh": "第23-25题：请选出正确答案。",
+              "questions": [
+                {
+                  "number": 23,
+                  "type": "single_passage_mcq",
+                  "passage": "上个月，我们几个同事接到了一个新任务：在两周内完成一份关于年轻人喝茶习惯的市场调查。  。为了按时完成，组长先带着大家定好了清楚的计划，把每个人的工作分得很明白。  。我们一共采访了一百多位不同工作的年轻人，记下了他们对茶饮料的看法和建议。  。通过这次合作，我不仅学会了怎么做调查，还明白了团队管理有多重要。",
+                  "question": "下面这句话应该放在哪个位置？\n接下来，大家按照计划分头行动，有的去网上查信息，有的去商店和学校门口做采访。",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "A 处"
+                    },
+                    {
+                      "key": "B",
+                      "text": "B 处"
+                    },
+                    {
+                      "key": "C",
+                      "text": "C 处"
+                    }
+                  ],
+                  "answer": "B",
+                  "source_lessons": [
+                    "B07"
+                  ],
+                  "explanation_vi": "Vị trí B nối tiếp ngay sau khi nhóm trưởng lập kế hoạch và phân công rõ ràng ('接下来，大家按照计划分头行动…') → B."
+                },
+                {
+                  "number": 24,
+                  "type": "single_passage_mcq",
+                  "passage": "上个月，我们几个同事接到了一个新任务：在两周内完成一份关于年轻人喝茶习惯的市场调查。  。为了按时完成，组长先带着大家定好了清楚的计划，把每个人的工作分得很明白。  。我们一共采访了一百多位不同工作的年轻人，记下了他们对茶饮料的看法和建议。  。通过这次合作，我不仅学会了怎么做调查，还明白了团队管理有多重要。",
+                  "question": "下面这句话应该放在哪个位置？\n刚开始，我们都觉得时间很紧，担心这么短的时间里完不成。",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "A 处"
+                    },
+                    {
+                      "key": "B",
+                      "text": "B 处"
+                    },
+                    {
+                      "key": "C",
+                      "text": "C 处"
+                    }
+                  ],
+                  "answer": "A",
+                  "source_lessons": [
+                    "B07"
+                  ],
+                  "explanation_vi": "Vị trí A nêu cảm giác ban đầu khi mới nhận nhiệm vụ 2 tuần ('刚开始，我们都觉得时间很紧…'), làm tiền đề cho câu sau ('为了按时完成…') → A."
+                },
+                {
+                  "number": 25,
+                  "type": "single_passage_mcq",
+                  "passage": "上个月，我们几个同事接到了一个新任务：在两周内完成一份关于年轻人喝茶习惯的市场调查。  。为了按时完成，组长先带着大家定好了清楚的计划，把每个人的工作分得很明白。  。我们一共采访了一百多位不同工作的年轻人，记下了他们对茶饮料的看法和建议。  。通过这次合作，我不仅学会了怎么做调查，还明白了团队管理有多重要。",
+                  "question": "下面这句话应该放在哪个位置？\n最后，我们把这些信息细心写出来，做成了一份内容清楚的调查报告，按时交给了经理。",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "A 处"
+                    },
+                    {
+                      "key": "B",
+                      "text": "B 处"
+                    },
+                    {
+                      "key": "C",
+                      "text": "C 处"
+                    }
+                  ],
+                  "answer": "C",
+                  "source_lessons": [
+                    "B07"
+                  ],
+                  "explanation_vi": "Vị trí C kết thúc quá trình khảo sát ('最后，我们把这些信息细心写出来…') trước câu tổng kết bài học → C."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "writing": {
+      "id": "writing",
+      "title_zh": "三、写作",
+      "title_vi": "Phần III: Viết (3 câu · 12 phút)",
+      "question_range": [
+        26,
+        28
+      ],
+      "duration_minutes": 12,
+      "parts": [
+        {
+          "part_number": "1",
+          "title_zh": "第一部分",
+          "instruction_zh": "第26-27题：看图，用词造句。",
+          "instruction_vi": "Câu 26 đến 27: Nhìn tranh, đặt câu với từ cho sẵn.",
+          "questions": [
+            {
+              "number": 26,
+              "type": "picture_sentence",
+              "word": "出差",
+              "pinyin": "chūchāi",
+              "meaning_vi": "Đặt câu đúng ngữ pháp với động từ ly hợp '出差' (đi công tác) và phù hợp hình ảnh nhân viên kéo vali ở sân bay.",
+              "image_path": "/images/hsk4-workbook-bai-07/q26_chuchai.png",
+              "source_lessons": [
+                "B07"
+              ],
+              "sample_answers": [
+                "她拉着行李箱，正准备去外地出差。",
+                "经理让我下周去上海出差，做市场调查。"
+              ]
+            },
+            {
+              "number": 27,
+              "type": "picture_sentence",
+              "word": "采访",
+              "pinyin": "cǎifǎng",
+              "meaning_vi": "Đặt câu đúng ngữ pháp với động từ '采访' (phỏng vấn) và phù hợp hình ảnh cầm micro phỏng vấn khách hàng.",
+              "image_path": "/images/hsk4-workbook-bai-07/q27_caifang.png",
+              "source_lessons": [
+                "B07"
+              ],
+              "sample_answers": [
+                "她正在商场里采访一位年轻的客户。",
+                "为了了解大家对新产品的看法，我们采访了很多客户。"
+              ]
+            }
+          ]
+        },
+        {
+          "part_number": "2",
+          "title_zh": "第二部分",
+          "instruction_zh": "第28题：请写一篇不少于60字的短文。",
+          "instruction_vi": "Câu 28: Viết một đoạn văn ngắn tối thiểu 60 chữ Hán.",
+          "questions": [
+            {
+              "number": 28,
+              "type": "short_essay",
+              "min_characters": 60,
+              "prompt_zh": "请结合下面的问题和词语，写一篇短文，谈谈你在学习或工作中是怎么提高自己的，不少于60字。\n1. 你平时在学习或工作前会做计划吗？\n2. 遇到困难的时候，你一般怎么解决并积累经验？\n3. 你觉得今后最想提高自己哪方面的能力？\n建议使用的词语：计划、经验、能力",
+              "prompt_vi": "Đoạn văn mẫu 140 chữ, trả lời đủ 3 câu hỏi gợi ý, lồng ghép tự nhiên cả 3 từ khóa (计划, 经验, 能力) cùng mẫu ngữ pháp 在……方面 của Bài 7.",
+              "source_lessons": [
+                "B07"
+              ],
+              "outline_vi": [
+                "1. 你平时在学习或工作前会做计划吗？",
+                "2. 遇到困难的时候，你一般怎么解决并积累经验？",
+                "3. 你觉得今后最想提高自己哪方面的能力？"
+              ],
+              "sample_essay_title": "在工作中学习",
+              "sample_essay": "我觉得，在学校学习或者进入社会工作，都要学会一直提高自己。平时做事之前，我习惯提前做好计划，这样便于安排时间，实际效果也更好。遇到困难的时候，我不会马上放弃，而是细心找办法，及时向有经验的老师和同事请教。今后，我希望多积累实际经验，打好基础，在交流和管理方面进一步提高自己的能力。"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
