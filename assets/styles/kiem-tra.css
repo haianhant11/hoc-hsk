@@ -699,3 +699,6 @@ body.gd-open .hy3d-widget{display:none !important}
 .ibt-qstem,.ibt-q-zh,.ibt-opt-txt,.ibt-passage,.ibt-dlg,.ibt-wb-word,.ibt-part-head h3,.ibt-part-head p,.ibt-group-subhead,.ibt-ex-box,.ibt-ex-lbl,.ibt-explain-zh,.ibt-essay-zh,.ibt-essay-title,.ibt-sample-list,.ibt-p3-opt,.ibt-wp-word,.ibt-blank-filled,.ibt-textarea,.ibt-sec-banner h2{font-weight:400}
 .ibt-part-head p .ibt-ruby rt,.ibt-group-subhead .ibt-ruby rt,.ibt-ex-body .ibt-ruby rt{display:none}
 .ibt-part-head p:has(.ibt-ruby),.ibt-group-subhead:has(.ibt-ruby),.ibt-ex-body:has(.ibt-ruby){line-height:1.6}
+
+/* Pinyin cao hon chu Han mot xiu */
+.ibt-ruby rt{transform:translateY(-.14em)}
