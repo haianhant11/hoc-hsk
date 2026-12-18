@@ -7,7 +7,7 @@
 <link rel="icon" href="data:,">
 <title>Kiểm tra chuẩn HSK — Hải Anh Ant</title>
 <link rel="stylesheet" href="assets/theme.css?v=20261217a">
-<link rel="stylesheet" href="assets/styles/kiem-tra.css?v=20261209">
+<link rel="stylesheet" href="assets/styles/kiem-tra.css?v=20261218a">
 </head>
 <body>
 <div class="app">
@@ -17,17 +17,20 @@
 </header>
 <main class="exam-wrap">
 <div class="exam-desktop">
+<div id="examHubView">
 <div class="exam-head">
 <h1>Kiểm tra chuẩn HSK</h1>
-<p class="exam-sub">Khu vực thi chuẩn HSK dành cho sinh viên. Nội dung đề thi đang được chuẩn bị và sẽ sớm ra mắt.</p>
+<p class="exam-sub">Phòng thi mô phỏng chuẩn HSK 3.0 trên máy tính (HSK iBT), chấm điểm tự động phần Đọc hiểu kèm giải thích song ngữ và đáp án mẫu phần Viết.</p>
 <span class="exam-pc-tag">Chỉ làm bài trên máy tính</span>
 </div>
 <section class="exam-grid" aria-label="Danh sách bài kiểm tra">
-<article class="level-card art-hsk4-thuong soon exam-card"><div class="level-body"><div class="level-eyebrow-row"><span class="level-eyebrow">HSK 4 · Quyển thượng</span><span class="level-badge-new">Sắp ra mắt</span></div><p class="level-title">HSK 4 - Thượng</p><p class="level-desc">Bài kiểm tra tổng hợp theo chuẩn HSK 4 (Quyển thượng).</p><p class="level-meta">Thi chuẩn HSK · Máy tính</p><button class="level-enter" type="button" disabled>Chưa mở</button></div></article>
+<article class="level-card art-hsk4-thuong exam-card"><div class="level-body"><div class="level-eyebrow-row"><span class="level-eyebrow">HSK 4 · Quyển thượng</span><span class="ibt-pill is-ready">Đã mở · 1/5 đề</span></div><p class="level-title">HSK 4 - Thượng</p><p class="level-desc">Bộ 5 đề thi mô phỏng chuẩn HSK 3.0 (phạm vi Bài 1–10), gồm Đọc hiểu, Viết và Nghe hiểu.</p><p class="level-meta">Chuẩn HSK 3.0 · 70 câu · Phòng thi iBT</p><button class="level-enter" type="button" data-ibt-course="hsk4-thuong">Vào danh sách đề →</button></div></article>
 <article class="level-card art-hsk4-ha soon exam-card"><div class="level-body"><div class="level-eyebrow-row"><span class="level-eyebrow">HSK 4 · Quyển hạ</span><span class="level-badge-new">Sắp ra mắt</span></div><p class="level-title">HSK 4 - Hạ</p><p class="level-desc">Bài kiểm tra tổng hợp theo chuẩn HSK 4 (Quyển hạ).</p><p class="level-meta">Thi chuẩn HSK · Máy tính</p><button class="level-enter" type="button" disabled>Chưa mở</button></div></article>
 <article class="level-card art-hsk1 soon exam-card"><div class="level-body"><div class="level-eyebrow-row"><span class="level-eyebrow">HSK 1</span><span class="level-badge-new">Sắp ra mắt</span></div><p class="level-title">HSK 1 (Bài 1 - 5)</p><p class="level-desc">Bài kiểm tra định kỳ theo chuẩn HSK 1 từ Bài 1 đến Bài 5.</p><p class="level-meta">Thi chuẩn HSK · Máy tính</p><button class="level-enter" type="button" disabled>Chưa mở</button></div></article>
 <article class="level-card art-hsk2 soon exam-card"><div class="level-body"><div class="level-eyebrow-row"><span class="level-eyebrow">HSK 2</span><span class="level-badge-new">Sắp ra mắt</span></div><p class="level-title">HSK 2 (Bài 6 - 10)</p><p class="level-desc">Bài kiểm tra định kỳ theo chuẩn HSK 2 từ Bài 6 đến Bài 10.</p><p class="level-meta">Thi chuẩn HSK · Máy tính</p><button class="level-enter" type="button" disabled>Chưa mở</button></div></article>
 </section>
+</div>
+<div id="examAppRoot" hidden></div>
 </div>
 <section class="exam-mobile-block" aria-label="Thông báo thiết bị">
 <h2>Chỉ hỗ trợ trên máy tính</h2>
@@ -42,5 +45,6 @@
 <script src="assets/streak.js?v=20261216a"></script>
 <script src="assets/leaderboard.js?v=20261217a"></script>
 <script src="assets/haiying-3d.js?v=20261209"></script>
+<script src="assets/exam-engine.js?v=20261218a"></script>
 </body>
 </html>
