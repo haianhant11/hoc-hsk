@@ -16,6 +16,7 @@
   var timerHandle = 0;
   var listenAudioEl = null;
   var listenAudioExamId = null;
+  var listenAutoQ = null; // Câu băng đang phát mà màn hình đang bám theo; thí sinh tự nhảy câu khác thì thôi bám
 
   var rootEl = null;
   var hubEl = null;
@@ -793,6 +794,7 @@
     var src = slot.getAttribute('data-src') || '';
     var isReview = state.phase === 'review';
     if (!listenAudioEl || listenAudioExamId !== activeExam.exam_meta.id) {
+      listenAutoQ = null;
       listenAudioEl = document.createElement('audio');
       listenAudioEl.preload = 'auto';
       listenAudioExamId = activeExam.exam_meta.id;
@@ -836,7 +838,14 @@
         if (!target || q.audio_start_sec > target.audio_start_sec) target = q;
       }
     });
-    if (target && state.currentQ && target.number > state.currentQ) {
+    if (!target || !state.currentQ) return;
+    if (target.number === state.currentQ) { listenAutoQ = target.number; return; }
+    // Chỉ tự chuyển câu khi thí sinh đang bám theo băng. Nếu thí sinh tự ấn
+    // về câu cũ để chọn lại, băng vẫn phát tiếp nhưng màn hình ở yên câu đó,
+    // không giật về câu băng đang phát, đúng như thi thật.
+    var following = listenAutoQ === null || state.currentQ === listenAutoQ;
+    if (following && target.number > state.currentQ) {
+      listenAutoQ = target.number;
       state.currentQ = target.number;
       saveCurrent();
       renderRoomScreen();
@@ -909,7 +918,8 @@
           if (hasAns) cls += ' is-done';
           if (flagged) cls += ' is-flagged';
         }
-        cells.push('<button type="button" class="' + cls + '" data-ibt-jump="' + n + '" data-ibt-jump-sec="' + esc(s.id) + '" title="第' + n + '题">' + n + '</button>');
+        var jumpable = isReview || s.id === state.activeSection;
+        cells.push('<button type="button" class="' + cls + '" data-ibt-jump="' + n + '" data-ibt-jump-sec="' + esc(s.id) + '"' + (jumpable ? '' : ' disabled') + ' title="第' + n + '题">' + n + '</button>');
       }
       return '<div class="ibt-sheet-sec">' +
         '<div class="ibt-sheet-sec-head"><strong>' + esc(s.name_zh) + '</strong><span>' + s.question_range[0] + '–' + s.question_range[1] + '</span></div>' +
