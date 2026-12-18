@@ -64,8 +64,129 @@
   function showPy() {
     return !!(activeExam && activeExam.exam_meta && activeExam.exam_meta.show_pinyin);
   }
-  function pyLine(py) {
-    return (showPy() && py) ? '<p class="ibt-q-py">' + esc(py) + '</p>' : '';
+/* Pinyin HSK1: ruby nam ngay tren dau tung chu Han, can giua tren chu tuong ung,
+     nhu bai khoa tren web va de giay HSK1. HSK4 khong co show_pinyin nen khong doi. */
+  var PY_BASE_SYL = "ba pa ma fa da ta na la ga ka ha zha cha sha za ca sa a bo po mo fo o me de te ne le ge ke he zhe che she re ze ce se e bi pi mi di ti ni li ji qi xi zhi chi shi ri zi ci si yi bu pu mu fu du tu nu lu gu ku hu zhu chu shu ru zu cu su wu nü lü ju qu xu yu bai pai mai dai tai nai lai gai kai hai zhai chai shai zai cai sai ai bei pei mei fei dei nei lei gei hei zhei shei zei ei bao pao mao dao tao nao lao gao kao hao zhao chao shao rao zao cao sao ao pou mou fou dou tou lou gou kou hou zhou chou shou rou zou cou sou ou ban pan man fan dan tan nan lan gan kan han zhan chan shan ran zan can san an ben pen men fen nen gen ken hen zhen chen shen ren zen cen sen en bang pang mang fang dang tang nang lang gang kang hang zhang chang shang rang zang cang sang ang beng peng meng feng deng teng neng leng geng keng heng zheng cheng sheng reng zeng ceng seng weng dong tong nong long gong kong hong zhong chong rong zong cong song lia jia qia xia ya bie pie mie die tie nie lie jie qie xie ye biao piao miao diao tiao niao liao jiao qiao xiao yao miu diu niu liu jiu qiu xiu you bian pian mian dian tian nian lian jian qian xian yan bin pin min nin lin jin qin xin yin niang liang jiang qiang xiang yang bing ping ming ding ting ning ling jing qing xing ying jiong qiong xiong yong gua kua hua zhua shua wa duo tuo nuo luo guo kuo huo zhuo chuo shuo ruo zuo cuo suo wo guai kuai huai zhuai chuai shuai wai dui tui gui kui hui zhui chui shui rui zui cui sui wei duan tuan nuan luan guan kuan huan zhuan chuan shuan ruan zuan cuan suan wan juan quan xuan yuan dun tun lun gun kun hun zhun chun shun run zun cun sun wen jun qun xun yun guang kuang huang zhuang chuang shuang wang nüe lüe jue que xue yue er";
+  var _pySylSet = null;
+  function pySylSet() {
+    if (_pySylSet) return _pySylSet;
+    var TM = { a: ['ā','á','ǎ','à'], o: ['ō','ó','ǒ','ò'], e: ['ē','é','ě','è'], i: ['ī','í','ǐ','ì'], u: ['ū','ú','ǔ','ù'], 'ü': ['ǖ','ǘ','ǚ','ǜ'] };
+    var set = {};
+    function add(x) { set[x] = 1; set[x.replace(/[üǖǘǚǜ]/g, 'v')] = 1; }
+    add('r');
+    PY_BASE_SYL.split(' ').forEach(function (b) {
+      add(b);
+      for (var t = 1; t <= 4; t++) {
+        var idx = -1, vv = '';
+        if (b.indexOf('a') >= 0) { idx = b.indexOf('a'); vv = 'a'; }
+        else if (b.indexOf('o') >= 0) { idx = b.indexOf('o'); vv = 'o'; }
+        else if (b.indexOf('e') >= 0) { idx = b.indexOf('e'); vv = 'e'; }
+        else if (b.indexOf('iu') >= 0) { idx = b.indexOf('u'); vv = 'u'; }
+        else if (b.indexOf('ui') >= 0) { idx = b.indexOf('i'); vv = 'i'; }
+        else {
+          for (var k = 0; k < b.length; k++) { if ('iuü'.indexOf(b[k]) >= 0) { idx = k; vv = b[k]; break; } }
+          if (idx < 0 && b === 'er') { idx = 1; vv = 'e'; }
+        }
+        if (idx >= 0) add(b.slice(0, idx) + TM[vv][t - 1] + b.slice(idx + 1));
+      }
+    });
+    _pySylSet = set;
+    return set;
+  }
+  function pySplitToken(tok) {
+    var set = pySylSet(), memo = {};
+    function vowelInit(c) { return /^[aeiouüāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/i.test(c); }
+    function rec(i) {
+      if (i === tok.length) return { cost: 0, arr: [] };
+      if (memo[i] !== undefined) return memo[i];
+      var best = null;
+      for (var len = Math.min(6, tok.length - i); len >= 1; len--) {
+        var cand = tok.slice(i, i + len);
+        var key = cand.toLowerCase().replace(/[üǖǘǚǜ]/g, 'v');
+        if (set[key]) {
+          var rest = rec(i + len);
+          if (rest !== null) {
+            var cost = rest.cost + ((i > 0 && vowelInit(cand)) ? 1 : 0);
+            if (best === null || cost < best.cost) best = { cost: cost, arr: [cand].concat(rest.arr) };
+          }
+        }
+      }
+      memo[i] = best;
+      return best;
+    }
+    var r = rec(0);
+    return r ? r.arr : null;
+  }
+  function pyItems(py) {
+    var out = [];
+    var toks = String(py || '').split(/\s+/).filter(Boolean);
+    for (var ti = 0; ti < toks.length; ti++) {
+      var raw = toks[ti].replace(/^[，。、；：？！,.!?;:·…""''“”‘’《》]+|[，。、；：？！,.!?;:·…""''“”‘’《》]+$/g, '');
+      if (!raw) continue;
+      if (/^[0-9]+([-–—][0-9]+)?$/.test(raw) || /^[A-Za-z]$/.test(raw)) { out.push({ raw: raw }); continue; }
+      var parts = raw.split(/['’\-–—()（）]+/).filter(Boolean);
+      for (var pi = 0; pi < parts.length; pi++) {
+        if (/^[0-9]+$/.test(parts[pi]) || /^[A-Za-z]$/.test(parts[pi])) { out.push({ raw: parts[pi] }); continue; }
+        var syl = pySplitToken(parts[pi]);
+        if (!syl) return null;
+        for (var si = 0; si < syl.length; si++) out.push({ syl: syl[si] });
+      }
+    }
+    return out;
+  }
+  function rubyZh(zh, py, force) {
+    zh = String(zh == null ? '' : zh);
+    if ((!showPy() && !force) || !py) return esc(zh).replace(/\n/g, '<br>');
+    var items = pyItems(py);
+    if (!items) return esc(zh).replace(/\n/g, '<br>');
+    var chars = Array.from(zh);
+    var i = 0, rawLeft = '', out = '';
+    for (var ci = 0; ci < chars.length; ci++) {
+      var ch = chars[ci];
+      if (/[\u3400-\u9FFF\uF900-\uFAFF]/.test(ch)) {
+        if (rawLeft || i >= items.length || !items[i].syl) return esc(zh).replace(/\n/g, '<br>');
+        out += '<ruby class="ibt-ruby">' + esc(ch) + '<rt>' + esc(items[i].syl) + '</rt></ruby>';
+        i++;
+      } else if (/[0-9]/.test(ch) && !rawLeft && i < items.length && items[i].syl) {
+        out += '<ruby class="ibt-ruby">' + esc(ch) + '<rt>' + esc(items[i].syl) + '</rt></ruby>';
+        i++;
+      } else if (/[0-9A-Za-z]/.test(ch)) {
+        if (!rawLeft) {
+          if (i < items.length && items[i].raw) { rawLeft = items[i].raw; i++; }
+          else if (/[A-Za-z]/.test(ch)) { out += esc(ch); continue; }
+          else return esc(zh).replace(/\n/g, '<br>');
+        }
+        if (rawLeft.charAt(0) !== ch) return esc(zh).replace(/\n/g, '<br>');
+        rawLeft = rawLeft.slice(1);
+        out += esc(ch);
+      } else if (ch === '\n') {
+        out += '<br>';
+      } else {
+        if (rawLeft && rawLeft.charAt(0) === ch) rawLeft = rawLeft.slice(1);
+        out += esc(ch);
+      }
+    }
+    if (rawLeft || i !== items.length) return esc(zh).replace(/\n/g, '<br>');
+    return out;
+  }
+  /* Giai thich chua bai: chu Han kem pinyin viet lien sau, doi thanh ruby tren dau chu. */
+  function rubyExplain(text) {
+    text = String(text == null ? '' : text);
+    if (!showPy()) return esc(text);
+    var re = /([\u3400-\u9FFF]{1,8})\s+((?:[A-Za-züÜāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ']+\s*){1,8})/g;
+    var out = '', last = 0, m;
+    while ((m = re.exec(text)) !== null) {
+      var han = m[1], pyPart = m[2].trim();
+      var items = pyItems(pyPart);
+      var sylCount = items ? items.filter(function (x) { return x.syl; }).length : -1;
+      if (!items || sylCount !== Array.from(han).length || items.some(function (x) { return x.raw; })) continue;
+      out += esc(text.slice(last, m.index));
+      out += rubyZh(han, pyPart);
+      last = m.index + m[0].length;
+      re.lastIndex = last;
+    }
+    out += esc(text.slice(last));
+    return out;
   }
 
   /* ---------- Persistence ---------- */
@@ -1001,8 +1122,8 @@
 
     return '<div class="ibt-explain ' + (ok ? 'is-ok' : 'is-bad') + '">' +
       '<div class="ibt-explain-head">' + statusText + renderLessonsBadges(lessonsArr) + '</div>' +
-      (expVi ? '<p class="ibt-explain-vi">' + esc(expVi) + '</p>' : '') +
-      (expZh ? '<p class="ibt-explain-zh">' + esc(expZh) + '</p>' : '') +
+      (expVi ? '<p class="ibt-explain-vi">' + rubyExplain(expVi) + '</p>' : '') +
+      (expZh ? '<p class="ibt-explain-zh">' + rubyExplain(expZh) + '</p>' : '') +
     '</div>';
   }
 
@@ -1048,8 +1169,7 @@
                 return '<div class="ibt-dlg-line"><span class="ibt-dlg-spk">' + esc(ln.speaker) + '：</span><span>' + txt + '</span></div>';
               }).join('') + '</div>';
             } else {
-              stemHtml = (showPy() && q.prompt_py ? '<p class="ibt-q-py">' + esc(q.prompt_py) + '</p>' : '') +
-                '<p class="ibt-q-zh">' + esc(q.prompt).replace(/（\s+）/g, fillTag) + '</p>';
+              stemHtml = '<p class="ibt-q-zh">' + rubyZh(q.prompt, q.prompt_py).replace(/（\s+）/g, fillTag) + '</p>';
             }
 
             var pills = (g.word_bank || []).map(function (w) {
@@ -1083,8 +1203,7 @@
             }
             return '<div class="ibt-wb-chip' + (isUsed ? ' is-used' : '') + '">' +
               '<span class="ibt-wb-key">' + esc(w.key) + '</span>' +
-              '<span class="ibt-wb-word">' + esc(w.word) + '</span>' +
-              ((state.showWordBankPy || showPy()) && w.pinyin ? '<span class="ibt-wb-py">' + esc(w.pinyin) + '</span>' : '') +
+              '<span class="ibt-wb-word">' + rubyZh(w.word, w.pinyin, state.showWordBankPy) + '</span>' +
             '</div>';
           }).join('');
 
@@ -1095,14 +1214,14 @@
                 g.example.dialogue.map(function (ln) { return '<div><strong>' + esc(ln.speaker) + '：</strong>' + esc(ln.text) + '</div>'; }).join('') +
               '</div></div>';
             } else if (g.example.prompt) {
-              exHtml = '<div class="ibt-ex-box"><span class="ibt-ex-lbl">例如</span><div class="ibt-ex-body">' + pyLine(g.example.prompt_py) + esc(g.example.prompt) + '</div></div>';
+              exHtml = '<div class="ibt-ex-box"><span class="ibt-ex-lbl">例如</span><div class="ibt-ex-body">' + rubyZh(g.example.prompt, g.example.prompt_py) + '</div></div>';
             }
           }
 
           partBody += '<div class="ibt-group">' +
             '<div class="ibt-wb-sticky">' +
               '<div class="ibt-wb-head">' +
-                '<strong>' + esc(g.instruction_zh) + '</strong>' + pyLine(g.instruction_py) +
+                '<strong>' + rubyZh(g.instruction_zh, g.instruction_py) + '</strong>' +
                 (isReview ? '<button type="button" class="ibt-mini-toggle" data-ibt-wb-py>' + (state.showWordBankPy ? 'Ẩn Pinyin gợi ý' : 'Hiện Pinyin gợi ý') + '</button>' : '') +
               '</div>' +
               '<div class="ibt-wb-grid">' + wbItems + '</div>' +
@@ -1138,7 +1257,7 @@
             }).join('');
           }
           if (groupHtml) {
-            partBody += '<div class="ibt-group"><div class="ibt-group-subhead">' + esc(g.instruction_zh) + pyLine(g.instruction_py) + '</div><div class="ibt-qlist">' + groupHtml + '</div></div>';
+            partBody += '<div class="ibt-group"><div class="ibt-group-subhead">' + rubyZh(g.instruction_zh, g.instruction_py) + '</div><div class="ibt-qlist">' + groupHtml + '</div></div>';
           }
         });
       } else if ((part.passages || []).length) {
@@ -1199,7 +1318,7 @@
 
       if (partBody) {
         html += '<section class="ibt-part">' +
-          '<div class="ibt-part-head"><h3>' + esc(part.title_zh) + '</h3>' + pyLine(part.instruction_py) + '<p>' + esc(part.instruction_zh) + (isReview && part.instruction_vi ? ' · ' + esc(part.instruction_vi) : '') + '</p></div>' +
+          '<div class="ibt-part-head"><h3>' + esc(part.title_zh) + '</h3>' + '<p>' + rubyZh(part.instruction_zh, part.instruction_py) + (isReview && part.instruction_vi ? ' · ' + esc(part.instruction_vi) : '') + '</p></div>' +
           partBody +
         '</section>';
       }
@@ -1230,15 +1349,14 @@
         '<span class="ibt-opt-key">' + esc(opt.key) + '</span>' +
         (opt.image_path
           ? '<img class="ibt-opt-img" src="' + esc(resolveImgPath(opt.image_path)) + '" alt="' + esc(opt.key) + '" loading="lazy">'
-          : '<span class="ibt-opt-txt">' + (showPy() && opt.pinyin ? '<span class="ibt-opt-py">' + esc(opt.pinyin) + '</span>' : '') + esc(opt.text) + '</span>') +
+          : '<span class="ibt-opt-txt">' + rubyZh(opt.text, opt.pinyin) + '</span>') +
       '</button>';
     }).join('');
 
     return '<div class="ibt-qcard' + (isNested ? ' is-nested' : '') + '" id="ibt-q-' + q.number + '">' +
       '<div class="ibt-qcard-head"><span class="ibt-qnum">' + (isReview ? ('Câu ' + q.number) : ('第' + q.number + '题')) + '</span>' + renderFlagBtn(q.number) + '</div>' +
-      (passage ? ((showPy() || isReview) && q.passage_py ? '<p class="ibt-q-py">' + esc(q.passage_py) + '</p>' : '') + '<p class="ibt-passage">' + esc(passage) + '</p>' : '') +
-      (q.question ? ((showPy() && q.question_py) ? '<p class="ibt-q-py">' + esc(q.question_py) + '</p>' : '') +
-        '<p class="ibt-qstem"><span class="ibt-star">★</span> ' + esc(q.question) + '</p>' : '') +
+      (passage ? '<p class="ibt-passage">' + rubyZh(passage, q.passage_py, isReview) + '</p>' : '') +
+      (q.question ? '<p class="ibt-qstem"><span class="ibt-star">★</span> ' + rubyZh(q.question, q.question_py) + '</p>' : '') +
       '<div class="ibt-opts">' + optsHtml + '</div>' +
       renderReviewExplain(q.number, q.answer, q.explanation_vi, q.explanation_zh, lessonsArr) +
     '</div>';
@@ -1314,7 +1432,7 @@
       });
 
       html += '<section class="ibt-part">' +
-        '<div class="ibt-part-head"><h3>' + esc(part.title_zh) + '</h3>' + pyLine(part.instruction_py) + '<p>' + esc(part.instruction_zh) + (isReview && part.instruction_vi ? ' · ' + esc(part.instruction_vi) : '') + '</p></div>' +
+        '<div class="ibt-part-head"><h3>' + esc(part.title_zh) + '</h3>' + '<p>' + rubyZh(part.instruction_zh, part.instruction_py) + (isReview && part.instruction_vi ? ' · ' + esc(part.instruction_vi) : '') + '</p></div>' +
         '<div class="ibt-qlist">' + body + '</div>' +
       '</section>';
     });
@@ -1379,8 +1497,8 @@
       }).join('');
       if (qsHtml) {
         var exHtml = (!isReview && part.example && part.example.prompt)
-          ? '<div class="ibt-ex-box"><span class="ibt-ex-lbl">例如</span><div class="ibt-ex-body">' + pyLine(part.example.prompt_py) + esc(part.example.prompt) + '</div></div>' : '';
-        html += '<section class="ibt-part"><div class="ibt-part-head"><h3>' + esc(part.title_zh) + '</h3>' + pyLine(part.instruction_py) + '<p>' + esc(part.instruction_zh || ('第 ' + part.question_range[0] + '–' + part.question_range[1] + ' 题')) + (isReview && part.instruction_vi ? ' · ' + esc(part.instruction_vi) : '') + '</p></div>' + exHtml + '<div class="ibt-qlist">' + qsHtml + '</div></section>';
+          ? '<div class="ibt-ex-box"><span class="ibt-ex-lbl">例如</span><div class="ibt-ex-body">' + rubyZh(part.example.prompt, part.example.prompt_py) + '</div></div>' : '';
+        html += '<section class="ibt-part"><div class="ibt-part-head"><h3>' + esc(part.title_zh) + '</h3>' + '<p>' + (part.instruction_zh ? rubyZh(part.instruction_zh, part.instruction_py) : esc('第 ' + part.question_range[0] + '–' + part.question_range[1] + ' 题')) + (isReview && part.instruction_vi ? ' · ' + esc(part.instruction_vi) : '') + '</p></div>' + exHtml + '<div class="ibt-qlist">' + qsHtml + '</div></section>';
       }
     });
     return html;
