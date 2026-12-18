@@ -1,0 +1,784 @@
+{
+  "exam_meta": {
+    "id": "hsk4-workbook-bai-05",
+    "title": "HSK（四级）3.0 课后综合练习 · 第五课《“不怕辣”和“怕不辣”》",
+    "title_vi": "Sách bài tập HSK4 Thượng · Bài 5《“不怕辣”和“怕不辣”》",
+    "hsk_version": "3.0",
+    "level": 4,
+    "scope": "HSK 1–3 + HSK 4 Thượng Bài 1–5 (trọng tâm 44 từ mới & 5 điểm ngữ pháp Bài 5)",
+    "scope_zh": "第五课",
+    "level_zh": "四级",
+    "total_questions": 28,
+    "active_questions": 28,
+    "pending_questions": 0,
+    "total_duration_minutes": 35,
+    "active_duration_minutes": 35.1,
+    "section_order": "as_listed",
+    "section_order_note": "Thứ tự làm bài theo đề: Nghe, Đọc, Viết. Phần Nghe phát một lần, mỗi câu có khoảng lặng đọc đề sẵn trong băng.",
+    "section_order_note_zh": "考试顺序：听力、阅读、写作。听力录音只播放一次，不能倒回。",
+    "lb": {
+      "type": "workbook",
+      "activity_id": "workbook:hsk4-thuong:5"
+    },
+    "sections_overview": [
+      {
+        "id": "listening",
+        "order": 1,
+        "name_zh": "一、听力",
+        "name_vi": "Phần I: Nghe hiểu",
+        "question_range": [
+          1,
+          12
+        ],
+        "question_count": 12,
+        "duration_minutes": 10.1,
+        "status": "active"
+      },
+      {
+        "id": "reading",
+        "order": 2,
+        "name_zh": "二、阅读",
+        "name_vi": "Phần II: Đọc hiểu",
+        "question_range": [
+          13,
+          25
+        ],
+        "question_count": 13,
+        "duration_minutes": 13,
+        "status": "active"
+      },
+      {
+        "id": "writing",
+        "order": 3,
+        "name_zh": "三、写作",
+        "name_vi": "Phần III: Viết",
+        "question_range": [
+          26,
+          28
+        ],
+        "question_count": 3,
+        "duration_minutes": 12,
+        "status": "active"
+      }
+    ]
+  },
+  "sections": {
+    "listening": {
+      "id": "listening",
+      "title_zh": "一、听力",
+      "title_vi": "Phần I: Nghe hiểu (12 câu)",
+      "question_range": [
+        1,
+        12
+      ],
+      "duration_minutes": 10.1,
+      "status": "active",
+      "audio_url": "/audio/hsk4-workbook-bai-05/hsk4_thuong_bai5_listening.mp3",
+      "audio_duration_seconds": 605.51,
+      "parts": [
+        {
+          "part_number": "1",
+          "title_zh": "第一部分",
+          "question_range": [
+            1,
+            6
+          ],
+          "instruction_zh": "第1-6题：请听对话，选出与对话内容一致的答案。",
+          "instruction_vi": "Câu 1 đến 6: Nghe hội thoại, chọn đáp án đúng với nội dung hội thoại.",
+          "questions": [
+            {
+              "number": 1,
+              "audio_start_sec": 23.15,
+              "audio_end_sec": 61.79,
+              "transcript": "女：这道水煮鱼上面全是辣椒油，吃起来一定特别油吧？\n男：很多人一开始都这么想，其实鱼是先用水煮熟的，最后才在上面倒了一点儿油，下面都是水。\n问：男的想告诉女的什么？",
+              "question_zh": "男的想告诉女的什么？",
+              "options": {
+                "A": "这道鱼是用很多油炒熟的",
+                "B": "这道菜其实没有看起来那么油",
+                "C": "这道菜里面一点儿辣椒也没有",
+                "D": "这道鱼还没煮熟，不能吃"
+              },
+              "answer": "B",
+              "explanation_vi": "[Bẫy phản bác bề ngoài + Paraphrase] Nữ thấy dầu ớt nổi trên mặt tưởng rất nhiều dầu (bẫy A); Nam giải thích thực ra cá luộc bằng nước rồi mới rưới chút dầu lên trên → thực tế không nhiều dầu như vẻ ngoài (B).",
+              "source_lessons": [
+                "B05"
+              ]
+            },
+            {
+              "number": 2,
+              "audio_start_sec": 61.79,
+              "audio_end_sec": 98.3,
+              "transcript": "男：前面那家川菜馆的辣子鸡特别有名，咱们今晚去尝尝吧？\n女：我来中国至少三个月了，还是不太敢吃太辣的菜，换一家有酸汤米线或者甜味菜的吧。\n问：女的是什么意思？",
+              "question_zh": "女的是什么意思？",
+              "options": {
+                "A": "她今晚特别想吃辣子鸡",
+                "B": "她来中国还不到三个月",
+                "C": "她不想去那家川菜馆吃饭",
+                "D": "她既不吃酸的，也不吃甜的"
+              },
+              "answer": "C",
+              "explanation_vi": "[Bẫy suy luận ngầm] Nam rủ ăn gà cay Tứ Xuyên (bẫy A), Nữ từ chối khéo vì không dám ăn cay và đề nghị đổi sang quán khác → không muốn đi quán Tứ Xuyên đó (C).",
+              "source_lessons": [
+                "B05"
+              ]
+            },
+            {
+              "number": 3,
+              "audio_start_sec": 98.3,
+              "audio_end_sec": 133.76,
+              "transcript": "女：今天的午餐太好吃了！结账时我来请客，你别跟我抢。\n男：别客气了，咱们都是学生，还是各付各的更合适，等会儿你把账单发给我，我用微信转给你。\n问：男的最后决定怎么结账？",
+              "question_zh": "男的最后决定怎么结账？",
+              "options": {
+                "A": "自己付自己那一份钱",
+                "B": "让女的请吃这顿午餐",
+                "C": "他先请客，下次女的请",
+                "D": "把现金直接交给女的"
+              },
+              "answer": "A",
+              "explanation_vi": "[Bẫy từ chối lời mời + Paraphrase] Nữ đòi mời (bẫy B), Nam từ chối và đề nghị 各付各的 (chia tiền ai nấy trả) rồi chuyển khoản WeChat (bẫy D dùng tiền mặt) → tự trả phần của mình (A).",
+              "source_lessons": [
+                "B05"
+              ]
+            },
+            {
+              "number": 4,
+              "audio_start_sec": 133.76,
+              "audio_end_sec": 180.05,
+              "transcript": "男：玛丽，你尝尝我专门为你做的汤，会不会太咸了？\n女：一点儿也不咸，反而还差一点儿盐，不过喝起来挺香的。\n男：好，那我再去厨房加点儿盐。对了，现在上了三道热菜和一道凉菜，咱们三个人够吃吗？\n女：足够了足够了，别再做了！\n问：关于那碗汤，下面哪个是对的？",
+              "question_zh": "关于那碗汤，下面哪个是对的？",
+              "options": {
+                "A": "太咸了，喝不了",
+                "B": "已经凉了，不香了",
+                "C": "是玛丽专门给男的做的",
+                "D": "喝起来很香，但稍微淡了一点儿"
+              },
+              "answer": "D",
+              "explanation_vi": "[Bẫy đổi chiều + Paraphrase] Nam sợ quá mặn (bẫy A), Nữ nói không mặn mà hơi thiếu muối (还差一点儿盐 = 稍微淡了一点儿) nhưng uống rất thơm → D. Bẫy C đảo ngược người nấu.",
+              "source_lessons": [
+                "B05"
+              ]
+            },
+            {
+              "number": 5,
+              "audio_start_sec": 180.05,
+              "audio_end_sec": 233.94,
+              "transcript": "女：刚才同学说我是“不怕辣”，而他是“怕不辣”，相同的三个字，顺序一换，意思差那么多吗？\n男：当然啦。“不怕辣”只是能吃辣，但“怕不辣”是特别爱吃辣，总担心菜不够辣。\n女：哈哈，这么说，我连“不怕辣”都还达不到，每次吃辣都得喝好多水。\n男：那你以后点菜还是少放点儿辣椒吧。\n问：根据对话，女的吃辣的水平怎么样？",
+              "question_zh": "根据对话，女的吃辣的水平怎么样？",
+              "options": {
+                "A": "其实还不太能吃辣",
+                "B": "已经达到了“怕不辣”的水平",
+                "C": "比她那位同学更能吃辣",
+                "D": "觉得两个词的意思一模一样"
+              },
+              "answer": "A",
+              "explanation_vi": "[Bẫy đảo ngược nhận định ban đầu] Lượt 1 bạn học nói Nữ là '不怕辣', nhưng lượt 3 Nữ tự nhận '我连不怕辣都还达不到，每次吃辣都得喝好多水' → thực ra vẫn chưa ăn được cay mấy (A).",
+              "source_lessons": [
+                "B05"
+              ]
+            },
+            {
+              "number": 6,
+              "audio_start_sec": 233.94,
+              "audio_end_sec": 282.38,
+              "transcript": "男：明晚和公司客人吃饭，大家随便坐就行吧？\n女：那可不行！平时和朋友普通聚餐可以随意一点儿，明晚是正式聚餐，必须先把座位安排好。\n男：那年龄大的客人一般坐哪儿？\n女：最好请他们坐中间或者面对门口的位置，年轻人等老人坐下后再坐。\n问：女的为什么不同意男的的打算？",
+              "question_zh": "女的为什么不同意男的的打算？",
+              "options": {
+                "A": "因为普通聚餐也不能随便坐",
+                "B": "因为年龄大的客人喜欢自己找座位",
+                "C": "因为明晚是正式聚餐，重视座位安排",
+                "D": "因为饭馆没有面对门口的座位"
+              },
+              "answer": "C",
+              "explanation_vi": "[Bẫy đối chiếu 2 tình huống] Nam tưởng ngồi tùy tiện (普通聚餐), Nữ phản bác vì tối mai là tiệc chính thức (正式聚餐) nên bắt buộc phải sắp xếp chỗ ngồi trước → C.",
+              "source_lessons": [
+                "B05"
+              ]
+            }
+          ]
+        },
+        {
+          "part_number": "2",
+          "title_zh": "第二部分",
+          "question_range": [
+            7,
+            12
+          ],
+          "instruction_zh": "第7-12题：请听短文，选出与短文内容一致的答案。",
+          "instruction_vi": "Câu 7 đến 12: Nghe đoạn văn ngắn, chọn đáp án đúng.",
+          "questions": [
+            {
+              "number": 7,
+              "audio_start_sec": 294.17,
+              "audio_end_sec": 354.2,
+              "transcript": "上周末，我们四个同学去学校附近的中餐馆聚餐。大卫一开始想点辣子鸡，可他不太敢吃辣，最后改成了甜甜的松鼠鳜鱼；小明要了红烧羊肉；我点了又香又辣的辣子鸡；安妮最喜欢酸味儿，选了贵州的酸汤米线。等四道菜上齐后，大家吃得非常愉快。第七题，大卫最后点了哪一道菜？",
+              "question_zh": "大卫最后点了哪一道菜？",
+              "options": {
+                "A": "辣子鸡",
+                "B": "红烧羊肉",
+                "C": "酸汤米线",
+                "D": "松鼠鳜鱼"
+              },
+              "answer": "D",
+              "explanation_vi": "[Bẫy đổi ý + ghép chéo 4 món] Đại Vệ vốn định gọi 辣子鸡 (bẫy A) nhưng không dám ăn cay nên đổi sang 松鼠鳜鱼 (D). Các món B, C là của Tiểu Minh và An Ni.",
+              "source_lessons": [
+                "B05"
+              ]
+            },
+            {
+              "number": 8,
+              "audio_start_sec": 354.2,
+              "audio_end_sec": 403.58,
+              "transcript": "在中国参加正式聚餐时，不少外国朋友觉得座位安排太麻烦。其实，主人先安排好座位、热情地给客人倒茶，年轻人等老人坐下以后再坐，并不是为了让吃饭不自在，而是为了照客人人、表达对老人的尊重。第八题，根据这段话，这些聚餐习惯的主要是为了什么？",
+              "question_zh": "根据这段话，这些聚餐习惯的主要是为了什么？",
+              "options": {
+                "A": "让外国朋友记住每道中餐名字",
+                "B": "表达对客人的照顾和对老人的尊重",
+                "C": "让年轻人先选自己喜欢的座位",
+                "D": "让老人自己给客人们倒热茶"
+              },
+              "answer": "B",
+              "explanation_vi": "[Bẫy phủ định vế đầu + ghép chéo vai trò] Đoạn văn bác bỏ ý nghĩ cho rằng quy tắc chỉ để làm phiền, khẳng định mục đích là 照客人人、表达对老人的尊重 (B). Bẫy C, D đảo ngược vai trò người trẻ/người già/chủ nhà.",
+              "source_lessons": [
+                "B05"
+              ]
+            },
+            {
+              "number": 9,
+              "audio_start_sec": 403.58,
+              "audio_end_sec": 488.91,
+              "transcript": "请听下面一段话，回答第九到十题。玛丽来中国学习已经至少半年了。刚来的时候，朋友请她吃水煮鱼和辣子鸡，她一口都没敢吃，总觉得吃辣椒一定会让肚子不舒服。后来，中国朋友先带她从微辣的贵州酸汤米线开始尝起。刚开始，玛丽吃一口就得喝半杯水；慢慢地，她发现辣菜虽然辣，却非常香，越吃越喜欢。现在，虽然她还达不到“怕不辣”的水平，但已经不怕辣了，周末甚至会自己买辣椒在厨房做中餐呢。第九题，刚来中国时，玛丽为什么不敢吃朋友点的辣菜？第十题，关于玛丽现在怎么样，下面哪个是对的？",
+              "question_zh": "刚来中国时，玛丽为什么不敢吃朋友点的辣菜？第十题，关于玛丽现在怎么样，下面哪个是对的？",
+              "options": {
+                "A": "因为饭馆里没有酸汤米线",
+                "B": "因为她担心吃辣椒会肚子不舒服",
+                "C": "因为她觉得那两道菜太咸太油了",
+                "D": "因为朋友不让她喝水"
+              },
+              "answer": "B",
+              "explanation_vi": "[Bẫy từ thật trong bài] Cả A và D đều mượn từ có trong bài (酸汤米线, 喝水) nhưng sai nguyên nhân; nguyên nhân thật là lo ăn ớt sẽ đau bụng (总觉得吃辣椒一定会让肚子不舒服) → B.",
+              "source_lessons": [
+                "B05"
+              ]
+            },
+            {
+              "number": 10,
+              "audio_start_sec": 488.91,
+              "audio_end_sec": 500.91,
+              "transcript": "（同一段材料）问：关于玛丽现在怎么样，下面哪个是对的？",
+              "question_zh": "关于玛丽现在怎么样，下面哪个是对的？",
+              "options": {
+                "A": "已经达到了“怕不辣”的水平",
+                "B": "现在还是一口辣菜都不敢吃",
+                "C": "不怕吃辣了，周末还会自己做",
+                "D": "只喜欢去饭馆吃，不在厨房做饭"
+              },
+              "answer": "C",
+              "explanation_vi": "[Bẫy mức độ + quá khứ vs hiện tại] A sai mức độ (vẫn chưa đạt '怕不辣'), B lấy tình trạng lúc mới sang gán cho hiện tại, D ngược với '自己在厨房做中餐' → C.",
+              "source_lessons": [
+                "B05"
+              ]
+            },
+            {
+              "number": 11,
+              "audio_start_sec": 500.91,
+              "audio_end_sec": 583.34,
+              "transcript": "请听下面一段话，回答第十一到十二题。昨天晚上，王老师专门请我们五个外国学生去他家里聚餐。一开始大家说好去外面的饭馆各付各的，但老师说在家里吃更热闹，下午就自己在厨房忙着做了六道菜，有红烧羊肉、松鼠鳜鱼、青菜和一道热汤，既不太咸也不太油。吃饭前，王老师热情地请大家先坐，还给每个人倒了热茶。不过我们知道在中国要尊重老师，所以坚持等王老师坐下后我们才坐。吃完饭，大家一起帮老师收拾桌子、洗碗，度过了一个愉快的晚上。第十一题，他们昨天晚上最后在哪儿聚餐？第十二题，吃饭前发生了什么事？",
+              "question_zh": "他们昨天晚上最后在哪儿聚餐？第十二题，吃饭前发生了什么事？",
+              "options": {
+                "A": "在王老师家里",
+                "B": "在学校附近的饭馆里",
+                "C": "在学校食堂里",
+                "D": "在外国学生的宿舍里"
+              },
+              "answer": "A",
+              "explanation_vi": "[Bẫy đổi ý định ban đầu] Ban đầu cả nhóm định ra quán ăn (bẫy B), nhưng thầy Vương bảo ăn ở nhà vui hơn nên cuối cùng ăn tại nhà thầy (A).",
+              "source_lessons": [
+                "B05"
+              ]
+            },
+            {
+              "number": 12,
+              "audio_start_sec": 583.34,
+              "audio_end_sec": 595.34,
+              "transcript": "（同一段材料）问：吃饭前发生了什么事？",
+              "question_zh": "吃饭前发生了什么事？",
+              "options": {
+                "A": "同学们一进门就先选了座位坐下",
+                "B": "同学们帮王老师在厨房做了六道菜",
+                "C": "同学们各付各的钱买了六道菜",
+                "D": "老师请大家先坐，但大家等老师先坐下"
+              },
+              "answer": "D",
+              "explanation_vi": "[Bẫy chuyển ý trước bữa ăn] Thầy nhiệt tình mời học sinh ngồi trước, nhưng cả nhóm kiên quyết đợi thầy ngồi rồi mới ngồi (D). Bẫy B/C trộn việc thầy làm và kế hoạch cũ.",
+              "source_lessons": [
+                "B05"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "reading": {
+      "id": "reading",
+      "title_zh": "二、阅读",
+      "title_vi": "Phần II: Đọc hiểu (13 câu · 13 phút)",
+      "question_range": [
+        13,
+        25
+      ],
+      "duration_minutes": 13,
+      "parts": [
+        {
+          "part_number": "1",
+          "title_zh": "第一部分",
+          "instruction_zh": "第13-17题：选词填空。",
+          "instruction_vi": "Câu 13 đến 17: Chọn từ thích hợp điền vào chỗ trống.",
+          "groups": [
+            {
+              "group_id": "wb5-reading-p1",
+              "question_range": [
+                13,
+                17
+              ],
+              "instruction_zh": "第13-17题：选词填空。",
+              "word_bank": [
+                {
+                  "key": "A",
+                  "word": "至少"
+                },
+                {
+                  "key": "B",
+                  "word": "专门"
+                },
+                {
+                  "key": "C",
+                  "word": "顺序"
+                },
+                {
+                  "key": "D",
+                  "word": "安排"
+                },
+                {
+                  "key": "E",
+                  "word": "尊重"
+                },
+                {
+                  "key": "F",
+                  "word": "道"
+                }
+              ],
+              "example": {
+                "prompt": "例如：你每天（ A ）要睡七个小时，这样白天才有精神上课。",
+                "answer": "A"
+              },
+              "questions": [
+                {
+                  "number": 13,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "妈妈今天为客人做了五（   ）好吃的中餐，大家都非常喜欢。",
+                  "answer": "F",
+                  "source_lessons": [
+                    "B05"
+                  ],
+                  "explanation_vi": "Lượng từ cho món ăn (中餐/菜) là 道 (五道好吃的中餐)."
+                },
+                {
+                  "number": 14,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "这两句话用的字都相同，但是（   ）不一样，意思也就变了。",
+                  "answer": "C",
+                  "source_lessons": [
+                    "B05"
+                  ],
+                  "explanation_vi": "顺序不一样 = thứ tự khác nhau (顺序)."
+                },
+                {
+                  "number": 15,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "听说你下周要回国，我（   ）为你买了一盒中国茶当礼物。",
+                  "answer": "B",
+                  "source_lessons": [
+                    "B05"
+                  ],
+                  "explanation_vi": "专门为你买了…… = đặc biệt mua riêng cho bạn... (专门)."
+                },
+                {
+                  "number": 16,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "正式聚餐时，主人一般会先把客人的座位（   ）好。",
+                  "answer": "D",
+                  "source_lessons": [
+                    "B05"
+                  ],
+                  "explanation_vi": "把座位安排好 = sắp xếp chỗ ngồi xong xuôi (安排)."
+                },
+                {
+                  "number": 17,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "吃饭时等老人先坐下，这是关心和（   ）老人的表现。",
+                  "answer": "E",
+                  "source_lessons": [
+                    "B05"
+                  ],
+                  "explanation_vi": "尊重老人 = tôn trọng người lớn tuổi (尊重)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "part_number": "2",
+          "title_zh": "第二部分",
+          "instruction_zh": "第18-22题：请选出正确答案。",
+          "instruction_vi": "Câu 18 đến 22: Đọc đoạn văn và chọn đáp án đúng.",
+          "groups": [
+            {
+              "group_id": "wb5-reading-p2-single",
+              "question_range": [
+                18,
+                20
+              ],
+              "instruction_zh": "第18-20题：请选出正确答案。",
+              "questions": [
+                {
+                  "number": 18,
+                  "type": "single_passage_mcq",
+                  "passage": "很多人第一次看到水煮鱼，见上面红红的一层，就以为整道菜都是用油炸出来的，不敢动筷子。其实，这道菜是先用水把鱼煮熟，最后才在最上面倒一层辣椒油，下面全是水。吃起来辣是辣，但鱼肉又嫩又香，并不像看起来那么油。",
+                  "question": "关于水煮鱼，下面哪个是对的？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "辣椒油只是最后倒在最上面的"
+                    },
+                    {
+                      "key": "B",
+                      "text": "整道菜都是用热油炸熟的"
+                    },
+                    {
+                      "key": "C",
+                      "text": "吃起来一点儿辣味也没有"
+                    },
+                    {
+                      "key": "D",
+                      "text": "下面既没有水也没有鱼肉"
+                    }
+                  ],
+                  "answer": "A",
+                  "source_lessons": [
+                    "B05"
+                  ],
+                  "explanation_vi": "[Bẫy phản bác hiểu lầm] B là hiểu lầm của người lần đầu nhìn thấy; thực tế dầu ớt chỉ được rưới lên lớp trên cùng sau khi luộc cá bằng nước → A."
+                },
+                {
+                  "number": 19,
+                  "type": "single_passage_mcq",
+                  "passage": "以前在中国，朋友聚餐时常常是一个人抢着结账，下次再换另一个人请客。不过现在，很多年轻人聚餐时更喜欢“各付各的”。他们觉得，这样谁都不用觉得不好意思，也没有太大经济压力，大家以后想聚在一起吃饭反而更容易了。",
+                  "question": "根据这段话，年轻人为什么更喜欢“各付各的”？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "因为现在饭馆不让一个人抢着结账"
+                    },
+                    {
+                      "key": "B",
+                      "text": "因为大家压力小，以后更容易常聚"
+                    },
+                    {
+                      "key": "C",
+                      "text": "因为他们不喜欢和朋友一起吃饭"
+                    },
+                    {
+                      "key": "D",
+                      "text": "因为这样下次就一定要换别人请客"
+                    }
+                  ],
+                  "answer": "B",
+                  "source_lessons": [
+                    "B05"
+                  ],
+                  "explanation_vi": "[Bẫy quá khứ vs hiện tại + Paraphrase] D là thói quen cũ; lý do giới trẻ hiện nay thích chia tiền là giảm áp lực, thoải mái và dễ tụ tập thường xuyên hơn → B."
+                },
+                {
+                  "number": 20,
+                  "type": "single_passage_mcq",
+                  "passage": "今天我照着网上的方法，在厨房里试着做了一道酸汤米线。刚端出来的时候闻着特别香，汤也酸酸的，可是尝了一口才发现，辣椒放少了，吃起来还不够辣，而且米线等了一会儿也有点儿凉了。看来下次得趁热吃，还得再多加两个辣椒。",
+                  "question": "说话人对今天自己做的酸汤米线哪一点不太满意？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "闻起来一点儿也不香"
+                    },
+                    {
+                      "key": "B",
+                      "text": "辣椒放得太多，辣得吃不了"
+                    },
+                    {
+                      "key": "C",
+                      "text": "不够辣，而且吃的时候有点儿凉"
+                    },
+                    {
+                      "key": "D",
+                      "text": "米线还没煮熟就端出来了"
+                    }
+                  ],
+                  "answer": "C",
+                  "source_lessons": [
+                    "B05"
+                  ],
+                  "explanation_vi": "[Bẫy khen trước – chê sau] Câu đầu khen thơm và chua (bẫy A đảo ngược), nhưng sau '可是' nêu 2 điểm chưa ưng là ít ớt chưa đủ cay và hơi nguội → C."
+                }
+              ]
+            },
+            {
+              "group_id": "wb5-reading-p2-multi",
+              "question_range": [
+                21,
+                22
+              ],
+              "instruction_zh": "第21-22题：根据下面一段话回答问题。",
+              "passages": [
+                {
+                  "passage_id": "wb5-p2-21-22",
+                  "question_range": [
+                    21,
+                    22
+                  ],
+                  "passage": "在中国，普通聚餐和正式聚餐在座位安排上有很大不同。平时和好朋友普通聚餐，大家坐得比较随意，想坐哪儿就坐哪儿。但如果是正式聚餐，人们往往非常重视座位：一般会按照年龄大小来安排，年龄比较大或者重要的客人，通常请他们坐在中间或者面对门口的位置；主人则会先请客人坐下，并热情地为客人倒茶。如果同桌有老人，年轻人虽然先到了，也要等老人坐下后再坐。这些习惯看起来有点儿复杂，其实都是尊重客人、照顾老人的表现。",
+                  "source_lessons": [
+                    "B05"
+                  ],
+                  "questions": [
+                    {
+                      "number": 21,
+                      "type": "multi_passage_mcq",
+                      "question": "参加正式聚餐时，如果年轻人先到了饭馆，应该怎么做？",
+                      "options": [
+                        {
+                          "key": "A",
+                          "text": "马上坐在中间或者面对门口的位置"
+                        },
+                        {
+                          "key": "B",
+                          "text": "像普通聚餐一样，想坐哪儿就坐哪儿"
+                        },
+                        {
+                          "key": "C",
+                          "text": "请老人先坐，然后自己站着吃饭"
+                        },
+                        {
+                          "key": "D",
+                          "text": "等老人坐下以后，自己再坐下"
+                        }
+                      ],
+                      "answer": "D",
+                      "source_lessons": [
+                        "B05"
+                      ],
+                      "explanation_vi": "[Bẫy từ thật ghép chéo] A lấy vị trí của khách lớn tuổi gán cho người trẻ, B lấy quy tắc tiệc thường gán cho tiệc chính thức; đáp án đúng là đợi người lớn tuổi ngồi xong mới ngồi → D."
+                    },
+                    {
+                      "number": 22,
+                      "type": "multi_passage_mcq",
+                      "question": "这段话主要想告诉我们什么？",
+                      "options": [
+                        {
+                          "key": "A",
+                          "text": "中国饭馆里的座位安排太复杂，不实用"
+                        },
+                        {
+                          "key": "B",
+                          "text": "中国正式聚餐的座位礼仪体现了尊重和照顾"
+                        },
+                        {
+                          "key": "C",
+                          "text": "和好朋友普通聚餐时也必须按年龄坐"
+                        },
+                        {
+                          "key": "D",
+                          "text": "只有主人才可以给同桌的客人倒茶"
+                        }
+                      ],
+                      "answer": "B",
+                      "source_lessons": [
+                        "B05"
+                      ],
+                      "explanation_vi": "[Bẫy khái quát ý chính + cực đoan] A bóp méo câu cuối ('看起来有点儿复杂，其实都是…'), C gán sai quy tắc cho tiệc thường, D dùng từ cực đoan '只有' → B."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "part_number": "3",
+          "title_zh": "第三部分",
+          "instruction_zh": "第23-25题：请把给出的句子放到文章中合适的位置。",
+          "instruction_vi": "Câu 23 đến 25: Chọn vị trí A, B hoặc C phù hợp cho câu cho sẵn.",
+          "groups": [
+            {
+              "group_id": "wb5-reading-p3",
+              "question_range": [
+                23,
+                25
+              ],
+              "instruction_zh": "第23-25题：请选出正确答案。",
+              "questions": [
+                {
+                  "number": 23,
+                  "type": "single_passage_mcq",
+                  "passage": "上星期六中午，我们四个留学生聚在一起，去了一家很有名的中餐馆吃午餐。  。安妮爱吃酸的，点了贵州酸汤米线；大卫喜欢甜的，要了松鼠鳜鱼；小明选了红烧羊肉，我点了辣子鸡。  。大家都说这几道菜吃起来好极了，咸淡合适，一点儿也不油。  。最后我们把钱转给了先付钱的小明，还约好下个月再一起聚餐。",
+                  "question": "下面这句话应该放在哪个位置？\n结账的时候，大家觉得都是学生，还是各付各的更合适。",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "A 处"
+                    },
+                    {
+                      "key": "B",
+                      "text": "B 处"
+                    },
+                    {
+                      "key": "C",
+                      "text": "C 处"
+                    }
+                  ],
+                  "answer": "C",
+                  "source_lessons": [
+                    "B05"
+                  ],
+                  "explanation_vi": "Vị trí C ngay trước câu '最后我们把钱转给了先付钱的小明', khớp hoàn hảo với 各付各的."
+                },
+                {
+                  "number": 24,
+                  "type": "single_passage_mcq",
+                  "passage": "上星期六中午，我们四个留学生聚在一起，去了一家很有名的中餐馆吃午餐。  。安妮爱吃酸的，点了贵州酸汤米线；大卫喜欢甜的，要了松鼠鳜鱼；小明选了红烧羊肉，我点了辣子鸡。  。大家都说这几道菜吃起来好极了，咸淡合适，一点儿也不油。  。最后我们把钱转给了先付钱的小明，还约好下个月再一起聚餐。",
+                  "question": "下面这句话应该放在哪个位置？\n因为大家的口味各不相同，所以我们决定每人点一道自己最想吃的菜。",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "A 处"
+                    },
+                    {
+                      "key": "B",
+                      "text": "B 处"
+                    },
+                    {
+                      "key": "C",
+                      "text": "C 处"
+                    }
+                  ],
+                  "answer": "A",
+                  "source_lessons": [
+                    "B05"
+                  ],
+                  "explanation_vi": "Vị trí A ngay trước đoạn liệt kê từng người gọi món khác nhau (安妮…大卫…小明…我…)."
+                },
+                {
+                  "number": 25,
+                  "type": "single_passage_mcq",
+                  "passage": "上星期六中午，我们四个留学生聚在一起，去了一家很有名的中餐馆吃午餐。  。安妮爱吃酸的，点了贵州酸汤米线；大卫喜欢甜的，要了松鼠鳜鱼；小明选了红烧羊肉，我点了辣子鸡。  。大家都说这几道菜吃起来好极了，咸淡合适，一点儿也不油。  。最后我们把钱转给了先付钱的小明，还约好下个月再一起聚餐。",
+                  "question": "下面这句话应该放在哪个位置？\n等四道菜都上齐以后，我们一边品尝中餐，一边开心地聊天。",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "A 处"
+                    },
+                    {
+                      "key": "B",
+                      "text": "B 处"
+                    },
+                    {
+                      "key": "C",
+                      "text": "C 处"
+                    }
+                  ],
+                  "answer": "B",
+                  "source_lessons": [
+                    "B05"
+                  ],
+                  "explanation_vi": "Vị trí B dùng 等……以后 nối giữa phần gọi món và phần khen các món ăn ngon tuyệt."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "writing": {
+      "id": "writing",
+      "title_zh": "三、写作",
+      "title_vi": "Phần III: Viết (3 câu · 12 phút)",
+      "question_range": [
+        26,
+        28
+      ],
+      "duration_minutes": 12,
+      "parts": [
+        {
+          "part_number": "1",
+          "title_zh": "第一部分",
+          "instruction_zh": "第26-27题：看图，用词造句。",
+          "instruction_vi": "Câu 26 đến 27: Nhìn tranh, đặt câu với từ cho sẵn.",
+          "questions": [
+            {
+              "number": 26,
+              "type": "picture_sentence",
+              "word": "聚餐",
+              "pinyin": "jùcān",
+              "meaning_vi": "聚餐 (liên hoan, ăn uống tụ tập): dùng với 一起聚餐 / 在饭馆聚餐 / 参加聚餐.",
+              "image_path": "/images/hsk4-workbook-bai-05/q26_jucan.png",
+              "source_lessons": [
+                "B05"
+              ],
+              "sample_answers": [
+                "周末几个好朋友聚在饭馆里开心地聚餐。",
+                "同学们一起聚餐，边吃边聊非常愉快。"
+              ]
+            },
+            {
+              "number": 27,
+              "type": "picture_sentence",
+              "word": "倒",
+              "pinyin": "dào",
+              "meaning_vi": "倒 (rót, đổ): dùng với 给客人倒茶 / 倒水 / 倒油.",
+              "image_path": "/images/hsk4-workbook-bai-05/q27_dao.png",
+              "source_lessons": [
+                "B05"
+              ],
+              "sample_answers": [
+                "热情的主人正在给客人倒热茶。",
+                "客人来了，她笑着给客人倒了一杯茶。"
+              ]
+            }
+          ]
+        },
+        {
+          "part_number": "2",
+          "title_zh": "第二部分",
+          "instruction_zh": "第28题：请写一篇不少于60字的短文。",
+          "instruction_vi": "Câu 28: Viết một đoạn văn ngắn tối thiểu 60 chữ Hán.",
+          "questions": [
+            {
+              "number": 28,
+              "type": "short_essay",
+              "min_characters": 60,
+              "prompt_zh": "请结合下面的问题和词语，写一篇短文，谈谈你最喜欢的中餐（或一次和朋友聚餐的愉快故事），不少于60字。\n1. 你喜欢吃什么口味的菜？（如辣的、酸的、甜的、咸的）最喜欢哪一道中餐？\n2. 你平时喜欢和谁一起聚餐？结账时一般怎么付钱？\n3. 你觉得大家聚在一起吃饭有什么让人开心的地方？\n建议使用的词语：中餐、辣、聚餐",
+              "prompt_vi": "Bài viết mẫu đạt >60 chữ, trả lời đủ 3 câu hỏi gợi ý, dùng trọn 3 từ gợi ý (中餐, 辣, 聚餐) và ngữ pháp Bài 5 (各付各的, 等……后, 道).",
+              "source_lessons": [
+                "B05"
+              ],
+              "outline_vi": [
+                "1. 你喜欢吃什么口味的菜？（如辣的、酸的、甜的、咸的）最喜欢哪一道中餐？",
+                "2. 你平时喜欢和谁一起聚餐？结账时一般怎么付钱？",
+                "3. 你觉得大家聚在一起吃饭有什么让人开心的地方？"
+              ],
+              "sample_essay_title": "“不怕辣”和“怕不辣”",
+              "sample_essay": "来中国学习以后，我越来越喜欢吃中餐了。我特别爱吃辣，最喜欢的两道菜是水煮鱼和辣子鸡，虽然很辣，但是特别香。周末我经常和同学聚在一起聚餐，大家各点一道自己喜欢的菜，结账时各付各的，非常愉快。等热菜上齐后，大家边吃边聊，心情总是特别愉快。"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

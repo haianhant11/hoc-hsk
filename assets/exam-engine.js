@@ -483,7 +483,7 @@
         rootEl.hidden = false;
         rootEl.innerHTML = '<div class="ibt-loading">正在加载试卷…</div>';
       }
-      fetch(found.file + '?v=20261218wb2')
+      fetch(found.file + '?v=20261218wb4')
         .then(function (r) {
           if (!r.ok) throw new Error('HTTP ' + r.status);
           return r.json();
@@ -504,7 +504,7 @@
 
   function ensureManifest(cb) {
     if (manifest) { cb(manifest); return; }
-    fetch(MANIFEST_URL + '?v=20261218wb2')
+    fetch(MANIFEST_URL + '?v=20261218wb4')
       .then(function (r) { return r.json(); })
       .then(function (j) { manifest = j; cb(manifest); })
       .catch(function () { cb(null); });

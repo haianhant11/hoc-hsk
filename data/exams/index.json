@@ -166,6 +166,19 @@
           "active_duration_minutes": 34.7,
           "status": "active",
           "file": "data/exams/exam_hsk4_workbook_bai4.json"
+        },
+        {
+          "id": "hsk4-workbook-bai-05",
+          "order": 5,
+          "label": "Bài 5",
+          "title_zh": "HSK（四级）3.0 课后综合练习 · 第五课《“不怕辣”和“怕不辣”》",
+          "title_vi": "Bài 5 · “不怕辣”和“怕不辣”",
+          "scope": "HSK4 Thượng Bài 5",
+          "total_questions": 28,
+          "active_questions": 28,
+          "active_duration_minutes": 35.1,
+          "status": "active",
+          "file": "data/exams/exam_hsk4_workbook_bai5.json"
         }
       ],
       "unit_vi": "bài"
