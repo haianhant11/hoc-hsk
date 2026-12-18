@@ -1,0 +1,784 @@
+{
+  "exam_meta": {
+    "id": "hsk4-workbook-bai-09",
+    "title": "HSK（四级）3.0 课后综合练习 · 第九课《遇见你，刚刚好》",
+    "title_vi": "Sách bài tập HSK4 Thượng · Bài 9《遇见你，刚刚好》",
+    "hsk_version": "3.0",
+    "level": 4,
+    "scope": "HSK 1–3 + HSK 4 Thượng Bài 1–9 (trọng tâm 40 từ mới & 4 điểm ngữ pháp Bài 9)",
+    "scope_zh": "第九课",
+    "level_zh": "四级",
+    "total_questions": 28,
+    "active_questions": 28,
+    "pending_questions": 0,
+    "total_duration_minutes": 35,
+    "active_duration_minutes": 35.5,
+    "section_order": "as_listed",
+    "section_order_note": "Thứ tự làm bài theo đề: Nghe, Đọc, Viết. Phần Nghe phát một lần, mỗi câu có khoảng lặng đọc đề sẵn trong băng.",
+    "section_order_note_zh": "考试顺序：听力、阅读、写作。听力录音只播放一次，不能倒回。",
+    "lb": {
+      "type": "workbook",
+      "activity_id": "workbook:hsk4-thuong:9"
+    },
+    "sections_overview": [
+      {
+        "id": "listening",
+        "order": 1,
+        "name_zh": "一、听力",
+        "name_vi": "Phần I: Nghe hiểu",
+        "question_range": [
+          1,
+          12
+        ],
+        "question_count": 12,
+        "duration_minutes": 10.5,
+        "status": "active"
+      },
+      {
+        "id": "reading",
+        "order": 2,
+        "name_zh": "二、阅读",
+        "name_vi": "Phần II: Đọc hiểu",
+        "question_range": [
+          13,
+          25
+        ],
+        "question_count": 13,
+        "duration_minutes": 13,
+        "status": "active"
+      },
+      {
+        "id": "writing",
+        "order": 3,
+        "name_zh": "三、写作",
+        "name_vi": "Phần III: Viết",
+        "question_range": [
+          26,
+          28
+        ],
+        "question_count": 3,
+        "duration_minutes": 12,
+        "status": "active"
+      }
+    ]
+  },
+  "sections": {
+    "listening": {
+      "id": "listening",
+      "title_zh": "一、听力",
+      "title_vi": "Phần I: Nghe hiểu (12 câu)",
+      "question_range": [
+        1,
+        12
+      ],
+      "duration_minutes": 10.5,
+      "status": "active",
+      "audio_url": "/audio/hsk4-workbook-bai-09/hsk4_thuong_bai9_listening.mp3",
+      "audio_duration_seconds": 628.64,
+      "parts": [
+        {
+          "part_number": "1",
+          "title_zh": "第一部分",
+          "question_range": [
+            1,
+            6
+          ],
+          "instruction_zh": "第1-6题：请听对话，选出与对话内容一致的答案。",
+          "instruction_vi": "Câu 1 đến 6: Nghe hội thoại, chọn đáp án đúng với nội dung hội thoại.",
+          "questions": [
+            {
+              "number": 1,
+              "audio_start_sec": 25.32,
+              "audio_end_sec": 67.07,
+              "transcript": "男：家月，祝你生日快乐！这盒巧克力是给你的。\n女：呀，我从来没跟你说过我喜欢这种巧克力，你怎么知道的？真让我感动！\n男：上次在超市看你拿起来看了好久又放下了，你不说我也懂。\n问：男的是怎么知道女的喜欢这盒巧克力的？",
+              "question_zh": "男的是怎么知道女的喜欢这盒巧克力的？",
+              "options": {
+                "A": "女的过生日前直接告诉过他",
+                "B": "超市服务员推荐他买的",
+                "C": "上次逛超市时他细心注意到的",
+                "D": "他自己平时最爱吃这个巧克力"
+              },
+              "answer": "C",
+              "explanation_vi": "[Bẫy phủ định + Paraphrase] Nữ chưa từng nói (loại A); Nam nhớ từ lần đi siêu thị thấy Nữ cầm lên xem lâu rồi đặt xuống → nhờ sự tinh tế quan sát (C).",
+              "source_lessons": [
+                "B09"
+              ]
+            },
+            {
+              "number": 2,
+              "audio_start_sec": 67.07,
+              "audio_end_sec": 109.25,
+              "transcript": "女：说实话，刚认识你的时候，你的幽默和耐心就很吸引我，不过我当时只把你当普通朋友。\n男：幸好后来我一直找你聊天儿，没有错过你。遇见你，我觉得特别幸运！\n问：刚认识男的时候，女的是怎么想的？",
+              "question_zh": "刚认识男的时候，女的是怎么想的？",
+              "options": {
+                "A": "觉得他不错，但只当普通朋友",
+                "B": "觉得他既不幽默也不够耐心",
+                "C": "马上就想和他谈恋爱",
+                "D": "觉得和他聊天儿很没意思"
+              },
+              "answer": "A",
+              "explanation_vi": "[Bẫy mốc thời gian 当时] Lúc mới quen (当时), Nữ bị thu hút bởi sự hài hước và kiên nhẫn nhưng chỉ coi Nam là bạn bình thường (bẫy C là về sau) → A.",
+              "source_lessons": [
+                "B09"
+              ]
+            },
+            {
+              "number": 3,
+              "audio_start_sec": 109.25,
+              "audio_end_sec": 149.98,
+              "transcript": "男：一飞和同乐一个爱安静，一个爱热闹，结婚前我还担心他们合不来呢。\n女：他们尽管性格不同，但是有很多共同爱好，而且同乐特别有责任感，两人现在过得十分幸福。\n问：根据对话，一飞和同乐现在怎么样？",
+              "question_zh": "根据对话，一飞和同乐现在怎么样？",
+              "options": {
+                "A": "因为性格不同，经常吵架",
+                "B": "两个人的性格一模一样",
+                "C": "他们还没有决定什么时候结婚",
+                "D": "结婚后有共同爱好，生活很幸福"
+              },
+              "answer": "D",
+              "explanation_vi": "[Bẫy dự đoán sai trước cưới vs thực tế] Nam từng lo không hợp vì tính cách khác (loại A, B); thực tế sau cưới có nhiều sở thích chung và sống rất hạnh phúc → D.",
+              "source_lessons": [
+                "B09"
+              ]
+            },
+            {
+              "number": 4,
+              "audio_start_sec": 149.98,
+              "audio_end_sec": 195.5,
+              "transcript": "女：听说你和王一飞是通过王一雪认识的？\n男：对，一雪比我早进公司，后来我们一起出差成了好朋友。\n女：她怎么会想到把妹妹介绍给你呢？\n男：她说对我的印象很好，觉得我人实在、性格阳光、工作负责，就热心帮我们牵了线。\n问：关于王一雪，可以知道什么？",
+              "question_zh": "关于王一雪，可以知道什么？",
+              "options": {
+                "A": "她比男的晚进入公司",
+                "B": "她是王一飞的姐姐，也是男的的好朋友",
+                "C": "她一开始对男的印象不太好",
+                "D": "她从来没有和男的一起出过差"
+              },
+              "answer": "B",
+              "explanation_vi": "[Bẫy ghép chéo quan hệ nhân vật] Nhất Tuyết vào công ty sớm hơn Nam (loại A), từng đi công tác cùng và thành bạn thân (loại D), đồng thời giới thiệu em gái Nhất Phi cho Nam → chị của Nhất Phi và bạn tốt của Nam (B).",
+              "source_lessons": [
+                "B09"
+              ]
+            },
+            {
+              "number": 5,
+              "audio_start_sec": 195.5,
+              "audio_end_sec": 246.16,
+              "transcript": "男：你觉得买昂贵的礼物、去高档饭馆吃饭，才叫浪漫吗？\n女：我倒不这么看。平时多关注对方的感受，遇到困难时相互理解、相互支持，才更让我觉得幸福。\n男：说得真好，看来感情真的需要两个人用心经营。\n女：是呀，尤其是结婚以后，日子才能越过越好。\n问：在女的看来，一段好的感情最重要的是什么？",
+              "question_zh": "在女的看来，一段好的感情最重要的是什么？",
+              "options": {
+                "A": "关注对方感受，相互理解与支持",
+                "B": "经常买很贵的礼物送给对方",
+                "C": "每逢周末都去高档饭馆聚餐",
+                "D": "结婚以前不需要用心经营"
+              },
+              "answer": "A",
+              "explanation_vi": "[Bẫy phủ định câu hỏi mở đầu] Nam hỏi mua quà đắt hay ăn nhà hàng sang mới lãng mạn à (bẫy B, C bị bác bỏ '我倒不这么看'); Nữ nhấn mạnh quan tâm cảm nhận đối phương, thấu hiểu và ủng hộ lẫn nhau → A.",
+              "source_lessons": [
+                "B09"
+              ]
+            },
+            {
+              "number": 6,
+              "audio_start_sec": 246.16,
+              "audio_end_sec": 295.59,
+              "transcript": "女：大家都说你和小林天天一起学习、一起打球，你们是不是在谈恋爱呀？\n男：哈哈，你想多了，我们只是同学间的友情，不是爱情。\n女：可你们俩关系看起来特别深呢。\n男：因为他性格积极又阳光，跟他在一起学习，我每天都很开心，从来不觉得累。\n问：男的和小林是什么关系？",
+              "question_zh": "男的和小林是什么关系？",
+              "options": {
+                "A": "他们已经结婚好几年了",
+                "B": "他们正在谈恋爱，准备结婚",
+                "C": "他们是关系很好的同学和朋友",
+                "D": "他们刚认识不久，还不太熟"
+              },
+              "answer": "C",
+              "explanation_vi": "[Bẫy hiểu lầm ban đầu bị đính chính] Nữ tưởng hai người yêu nhau (bẫy B), Nam cười phủ nhận '你想多了，我们只是同学间的友情，不是爱情' → bạn học/bạn thân (C).",
+              "source_lessons": [
+                "B09"
+              ]
+            }
+          ]
+        },
+        {
+          "part_number": "2",
+          "title_zh": "第二部分",
+          "question_range": [
+            7,
+            12
+          ],
+          "instruction_zh": "第7-12题：请听短文，选出与短文内容一致的答案。",
+          "instruction_vi": "Câu 7 đến 12: Nghe đoạn văn ngắn, chọn đáp án đúng.",
+          "questions": [
+            {
+              "number": 7,
+              "audio_start_sec": 307.38,
+              "audio_end_sec": 364.76,
+              "transcript": "很多年轻人以为，只要在合适的时间遇见对的人，爱情就会一直美好下去。实际上，美好的遇见只是开始，爱更需要两个人共同经营。平时多关心对方的感受，遇到问题时耐心沟通，而不是等对方自己猜，这样的感情才会越来越深，人生也才会因此更加精彩。第七题，这段话最反对下面哪种想法？",
+              "question_zh": "这段话最反对下面哪种想法？",
+              "options": {
+                "A": "遇见合适的人只是爱情的开始",
+                "B": "感情需要两个人共同用心经营",
+                "C": "遇到问题时应该耐心地和对方沟通",
+                "D": "只要遇见对的人，不用经营也会一直美好"
+              },
+              "answer": "D",
+              "explanation_vi": "[Bẫy hỏi ý BỊ PHẢN ĐỐI ('最反对')] A, B, C đều là quan điểm bài ủng hộ; câu mở đầu bác bỏ suy nghĩ chỉ cần gặp đúng người là tình yêu tự mãi tốt đẹp mà không cần vun đắp → D.",
+              "source_lessons": [
+                "B09"
+              ]
+            },
+            {
+              "number": 8,
+              "audio_start_sec": 364.76,
+              "audio_end_sec": 424.26,
+              "transcript": "刚进大学的时候，我和室友小周不太熟悉，当时觉得他话很少，以为他性格不好相处。后来有一次我发高烧，小周不仅细心地照顾我，还陪我去医院挂号取药。从此，我对他的印象大为改变，发现他虽然不爱说话，但人特别实在、负责，对朋友非常真心。毕业五年了，我们之间的友情一直很深。第八题，说话人是什么时候开始改变对小周的印象的？",
+              "question_zh": "说话人是什么时候开始改变对小周的印象的？",
+              "options": {
+                "A": "刚进大学第一天见面的时候",
+                "B": "自己发高烧得到小周照顾以后",
+                "C": "大学毕业五年以后又见面时",
+                "D": "小周主动找他每天聊天儿以后"
+              },
+              "answer": "B",
+              "explanation_vi": "[Bẫy mốc thời gian] Lúc mới vào đại học ấn tượng chưa rõ (A); bước ngoặt thay đổi ấn tượng là sau lần người nói sốt cao được Tiểu Chu chăm sóc và đưa đi bệnh viện → B.",
+              "source_lessons": [
+                "B09"
+              ]
+            },
+            {
+              "number": 9,
+              "audio_start_sec": 424.26,
+              "audio_end_sec": 506.72,
+              "transcript": "请听下面一段话，回答第九到十题。杨同乐刚进入公司时，谁也不认识，心里有点儿紧张。比他早来两年的王一雪主动带他熟悉工作，此次合作让他们很快熟了起来。一雪发现同乐做事积极负责，性格又阳光幽默，从此两人成了无话不谈的好朋友。一次午休聊天儿时，一雪听说同乐还没女朋友，正好自己的妹妹王一飞也单身，便热心地安排他们见了面。没想到两人很聊得来，慢慢产生了爱情，去年幸福地结了婚。同乐常说自己很幸运，同事间的友情竟然给他带来了美好的爱情。第九题，王一雪和杨同乐是怎么成为好朋友的？第十题，杨同乐为什么觉得自己很幸运？",
+              "question_zh": "王一雪和杨同乐是怎么成为好朋友的？第十题，杨同乐为什么觉得自己很幸运？",
+              "options": {
+                "A": "他们上大学时就是同班同学",
+                "B": "王一飞把他们介绍认识的",
+                "C": "王一雪带他熟悉工作，合作后成了好友",
+                "D": "他们在郊区游玩时偶然遇见的"
+              },
+              "answer": "C",
+              "explanation_vi": "[Bẫy đảo ngược người giới thiệu] B đảo ngược vai trò Nhất Tuyết và Nhất Phi; thực tế Nhất Tuyết dẫn dắt Đồng Lạc quen việc rồi hợp tác thành bạn thân → C.",
+              "source_lessons": [
+                "B09"
+              ]
+            },
+            {
+              "number": 10,
+              "audio_start_sec": 506.72,
+              "audio_end_sec": 518.72,
+              "transcript": "（同一段材料）问：杨同乐为什么觉得自己很幸运？",
+              "question_zh": "杨同乐为什么觉得自己很幸运？",
+              "options": {
+                "A": "通过同事间的友情收获了美好的爱情",
+                "B": "刚进公司就当上了项目经理",
+                "C": "从来不用加班也能完成每个任务",
+                "D": "在国外旅游时遇见了王一飞"
+              },
+              "answer": "A",
+              "explanation_vi": "[Bẫy tổng hợp cuối đoạn] Câu cuối nêu rõ Đồng Lạc thấy may mắn vì tình bạn đồng nghiệp mang lại cho anh tình yêu tốt đẹp → A.",
+              "source_lessons": [
+                "B09"
+              ]
+            },
+            {
+              "number": 11,
+              "audio_start_sec": 518.72,
+              "audio_end_sec": 606.47,
+              "transcript": "请听下面一段话，回答第十一到十二题。我爸爸妈妈已经结婚三十年了，在邻居和朋友眼里，他们一直是一对十分幸福的夫妻。其实，他们俩的性格并不一样：爸爸幽默爱说笑，妈妈却比较安静，偶尔也会为家里的小事看法不同。不过，我从来没见过他们大声吵架。妈妈告诉我，夫妻之间最重要的是相互尊重和理解，尤其是看法不一样的时候，一定要耐心听对方把话说完，多站在对方的角度想一想。正因为他们懂得相互支持、用心经营家庭，我们家的日子一直过得温馨又美好，这也让我对未来的人生充满了信心。第十一题，关于说话人的爸爸妈妈，下面哪个是对的？第十二题，爸爸妈妈看法不一样时，他们一般怎么处理？",
+              "question_zh": "关于说话人的爸爸妈妈，下面哪个是对的？第十二题，爸爸妈妈看法不一样时，他们一般怎么处理？",
+              "options": {
+                "A": "两个人的性格都特别安静",
+                "B": "性格虽不同，但结婚三十年一直很幸福",
+                "C": "从来没有过不同的看法",
+                "D": "偶尔会为家里的小事大声吵架"
+              },
+              "answer": "B",
+              "explanation_vi": "[Bẫy ghép chéo + cực đoan] A gán tính của mẹ cho cả hai, C sai vì '偶尔也会看法不同', D ngược với '从来没见过他们大声吵架' → B.",
+              "source_lessons": [
+                "B09"
+              ]
+            },
+            {
+              "number": 12,
+              "audio_start_sec": 606.47,
+              "audio_end_sec": 618.47,
+              "transcript": "（同一段材料）问：爸爸妈妈看法不一样时，他们一般怎么处理？",
+              "question_zh": "爸爸妈妈看法不一样时，他们一般怎么处理？",
+              "options": {
+                "A": "谁也不跟对方说话，等几天再说",
+                "B": "马上请邻居和朋友来家里帮忙评理",
+                "C": "谁声音大就听谁的",
+                "D": "耐心听对方说完，并替对方着想"
+              },
+              "answer": "D",
+              "explanation_vi": "[Bẫy Paraphrase] '耐心听对方把话说完，多站在对方的角度想一想' diễn đạt lại thành '耐心听对方说完，并替对方着想' → D.",
+              "source_lessons": [
+                "B09"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "reading": {
+      "id": "reading",
+      "title_zh": "二、阅读",
+      "title_vi": "Phần II: Đọc hiểu (13 câu · 13 phút)",
+      "question_range": [
+        13,
+        25
+      ],
+      "duration_minutes": 13,
+      "parts": [
+        {
+          "part_number": "1",
+          "title_zh": "第一部分",
+          "instruction_zh": "第13-17题：选词填空。",
+          "instruction_vi": "Câu 13 đến 17: Chọn từ thích hợp điền vào chỗ trống.",
+          "groups": [
+            {
+              "group_id": "wb9-reading-p1",
+              "question_range": [
+                13,
+                17
+              ],
+              "instruction_zh": "第13-17题：选词填空。",
+              "word_bank": [
+                {
+                  "key": "A",
+                  "word": "尽管"
+                },
+                {
+                  "key": "B",
+                  "word": "耐心"
+                },
+                {
+                  "key": "C",
+                  "word": "错过"
+                },
+                {
+                  "key": "D",
+                  "word": "从来"
+                },
+                {
+                  "key": "E",
+                  "word": "尤其"
+                },
+                {
+                  "key": "F",
+                  "word": "负责"
+                }
+              ],
+              "example": {
+                "prompt": "例如：（ A ）两个人的性格不同，但是他们有很多共同的爱好。",
+                "answer": "A"
+              },
+              "questions": [
+                {
+                  "number": 13,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "今天早上路上车太多，我几乎就（   ）了去上海的高铁。",
+                  "answer": "C",
+                  "source_lessons": [
+                    "B09"
+                  ],
+                  "explanation_vi": "错过了高铁 = lỡ mất tàu cao tốc (错过) → C."
+                },
+                {
+                  "number": 14,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "学习一门外语不能太着急，需要每天有（   ）地听和说。",
+                  "answer": "B",
+                  "source_lessons": [
+                    "B09"
+                  ],
+                  "explanation_vi": "有耐心地听和说 = nghe nói một cách kiên nhẫn (耐心) → B."
+                },
+                {
+                  "number": 15,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "王老师工作非常（   ），每次学生交完作业，她都会认真修改。",
+                  "answer": "F",
+                  "source_lessons": [
+                    "B09"
+                  ],
+                  "explanation_vi": "工作非常负责 = làm việc vô cùng có trách nhiệm (负责) → F."
+                },
+                {
+                  "number": 16,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "这家老字号饭馆我（   ）没来过，今天是第一次跟朋友过来。",
+                  "answer": "D",
+                  "source_lessons": [
+                    "B09"
+                  ],
+                  "explanation_vi": "从来没来过 = từ trước đến nay chưa từng đến (从来) → D."
+                },
+                {
+                  "number": 17,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "这里的四季风景都很美丽，（   ）是秋天，满山红叶好看极了。",
+                  "answer": "E",
+                  "source_lessons": [
+                    "B09"
+                  ],
+                  "explanation_vi": "尤其是秋天 = đặc biệt là mùa thu (尤其) → E."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "part_number": "2",
+          "title_zh": "第二部分",
+          "instruction_zh": "第18-22题：请选出正确答案。",
+          "instruction_vi": "Câu 18 đến 22: Đọc đoạn văn và chọn đáp án đúng.",
+          "groups": [
+            {
+              "group_id": "wb9-reading-p2-single",
+              "question_range": [
+                18,
+                20
+              ],
+              "instruction_zh": "第18-20题：请选出正确答案。",
+              "questions": [
+                {
+                  "number": 18,
+                  "type": "single_passage_mcq",
+                  "passage": "很多人都喜欢和幽默的人交朋友，因为跟他们在一起聊天儿总是充满笑声。不过，真正的幽默并不是笑话别人的缺点，而是懂得照顾对方的感受，在气氛紧张的时候说句让人开心的话，让大家都感到舒服和愉快。这样的人，往往最能吸引大家。",
+                  "question": "根据这段话，真正幽默的人通常会怎么做？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "经常笑话朋友的缺点"
+                    },
+                    {
+                      "key": "B",
+                      "text": "只在自己开心的时候跟别人说话"
+                    },
+                    {
+                      "key": "C",
+                      "text": "照顾对方感受，让紧张的气氛变得愉快"
+                    },
+                    {
+                      "key": "D",
+                      "text": "从来不在别人面前说笑话"
+                    }
+                  ],
+                  "answer": "C",
+                  "source_lessons": [
+                    "B09"
+                  ],
+                  "explanation_vi": "[Bẫy bác bỏ hiểu lầm] A bị phủ định trực tiếp ('并不是笑话别人的缺点'); người hài hước thực sự biết quan tâm cảm nhận đối phương và làm dịu không khí → C."
+                },
+                {
+                  "number": 19,
+                  "type": "single_passage_mcq",
+                  "passage": "挑朋友的时候，有些人只看对方会不会说好听的话，其实更重要的是看他平时怎么做。我最好的朋友小陈话不多，也不太懂得浪漫，但他这个人特别实在，答应别人的事从来不会忘。每次我遇到困难，不用开口，他也能第一时间察觉出来，默默地支持我。有这样的朋友，我实在太幸运了。",
+                  "question": "说话人为什么觉得小陈是个值得交的好朋友？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "他为人实在、守信，总能及时支持朋友"
+                    },
+                    {
+                      "key": "B",
+                      "text": "他非常懂得浪漫，常说好听的话"
+                    },
+                    {
+                      "key": "C",
+                      "text": "他话很多，每天都找说话人聊天儿"
+                    },
+                    {
+                      "key": "D",
+                      "text": "他从来不会遇到任何生活上的困难"
+                    }
+                  ],
+                  "answer": "A",
+                  "source_lessons": [
+                    "B09"
+                  ],
+                  "explanation_vi": "[Bẫy ghép ngược chi tiết] B và C ngược với '话不多，也不太懂得浪漫'; ưu điểm thật của Tiểu Trần là thật thà, giữ lời và luôn lặng lẽ hỗ trợ bạn → A."
+                },
+                {
+                  "number": 20,
+                  "type": "single_passage_mcq",
+                  "passage": "小时候，两个孩子只要一起玩几天就能成为好朋友；长大进入社会以后，大家工作忙、联系少，不少人感叹友情越来越难保持。实际上，不管是友情还是爱情，都不是放着不管就能一直深厚的。尽管平时各有各的事，但过节时发条信息祝对方快乐，偶尔约出来吃顿饭、聊聊天儿，用心去经营，再远的距离也不会让感情变淡。",
+                  "question": "这段话主要想告诉我们什么？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "长大以后就不可能再交到真正的好朋友了"
+                    },
+                    {
+                      "key": "B",
+                      "text": "只有每天见面，朋友间的感情才不会变淡"
+                    },
+                    {
+                      "key": "C",
+                      "text": "爱情比友情更需要两个人花时间去经营"
+                    },
+                    {
+                      "key": "D",
+                      "text": "不管多忙，友情和爱情都需要联系和用心经营"
+                    }
+                  ],
+                  "answer": "D",
+                  "source_lessons": [
+                    "B09"
+                  ],
+                  "explanation_vi": "[Bẫy cực đoan 不可能/只有] A, B dùng từ cực đoan sai với ý bài; C so sánh lệch; ý chính là dù bận rộn, cả tình bạn lẫn tình yêu đều cần giữ liên lạc và vun đắp → D."
+                }
+              ]
+            },
+            {
+              "group_id": "wb9-reading-p2-multi",
+              "question_range": [
+                21,
+                22
+              ],
+              "instruction_zh": "第21-22题：根据下面一段话回答问题。",
+              "passages": [
+                {
+                  "passage_id": "wb9-p2-21-22",
+                  "question_range": [
+                    21,
+                    22
+                  ],
+                  "passage": "三年前，林梅因为工作调动来到北京，一个朋友也没有，刚来的那段时间她觉得很孤单，甚至想过辞职回家乡。就在她最难过的时候，邻居张阿姨主动来敲门，不仅送来热腾腾的饺子，还耐心地告诉她附近哪家超市东西新鲜、坐哪路公交车上班最方便。从此，林梅一有空就陪张阿姨聊聊天儿，帮她用手机买菜、挂号；张阿姨也把林梅当成自己的女儿一样照顾。后来，林梅在公司认识了不少积极阳光的同事，日子过得越来越精彩。去年她还在北京遇见了自己的另一半，组成了幸福的小家庭。回想起三年前几乎放弃的决定，林梅笑着说，幸好当时没有离开，才没有错过这么多美好的人和事。",
+                  "source_lessons": [
+                    "B09"
+                  ],
+                  "questions": [
+                    {
+                      "number": 21,
+                      "type": "multi_passage_mcq",
+                      "question": "三年前刚到北京时，林梅为什么想过回家乡？",
+                      "options": [
+                        {
+                          "key": "A",
+                          "text": "因为邻居张阿姨对她不太热情"
+                        },
+                        {
+                          "key": "B",
+                          "text": "因为刚来没有朋友，感到很孤单"
+                        },
+                        {
+                          "key": "C",
+                          "text": "因为她觉得北京的交通很不方便"
+                        },
+                        {
+                          "key": "D",
+                          "text": "因为她在公司和同事发生了矛盾"
+                        }
+                      ],
+                      "answer": "B",
+                      "source_lessons": [
+                        "B09"
+                      ],
+                      "explanation_vi": "[Bẫy chi tiết thật bị đảo ngược] A ngược với sự nhiệt tình của dì Trương; lý do ban đầu muốn bỏ về quê là mới đến không có bạn, thấy cô đơn → B."
+                    },
+                    {
+                      "number": 22,
+                      "type": "multi_passage_mcq",
+                      "question": "关于林梅和张阿姨，下面哪个是对的？",
+                      "options": [
+                        {
+                          "key": "A",
+                          "text": "林梅结婚以后就搬走了，不再联系张阿姨"
+                        },
+                        {
+                          "key": "B",
+                          "text": "只有张阿姨单方面照顾林梅，林梅没帮过忙"
+                        },
+                        {
+                          "key": "C",
+                          "text": "两人相互关心帮助，建立了很深的感情"
+                        },
+                        {
+                          "key": "D",
+                          "text": "张阿姨是林梅在公司里认识的新同事"
+                        }
+                      ],
+                      "answer": "C",
+                      "source_lessons": [
+                        "B09"
+                      ],
+                      "explanation_vi": "[Bẫy một chiều vs hai chiều] B sai vì Lâm Mai cũng giúp dì Trương mua đồ, lấy số khám bệnh trên điện thoại; D sai vai trò (hàng xóm, không phải đồng nghiệp) → hai người quan tâm giúp đỡ lẫn nhau (C)."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "part_number": "3",
+          "title_zh": "第三部分",
+          "instruction_zh": "第23-25题：请把给出的句子放到文章中合适的位置。",
+          "instruction_vi": "Câu 23 đến 25: Chọn vị trí A, B hoặc C phù hợp cho câu cho sẵn.",
+          "groups": [
+            {
+              "group_id": "wb9-reading-p3",
+              "question_range": [
+                23,
+                25
+              ],
+              "instruction_zh": "第23-25题：请选出正确答案。",
+              "questions": [
+                {
+                  "number": 23,
+                  "type": "single_passage_mcq",
+                  "passage": "今天是爸爸妈妈结婚二十五周年的纪念日，我和弟弟偷偷为他们准备了一场小惊喜。  。晚上爸爸妈妈下班推开门，看到满屋子的鲜花和桌上摆好的巧克力蛋糕，一下子愣住了。  。爸爸笑着举起杯子说，二十五年来尽管日子有甜也有苦，但因为两人一直相互理解、相互支持，才走得这么幸福。  。那一刻，我深深感受到，有爱和温暖的家就是人生最美好的地方。",
+                  "question": "下面这句话应该放在哪个位置？\n妈妈感动得眼眶都红了，说这是她收过最浪漫的礼物。",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "A 处"
+                    },
+                    {
+                      "key": "B",
+                      "text": "B 处"
+                    },
+                    {
+                      "key": "C",
+                      "text": "C 处"
+                    }
+                  ],
+                  "answer": "B",
+                  "source_lessons": [
+                    "B09"
+                  ],
+                  "explanation_vi": "Vị trí B nối tiếp ngay sau khi bố mẹ mở cửa bất ngờ nhìn thấy hoa và bánh sô-cô-la ('一下子愣住了'), trước lời phát biểu của bố → B."
+                },
+                {
+                  "number": 24,
+                  "type": "single_passage_mcq",
+                  "passage": "今天是爸爸妈妈结婚二十五周年的纪念日，我和弟弟偷偷为他们准备了一场小惊喜。  。晚上爸爸妈妈下班推开门，看到满屋子的鲜花和桌上摆好的巧克力蛋糕，一下子愣住了。  。爸爸笑着举起杯子说，二十五年来尽管日子有甜也有苦，但因为两人一直相互理解、相互支持，才走得这么幸福。  。那一刻，我深深感受到，有爱和温暖的家就是人生最美好的地方。",
+                  "question": "下面这句话应该放在哪个位置？\n接着我们一家人一起切蛋糕、拍合影，祝爸爸妈妈今后永远健康快乐。",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "A 处"
+                    },
+                    {
+                      "key": "B",
+                      "text": "B 处"
+                    },
+                    {
+                      "key": "C",
+                      "text": "C 处"
+                    }
+                  ],
+                  "answer": "C",
+                  "source_lessons": [
+                    "B09"
+                  ],
+                  "explanation_vi": "Vị trí C nối tiếp sau khi bố nâng ly phát biểu, dẫn đến cảm nhận sâu sắc ở câu kết ('那一刻，我深深感受到…') → C."
+                },
+                {
+                  "number": 25,
+                  "type": "single_passage_mcq",
+                  "passage": "今天是爸爸妈妈结婚二十五周年的纪念日，我和弟弟偷偷为他们准备了一场小惊喜。  。晚上爸爸妈妈下班推开门，看到满屋子的鲜花和桌上摆好的巧克力蛋糕，一下子愣住了。  。爸爸笑着举起杯子说，二十五年来尽管日子有甜也有苦，但因为两人一直相互理解、相互支持，才走得这么幸福。  。那一刻，我深深感受到，有爱和温暖的家就是人生最美好的地方。",
+                  "question": "下面这句话应该放在哪个位置？\n下午我们专门去花店买了花，还订了妈妈最爱吃的巧克力蛋糕，早早把客厅布置好了。",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "A 处"
+                    },
+                    {
+                      "key": "B",
+                      "text": "B 处"
+                    },
+                    {
+                      "key": "C",
+                      "text": "C 处"
+                    }
+                  ],
+                  "answer": "A",
+                  "source_lessons": [
+                    "B09"
+                  ],
+                  "explanation_vi": "Vị trí A mô tả cụ thể quá trình chuẩn bị bất ngờ buổi chiều trước khi bố mẹ tan làm về nhà buổi tối → A."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "writing": {
+      "id": "writing",
+      "title_zh": "三、写作",
+      "title_vi": "Phần III: Viết (3 câu · 12 phút)",
+      "question_range": [
+        26,
+        28
+      ],
+      "duration_minutes": 12,
+      "parts": [
+        {
+          "part_number": "1",
+          "title_zh": "第一部分",
+          "instruction_zh": "第26-27题：看图，用词造句。",
+          "instruction_vi": "Câu 26 đến 27: Nhìn tranh, đặt câu với từ cho sẵn.",
+          "questions": [
+            {
+              "number": 26,
+              "type": "picture_sentence",
+              "word": "巧克力",
+              "pinyin": "qiǎokèlì",
+              "meaning_vi": "巧克力 (sô-cô-la): kết hợp với 一盒巧克力 / 送巧克力 phù hợp hình ảnh cô gái vui vẻ mở hộp quà sô-cô-la bên bó hoa.",
+              "image_path": "/images/hsk4-workbook-bai-09/q26_qiaokeli.png",
+              "source_lessons": [
+                "B09"
+              ],
+              "sample_answers": [
+                "收到朋友送的鲜花和巧克力，她感动极了。",
+                "朋友祝她生日快乐，并送给她一盒好吃的巧克力。"
+              ]
+            },
+            {
+              "number": 27,
+              "type": "picture_sentence",
+              "word": "耐心",
+              "pinyin": "nàixīn",
+              "meaning_vi": "耐心 (kiên nhẫn): kết hợp với 耐心地教 / 有耐心 phù hợp hình ảnh mẹ kiên nhẫn hướng dẫn con viết bài.",
+              "image_path": "/images/hsk4-workbook-bai-09/q27_naixin.png",
+              "source_lessons": [
+                "B09"
+              ],
+              "sample_answers": [
+                "妈妈正在耐心地教儿子写作业。",
+                "学习写字需要耐心，妈妈笑着一步一步地教孩子。"
+              ]
+            }
+          ]
+        },
+        {
+          "part_number": "2",
+          "title_zh": "第二部分",
+          "instruction_zh": "第28题：请写一篇不少于60字的短文。",
+          "instruction_vi": "Câu 28: Viết một đoạn văn ngắn tối thiểu 60 chữ Hán.",
+          "questions": [
+            {
+              "number": 28,
+              "type": "short_essay",
+              "min_characters": 60,
+              "prompt_zh": "请结合下面的问题和词语，写一篇短文，介绍一下你的一位好朋友（或对你很重要的人），不少于60字。\n1. 你们是怎么认识的？他/她的性格怎么样？\n2. 你们平时是怎么相处的？遇到不同看法时怎么办？\n3. 为什么你觉得认识他/她是一件很幸运的事？\n建议使用的词语：性格、理解、幸运",
+              "prompt_vi": "Đoạn văn mẫu đạt >60 chữ, trả lời đủ 3 câu hỏi gợi ý, dùng trọn 3 từ khóa (性格, 理解, 幸运) cùng ngữ pháp Bài 9 (尽管……，但是……, 从来不……).",
+              "source_lessons": [
+                "B09"
+              ],
+              "outline_vi": [
+                "1. 你们是怎么认识的？他/她的性格怎么样？",
+                "2. 你们平时是怎么相处的？遇到不同看法时怎么办？",
+                "3. 为什么你觉得认识他/她是一件很幸运的事？"
+              ],
+              "sample_essay_title": "遇见你，刚刚好",
+              "sample_essay": "我最好的朋友叫小雨，我们是在大学一年级认识的。尽管我们两个人的性格不太一样，我比较安静，她却特别阳光幽默，但是我们有很多共同爱好。平时遇到困难或者看法不同时，我们从来不大声吵架，而是耐心听对方说话，相互理解和支持。认识她以后，我的大学日子变得精彩多了。能遇见这样实在又负责的好朋友，我觉得自己非常幸运。"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

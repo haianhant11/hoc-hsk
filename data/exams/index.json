@@ -218,6 +218,19 @@
           "active_duration_minutes": 35.7,
           "status": "active",
           "file": "data/exams/exam_hsk4_workbook_bai8.json"
+        },
+        {
+          "id": "hsk4-workbook-bai-09",
+          "order": 9,
+          "label": "Bài 9",
+          "title_zh": "HSK（四级）3.0 课后综合练习 · 第九课《遇见你，刚刚好》",
+          "title_vi": "Bài 9 · 遇见你，刚刚好",
+          "scope": "HSK4 Thượng Bài 9",
+          "total_questions": 28,
+          "active_questions": 28,
+          "active_duration_minutes": 35.5,
+          "status": "active",
+          "file": "data/exams/exam_hsk4_workbook_bai9.json"
         }
       ],
       "unit_vi": "bài"
