@@ -82,7 +82,7 @@
           '<div class="gd-toc-sec"><span>一、阅读</span><small>1-32</small></div>' + tocCells(1, 32) +
           '<div class="gd-toc-lock">' +
             '<div class="gd-toc-sec"><span>二、写作</span><small>33-38</small></div>' + tocCells(33, 38, 'is-locked') +
-            '<div class="gd-toc-sec"><span>三、听力</span><small>39-70</small></div>' + tocCells(39, 54, 'is-locked') +
+            '<div class="gd-toc-sec"><span>三、听力</span><small>39-70</small></div>' + tocCells(39, 50, 'is-locked') +
           '</div>' +
         '</div>' +
         '<div class="gd-main">' +
