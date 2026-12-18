@@ -10,7 +10,7 @@
     "active_questions": 70,
     "pending_questions": 0,
     "total_duration_minutes": 85,
-    "active_duration_minutes": 75,
+    "active_duration_minutes": 77.7,
     "section_order_note": "Thứ tự thi: Đọc hiểu, Viết, cuối cùng Nghe hiểu (câu 39–70). Phần Nghe phát một lần, không tua lại.",
     "sections_overview": [
       {
@@ -49,7 +49,7 @@
           70
         ],
         "question_count": 32,
-        "duration_minutes": 20,
+        "duration_minutes": 22.7,
         "status": "active"
       }
     ]
@@ -1118,7 +1118,7 @@
         39,
         70
       ],
-      "duration_minutes": 20,
+      "duration_minutes": 22.7,
       "status": "active",
       "audio_url": "/audio/hsk4-thuong-mock-02/hsk4_thuong_mock2_listening.mp3",
       "parts": [
@@ -1153,7 +1153,7 @@
               "subgroup": "short_dialogue_2turn",
               "lesson_tag": "B01",
               "audio_start_sec": 17.11,
-              "audio_end_sec": 35.14,
+              "audio_end_sec": 40.14,
               "transcript": "女：同学，我的校园卡不小心弄丢了，请问要去哪儿补办一张新的？\n男：你先在手机上挂失，然后带着护照去一楼服务大厅，十分钟就能拿到新卡。\n问：请问，男的让女的先做什么？",
               "question_zh": "请问，男的让女的先做什么？",
               "options": {
@@ -1169,8 +1169,8 @@
               "number": 40,
               "subgroup": "short_dialogue_2turn",
               "lesson_tag": "B02",
-              "audio_start_sec": 46.12,
-              "audio_end_sec": 64.19,
+              "audio_start_sec": 51.12,
+              "audio_end_sec": 74.19,
               "transcript": "男：你搬到新小区已经半个月了，住得还习惯吗？\n女：房子挺安静的，楼下就是超市和菜市场，就是厨房稍微小了一点儿，做饭不太方便。\n问：请问，女的对新房子哪一点不太满意？",
               "question_zh": "请问，女的对新房子哪一点不太满意？",
               "options": {
@@ -1186,8 +1186,8 @@
               "number": 41,
               "subgroup": "short_dialogue_2turn",
               "lesson_tag": "B03",
-              "audio_start_sec": 75.17,
-              "audio_end_sec": 96.64,
+              "audio_start_sec": 85.17,
+              "audio_end_sec": 111.64,
               "transcript": "女：喂，请问您是快递员吗？我的包裹已经送到楼下了吗？\n男：是的，刚到小区门口，不过我手里还有几件急件要送，我把您的包裹放在门口的快递柜里，行吗？\n问：请问，男的想把包裹放在哪儿？",
               "question_zh": "请问，男的想把包裹放在哪儿？",
               "options": {
@@ -1203,8 +1203,8 @@
               "number": 42,
               "subgroup": "short_dialogue_2turn",
               "lesson_tag": "B04",
-              "audio_start_sec": 107.62,
-              "audio_end_sec": 125.84,
+              "audio_start_sec": 122.62,
+              "audio_end_sec": 145.84,
               "transcript": "男：对不起，我骑自行车过来的时候走错了一个路口，让你在太阳底下等了这么久。\n女：没关系，我也刚到没几分钟，前面有家冷饮店，我们进去歇一会儿吧。\n问：请问，男的为什么来晚了？",
               "question_zh": "请问，男的为什么来晚了？",
               "options": {
@@ -1220,8 +1220,8 @@
               "number": 43,
               "subgroup": "short_dialogue_2turn",
               "lesson_tag": "B05",
-              "audio_start_sec": 136.82,
-              "audio_end_sec": 156.89,
+              "audio_start_sec": 156.82,
+              "audio_end_sec": 181.89,
               "transcript": "女：这家食堂二楼新开的牛肉面窗口人真多，咱们还要排队吗？\n男：别排了，下午一点半还有课呢，咱们去一楼打份盖浇饭，吃完正好去教室。\n问：请问，男的为什么不想吃牛肉面？",
               "question_zh": "请问，男的为什么不想吃牛肉面？",
               "options": {
@@ -1237,8 +1237,8 @@
               "number": 44,
               "subgroup": "short_dialogue_2turn",
               "lesson_tag": "B06",
-              "audio_start_sec": 167.87,
-              "audio_end_sec": 188.64,
+              "audio_start_sec": 192.87,
+              "audio_end_sec": 218.64,
               "transcript": "男：妈，您明天去医院复查，我已经在手机上帮您挂好上午九点的号了。\n女：还是你细心，省得我大清早去医院大厅排队挂号了，那我八点半出门就来得及。\n问：请问，关于明天去医院，下面哪个是对的？",
               "question_zh": "请问，关于明天去医院，下面哪个是对的？",
               "options": {
@@ -1254,8 +1254,8 @@
               "number": 45,
               "subgroup": "short_dialogue_2turn",
               "lesson_tag": "B10",
-              "audio_start_sec": 199.62,
-              "audio_end_sec": 221.09,
+              "audio_start_sec": 229.62,
+              "audio_end_sec": 256.09,
               "transcript": "女：刚才听天气预报说，明天晚上开始会有大风，气温要降七八度。\n男：难怪今天傍晚就觉得凉飕飕的，看来得把厚被子和冬天的衣服拿出来晒一晒了。\n问：请问，明天的天气会有什么变化？",
               "question_zh": "请问，明天的天气会有什么变化？",
               "options": {
@@ -1271,8 +1271,8 @@
               "number": 46,
               "subgroup": "medium_dialogue_4turn",
               "lesson_tag": "B01",
-              "audio_start_sec": 232.07,
-              "audio_end_sec": 263.08,
+              "audio_start_sec": 267.07,
+              "audio_end_sec": 303.08,
               "transcript": "男：琳琳，听说你申请去北京的交换项目已经通过了，恭喜你啊！\n女：谢谢！其实我一开始心里挺没底的，毕竟申请的同学成绩都很高。\n男：你平时那么用功，汉语又说得那么好，能通过一点儿也不奇怪。\n女：接下来我要赶紧准备机票和住宿的事，下个月底就要出发了。\n问：请问，琳琳接下来要忙什么？",
               "question_zh": "请问，琳琳接下来要忙什么？",
               "options": {
@@ -1288,8 +1288,8 @@
               "number": 47,
               "subgroup": "medium_dialogue_4turn",
               "lesson_tag": "B07",
-              "audio_start_sec": 274.06,
-              "audio_end_sec": 304.74,
+              "audio_start_sec": 314.06,
+              "audio_end_sec": 349.74,
               "transcript": "女：小陈，上周发出去的那份市场调查问卷，现在收回多少份了？\n男：网上和店里加起来已经收回三百多份了，比我们想的还要多。\n女：太好了！大家对我们新出的那款茶饮料反应怎么样？\n男：大多数年轻人都说喝起来很清爽，但也有不少人觉得瓶子上的字太小了。\n问：请问，大家对新茶饮料有什么建议？",
               "question_zh": "请问，大家对新茶饮料有什么建议？",
               "options": {
@@ -1305,8 +1305,8 @@
               "number": 48,
               "subgroup": "medium_dialogue_4turn",
               "lesson_tag": "B08",
-              "audio_start_sec": 315.72,
-              "audio_end_sec": 343.49,
+              "audio_start_sec": 360.72,
+              "audio_end_sec": 393.49,
               "transcript": "男：你最近下班以后怎么都不跟我们去吃烧烤了？\n女：我报了一个夜校的书法班，每周二和周四晚上都要去上课。\n男：哇，工作这么忙你还去学写毛笔字，不觉得累吗？\n女：一点儿也不累，写字的时候心里特别静，反而比回家刷手机更能减压。\n问：请问，女的为什么去学书法？",
               "question_zh": "请问，女的为什么去学书法？",
               "options": {
@@ -1322,8 +1322,8 @@
               "number": 49,
               "subgroup": "medium_dialogue_4turn",
               "lesson_tag": "B09",
-              "audio_start_sec": 354.47,
-              "audio_end_sec": 385.85,
+              "audio_start_sec": 404.47,
+              "audio_end_sec": 440.85,
               "transcript": "女：下周六是小周的生日，咱们送他什么礼物好呢？\n男：他平时特别爱喝咖啡，要不送他一套手冲咖啡的杯子？\n女：我前几天去他家做客，看他书架上已经摆了好几个咖啡杯了。\n男：那换个思路，他最近迷上了跑步，送他一块运动手表一定实用。\n问：请问，他们最后打算送小周什么礼物？",
               "question_zh": "请问，他们最后打算送小周什么礼物？",
               "options": {
@@ -1339,8 +1339,8 @@
               "number": 50,
               "subgroup": "medium_dialogue_4turn",
               "lesson_tag": "B10",
-              "audio_start_sec": 396.83,
-              "audio_end_sec": 429.19,
+              "audio_start_sec": 451.83,
+              "audio_end_sec": 489.19,
               "transcript": "男：阿姨，这袋子里的空饮料瓶和旧纸箱，是扔进绿色的垃圾桶吗？\n女：不是不是，绿色的是放剩菜剩饭的厨余垃圾，瓶子和纸箱可以回收，要扔进蓝色的桶里。\n男：哦，我刚搬来没几天，还老把颜色记混。\n女：没关系，每个垃圾桶上面都贴着大字和图，多看两回就记住了。\n问：请问，空饮料瓶应该扔进哪种颜色的垃圾桶？",
               "question_zh": "请问，空饮料瓶应该扔进哪种颜色的垃圾桶？",
               "options": {
@@ -1356,8 +1356,8 @@
               "number": 51,
               "subgroup": "medium_dialogue_4turn",
               "lesson_tag": "B04",
-              "audio_start_sec": 440.17,
-              "audio_end_sec": 469.65,
+              "audio_start_sec": 500.17,
+              "audio_end_sec": 534.65,
               "transcript": "女：师傅，请问去市博物馆坐这趟公交车能直接到吗？\n男：能到，坐六站，在文化广场那一站下车，往前走两百米就是。\n女：太好了！请问下车以后需要过马路吗？\n男：不用过马路，博物馆就在马路右边，门口有两棵很大的银杏树，特别好找。\n问：请问，女的要在哪一站下车？",
               "question_zh": "请问，女的要在哪一站下车？",
               "options": {
@@ -1373,8 +1373,8 @@
               "number": 52,
               "subgroup": "medium_dialogue_4turn",
               "lesson_tag": "B02",
-              "audio_start_sec": 480.63,
-              "audio_end_sec": 524.12,
+              "audio_start_sec": 545.63,
+              "audio_end_sec": 594.12,
               "transcript": "男：你看这套两居室怎么样？客厅宽敞，阳台朝南，家具和电器也都是新的。\n女：屋里的布置我都很喜欢，就是刚才上来的时候，我发现这栋楼没有电梯。\n男：对，这套在五楼，真的得爬楼梯，所以房租比旁边带电梯的小区便宜六百块。\n女：六百块不算少，每天爬爬楼梯就当锻炼身体了，那我决定租这套吧。\n问：请问，女的为什么最后决定租这套房子？",
               "question_zh": "请问，女的为什么最后决定租这套房子？",
               "options": {
@@ -1418,8 +1418,8 @@
               "number": 53,
               "subgroup": "short_monologue_1q",
               "lesson_tag": "B01",
-              "audio_start_sec": 524.12,
-              "audio_end_sec": 574.96,
+              "audio_start_sec": 594.12,
+              "audio_end_sec": 649.96,
               "transcript": "不少刚来中国留学的学生，一开始在上课时不太敢发言，总怕自己说错了被别人笑话。其实，学语言最重要的就是多开口。哪怕句子不长、发音不完美，只要你大胆地说出来，老师和同学都会热心地帮助你，提高也会比只看书快得多。\n问：请问，这段话主要希望留学生怎么做？",
               "question_zh": "请问，这段话主要希望留学生怎么做？",
               "options": {
@@ -1435,8 +1435,8 @@
               "number": 54,
               "subgroup": "short_monologue_1q",
               "lesson_tag": "B03",
-              "audio_start_sec": 585.94,
-              "audio_end_sec": 617.75,
+              "audio_start_sec": 660.94,
+              "audio_end_sec": 697.75,
               "transcript": "现在很多城市都有了公共自行车，出门只要打开手机扫一下车上的码，就能直接骑走，用完停在指定的停车区就行。对离地铁站一两公里的上班族来说，骑公共自行车既不用等公交，又不会遇到塞车，非常省心。\n问：请问，骑公共自行车对上班族有什么方便的地方？",
               "question_zh": "请问，骑公共自行车对上班族有什么方便的地方？",
               "options": {
@@ -1452,8 +1452,8 @@
               "number": 55,
               "subgroup": "short_monologue_1q",
               "lesson_tag": "B05",
-              "audio_start_sec": 628.73,
-              "audio_end_sec": 661.93,
+              "audio_start_sec": 708.73,
+              "audio_end_sec": 746.93,
               "transcript": "很多上班族早上起得晚，经常来不及吃早饭就匆匆忙忙出门了，到了上午十点多就饿得没有力气工作。医生提醒，早饭其实不需要做得很复杂，一杯热牛奶、一个鸡蛋再加两片面包，花不了十分钟，却能让你一整个上午都精力充沛。\n问：请问，医生对吃早饭有什么看法？",
               "question_zh": "请问，医生对吃早饭有什么看法？",
               "options": {
@@ -1469,8 +1469,8 @@
               "number": 56,
               "subgroup": "short_monologue_1q",
               "lesson_tag": "B08",
-              "audio_start_sec": 672.91,
-              "audio_end_sec": 708.84,
+              "audio_start_sec": 757.91,
+              "audio_end_sec": 798.84,
               "transcript": "周末不想花太多钱，又想换个心情，去免费开放的城市公园或者美术馆逛一逛是个很不错的选择。在公园里听听鸟叫、看看大树，或者在美术馆里安静地欣赏几幅画，不需要买昂贵的门票，同样能让人忘掉一周的疲劳。\n问：请问，这段话推荐大家周末去哪儿放松？",
               "question_zh": "请问，这段话推荐大家周末去哪儿放松？",
               "options": {
@@ -1486,8 +1486,8 @@
               "number": 57,
               "subgroup": "short_monologue_1q",
               "lesson_tag": "B10",
-              "audio_start_sec": 719.82,
-              "audio_end_sec": 749.34,
+              "audio_start_sec": 809.82,
+              "audio_end_sec": 844.34,
               "transcript": "在中国，北方和南方的方言差别很大，有时候两个城市离得并不远，说话的口音却很不相同。好在现在大家从小就在学校里学普通话，不管来自哪个省，只要开口说普通话，工作和生活上的交流都非常顺畅。\n问：请问，这段话主要说了什么？",
               "question_zh": "请问，这段话主要说了什么？",
               "options": {
@@ -1504,8 +1504,8 @@
               "subgroup": "long_passage_multi_q",
               "passage_id": "L2_P1",
               "lesson_tag": "B02",
-              "audio_start_sec": 760.82,
-              "audio_end_sec": 822.23,
+              "audio_start_sec": 855.82,
+              "audio_end_sec": 922.23,
               "transcript": "我大学刚毕业那年，为了省钱，在离公司很远的郊区租了一间很小的房间。那时候，我每天早上六点半就得起床，先坐二十分钟公交，再换乘四十分钟地铁，遇到下雨下雪的天气，路上经常要花一个半小时。半年以后，我发了一点儿奖金，就搬到了离公司只有两站地铁的地方。虽然房租每个月贵了八百块，但每天多出来两个小时，我可以自己做晚饭，还能去公园跑跑步，整个人开心多了。",
               "question_zh": "说话人刚毕业时为什么要租在郊区？",
               "options": {
@@ -1522,8 +1522,8 @@
               "subgroup": "long_passage_multi_q",
               "passage_id": "L2_P1",
               "lesson_tag": "B02",
-              "audio_start_sec": 760.82,
-              "audio_end_sec": 822.23,
+              "audio_start_sec": 922.23,
+              "audio_end_sec": 927.23,
               "transcript": "我大学刚毕业那年，为了省钱，在离公司很远的郊区租了一间很小的房间。那时候，我每天早上六点半就得起床，先坐二十分钟公交，再换乘四十分钟地铁，遇到下雨下雪的天气，路上经常要花一个半小时。半年以后，我发了一点儿奖金，就搬到了离公司只有两站地铁的地方。虽然房租每个月贵了八百块，但每天多出来两个小时，我可以自己做晚饭，还能去公园跑跑步，整个人开心多了。",
               "question_zh": "搬到离公司近的地方以后，说话人的生活有什么变化？",
               "options": {
@@ -1540,8 +1540,8 @@
               "subgroup": "long_passage_multi_q",
               "passage_id": "L2_P2",
               "lesson_tag": "B03",
-              "audio_start_sec": 839.71,
-              "audio_end_sec": 889.67,
+              "audio_start_sec": 944.71,
+              "audio_end_sec": 999.67,
               "transcript": "以前出门买东西，大家总要在钱包里装满现金，买完菜还要数找回来的零钱。现在在中国的大街小巷，不管是大商场还是路边卖水果的小摊，大家几乎都习惯用手机扫码付款。这种付款方式不仅速度快，还能自动记下每一笔花销，月底打开手机一看，就知道自己这个月在吃饭、交通和买衣服上各花了多少钱，对年轻人管理零花钱非常有帮助。",
               "question_zh": "现在大家买东西最习惯用哪种方式付款？",
               "options": {
@@ -1558,8 +1558,8 @@
               "subgroup": "long_passage_multi_q",
               "passage_id": "L2_P2",
               "lesson_tag": "B03",
-              "audio_start_sec": 839.71,
-              "audio_end_sec": 889.67,
+              "audio_start_sec": 999.67,
+              "audio_end_sec": 1004.67,
               "transcript": "以前出门买东西，大家总要在钱包里装满现金，买完菜还要数找回来的零钱。现在在中国的大街小巷，不管是大商场还是路边卖水果的小摊，大家几乎都习惯用手机扫码付款。这种付款方式不仅速度快，还能自动记下每一笔花销，月底打开手机一看，就知道自己这个月在吃饭、交通和买衣服上各花了多少钱，对年轻人管理零花钱非常有帮助。",
               "question_zh": "用手机付款对年轻人有什么额外帮助？",
               "options": {
@@ -1576,8 +1576,8 @@
               "subgroup": "long_passage_multi_q",
               "passage_id": "L2_P3",
               "lesson_tag": "B06",
-              "audio_start_sec": 907.15,
-              "audio_end_sec": 962.21,
+              "audio_start_sec": 1022.15,
+              "audio_end_sec": 1082.21,
               "transcript": "春天天气忽冷忽热，早晚温差很大，也是最容易感冒和过敏的季节。医院的医生提醒大家，早上出门时最好多带一件薄衣服，中午热了可以脱下来，晚上起风了再穿上。对容易花粉过敏的人来说，风大的日子尽量少去花草密集的地方，出门戴上口罩，回到家以后记得及时洗脸、洗手，把衣服上的灰尘拍干净，这样能明显减少不舒服的感觉。",
               "question_zh": "医生为什么建议春天出门多带一件薄衣服？",
               "options": {
@@ -1594,8 +1594,8 @@
               "subgroup": "long_passage_multi_q",
               "passage_id": "L2_P3",
               "lesson_tag": "B06",
-              "audio_start_sec": 907.15,
-              "audio_end_sec": 962.21,
+              "audio_start_sec": 1082.21,
+              "audio_end_sec": 1087.21,
               "transcript": "春天天气忽冷忽热，早晚温差很大，也是最容易感冒和过敏的季节。医院的医生提醒大家，早上出门时最好多带一件薄衣服，中午热了可以脱下来，晚上起风了再穿上。对容易花粉过敏的人来说，风大的日子尽量少去花草密集的地方，出门戴上口罩，回到家以后记得及时洗脸、洗手，把衣服上的灰尘拍干净，这样能明显减少不舒服的感觉。",
               "question_zh": "容易花粉过敏的人回到家以后应该做什么？",
               "options": {
@@ -1612,8 +1612,8 @@
               "subgroup": "long_passage_multi_q",
               "passage_id": "L2_P4",
               "lesson_tag": "B09",
-              "audio_start_sec": 979.69,
-              "audio_end_sec": 1026.23,
+              "audio_start_sec": 1104.69,
+              "audio_end_sec": 1156.23,
               "transcript": "我最好的朋友叫林涛，我们从高中一年级就是同桌，到现在已经认识十多年了。虽然大学毕业后我们在不同的城市工作，平时各自都很忙，不能经常见面，但只要谁遇到不开心的事，打个电话聊上十几分钟，心里马上就踏实多了。真正的朋友不需要天天腻在一起，也不需要说很多客气话，只要在你需要的时候，知道他一直在，就已经很珍贵了。",
               "question_zh": "说话人和林涛是怎么认识的？",
               "options": {
@@ -1630,8 +1630,8 @@
               "subgroup": "long_passage_multi_q",
               "passage_id": "L2_P4",
               "lesson_tag": "B09",
-              "audio_start_sec": 979.69,
-              "audio_end_sec": 1026.23,
+              "audio_start_sec": 1156.23,
+              "audio_end_sec": 1161.23,
               "transcript": "我最好的朋友叫林涛，我们从高中一年级就是同桌，到现在已经认识十多年了。虽然大学毕业后我们在不同的城市工作，平时各自都很忙，不能经常见面，但只要谁遇到不开心的事，打个电话聊上十几分钟，心里马上就踏实多了。真正的朋友不需要天天腻在一起，也不需要说很多客气话，只要在你需要的时候，知道他一直在，就已经很珍贵了。",
               "question_zh": "说话人觉得真正的朋友是什么样的？",
               "options": {
@@ -1648,8 +1648,8 @@
               "subgroup": "long_passage_multi_q",
               "passage_id": "L2_P5",
               "lesson_tag": "B05",
-              "audio_start_sec": 1043.71,
-              "audio_end_sec": 1097.3,
+              "audio_start_sec": 1178.71,
+              "audio_end_sec": 1237.3,
               "transcript": "这几年，很多年轻人开始喜欢上自己在家做饭。以前他们觉得买菜、洗菜、做饭太费时间，点外卖省事得多。可是外卖吃久了，不少人觉得油太多、盐太重，对身体不太好。自己做饭虽然要花半个小时，但食材新鲜、少油少盐，每个月还能省下一大笔伙食费。而且，下班后系上围裙，听着音乐炒两道自己爱吃的家常菜，也成了一种很好的放松方式。",
               "question_zh": "为什么很多人不再天天点外卖？",
               "options": {
@@ -1666,8 +1666,8 @@
               "subgroup": "long_passage_multi_q",
               "passage_id": "L2_P5",
               "lesson_tag": "B05",
-              "audio_start_sec": 1043.71,
-              "audio_end_sec": 1097.3,
+              "audio_start_sec": 1237.3,
+              "audio_end_sec": 1242.3,
               "transcript": "这几年，很多年轻人开始喜欢上自己在家做饭。以前他们觉得买菜、洗菜、做饭太费时间，点外卖省事得多。可是外卖吃久了，不少人觉得油太多、盐太重，对身体不太好。自己做饭虽然要花半个小时，但食材新鲜、少油少盐，每个月还能省下一大笔伙食费。而且，下班后系上围裙，听着音乐炒两道自己爱吃的家常菜，也成了一种很好的放松方式。",
               "question_zh": "这段话提到自己做饭有什么方便的地方？",
               "options": {
@@ -1684,8 +1684,8 @@
               "subgroup": "long_passage_multi_q",
               "passage_id": "L2_P6",
               "lesson_tag": "B07",
-              "audio_start_sec": 1114.78,
-              "audio_end_sec": 1184.71,
+              "audio_start_sec": 1259.78,
+              "audio_end_sec": 1334.71,
               "transcript": "李阿姨退休以前在中学教了三十年语文。刚退休那两个月，她一下子闲下来，每天待在家里看电视，反而觉得特别没意思。后来，社区里新开了一家公益书屋，正好缺人帮忙管理书架、组织周末读书会。李阿姨听说以后，立刻去报了名，成了书屋的志愿者。现在，她每周去书屋工作三天，不但把书架收拾得整整齐齐，还经常给附近的小学生讲故事、辅导作文。孩子们都很喜欢她，李阿姨也说，能用自己的特长再帮到别人，退休生活过得比上班时还有意思。",
               "question_zh": "李阿姨刚退休那两个月感觉怎么样？",
               "options": {
@@ -1702,8 +1702,8 @@
               "subgroup": "long_passage_multi_q",
               "passage_id": "L2_P6",
               "lesson_tag": "B07",
-              "audio_start_sec": 1114.78,
-              "audio_end_sec": 1184.71,
+              "audio_start_sec": 1334.71,
+              "audio_end_sec": 1339.71,
               "transcript": "李阿姨退休以前在中学教了三十年语文。刚退休那两个月，她一下子闲下来，每天待在家里看电视，反而觉得特别没意思。后来，社区里新开了一家公益书屋，正好缺人帮忙管理书架、组织周末读书会。李阿姨听说以后，立刻去报了名，成了书屋的志愿者。现在，她每周去书屋工作三天，不但把书架收拾得整整齐齐，还经常给附近的小学生讲故事、辅导作文。孩子们都很喜欢她，李阿姨也说，能用自己的特长再帮到别人，退休生活过得比上班时还有意思。",
               "question_zh": "李阿姨在社区书屋主要做什么？",
               "options": {
@@ -1720,8 +1720,8 @@
               "subgroup": "long_passage_multi_q",
               "passage_id": "L2_P6",
               "lesson_tag": "B07",
-              "audio_start_sec": 1114.78,
-              "audio_end_sec": 1184.71,
+              "audio_start_sec": 1344.71,
+              "audio_end_sec": 1349.71,
               "transcript": "李阿姨退休以前在中学教了三十年语文。刚退休那两个月，她一下子闲下来，每天待在家里看电视，反而觉得特别没意思。后来，社区里新开了一家公益书屋，正好缺人帮忙管理书架、组织周末读书会。李阿姨听说以后，立刻去报了名，成了书屋的志愿者。现在，她每周去书屋工作三天，不但把书架收拾得整整齐齐，还经常给附近的小学生讲故事、辅导作文。孩子们都很喜欢她，李阿姨也说，能用自己的特长再帮到别人，退休生活过得比上班时还有意思。",
               "question_zh": "关于李阿姨现在的退休生活，下面哪个是对的？",
               "options": {
@@ -1736,7 +1736,7 @@
           ]
         }
       ],
-      "audio_duration_seconds": 1212.17
+      "audio_duration_seconds": 1372.17
     }
   }
 }

@@ -10,7 +10,7 @@
     "active_questions": 70,
     "pending_questions": 0,
     "total_duration_minutes": 85,
-    "active_duration_minutes": 75,
+    "active_duration_minutes": 77.7,
     "section_order_note": "Thứ tự làm bài: Đọc hiểu trước, rồi Viết, cuối cùng Nghe hiểu. Phần Nghe phát một lần, không tua lại.",
     "sections_overview": [
       {
@@ -23,7 +23,7 @@
           70
         ],
         "question_count": 32,
-        "duration_minutes": 20,
+        "duration_minutes": 22.7,
         "status": "active"
       },
       {
@@ -63,7 +63,7 @@
         39,
         70
       ],
-      "duration_minutes": 20,
+      "duration_minutes": 22.7,
       "status": "active",
       "audio_url": "/audio/hsk4-thuong-mock-01/hsk4_thuong_mock1_listening.mp3",
       "parts": [
@@ -98,7 +98,7 @@
               "subgroup": "short_dialogue_2turn",
               "lesson_tag": "B01",
               "audio_start_sec": 14.92,
-              "audio_end_sec": 33.15,
+              "audio_end_sec": 38.15,
               "transcript": "男：你好，请问留学生办公室在几楼？我来交奖学金的申请材料。\n女：就在三楼电梯口右边，不过现在快十二点了，老师可能去吃午饭了，你下午两点再来吧。\n问：请问，女的是什么意思？",
               "question_zh": "请问，女的是什么意思？",
               "options": {
@@ -114,8 +114,8 @@
               "number": 40,
               "subgroup": "short_dialogue_2turn",
               "lesson_tag": "B02",
-              "audio_start_sec": 42.03,
-              "audio_end_sec": 57.81,
+              "audio_start_sec": 47.03,
+              "audio_end_sec": 67.81,
               "transcript": "女：这套房子采光真不错，离地铁站也近，就是房租比我预算的高了一点儿。\n男：房东说了，要是你一次租一年，每个月可以便宜两百块钱。\n问：请问，怎么租房能便宜一点儿？",
               "question_zh": "请问，怎么租房能便宜一点儿？",
               "options": {
@@ -131,8 +131,8 @@
               "number": 41,
               "subgroup": "short_dialogue_2turn",
               "lesson_tag": "B03",
-              "audio_start_sec": 66.69,
-              "audio_end_sec": 82.56,
+              "audio_start_sec": 76.69,
+              "audio_end_sec": 97.56,
               "transcript": "男：奇怪，我刚才扫码付钱，怎么一直显示网络有问题？\n女：这家店在地下一层，手机信号不太好，你连一下店里的免费无线网试试。\n问：请问，男的为什么付不了钱？",
               "question_zh": "请问，男的为什么付不了钱？",
               "options": {
@@ -148,8 +148,8 @@
               "number": 42,
               "subgroup": "short_dialogue_2turn",
               "lesson_tag": "B05",
-              "audio_start_sec": 91.44,
-              "audio_end_sec": 108.4,
+              "audio_start_sec": 106.44,
+              "audio_end_sec": 128.4,
               "transcript": "女：这道菜真香！我平时不太能吃辣，没想到今天吃得停不下来。\n男：因为我提前告诉师傅少放点儿辣椒，多加了一点儿糖，这样更合你的口味。\n问：请问，男的提前让餐厅怎么做了？",
               "question_zh": "请问，男的提前让餐厅怎么做了？",
               "options": {
@@ -165,8 +165,8 @@
               "number": 43,
               "subgroup": "short_dialogue_2turn",
               "lesson_tag": "B06",
-              "audio_start_sec": 117.28,
-              "audio_end_sec": 135.87,
+              "audio_start_sec": 137.28,
+              "audio_end_sec": 160.87,
               "transcript": "男：医生，我这几天老是咳嗽，晚上睡不好觉，需要打针吗？\n女：不用打针，只是普通感冒。我给你开点儿药，按时吃药，这几天多喝热水、早点儿休息就行。\n问：请问，医生给男的什么建议？",
               "question_zh": "请问，医生给男的什么建议？",
               "options": {
@@ -182,8 +182,8 @@
               "number": 44,
               "subgroup": "short_dialogue_2turn",
               "lesson_tag": "B07",
-              "audio_start_sec": 144.75,
-              "audio_end_sec": 161.4,
+              "audio_start_sec": 169.75,
+              "audio_end_sec": 191.4,
               "transcript": "女：小张，明天上午去新公司谈工作的事，你准备得怎么样了？紧张吗？\n男：简历我已经改了三遍，常见的问题也都练习过了，就是担心早高峰路上太堵会迟到。\n问：请问，男的现在最担心什么？",
               "question_zh": "请问，男的现在最担心什么？",
               "options": {
@@ -199,8 +199,8 @@
               "number": 45,
               "subgroup": "short_dialogue_2turn",
               "lesson_tag": "B10",
-              "audio_start_sec": 170.28,
-              "audio_end_sec": 185.86,
+              "audio_start_sec": 200.28,
+              "audio_end_sec": 220.86,
               "transcript": "男：外面风这么大，你还只穿一件薄衣服，不冷吗？\n女：早上出门时太阳还挺暖和的，谁知道下午突然降温了，早知道就多穿一件了。\n问：请问，今天的天气怎么样？",
               "question_zh": "请问，今天的天气怎么样？",
               "options": {
@@ -216,8 +216,8 @@
               "number": 46,
               "subgroup": "medium_dialogue_4turn",
               "lesson_tag": "B04",
-              "audio_start_sec": 194.74,
-              "audio_end_sec": 218.18,
+              "audio_start_sec": 229.74,
+              "audio_end_sec": 258.18,
               "transcript": "女：师傅，请问去火车站南广场大概还要多长时间？\n男：前面路口正在修路，有点儿堵，走这条路起码得四十分钟。\n女：啊，我的火车还有五十分钟就开了，有没有别的路快一点儿？\n男：别着急，我从前面右转走高架桥，二十分钟就能到。\n问：请问，男的打算怎么做？",
               "question_zh": "请问，男的打算怎么做？",
               "options": {
@@ -233,8 +233,8 @@
               "number": 47,
               "subgroup": "medium_dialogue_4turn",
               "lesson_tag": "B08",
-              "audio_start_sec": 227.06,
-              "audio_end_sec": 249.2,
+              "audio_start_sec": 267.06,
+              "audio_end_sec": 294.2,
               "transcript": "男：周末放假你有什么打算？要不要跟我们一起去爬山？\n女：这周每天都在加班，我实在太累了，不想跑那么远。\n男：也是，那就在家好好睡个懒觉，看看电影放松一下吧。\n女：嗯，我打算周六在家休息，周日下午去公园走走、喝杯茶。\n问：请问，女的周末打算做什么？",
               "question_zh": "请问，女的周末打算做什么？",
               "options": {
@@ -250,8 +250,8 @@
               "number": 48,
               "subgroup": "medium_dialogue_4turn",
               "lesson_tag": "B09",
-              "audio_start_sec": 258.08,
-              "audio_end_sec": 282.65,
+              "audio_start_sec": 303.08,
+              "audio_end_sec": 332.65,
               "transcript": "女：你看小李，平时话不多，刚才在会议上发言却特别有条理。\n男：他性格就是这样，比较安静，但做事非常认真细心。\n女：上次我们几个人一起做报告，他一个人把每项数据都检查了两遍。\n男：没错，跟他一起合作，大家心里都特别放心。\n问：请问，他们觉得小李是个什么样的人？",
               "question_zh": "请问，他们觉得小李是个什么样的人？",
               "options": {
@@ -267,8 +267,8 @@
               "number": 49,
               "subgroup": "medium_dialogue_4turn",
               "lesson_tag": "B03",
-              "audio_start_sec": 291.53,
-              "audio_end_sec": 315.51,
+              "audio_start_sec": 341.53,
+              "audio_end_sec": 370.51,
               "transcript": "男：你在网上买的那双运动鞋到了吗？穿着舒服吗？\n女：昨天就送到了，颜色很好看，就是鞋码稍微小了一点儿。\n男：那怎么办？能联系客服换一双大一号的吗？\n女：已经联系好了，而且我买了运费险，退换货不用自己出快递费。\n问：请问，关于那双运动鞋，下面哪个是对的？",
               "question_zh": "请问，关于那双运动鞋，下面哪个是对的？",
               "options": {
@@ -284,8 +284,8 @@
               "number": 50,
               "subgroup": "medium_dialogue_4turn",
               "lesson_tag": "B05",
-              "audio_start_sec": 324.39,
-              "audio_end_sec": 351.12,
+              "audio_start_sec": 379.39,
+              "audio_end_sec": 411.12,
               "transcript": "女：明天晚上同事聚餐，你把餐厅订好了吗？\n男：订好了，就在公司对面那家川菜馆，环境挺安静的。\n女：等等，新来的同事小周好像不能吃辣，川菜馆有清淡一点儿的菜吗？\n男：放心吧，我看了菜单，那里也有不少不辣的家常菜和汤。\n问：请问，女的为什么问有没有清淡的菜？",
               "question_zh": "请问，女的为什么问有没有清淡的菜？",
               "options": {
@@ -301,8 +301,8 @@
               "number": 51,
               "subgroup": "medium_dialogue_4turn",
               "lesson_tag": "B06",
-              "audio_start_sec": 360.0,
-              "audio_end_sec": 384.18,
+              "audio_start_sec": 420.0,
+              "audio_end_sec": 449.18,
               "transcript": "男：你最近气色看起来好多了，是不是换了什么新的护肤品？\n女：哪儿啊，我只是听医生的话，不再吃夜宵、也不喝奶茶了。\n男：真的吗？那你每天晚上几点睡觉？\n女：十一点前一定睡，早上还坚持跑二十分钟，感觉整个人都有精神了。\n问：请问，女的最近为什么气色变好了？",
               "question_zh": "请问，女的最近为什么气色变好了？",
               "options": {
@@ -318,8 +318,8 @@
               "number": 52,
               "subgroup": "medium_dialogue_4turn",
               "lesson_tag": "B01",
-              "audio_start_sec": 393.06,
-              "audio_end_sec": 424.15,
+              "audio_start_sec": 458.06,
+              "audio_end_sec": 494.15,
               "transcript": "女：下个月的汉语演讲比赛，你去参加吗？\n男：还没想好呢，我担心自己上台会忘词，发音也不够好。\n女：别怕，参加比赛能提高汉语水平，而且老师还会帮大家改稿子、练发音。\n男：听你这么说挺有意思的，那我下午就去填表参加。\n问：请问，男的最后决定怎么样？",
               "question_zh": "请问，男的最后决定怎么样？",
               "options": {
@@ -363,8 +363,8 @@
               "number": 53,
               "subgroup": "short_monologue_1q",
               "lesson_tag": "B02",
-              "audio_start_sec": 424.15,
-              "audio_end_sec": 464.95,
+              "audio_start_sec": 494.15,
+              "audio_end_sec": 539.95,
               "transcript": "很多刚毕业的年轻人租房时，最先看的是房租便宜不便宜，但住进去以后才发现，如果离公司太远，每天花在路上的时间太长，人会非常累。所以，选房子时除了看价格，交通是不是方便、周围买东西和吃饭是不是方便，同样很重要。\n问：请问，这段话主要提醒年轻人租房时要注意什么？",
               "question_zh": "请问，这段话主要提醒年轻人租房时要注意什么？",
               "options": {
@@ -380,8 +380,8 @@
               "number": 54,
               "subgroup": "short_monologue_1q",
               "lesson_tag": "B03",
-              "audio_start_sec": 473.83,
-              "audio_end_sec": 499.09,
+              "audio_start_sec": 548.83,
+              "audio_end_sec": 579.09,
               "transcript": "现在很多上班族都喜欢在网上买菜，早上出门前在手机上下单，下班回到家，新鲜的蔬菜和水果就已经送到门口了。这种买菜方式不仅省去了排队的时间，还能随时查看评价，越来越受大家的欢迎。\n问：请问，上班族为什么喜欢在网上买菜？",
               "question_zh": "请问，上班族为什么喜欢在网上买菜？",
               "options": {
@@ -397,8 +397,8 @@
               "number": 55,
               "subgroup": "short_monologue_1q",
               "lesson_tag": "B07",
-              "audio_start_sec": 507.97,
-              "audio_end_sec": 531.03,
+              "audio_start_sec": 587.97,
+              "audio_end_sec": 616.03,
               "transcript": "去新公司找工作之前，提前了解一下这家公司是做什么的、最近有什么新产品，能给公司的人带来很好的印象。回答问题时，不用说得特别快，声音清楚、认真真诚，比背网上的模板更能打动别人。\n问：请问，找工作回答问题时怎样做更好？",
               "question_zh": "请问，找工作回答问题时怎样做更好？",
               "options": {
@@ -414,8 +414,8 @@
               "number": 56,
               "subgroup": "short_monologue_1q",
               "lesson_tag": "B09",
-              "audio_start_sec": 539.91,
-              "audio_end_sec": 564.75,
+              "audio_start_sec": 624.91,
+              "audio_end_sec": 654.75,
               "transcript": "好朋友之间难免也会有想法不同的时候。遇到矛盾时，如果双方都只顾着生气、不肯先开口，小问题往往会变成大误会。其实，只要先停一停，耐心地听听对方的想法，很多事情很快就能说清楚。\n问：请问，朋友之间有矛盾时应该怎么办？",
               "question_zh": "请问，朋友之间有矛盾时应该怎么办？",
               "options": {
@@ -431,8 +431,8 @@
               "number": 57,
               "subgroup": "short_monologue_1q",
               "lesson_tag": "B10",
-              "audio_start_sec": 573.63,
-              "audio_end_sec": 595.84,
+              "audio_start_sec": 663.63,
+              "audio_end_sec": 690.84,
               "transcript": "为了保护环境，现在越来越多的人出门购物时会自己带上环保袋，喝咖啡时也会自带杯子。虽然这些都只是生活中的小习惯，但如果每个人都能坚持下去，每天就能减少很多一次性塑料垃圾。\n问：请问，这段话主要告诉我们什么？",
               "question_zh": "请问，这段话主要告诉我们什么？",
               "options": {
@@ -449,8 +449,8 @@
               "subgroup": "long_passage_multi_q",
               "passage_id": "L_P1",
               "lesson_tag": "B01",
-              "audio_start_sec": 605.22,
-              "audio_end_sec": 652.28,
+              "audio_start_sec": 700.22,
+              "audio_end_sec": 752.28,
               "transcript": "新同学们，欢迎来到图书馆。今天我简单介绍一下借书的要求。本科生每次最多可以借十本书，借期是一个月；如果到期前还没看完，可以在图书馆网站上续借一次，时间也是一个月。同时，一楼大厅有自助借还机，大家不用排队，刷一下校园卡就能很快办好手续。最后提醒一下，二楼和三楼是安静阅读区，请把手机调成静音，不要在里面打电话或吃东西。",
               "question_zh": "本科生每次最多能借几本书？",
               "options": {
@@ -467,8 +467,8 @@
               "subgroup": "long_passage_multi_q",
               "passage_id": "L_P1",
               "lesson_tag": "B01",
-              "audio_start_sec": 605.22,
-              "audio_end_sec": 652.28,
+              "audio_start_sec": 752.28,
+              "audio_end_sec": 757.28,
               "transcript": "新同学们，欢迎来到图书馆。今天我简单介绍一下借书的要求。本科生每次最多可以借十本书，借期是一个月；如果到期前还没看完，可以在图书馆网站上续借一次，时间也是一个月。同时，一楼大厅有自助借还机，大家不用排队，刷一下校园卡就能很快办好手续。最后提醒一下，二楼和三楼是安静阅读区，请把手机调成静音，不要在里面打电话或吃东西。",
               "question_zh": "在二楼和三楼阅读区应该注意什么？",
               "options": {
@@ -485,8 +485,8 @@
               "subgroup": "long_passage_multi_q",
               "passage_id": "L_P2",
               "lesson_tag": "B04",
-              "audio_start_sec": 665.66,
-              "audio_end_sec": 709.83,
+              "audio_start_sec": 770.66,
+              "audio_end_sec": 819.83,
               "transcript": "上周五下班时突然下起了大雨，我没带伞，只能在地铁站门口等雨停。等了快二十分钟，雨一点儿也没有变小的意思。正在我发愁的时候，旁边一位年轻姑娘走过来，笑着问我是不是往北边小区走。听说我们顺路，她就热情地把伞分了一半给我，一直把我送到小区大门口。虽然那天衣服还是淋湿了一点儿，但那位陌生人的热心帮助，让我觉得心里暖暖的。",
               "question_zh": "说话人为什么在地铁站门口等了快二十分钟？",
               "options": {
@@ -503,8 +503,8 @@
               "subgroup": "long_passage_multi_q",
               "passage_id": "L_P2",
               "lesson_tag": "B04",
-              "audio_start_sec": 665.66,
-              "audio_end_sec": 709.83,
+              "audio_start_sec": 819.83,
+              "audio_end_sec": 824.83,
               "transcript": "上周五下班时突然下起了大雨，我没带伞，只能在地铁站门口等雨停。等了快二十分钟，雨一点儿也没有变小的意思。正在我发愁的时候，旁边一位年轻姑娘走过来，笑着问我是不是往北边小区走。听说我们顺路，她就热情地把伞分了一半给我，一直把我送到小区大门口。虽然那天衣服还是淋湿了一点儿，但那位陌生人的热心帮助，让我觉得心里暖暖的。",
               "question_zh": "那位年轻姑娘怎么帮了说话人？",
               "options": {
@@ -521,8 +521,8 @@
               "subgroup": "long_passage_multi_q",
               "passage_id": "L_P3",
               "lesson_tag": "B05",
-              "audio_start_sec": 723.21,
-              "audio_end_sec": 765.08,
+              "audio_start_sec": 838.21,
+              "audio_end_sec": 885.08,
               "transcript": "中国不同地方的饮食习惯差别很大，很多人常用“南甜北咸，东辣西酸”来形容。比如说，南方一些城市做菜喜欢放一点儿糖，吃起来比较清淡微甜；而北方冬天比较冷，大家更喜欢吃口重一点儿、热乎乎的菜。不过，现在交通方便了，不同地方的人来往越来越多，不管在哪个大城市，你几乎都能吃到全国不同地方的特色菜。",
               "question_zh": "南方一些城市做菜通常怎么样？",
               "options": {
@@ -539,8 +539,8 @@
               "subgroup": "long_passage_multi_q",
               "passage_id": "L_P3",
               "lesson_tag": "B05",
-              "audio_start_sec": 723.21,
-              "audio_end_sec": 765.08,
+              "audio_start_sec": 885.08,
+              "audio_end_sec": 890.08,
               "transcript": "中国不同地方的饮食习惯差别很大，很多人常用“南甜北咸，东辣西酸”来形容。比如说，南方一些城市做菜喜欢放一点儿糖，吃起来比较清淡微甜；而北方冬天比较冷，大家更喜欢吃口重一点儿、热乎乎的菜。不过，现在交通方便了，不同地方的人来往越来越多，不管在哪个大城市，你几乎都能吃到全国不同地方的特色菜。",
               "question_zh": "为什么现在在大城市能吃到很多地方的特色菜？",
               "options": {
@@ -557,8 +557,8 @@
               "subgroup": "long_passage_multi_q",
               "passage_id": "L_P4",
               "lesson_tag": "B06",
-              "audio_start_sec": 778.46,
-              "audio_end_sec": 818.15,
+              "audio_start_sec": 903.46,
+              "audio_end_sec": 948.15,
               "transcript": "现代人每天看电脑和手机的时间越来越长，很多年轻人都觉得眼睛干涩、脖子发酸。健康专家建议，每工作四十五分钟，最好站起来活动五分钟，看看窗外的绿色植物，让眼睛休息一下。平时在办公室里，也要注意坐姿，电脑屏幕不要放得太低。晚上睡前半小时尽量别再刷手机，这样晚上能睡得香得多。",
               "question_zh": "专家建议每工作四十五分钟应该怎么做？",
               "options": {
@@ -575,8 +575,8 @@
               "subgroup": "long_passage_multi_q",
               "passage_id": "L_P4",
               "lesson_tag": "B06",
-              "audio_start_sec": 778.46,
-              "audio_end_sec": 818.15,
+              "audio_start_sec": 948.15,
+              "audio_end_sec": 953.15,
               "transcript": "现代人每天看电脑和手机的时间越来越长，很多年轻人都觉得眼睛干涩、脖子发酸。健康专家建议，每工作四十五分钟，最好站起来活动五分钟，看看窗外的绿色植物，让眼睛休息一下。平时在办公室里，也要注意坐姿，电脑屏幕不要放得太低。晚上睡前半小时尽量别再刷手机，这样晚上能睡得香得多。",
               "question_zh": "怎样做能让晚上睡得更香？",
               "options": {
@@ -593,8 +593,8 @@
               "subgroup": "long_passage_multi_q",
               "passage_id": "L_P5",
               "lesson_tag": "B08",
-              "audio_start_sec": 831.53,
-              "audio_end_sec": 879.25,
+              "audio_start_sec": 966.53,
+              "audio_end_sec": 1019.25,
               "transcript": "以前大家出去旅游，总是喜欢把行程排得满满的，一天要去五六个景点，结果玩完回来比上班还累。最近两年，“慢旅游”开始流行起来。很多人不再急着去热门景点打卡拍照，而是喜欢在老街上随便走走，找一家安静的茶馆坐一下午，或者去当地的菜市场逛一逛。对他们来说，旅游重要的不是去了多少地方，而是真正放松心情，感受当地人的日常生活。",
               "question_zh": "以前大家旅游为什么回来后觉得很累？",
               "options": {
@@ -611,8 +611,8 @@
               "subgroup": "long_passage_multi_q",
               "passage_id": "L_P5",
               "lesson_tag": "B08",
-              "audio_start_sec": 831.53,
-              "audio_end_sec": 879.25,
+              "audio_start_sec": 1019.25,
+              "audio_end_sec": 1024.25,
               "transcript": "以前大家出去旅游，总是喜欢把行程排得满满的，一天要去五六个景点，结果玩完回来比上班还累。最近两年，“慢旅游”开始流行起来。很多人不再急着去热门景点打卡拍照，而是喜欢在老街上随便走走，找一家安静的茶馆坐一下午，或者去当地的菜市场逛一逛。对他们来说，旅游重要的不是去了多少地方，而是真正放松心情，感受当地人的日常生活。",
               "question_zh": "喜欢“慢旅游”的人更看重什么？",
               "options": {
@@ -629,8 +629,8 @@
               "subgroup": "long_passage_multi_q",
               "passage_id": "L_P6",
               "lesson_tag": "B07",
-              "audio_start_sec": 892.63,
-              "audio_end_sec": 952.1,
+              "audio_start_sec": 1037.63,
+              "audio_end_sec": 1102.1,
               "transcript": "王明大学毕业后，在一家网络公司做市场调查。刚开始工作时，他觉得压力特别大，因为每天要处理很多表格，还要给客户打电话做访问，经常被别人拒绝。有一次，他连着打了十几个电话都没成，心里非常难过，甚至想过辞职。后来，经理看出了他的难处，主动找他聊了一次，教他先了解客户的需要，再耐心沟通，不要一上来就推销。王明按照经理的方法试了一个月，不仅工作越做越顺，还交到了不少朋友。现在他已经成了公司里业绩最好的员工之一。",
               "question_zh": "王明刚工作时为什么觉得压力大？",
               "options": {
@@ -647,8 +647,8 @@
               "subgroup": "long_passage_multi_q",
               "passage_id": "L_P6",
               "lesson_tag": "B07",
-              "audio_start_sec": 892.63,
-              "audio_end_sec": 952.1,
+              "audio_start_sec": 1102.1,
+              "audio_end_sec": 1107.1,
               "transcript": "王明大学毕业后，在一家网络公司做市场调查。刚开始工作时，他觉得压力特别大，因为每天要处理很多表格，还要给客户打电话做访问，经常被别人拒绝。有一次，他连着打了十几个电话都没成，心里非常难过，甚至想过辞职。后来，经理看出了他的难处，主动找他聊了一次，教他先了解客户的需要，再耐心沟通，不要一上来就推销。王明按照经理的方法试了一个月，不仅工作越做越顺，还交到了不少朋友。现在他已经成了公司里业绩最好的员工之一。",
               "question_zh": "经理给了王明什么帮助？",
               "options": {
@@ -665,8 +665,8 @@
               "subgroup": "long_passage_multi_q",
               "passage_id": "L_P6",
               "lesson_tag": "B07",
-              "audio_start_sec": 892.63,
-              "audio_end_sec": 952.1,
+              "audio_start_sec": 1112.1,
+              "audio_end_sec": 1117.1,
               "transcript": "王明大学毕业后，在一家网络公司做市场调查。刚开始工作时，他觉得压力特别大，因为每天要处理很多表格，还要给客户打电话做访问，经常被别人拒绝。有一次，他连着打了十几个电话都没成，心里非常难过，甚至想过辞职。后来，经理看出了他的难处，主动找他聊了一次，教他先了解客户的需要，再耐心沟通，不要一上来就推销。王明按照经理的方法试了一个月，不仅工作越做越顺，还交到了不少朋友。现在他已经成了公司里业绩最好的员工之一。",
               "question_zh": "王明现在的工作情况怎么样？",
               "options": {
@@ -681,7 +681,7 @@
           ]
         }
       ],
-      "audio_duration_seconds": 973.0
+      "audio_duration_seconds": 1133.0
     },
     "reading": {
       "id": "reading",
