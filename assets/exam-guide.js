@@ -7,10 +7,10 @@
     { id: 'overview', chip: 'Toàn cảnh', focus: null,
       title: 'Toàn cảnh phòng thi',
       body: 'Đây là giao diện lúc làm bài, toàn tiếng Trung như đi thi thật. Thứ tự thi: Đọc hiểu 30 phút, Viết 25 phút, Nghe hiểu 20 phút ở cuối vì audio nghe là giọng AI. Tổng 70 câu, 75 phút.' },
-    { id: 'topbar', chip: 'Thanh trên', focus: '.gd-top',
+    { id: 'topbar', chip: 'Thanh trên', focus: '.gd-clock', zoomCap: 3.4, pad: 14,
       title: 'Thanh trên và đồng hồ 剩余时间',
       body: 'Góc phải trên là tên thí sinh và 剩余时间, số đỏ là thời gian còn lại của phần đang làm. Hết giờ, hệ thống tự chuyển sang phần tiếp theo.' },
-    { id: 'submit', chip: 'Nộp bài 交卷', focus: '.gd-submit', layer: 'dialog',
+    { id: 'submit', chip: 'Nộp bài 交卷', focus: '.gd-dialog', layer: 'dialog', pad: 16,
       title: 'Nút đỏ 交卷 là nộp bài',
       body: 'Ấn 交卷 sẽ hiện hộp thoại 确认提交试卷 hỏi xác nhận, kèm số câu chưa làm. Ấn 确认提交 là nộp thật, nộp rồi không sửa được nữa. Chưa chắc thì ấn 取消 để quay lại làm tiếp.' },
     { id: 'toc', chip: 'Mục lục câu', focus: '.gd-toc',
@@ -29,8 +29,8 @@
       title: '上一题 và 下一题',
       body: 'Thanh dưới cố định suốt lúc thi: 答题卡, vị trí câu hiện tại, ☆ 标记, 上一题 là câu trước, 下一题 là câu sau. Câu cuối của phần sẽ hiện nút chuyển sang phần tiếp theo.' },
     { id: 'lock', chip: 'Khóa phần', focus: '.gd-toc-lock',
-      title: 'Hết giờ là khóa phần trước',
-      body: 'Mỗi phần tính giờ riêng. Hết giờ hoặc đã chuyển phần thì phần trước bị khóa mờ, không quay lại sửa được, giống thi thật. Vì vậy hãy soát phiếu trả lời trước khi chuyển phần.' },
+      title: 'Khóa phần, không quay lại được',
+      body: 'Mỗi phần tính giờ riêng. Phần đang làm thì mở, phần đã qua bị khóa mờ không quay lại sửa được, phần sắp tới cũng mờ vì chưa mở, như hai phần Viết và Nghe trong hình. Hết giờ hệ thống tự chuyển phần, vì vậy hãy soát phiếu trả lời trước khi chuyển.' },
     { id: 'listening', chip: 'Phần Nghe', focus: '.gd-listen', layer: 'listen',
       title: 'Phần Nghe phát một lần',
       body: 'Vào phần Nghe, băng tự phát một lần duy nhất, không tua, không tạm dừng, màn hình tự chuyển câu theo băng. Cứ trả lời và đánh dấu sao bình thường, băng không bị gián đoạn.' },
@@ -104,7 +104,8 @@
           '</div>' +
           '<div class="gd-listen" data-layer="listen" hidden>' +
             '<div class="gd-listen-bar"><span class="gd-listen-ico">▶</span><span class="gd-listen-track"><i></i></span><span>听力录音只播放一次</span></div>' +
-            '<p>第39题：请听对话，回答问题。</p>' +
+             '<p>第39题：请听对话，回答问题。</p>' +
+            '<div class="gd-listen-opts"><span>A. 先在手机上挂失</span><span>B. 马上去二楼找老师</span><span>C. 回宿舍再找一找</span><span>D. 先去银行取现金</span></div>' +
           '</div>' +
           '<div class="gd-review" data-layer="review" hidden>' +
             '<div class="gd-review-head">答题结果 · 成绩报告</div>' +
@@ -124,7 +125,7 @@
         '<div class="gd-sheetpop-head"><span>答题卡</span><span>关闭</span></div>' +
         '<div class="gd-sheetpop-sec">一、阅读 <small>已答 3 / 32</small></div>' +
         '<div class="gd-sheetpop-grid">' + sheetCells() + '</div>' +
-        '<div class="gd-legend"><span><i class="gd-dot is-done"></i>已答</span><span><i class="gd-dot"></i>未答</span><span><i class="gd-dot is-flag"></i>标记</span></div>' +
+         '<div class="gd-legend"><span><i class="gd-dot"></i>未答</span><span><i class="gd-dot is-done"></i>已答</span><span><i class="gd-dot is-flag"></i>标记</span></div>' +
       '</div>' +
       '<div class="gd-dialog" data-layer="dialog" hidden>' +
         '<div class="gd-dialog-title">确认提交试卷？</div>' +
@@ -193,6 +194,7 @@
   function open() {
     if (!overlay) build();
     overlay.hidden = false;
+    document.body.classList.add('gd-open');
     document.body.style.overflow = 'hidden';
     go(0);
     if (!reduced) start(); else stop();
@@ -204,6 +206,7 @@
   function close() {
     stop();
     if (overlay) overlay.hidden = true;
+    document.body.classList.remove('gd-open');
     document.body.style.overflow = '';
   }
 
@@ -239,6 +242,13 @@
     overlay.querySelectorAll('[data-layer]').forEach(function (el) {
       el.hidden = el.getAttribute('data-layer') !== s.layer;
     });
+    var listening = s.id === 'listening';
+    var mock = overlay.querySelector('.gd-mock');
+    mock.classList.toggle('is-listening', listening);
+    overlay.querySelector('.gd-pos').textContent = listening ? '第 39 题 / 共 70 题' : '第 1 题 / 共 70 题';
+    overlay.querySelector('.gd-top-sec').textContent = listening ? '三、听力' : '一、阅读';
+    overlay.querySelector('.gd-banner').textContent = listening ? '三、听力' : '一、阅读';
+    overlay.querySelector('.gd-clock').innerHTML = listening ? '剩余时间 <b>19:42</b>' : '剩余时间 <b>28:57</b>';
     applyZoom(true);
   }
 
@@ -260,8 +270,8 @@
         var x = 0, y = 0, node = el;
         while (node && node !== mock) { x += node.offsetLeft; y += node.offsetTop; node = node.offsetParent; }
         var w = el.offsetWidth, h = el.offsetHeight;
-        var pad = 26;
-        scale = Math.min(vw / (w + pad * 2), vh / (h + pad * 2), base * 2.6);
+        var pad = s.pad || 26;
+        scale = Math.min(vw / (w + pad * 2), vh / (h + pad * 2), base * (s.zoomCap || 2.6));
         scale = Math.max(scale, base);
         tx = vw / 2 - (x + w / 2) * scale;
         ty = vh / 2 - (y + h / 2) * scale;
@@ -269,6 +279,15 @@
         ty = Math.min(0, Math.max(vh - H * scale, ty));
         if (W * scale <= vw) tx = (vw - W * scale) / 2;
         if (H * scale <= vh) ty = (vh - H * scale) / 2;
+        /* bảo đảm vùng nổi hiện trọn trong khung, kể cả hộp thoại sát mép */
+        if (w * scale <= vw - 16) {
+          if (x * scale + tx < 8) tx = 8 - x * scale;
+          if ((x + w) * scale + tx > vw - 8) tx = vw - 8 - (x + w) * scale;
+        }
+        if (h * scale <= vh - 16) {
+          if (y * scale + ty < 8) ty = 8 - y * scale;
+          if ((y + h) * scale + ty > vh - 8) ty = vh - 8 - (y + h) * scale;
+        }
         ring.hidden = false;
         ring.style.left = (x - 6) + 'px';
         ring.style.top = (y - 6) + 'px';
