@@ -1,1742 +1,1742 @@
 {
-  "exam_meta": {
-    "id": "hsk4-v3-thuong-mock-02",
-    "title": "中文水平考试 HSK 3.0（四级上·第1-10课）全真模拟试卷（二）",
-    "title_vi": "Đề thi mô phỏng HSK 4 (Phiên bản 3.0), Phạm vi HSK4 Thượng (Bài 1–10) · Đề 2",
-    "hsk_version": "3.0",
-    "level": 4,
-    "scope": "HSK4 Thượng (Bài 1–10)",
-    "total_questions": 70,
-    "active_questions": 70,
-    "pending_questions": 0,
-    "total_duration_minutes": 85,
-    "active_duration_minutes": 77.7,
-    "section_order_note": "Thứ tự thi: Đọc hiểu, Viết, cuối cùng Nghe hiểu (câu 39–70). Phần Nghe phát một lần, không tua lại.",
-    "sections_overview": [
+ "exam_meta": {
+  "id": "hsk4-v3-thuong-mock-02",
+  "title": "中文水平考试 HSK 3.0（四级上·第1-10课）全真模拟试卷（二）",
+  "title_vi": "Đề thi mô phỏng HSK 4 (Phiên bản 3.0), Phạm vi HSK4 Thượng (Bài 1–10) · Đề 2",
+  "hsk_version": "3.0",
+  "level": 4,
+  "scope": "HSK4 Thượng (Bài 1–10)",
+  "total_questions": 70,
+  "active_questions": 70,
+  "pending_questions": 0,
+  "total_duration_minutes": 85,
+  "active_duration_minutes": 78.7,
+  "section_order_note": "Thứ tự thi: Đọc hiểu, Viết, cuối cùng Nghe hiểu (câu 39–70). Phần Nghe phát một lần, không tua lại.",
+  "sections_overview": [
+   {
+    "id": "reading",
+    "order": 1,
+    "name_zh": "一、阅读",
+    "name_vi": "Phần I: Đọc hiểu",
+    "question_range": [
+     1,
+     32
+    ],
+    "question_count": 32,
+    "duration_minutes": 30,
+    "status": "active"
+   },
+   {
+    "id": "writing",
+    "order": 2,
+    "name_zh": "二、写作",
+    "name_vi": "Phần II: Viết",
+    "question_range": [
+     33,
+     38
+    ],
+    "question_count": 6,
+    "duration_minutes": 25,
+    "status": "active"
+   },
+   {
+    "id": "listening",
+    "order": 3,
+    "name_zh": "三、听力",
+    "name_vi": "Phần III: Nghe hiểu",
+    "question_range": [
+     39,
+     70
+    ],
+    "question_count": 32,
+    "duration_minutes": 23.7,
+    "status": "active"
+   }
+  ]
+ },
+ "sections": {
+  "reading": {
+   "id": "reading",
+   "title_zh": "一、阅读",
+   "title_vi": "Phần I: Đọc hiểu (32 câu · 30 phút)",
+   "question_range": [
+    1,
+    32
+   ],
+   "duration_minutes": 30,
+   "parts": [
+    {
+     "part_number": 1,
+     "title_zh": "第一部分",
+     "instruction_zh": "第1-10题：选词填空。",
+     "instruction_vi": "Câu 1–10: Chọn từ thích hợp điền vào chỗ trống.",
+     "groups": [
       {
-        "id": "reading",
-        "order": 1,
-        "name_zh": "一、阅读",
-        "name_vi": "Phần I: Đọc hiểu",
-        "question_range": [
-          1,
-          32
-        ],
-        "question_count": 32,
-        "duration_minutes": 30,
-        "status": "active"
-      },
-      {
-        "id": "writing",
-        "order": 2,
-        "name_zh": "二、写作",
-        "name_vi": "Phần II: Viết",
-        "question_range": [
-          33,
-          38
-        ],
-        "question_count": 6,
-        "duration_minutes": 25,
-        "status": "active"
-      },
-      {
-        "id": "listening",
-        "order": 3,
-        "name_zh": "三、听力",
-        "name_vi": "Phần III: Nghe hiểu",
-        "question_range": [
-          39,
-          70
-        ],
-        "question_count": 32,
-        "duration_minutes": 22.7,
-        "status": "active"
-      }
-    ]
-  },
-  "sections": {
-    "reading": {
-      "id": "reading",
-      "title_zh": "一、阅读",
-      "title_vi": "Phần I: Đọc hiểu (32 câu · 30 phút)",
-      "question_range": [
+       "group_id": "reading-p1-g1",
+       "question_range": [
         1,
+        5
+       ],
+       "instruction_zh": "第1-5题：选词填空。",
+       "word_bank": [
+        {
+         "key": "A",
+         "word": "适应",
+         "pinyin": "shìyìng"
+        },
+        {
+         "key": "B",
+         "word": "顺便",
+         "pinyin": "shùnbiàn"
+        },
+        {
+         "key": "C",
+         "word": "耐心",
+         "pinyin": "nàixīn"
+        },
+        {
+         "key": "D",
+         "word": "寄",
+         "pinyin": "jì"
+        },
+        {
+         "key": "E",
+         "word": "积累",
+         "pinyin": "jīlěi"
+        },
+        {
+         "key": "F",
+         "word": "引起",
+         "pinyin": "yǐnqǐ"
+        }
+       ],
+       "example": {
+        "prompt": "你去超市买东西的时候，能不能（ B ）帮我买一瓶牛奶？",
+        "answer": "B"
+       },
+       "questions": [
+        {
+         "number": 1,
+         "type": "fill_in_blank_sentence",
+         "prompt": "刚到新城市生活时，他花了一个月才慢慢（   ）这里的气候和饮食。",
+         "answer": "A",
+         "source_lessons": [
+          "B01",
+          "B10"
+         ],
+         "explanation_zh": "“适应气候和饮食”意为习惯并适合新环境的天气与食物，符合语境。",
+         "explanation_vi": "Khi mới đến thành phố mới, phải mất một tháng mới dần thích nghi (适应, Bài 1) với khí hậu và ăn uống."
+        },
+        {
+         "number": 2,
+         "type": "fill_in_blank_sentence",
+         "prompt": "妈妈给我买了两件厚衣服，打算明天找快递（   ）到我的学校。",
+         "answer": "D",
+         "source_lessons": [
+          "B03",
+          "B10"
+         ],
+         "explanation_zh": "通过快递把东西发到别处，用动词“寄”。",
+         "explanation_vi": "Mẹ định ngày mai gửi (寄, Bài 3) hai chiếc áo dày qua chuyển phát nhanh đến trường."
+        },
+        {
+         "number": 3,
+         "type": "fill_in_blank_sentence",
+         "prompt": "刚参加工作时工资不高没关系，最重要的是多学习，慢慢（   ）经验。",
+         "answer": "E",
+         "source_lessons": [
+          "B02",
+          "B07"
+         ],
+         "explanation_zh": "“积累经验”是固定搭配，意为一点点增加工作经验。",
+         "explanation_vi": "Cụm cố định 积累经验 (tích lũy kinh nghiệm, Bài 7)."
+        },
+        {
+         "number": 4,
+         "type": "fill_in_blank_sentence",
+         "prompt": "教小朋友学写汉字需要很（   ），不能因为他们写得慢就着急。",
+         "answer": "C",
+         "source_lessons": [
+          "B09"
+         ],
+         "explanation_zh": "教小朋友写字不能着急，说明需要“耐心”。",
+         "explanation_vi": "Dạy trẻ nhỏ viết chữ Hán không được nóng vội, cần sự kiên nhẫn (耐心, Bài 9)."
+        },
+        {
+         "number": 5,
+         "type": "fill_in_blank_sentence",
+         "prompt": "不同地方的方言差别很大，有时候听不懂很容易（   ）误会。",
+         "answer": "F",
+         "source_lessons": [
+          "B10"
+         ],
+         "explanation_zh": "“引起误会”是常见搭配，表示导致别人理解错误。",
+         "explanation_vi": "Cụm cố định 引起误会 (gây ra hiểu lầm, Bài 10)."
+        }
+       ]
+      },
+      {
+       "group_id": "reading-p1-g2",
+       "question_range": [
+        6,
+        10
+       ],
+       "instruction_zh": "第6-10题：选词填空。",
+       "word_bank": [
+        {
+         "key": "A",
+         "word": "客气",
+         "pinyin": "kèqi"
+        },
+        {
+         "key": "B",
+         "word": "联系",
+         "pinyin": "liánxì"
+        },
+        {
+         "key": "C",
+         "word": "签证",
+         "pinyin": "qiānzhèng"
+        },
+        {
+         "key": "D",
+         "word": "值得",
+         "pinyin": "zhídé"
+        },
+        {
+         "key": "E",
+         "word": "收拾",
+         "pinyin": "shōushi"
+        },
+        {
+         "key": "F",
+         "word": "专门",
+         "pinyin": "zhuānmén"
+        }
+       ],
+       "example": {
+        "dialogue": [
+         {
+          "speaker": "A",
+          "text": "今天太感谢你帮我把行李提上楼了！"
+         },
+         {
+          "speaker": "B",
+          "text": "别（ A ），邻居之间互相帮助是应该的。"
+         }
+        ],
+        "answer": "A"
+       },
+       "questions": [
+        {
+         "number": 6,
+         "type": "fill_in_blank_dialogue",
+         "dialogue": [
+          {
+           "speaker": "A",
+           "text": "你下个月去中国留学，护照和（   ）都办好了吗？"
+          },
+          {
+           "speaker": "B",
+           "text": "办好了，下周一就可以买机票出发了。"
+          }
+         ],
+         "answer": "C",
+         "source_lessons": [
+          "B01"
+         ],
+         "explanation_zh": "出国留学需要办理护照和“签证”，与“办好”搭配。",
+         "explanation_vi": "Đi Trung Quốc du học cần làm xong hộ chiếu và thị thực/visa (签证, Bài 1)."
+        },
+        {
+         "number": 7,
+         "type": "fill_in_blank_dialogue",
+         "dialogue": [
+          {
+           "speaker": "A",
+           "text": "明天房东要来看房子，我们是不是得把客厅和厨房（   ）一下？"
+          },
+          {
+           "speaker": "B",
+           "text": "对，现在就开始吧，半个小时就能弄干净。"
+          }
+         ],
+         "answer": "E",
+         "source_lessons": [
+          "B02"
+         ],
+         "explanation_zh": "后文说“弄干净”，前面应填整理、打扫意思的“收拾”。",
+         "explanation_vi": "Chủ nhà sắp đến xem nhà nên cần dọn dẹp (收拾, Bài 2) phòng khách và bếp cho sạch."
+        },
+        {
+         "number": 8,
+         "type": "fill_in_blank_dialogue",
+         "dialogue": [
+          {
+           "speaker": "A",
+           "text": "桌子上这道水煮鱼好香啊，是你自己做的吗？"
+          },
+          {
+           "speaker": "B",
+           "text": "是啊，知道你爱吃辣，我今天（   ）为你做的。"
+          }
+         ],
+         "answer": "F",
+         "source_lessons": [
+          "B05"
+         ],
+         "explanation_zh": "“专门为你做的”表示特意为某人准备，符合语境。",
+         "explanation_vi": "Biết bạn thích ăn cay nên hôm nay đặc biệt/chuyên tâm (专门, Bài 5) nấu cho bạn."
+        },
+        {
+         "number": 9,
+         "type": "fill_in_blank_dialogue",
+         "dialogue": [
+          {
+           "speaker": "A",
+           "text": "我把你的手机号码记下来了，以后有什么事就给你打电话。"
+          },
+          {
+           "speaker": "B",
+           "text": "好，遇到任何困难都可以及时跟我（   ）。"
+          }
+         ],
+         "answer": "B",
+         "source_lessons": [
+          "B01",
+          "B04",
+          "B07"
+         ],
+         "explanation_zh": "“跟我联系”意为通过电话或信息找我，与前句记号码呼应。",
+         "explanation_vi": "Gặp bất kỳ khó khăn nào đều có thể kịp thời liên hệ (联系, Bài 4 & 7) với tôi."
+        },
+        {
+         "number": 10,
+         "type": "fill_in_blank_dialogue",
+         "dialogue": [
+          {
+           "speaker": "A",
+           "text": "虽然去长城要坐两个小时的车，但是上面的风景太美了！"
+          },
+          {
+           "speaker": "B",
+           "text": "是啊，累一点儿也（   ），下次我还想去。"
+          }
+         ],
+         "answer": "D",
+         "source_lessons": [
+          "B08"
+         ],
+         "explanation_zh": "风景很美，所以虽然累也“值得”（付出有回报）。",
+         "explanation_vi": "Phong cảnh trên Trường Thành quá đẹp nên dù hơi mệt cũng rất xứng đáng (值得, Bài 8)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "part_number": 2,
+     "title_zh": "第二部分",
+     "instruction_zh": "第11-25题：请选出正确答案。",
+     "instruction_vi": "Câu 11–25: Đọc đoạn văn và chọn đáp án đúng.",
+     "groups": [
+      {
+       "group_id": "reading-p2-single",
+       "question_range": [
+        11,
+        18
+       ],
+       "instruction_zh": "第11-18题：请选出正确答案。",
+       "questions": [
+        {
+         "number": 11,
+         "type": "single_passage_mcq",
+         "passage": "新学期开始了，外国留学生入学时需要带上护照、签证和入学通知书等证件材料。办好学生证以后，学校会安排两周的试听时间，学生可以先听课，再根据自己的兴趣在网上选课。",
+         "question": "外国留学生办好学生证后，接下来可以做什么？",
+         "options": [
+          {
+           "key": "A",
+           "text": "直接申请奖学金"
+          },
+          {
+           "key": "B",
+           "text": "先试听课程再选课"
+          },
+          {
+           "key": "C",
+           "text": "马上去食堂工作"
+          },
+          {
+           "key": "D",
+           "text": "回国换新的护照"
+          }
+         ],
+         "answer": "B",
+         "source_lessons": [
+          "B01"
+         ],
+         "explanation_zh": "文中指出办好学生证后“先听课，再根据自己的兴趣在网上选课”，故B正确。",
+         "explanation_vi": "Sau khi làm xong thẻ sinh viên, trường xếp 2 tuần học thử (试听) rồi mới chọn môn trên mạng (选课)."
+        },
+        {
+         "number": 12,
+         "type": "single_passage_mcq",
+         "passage": "白家月最近租到了一套很理想的房子。房间不仅很大、很亮，而且小区里到处种着花和树，周围十分安静。虽然房子离市中心有点儿远，不过离地铁站很近，平时去学校非常方便。",
+         "question": "关于白家月租的这套房子，可以知道什么？",
+         "options": [
+          {
+           "key": "A",
+           "text": "房东住在同一层楼"
+          },
+          {
+           "key": "B",
+           "text": "在市中心最热闹的地方"
+          },
+          {
+           "key": "C",
+           "text": "房间很亮且交通方便"
+          },
+          {
+           "key": "D",
+           "text": "小区里没有花和树"
+          }
+         ],
+         "answer": "C",
+         "source_lessons": [
+          "B02",
+          "B03",
+          "B08"
+         ],
+         "explanation_zh": "文中提到房间“很大、很亮”且“离地铁站很近，平时去学校非常方便”，故C正确。",
+         "explanation_vi": "Phòng vừa lớn vừa sáng sủa (很亮), lại gần ga tàu điện ngầm nên đi lại rất tiện (交通方便)."
+        },
+        {
+         "number": 13,
+         "type": "single_passage_mcq",
+         "passage": "刚来北京的人常常觉得这个城市太大，不太熟悉路。其实，北京很多地方的路都是正南正北、正东正西的，只要记清楚方向，或者用手机地图查看一下，很容易就能找到目的地。",
+         "question": "在北京找路其实不太难，因为：",
+         "options": [
+          {
+           "key": "A",
+           "text": "这里的路大多正南正北、正东正西"
+          },
+          {
+           "key": "B",
+           "text": "每个十字路口都有同学帮忙"
+          },
+          {
+           "key": "C",
+           "text": "北京的城市面积非常小"
+          },
+          {
+           "key": "D",
+           "text": "出门不需要看任何方向"
+          }
+         ],
+         "answer": "A",
+         "source_lessons": [
+          "B02",
+          "B03"
+         ],
+         "explanation_zh": "文中说明北京很多路“都是正南正北、正东正西的”，因此记清楚方向就很好找，故A正确。",
+         "explanation_vi": "Đường phố Bắc Kinh đa phần theo hướng chính nam chính bắc, chính đông chính tây nên dễ tìm đường."
+        },
+        {
+         "number": 14,
+         "type": "single_passage_mcq",
+         "passage": "昨天陈天中在地铁站准备买票时，突然发现手机没有信号，原来是忘了交电话费。他没带现金，心里很着急。还好旁边一位热心的路人帮他买了票，陈天中非常感谢，还记下了对方的联系方式，准备把钱还给他。",
+         "question": "陈天中昨天在地铁站为什么买不了票？",
+         "options": [
+          {
+           "key": "A",
+           "text": "地铁站已经关门了"
+          },
+          {
+           "key": "B",
+           "text": "他忘了带身份证"
+          },
+          {
+           "key": "C",
+           "text": "手机没信号又没带现金"
+          },
+          {
+           "key": "D",
+           "text": "路人把他的票拿走了"
+          }
+         ],
+         "answer": "C",
+         "source_lessons": [
+          "B03",
+          "B04",
+          "B09"
+         ],
+         "explanation_zh": "文中提到他忘了交电话费导致“手机没有信号”，而且“没带现金”，所以买不了票，故C正确。",
+         "explanation_vi": "Trần Thiên Trung quên đóng tiền điện thoại nên mất sóng (没信号), lại không mang tiền mặt (没带现金)."
+        },
+        {
+         "number": 15,
+         "type": "single_passage_mcq",
+         "passage": "很多外国朋友第一次看到水煮鱼时，觉得上面一层都是油，看起来像“油煮鱼”。其实，这道菜是先用水把鱼煮熟，最后才倒上辣椒油，只有最上面那一层是油。吃起来辣是辣，但是非常好吃。",
+         "question": "关于水煮鱼，下面哪一项是对的？",
+         "options": [
+          {
+           "key": "A",
+           "text": "整碗菜全都是用油煮的"
+          },
+          {
+           "key": "B",
+           "text": "先用水煮熟鱼，最后倒辣椒油"
+          },
+          {
+           "key": "C",
+           "text": "这道菜一点儿也不辣"
+          },
+          {
+           "key": "D",
+           "text": "外国朋友都不敢吃鱼"
+          }
+         ],
+         "answer": "B",
+         "source_lessons": [
+          "B03",
+          "B05"
+         ],
+         "explanation_zh": "文中明确指出水煮鱼“是先用水把鱼煮熟，最后才倒上辣椒油”，故B正确。",
+         "explanation_vi": "Món cá luộc cay thực tế luộc chín cá bằng nước trước, cuối cùng mới rưới dầu ớt lên trên (先用水把鱼煮熟，最后才倒上辣椒油)."
+        },
+        {
+         "number": 16,
+         "type": "single_passage_mcq",
+         "passage": "第一次在中国的大医院看病，可能会觉得过程有点儿复杂。一般要先在大厅填表，写上姓名、性别、国籍和地址等信息，然后排队挂号。看完医生以后，再去收费的地方交费、拿药，如果有朋友陪着翻译，就会顺利得多。",
+         "question": "第一次去中国的大医院看病，一般要先做什么？",
+         "options": [
+          {
+           "key": "A",
+           "text": "直接去药房拿药"
+          },
+          {
+           "key": "B",
+           "text": "填表并排队挂号"
+          },
+          {
+           "key": "C",
+           "text": "先交买药的钱"
+          },
+          {
+           "key": "D",
+           "text": "给护士做翻译"
+          }
+         ],
+         "answer": "B",
+         "source_lessons": [
+          "B02",
+          "B04",
+          "B06"
+         ],
+         "explanation_zh": "文中第二句明确说明看病流程第一步是“先在大厅填表……然后排队挂号”，故B正确。",
+         "explanation_vi": "Quy trình khám bệnh trước tiên là điền biểu mẫu tại sảnh rồi xếp hàng đăng ký khám (填表并排队挂号)."
+        },
+        {
+         "number": 17,
+         "type": "single_passage_mcq",
+         "passage": "经理安排小杨下周去上海出差三天，采访当地客户对新产品的看法。既然出差时间不长，小杨决定提前把问题写好，再跟客户约好见面时间，这样既省时间，也便于获得更有用的信息。",
+         "question": "小杨提前写好采访问题并约好时间，是为了：",
+         "options": [
+          {
+           "key": "A",
+           "text": "可以早点儿去上海游玩"
+          },
+          {
+           "key": "B",
+           "text": "在短时间内获得更多有用信息"
+          },
+          {
+           "key": "C",
+           "text": "让经理陪他一起出差"
+          },
+          {
+           "key": "D",
+           "text": "少采访几个当地客户"
+          }
+         ],
+         "answer": "B",
+         "source_lessons": [
+          "B01",
+          "B02",
+          "B04",
+          "B07"
+         ],
+         "explanation_zh": "文中最后指出这样做“既省时间，也便于获得更有用的信息”，故B正确。",
+         "explanation_vi": "Thời gian công tác ngắn nên Tiểu Dương chuẩn bị trước để tiết kiệm thời gian và thu thập được nhiều thông tin hữu ích hơn."
+        },
+        {
+         "number": 18,
+         "type": "single_passage_mcq",
+         "passage": "很多人以为，美好的爱情只需要浪漫和礼物。实际上，两个人一起过日子，更重要的是学会经营感情。在生活中，多关心对方的感受，遇到问题时相互尊重、耐心交流，感情才能越来越深。",
+         "question": "这段话认为，让感情越来越深最重要的是：",
+         "options": [
+          {
+           "key": "A",
+           "text": "每天都送巧克力和鲜花"
+          },
+          {
+           "key": "B",
+           "text": "从来不要说出自己想法"
+          },
+          {
+           "key": "C",
+           "text": "相互尊重并关心对方感受"
+          },
+          {
+           "key": "D",
+           "text": "找一个性格一模一样的人"
+          }
+         ],
+         "answer": "C",
+         "source_lessons": [
+          "B01",
+          "B05",
+          "B08",
+          "B09"
+         ],
+         "explanation_zh": "文中最后一句强调“多关心对方的感受，遇到问题时相互尊重、耐心交流，感情才能越来越深”，故C正确。",
+         "explanation_vi": "Đoạn văn nhấn mạnh chìa khóa giúp tình cảm sâu đậm là quan tâm cảm nhận của đối phương, tôn trọng và kiên nhẫn trao đổi."
+        }
+       ]
+      },
+      {
+       "group_id": "reading-p2-multi",
+       "question_range": [
+        19,
+        25
+       ],
+       "instruction_zh": "第19-25题：请选出正确答案。",
+       "passages": [
+        {
+         "passage_id": "reading-p2-m1",
+         "question_range": [
+          19,
+          20
+         ],
+         "passage": "早上很多上班的人时间很紧张，常常没来得及在家吃早饭就出门了。现在，不少地铁站附近都有卖早餐的小店，乘客出门前或者下地铁后，可以很快买到热包子、牛奶和鸡蛋等食物，非常方便。有的地铁站里还卖漂亮的鲜花，下班回家时顺便买一点儿，能让一天的辛苦减轻不少，心情变得十分愉快。",
+         "source_lessons": [
+          "B01",
+          "B04",
+          "B05",
+          "B08"
+         ],
+         "questions": [
+          {
+           "number": 19,
+           "type": "multi_passage_mcq",
+           "question": "为什么很多乘客喜欢在地铁站附近买早餐？",
+           "options": [
+            {
+             "key": "A",
+             "text": "地铁站的早餐都是免费的"
+            },
+            {
+             "key": "B",
+             "text": "早上时间紧，在地铁站买很方便"
+            },
+            {
+             "key": "C",
+             "text": "家里平常不买牛奶和鸡蛋"
+            },
+            {
+             "key": "D",
+             "text": "地铁站里的座位特别多"
+            }
+           ],
+           "answer": "B",
+           "explanation_zh": "文中说明早上上班的人时间紧张、没来得及在家吃早饭，在地铁站附近买早餐“非常方便”，故B正确。",
+           "explanation_vi": "Buổi sáng thời gian gấp, nhiều người chưa kịp ăn ở nhà nên mua ở gần ga tàu điện ngầm rất tiện."
+          },
+          {
+           "number": 20,
+           "type": "multi_passage_mcq",
+           "question": "下班时顺便在地铁站买鲜花能怎么样？",
+           "options": [
+            {
+             "key": "A",
+             "text": "可以省下很多钱"
+            },
+            {
+             "key": "B",
+             "text": "能让心情变得愉快"
+            },
+            {
+             "key": "C",
+             "text": "可以认识更多乘客"
+            },
+            {
+             "key": "D",
+             "text": "能让回家速度更快"
+            }
+           ],
+           "answer": "B",
+           "explanation_zh": "文中最后提到买鲜花“能让一天的辛苦减轻不少，心情变得十分愉快”，故B正确。",
+           "explanation_vi": "Tiện đường mua hoa tươi giúp giảm bớt mệt mỏi cả ngày và khiến tâm trạng vui vẻ hơn (心情变得十分愉快)."
+          }
+         ]
+        },
+        {
+         "passage_id": "reading-p2-m2",
+         "question_range": [
+          21,
+          22
+         ],
+         "passage": "北京是中国的首都，这里不仅有很多有名的历史景点，比如故宫、长城，而且市区里的交通也十分方便。游客可以乘坐地铁或者公交车，很快到达很多景点。不过，如果想去郊区爬长城，最好早上早点儿出发，因为周末人特别多；同时，晴天外出时别忘了戴帽子，还要多带点儿水。",
+         "source_lessons": [
+          "B02",
+          "B03",
+          "B08"
+         ],
+         "questions": [
+          {
+           "number": 21,
+           "type": "multi_passage_mcq",
+           "question": "在北京市区参观景点，怎么出行比较方便？",
+           "options": [
+            {
+             "key": "A",
+             "text": "骑电动车去郊区"
+            },
+            {
+             "key": "B",
+             "text": "乘坐地铁或公交车"
+            },
+            {
+             "key": "C",
+             "text": "每天走路去每个景点"
+            },
+            {
+             "key": "D",
+             "text": "必须提前买一辆车"
+            }
+           ],
+           "answer": "B",
+           "explanation_zh": "文中明确说“游客可以乘坐地铁或者公交车，很快到达很多景点”，故B正确。",
+           "explanation_vi": "Giao thông nội đô Bắc Kinh rất tiện, du khách có thể đi tàu điện ngầm hoặc xe buýt (乘坐地铁或者公交车)."
+          },
+          {
+           "number": 22,
+           "type": "multi_passage_mcq",
+           "question": "关于周末去爬长城，这段话建议大家：",
+           "options": [
+            {
+             "key": "A",
+             "text": "晚上再去，风景更美"
+            },
+            {
+             "key": "B",
+             "text": "早上早点儿出发并带帽子和水"
+            },
+            {
+             "key": "C",
+             "text": "不要在晴天出去游玩"
+            },
+            {
+             "key": "D",
+             "text": "到了长城再买厚衣服"
+            }
+           ],
+           "answer": "B",
+           "explanation_zh": "文中建议去爬长城“最好早上早点儿出发……晴天外出时别忘了戴帽子，还要多带点儿水”，故B正确。",
+           "explanation_vi": "Đoạn văn khuyên cuối tuần đi Trường Thành nên đi sớm, trời nắng nhớ đội mũ và mang thêm nước."
+          }
+         ]
+        },
+        {
+         "passage_id": "reading-p2-m3",
+         "question_range": [
+          23,
+          25
+         ],
+         "passage": "中国地方很大，不同地方的方言差别较大。有时候，南方人和北方人用方言聊天，很容易引起误会。因此，现在不管在学校还是在公司，大家一般都使用普通话交流，这样不仅能说清楚自己的意思，也方便了不同地方的人互相了解。此外，大家在日常生活中也越来越重视环保。很多学校和小区再次开展了“绿色生活”活动，提醒大家拒绝浪费、节约资源，并把每天的垃圾做好分类。",
+         "source_lessons": [
+          "B01",
+          "B03",
+          "B04",
+          "B05",
+          "B08",
+          "B10"
+         ],
+         "questions": [
+          {
+           "number": 23,
+           "type": "multi_passage_mcq",
+           "question": "在学校和公司大家一般用普通话交流，主要是为了：",
+           "options": [
+            {
+             "key": "A",
+             "text": "减少误会，方便互相了解"
+            },
+            {
+             "key": "B",
+             "text": "学会更多地方的方言"
+            },
+            {
+             "key": "C",
+             "text": "让说话的速度变得更快"
+            },
+            {
+             "key": "D",
+             "text": "参加学校的中文比赛"
+            }
+           ],
+           "answer": "A",
+           "explanation_zh": "前文说方言容易引起误会，用普通话“不仅能说清楚自己的意思，也方便了不同地方的人互相了解”，故A正确。",
+           "explanation_vi": "Dùng tiếng phổ thông giúp diễn đạt rõ ràng, giảm hiểu lầm và thuận tiện cho người các vùng hiểu nhau."
+          },
+          {
+           "number": 24,
+           "type": "multi_passage_mcq",
+           "question": "下面哪一项属于“绿色生活”活动提醒大家注意的内容？",
+           "options": [
+            {
+             "key": "A",
+             "text": "每天多买新衣服和食物"
+            },
+            {
+             "key": "B",
+             "text": "拒绝浪费，做好垃圾分类"
+            },
+            {
+             "key": "C",
+             "text": "出门尽量不要乘坐公交车"
+            },
+            {
+             "key": "D",
+             "text": "冬天把空调温度开到最高"
+            }
+           ],
+           "answer": "B",
+           "explanation_zh": "文中最后一句明确提到“提醒大家拒绝浪费、节约资源，并把每天的垃圾做好分类”，故B正确。",
+           "explanation_vi": "Hoạt động 'Sống xanh' nhắc nhở từ chối lãng phí, tiết kiệm tài nguyên và phân loại rác hằng ngày."
+          },
+          {
+           "number": 25,
+           "type": "multi_passage_mcq",
+           "question": "这段话主要谈了哪两个方面的内容？",
+           "options": [
+            {
+             "key": "A",
+             "text": "气候差别和冬天旅游"
+            },
+            {
+             "key": "B",
+             "text": "租房价格和工作压力"
+            },
+            {
+             "key": "C",
+             "text": "语言交流和绿色环保生活"
+            },
+            {
+             "key": "D",
+             "text": "饮食习惯和医院看病"
+            }
+           ],
+           "answer": "C",
+           "explanation_zh": "前半段讲方言与普通话交流，后半段讲“绿色生活”环保活动，故C全面准确。",
+           "explanation_vi": "Nửa đầu nói về giao tiếp bằng tiếng phổ thông/phương ngữ, nửa sau nói về hoạt động sống xanh bảo vệ môi trường."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "part_number": 3,
+     "title_zh": "第三部分",
+     "instruction_zh": "第26-32题：请选出正确答案。",
+     "instruction_vi": "Câu 26–32: Chọn câu thích hợp điền vào chỗ trống trong đoạn văn.",
+     "passages": [
+      {
+       "passage_id": "reading-p3-1",
+       "question_range": [
+        26,
+        28
+       ],
+       "instruction_zh": "第26-28题：请选出正确答案。",
+       "passage_with_blanks": "冬天来了，气温变化很快，人很容易感冒。前几天小刘开始发烧、咳嗽，__(26)__。朋友提醒他不要一直加班熬夜，__(27)__。于是他赶快去医院做了检查，医生给他开了药，__(28)__。按医生的话休息了两天，他的身体很快就舒服多了。",
+       "options": [
+        {
+         "key": "A",
+         "text": "否则病可能会越来越严重"
+        },
+        {
+         "key": "B",
+         "text": "并让他按时吃药、多喝热水"
+        },
+        {
+         "key": "C",
+         "text": "晚上甚至咳得睡不着觉"
+        }
+       ],
+       "source_lessons": [
+        "B02",
+        "B03",
+        "B06",
+        "B08",
+        "B10"
+       ],
+       "questions": [
+        {
+         "number": 26,
+         "type": "sentence_insertion",
+         "answer": "C",
+         "explanation_zh": "前文说小刘“开始发烧、咳嗽”，C项用“甚至”进一步描写咳嗽的严重程度，衔接紧密。",
+         "explanation_vi": "Nối tiếp triệu chứng sốt và ho, phương án C dùng 甚至 (thậm chí, Bài 3) nhấn mạnh mức độ nặng: tối ho đến không ngủ được."
+        },
+        {
+         "number": 27,
+         "type": "sentence_insertion",
+         "answer": "A",
+         "explanation_zh": "前文朋友提醒“不要一直加班熬夜”，A项用“否则”引出不听劝告的后果——“病可能会越来越严重”。",
+         "explanation_vi": "Cấu trúc ……，否则…… (nếu không thì…, Bài 8) nêu hậu quả nếu vẫn tiếp tục tăng ca thức khuya."
+        },
+        {
+         "number": 28,
+         "type": "sentence_insertion",
+         "answer": "B",
+         "explanation_zh": "前文说“医生给他开了药”，B项用“并”补充医生的嘱咐“按时吃药、多喝热水”，引出后文“按医生的话休息”。",
+         "explanation_vi": "Liên từ 并 (Bài 2) nối hành động kê đơn thuốc với lời dặn uống thuốc đúng giờ, uống nhiều nước nóng."
+        }
+       ]
+      },
+      {
+       "passage_id": "reading-p3-2",
+       "question_range": [
+        29,
         32
-      ],
-      "duration_minutes": 30,
-      "parts": [
+       ],
+       "instruction_zh": "第29-32题：请选出正确答案。",
+       "passage_with_blanks": "刚上大学的时候，我一个人来到新的城市读本科，心里既开心又紧张。__(29)__，在一次学校举办的交流活动中，我认识了同专业的小陈。他性格特别阳光，做事情也很负责，__(30)__。我们不仅经常一起去图书馆复习、去食堂吃饭，__(31)__。正是因为有了这样一位好朋友，__(32)__，也让我觉得非常幸运。",
+       "options": [
         {
-          "part_number": 1,
-          "title_zh": "第一部分",
-          "instruction_zh": "第1-10题：选词填空。",
-          "instruction_vi": "Câu 1–10: Chọn từ thích hợp điền vào chỗ trống.",
-          "groups": [
-            {
-              "group_id": "reading-p1-g1",
-              "question_range": [
-                1,
-                5
-              ],
-              "instruction_zh": "第1-5题：选词填空。",
-              "word_bank": [
-                {
-                  "key": "A",
-                  "word": "适应",
-                  "pinyin": "shìyìng"
-                },
-                {
-                  "key": "B",
-                  "word": "顺便",
-                  "pinyin": "shùnbiàn"
-                },
-                {
-                  "key": "C",
-                  "word": "耐心",
-                  "pinyin": "nàixīn"
-                },
-                {
-                  "key": "D",
-                  "word": "寄",
-                  "pinyin": "jì"
-                },
-                {
-                  "key": "E",
-                  "word": "积累",
-                  "pinyin": "jīlěi"
-                },
-                {
-                  "key": "F",
-                  "word": "引起",
-                  "pinyin": "yǐnqǐ"
-                }
-              ],
-              "example": {
-                "prompt": "你去超市买东西的时候，能不能（ B ）帮我买一瓶牛奶？",
-                "answer": "B"
-              },
-              "questions": [
-                {
-                  "number": 1,
-                  "type": "fill_in_blank_sentence",
-                  "prompt": "刚到新城市生活时，他花了一个月才慢慢（   ）这里的气候和饮食。",
-                  "answer": "A",
-                  "source_lessons": [
-                    "B01",
-                    "B10"
-                  ],
-                  "explanation_zh": "“适应气候和饮食”意为习惯并适合新环境的天气与食物，符合语境。",
-                  "explanation_vi": "Khi mới đến thành phố mới, phải mất một tháng mới dần thích nghi (适应, Bài 1) với khí hậu và ăn uống."
-                },
-                {
-                  "number": 2,
-                  "type": "fill_in_blank_sentence",
-                  "prompt": "妈妈给我买了两件厚衣服，打算明天找快递（   ）到我的学校。",
-                  "answer": "D",
-                  "source_lessons": [
-                    "B03",
-                    "B10"
-                  ],
-                  "explanation_zh": "通过快递把东西发到别处，用动词“寄”。",
-                  "explanation_vi": "Mẹ định ngày mai gửi (寄, Bài 3) hai chiếc áo dày qua chuyển phát nhanh đến trường."
-                },
-                {
-                  "number": 3,
-                  "type": "fill_in_blank_sentence",
-                  "prompt": "刚参加工作时工资不高没关系，最重要的是多学习，慢慢（   ）经验。",
-                  "answer": "E",
-                  "source_lessons": [
-                    "B02",
-                    "B07"
-                  ],
-                  "explanation_zh": "“积累经验”是固定搭配，意为一点点增加工作经验。",
-                  "explanation_vi": "Cụm cố định 积累经验 (tích lũy kinh nghiệm, Bài 7)."
-                },
-                {
-                  "number": 4,
-                  "type": "fill_in_blank_sentence",
-                  "prompt": "教小朋友学写汉字需要很（   ），不能因为他们写得慢就着急。",
-                  "answer": "C",
-                  "source_lessons": [
-                    "B09"
-                  ],
-                  "explanation_zh": "教小朋友写字不能着急，说明需要“耐心”。",
-                  "explanation_vi": "Dạy trẻ nhỏ viết chữ Hán không được nóng vội, cần sự kiên nhẫn (耐心, Bài 9)."
-                },
-                {
-                  "number": 5,
-                  "type": "fill_in_blank_sentence",
-                  "prompt": "不同地方的方言差别很大，有时候听不懂很容易（   ）误会。",
-                  "answer": "F",
-                  "source_lessons": [
-                    "B10"
-                  ],
-                  "explanation_zh": "“引起误会”是常见搭配，表示导致别人理解错误。",
-                  "explanation_vi": "Cụm cố định 引起误会 (gây ra hiểu lầm, Bài 10)."
-                }
-              ]
-            },
-            {
-              "group_id": "reading-p1-g2",
-              "question_range": [
-                6,
-                10
-              ],
-              "instruction_zh": "第6-10题：选词填空。",
-              "word_bank": [
-                {
-                  "key": "A",
-                  "word": "客气",
-                  "pinyin": "kèqi"
-                },
-                {
-                  "key": "B",
-                  "word": "联系",
-                  "pinyin": "liánxì"
-                },
-                {
-                  "key": "C",
-                  "word": "签证",
-                  "pinyin": "qiānzhèng"
-                },
-                {
-                  "key": "D",
-                  "word": "值得",
-                  "pinyin": "zhídé"
-                },
-                {
-                  "key": "E",
-                  "word": "收拾",
-                  "pinyin": "shōushi"
-                },
-                {
-                  "key": "F",
-                  "word": "专门",
-                  "pinyin": "zhuānmén"
-                }
-              ],
-              "example": {
-                "dialogue": [
-                  {
-                    "speaker": "A",
-                    "text": "今天太感谢你帮我把行李提上楼了！"
-                  },
-                  {
-                    "speaker": "B",
-                    "text": "别（ A ），邻居之间互相帮助是应该的。"
-                  }
-                ],
-                "answer": "A"
-              },
-              "questions": [
-                {
-                  "number": 6,
-                  "type": "fill_in_blank_dialogue",
-                  "dialogue": [
-                    {
-                      "speaker": "A",
-                      "text": "你下个月去中国留学，护照和（   ）都办好了吗？"
-                    },
-                    {
-                      "speaker": "B",
-                      "text": "办好了，下周一就可以买机票出发了。"
-                    }
-                  ],
-                  "answer": "C",
-                  "source_lessons": [
-                    "B01"
-                  ],
-                  "explanation_zh": "出国留学需要办理护照和“签证”，与“办好”搭配。",
-                  "explanation_vi": "Đi Trung Quốc du học cần làm xong hộ chiếu và thị thực/visa (签证, Bài 1)."
-                },
-                {
-                  "number": 7,
-                  "type": "fill_in_blank_dialogue",
-                  "dialogue": [
-                    {
-                      "speaker": "A",
-                      "text": "明天房东要来看房子，我们是不是得把客厅和厨房（   ）一下？"
-                    },
-                    {
-                      "speaker": "B",
-                      "text": "对，现在就开始吧，半个小时就能弄干净。"
-                    }
-                  ],
-                  "answer": "E",
-                  "source_lessons": [
-                    "B02"
-                  ],
-                  "explanation_zh": "后文说“弄干净”，前面应填整理、打扫意思的“收拾”。",
-                  "explanation_vi": "Chủ nhà sắp đến xem nhà nên cần dọn dẹp (收拾, Bài 2) phòng khách và bếp cho sạch."
-                },
-                {
-                  "number": 8,
-                  "type": "fill_in_blank_dialogue",
-                  "dialogue": [
-                    {
-                      "speaker": "A",
-                      "text": "桌子上这道水煮鱼好香啊，是你自己做的吗？"
-                    },
-                    {
-                      "speaker": "B",
-                      "text": "是啊，知道你爱吃辣，我今天（   ）为你做的。"
-                    }
-                  ],
-                  "answer": "F",
-                  "source_lessons": [
-                    "B05"
-                  ],
-                  "explanation_zh": "“专门为你做的”表示特意为某人准备，符合语境。",
-                  "explanation_vi": "Biết bạn thích ăn cay nên hôm nay đặc biệt/chuyên tâm (专门, Bài 5) nấu cho bạn."
-                },
-                {
-                  "number": 9,
-                  "type": "fill_in_blank_dialogue",
-                  "dialogue": [
-                    {
-                      "speaker": "A",
-                      "text": "我把你的手机号码记下来了，以后有什么事就给你打电话。"
-                    },
-                    {
-                      "speaker": "B",
-                      "text": "好，遇到任何困难都可以及时跟我（   ）。"
-                    }
-                  ],
-                  "answer": "B",
-                  "source_lessons": [
-                    "B01",
-                    "B04",
-                    "B07"
-                  ],
-                  "explanation_zh": "“跟我联系”意为通过电话或信息找我，与前句记号码呼应。",
-                  "explanation_vi": "Gặp bất kỳ khó khăn nào đều có thể kịp thời liên hệ (联系, Bài 4 & 7) với tôi."
-                },
-                {
-                  "number": 10,
-                  "type": "fill_in_blank_dialogue",
-                  "dialogue": [
-                    {
-                      "speaker": "A",
-                      "text": "虽然去长城要坐两个小时的车，但是上面的风景太美了！"
-                    },
-                    {
-                      "speaker": "B",
-                      "text": "是啊，累一点儿也（   ），下次我还想去。"
-                    }
-                  ],
-                  "answer": "D",
-                  "source_lessons": [
-                    "B08"
-                  ],
-                  "explanation_zh": "风景很美，所以虽然累也“值得”（付出有回报）。",
-                  "explanation_vi": "Phong cảnh trên Trường Thành quá đẹp nên dù hơi mệt cũng rất xứng đáng (值得, Bài 8)."
-                }
-              ]
-            }
-          ]
+         "key": "A",
+         "text": "还会在周末一起去郊区游玩"
         },
         {
-          "part_number": 2,
-          "title_zh": "第二部分",
-          "instruction_zh": "第11-25题：请选出正确答案。",
-          "instruction_vi": "Câu 11–25: Đọc đoạn văn và chọn đáp án đúng.",
-          "groups": [
-            {
-              "group_id": "reading-p2-single",
-              "question_range": [
-                11,
-                18
-              ],
-              "instruction_zh": "第11-18题：请选出正确答案。",
-              "questions": [
-                {
-                  "number": 11,
-                  "type": "single_passage_mcq",
-                  "passage": "新学期开始了，外国留学生入学时需要带上护照、签证和入学通知书等证件材料。办好学生证以后，学校会安排两周的试听时间，学生可以先听课，再根据自己的兴趣在网上选课。",
-                  "question": "外国留学生办好学生证后，接下来可以做什么？",
-                  "options": [
-                    {
-                      "key": "A",
-                      "text": "直接申请奖学金"
-                    },
-                    {
-                      "key": "B",
-                      "text": "先试听课程再选课"
-                    },
-                    {
-                      "key": "C",
-                      "text": "马上去食堂工作"
-                    },
-                    {
-                      "key": "D",
-                      "text": "回国换新的护照"
-                    }
-                  ],
-                  "answer": "B",
-                  "source_lessons": [
-                    "B01"
-                  ],
-                  "explanation_zh": "文中指出办好学生证后“先听课，再根据自己的兴趣在网上选课”，故B正确。",
-                  "explanation_vi": "Sau khi làm xong thẻ sinh viên, trường xếp 2 tuần học thử (试听) rồi mới chọn môn trên mạng (选课)."
-                },
-                {
-                  "number": 12,
-                  "type": "single_passage_mcq",
-                  "passage": "白家月最近租到了一套很理想的房子。房间不仅很大、很亮，而且小区里到处种着花和树，周围十分安静。虽然房子离市中心有点儿远，不过离地铁站很近，平时去学校非常方便。",
-                  "question": "关于白家月租的这套房子，可以知道什么？",
-                  "options": [
-                    {
-                      "key": "A",
-                      "text": "房东住在同一层楼"
-                    },
-                    {
-                      "key": "B",
-                      "text": "在市中心最热闹的地方"
-                    },
-                    {
-                      "key": "C",
-                      "text": "房间很亮且交通方便"
-                    },
-                    {
-                      "key": "D",
-                      "text": "小区里没有花和树"
-                    }
-                  ],
-                  "answer": "C",
-                  "source_lessons": [
-                    "B02",
-                    "B03",
-                    "B08"
-                  ],
-                  "explanation_zh": "文中提到房间“很大、很亮”且“离地铁站很近，平时去学校非常方便”，故C正确。",
-                  "explanation_vi": "Phòng vừa lớn vừa sáng sủa (很亮), lại gần ga tàu điện ngầm nên đi lại rất tiện (交通方便)."
-                },
-                {
-                  "number": 13,
-                  "type": "single_passage_mcq",
-                  "passage": "刚来北京的人常常觉得这个城市太大，不太熟悉路。其实，北京很多地方的路都是正南正北、正东正西的，只要记清楚方向，或者用手机地图查看一下，很容易就能找到目的地。",
-                  "question": "在北京找路其实不太难，因为：",
-                  "options": [
-                    {
-                      "key": "A",
-                      "text": "这里的路大多正南正北、正东正西"
-                    },
-                    {
-                      "key": "B",
-                      "text": "每个十字路口都有同学帮忙"
-                    },
-                    {
-                      "key": "C",
-                      "text": "北京的城市面积非常小"
-                    },
-                    {
-                      "key": "D",
-                      "text": "出门不需要看任何方向"
-                    }
-                  ],
-                  "answer": "A",
-                  "source_lessons": [
-                    "B02",
-                    "B03"
-                  ],
-                  "explanation_zh": "文中说明北京很多路“都是正南正北、正东正西的”，因此记清楚方向就很好找，故A正确。",
-                  "explanation_vi": "Đường phố Bắc Kinh đa phần theo hướng chính nam chính bắc, chính đông chính tây nên dễ tìm đường."
-                },
-                {
-                  "number": 14,
-                  "type": "single_passage_mcq",
-                  "passage": "昨天陈天中在地铁站准备买票时，突然发现手机没有信号，原来是忘了交电话费。他没带现金，心里很着急。还好旁边一位热心的路人帮他买了票，陈天中非常感谢，还记下了对方的联系方式，准备把钱还给他。",
-                  "question": "陈天中昨天在地铁站为什么买不了票？",
-                  "options": [
-                    {
-                      "key": "A",
-                      "text": "地铁站已经关门了"
-                    },
-                    {
-                      "key": "B",
-                      "text": "他忘了带身份证"
-                    },
-                    {
-                      "key": "C",
-                      "text": "手机没信号又没带现金"
-                    },
-                    {
-                      "key": "D",
-                      "text": "路人把他的票拿走了"
-                    }
-                  ],
-                  "answer": "C",
-                  "source_lessons": [
-                    "B03",
-                    "B04",
-                    "B09"
-                  ],
-                  "explanation_zh": "文中提到他忘了交电话费导致“手机没有信号”，而且“没带现金”，所以买不了票，故C正确。",
-                  "explanation_vi": "Trần Thiên Trung quên đóng tiền điện thoại nên mất sóng (没信号), lại không mang tiền mặt (没带现金)."
-                },
-                {
-                  "number": 15,
-                  "type": "single_passage_mcq",
-                  "passage": "很多外国朋友第一次看到水煮鱼时，觉得上面一层都是油，看起来像“油煮鱼”。其实，这道菜是先用水把鱼煮熟，最后才倒上辣椒油，只有最上面那一层是油。吃起来辣是辣，但是非常好吃。",
-                  "question": "关于水煮鱼，下面哪一项是对的？",
-                  "options": [
-                    {
-                      "key": "A",
-                      "text": "整碗菜全都是用油煮的"
-                    },
-                    {
-                      "key": "B",
-                      "text": "先用水煮熟鱼，最后倒辣椒油"
-                    },
-                    {
-                      "key": "C",
-                      "text": "这道菜一点儿也不辣"
-                    },
-                    {
-                      "key": "D",
-                      "text": "外国朋友都不敢吃鱼"
-                    }
-                  ],
-                  "answer": "B",
-                  "source_lessons": [
-                    "B03",
-                    "B05"
-                  ],
-                  "explanation_zh": "文中明确指出水煮鱼“是先用水把鱼煮熟，最后才倒上辣椒油”，故B正确。",
-                  "explanation_vi": "Món cá luộc cay thực tế luộc chín cá bằng nước trước, cuối cùng mới rưới dầu ớt lên trên (先用水把鱼煮熟，最后才倒上辣椒油)."
-                },
-                {
-                  "number": 16,
-                  "type": "single_passage_mcq",
-                  "passage": "第一次在中国的大医院看病，可能会觉得过程有点儿复杂。一般要先在大厅填表，写上姓名、性别、国籍和地址等信息，然后排队挂号。看完医生以后，再去收费的地方交费、拿药，如果有朋友陪着翻译，就会顺利得多。",
-                  "question": "第一次去中国的大医院看病，一般要先做什么？",
-                  "options": [
-                    {
-                      "key": "A",
-                      "text": "直接去药房拿药"
-                    },
-                    {
-                      "key": "B",
-                      "text": "填表并排队挂号"
-                    },
-                    {
-                      "key": "C",
-                      "text": "先交买药的钱"
-                    },
-                    {
-                      "key": "D",
-                      "text": "给护士做翻译"
-                    }
-                  ],
-                  "answer": "B",
-                  "source_lessons": [
-                    "B02",
-                    "B04",
-                    "B06"
-                  ],
-                  "explanation_zh": "文中第二句明确说明看病流程第一步是“先在大厅填表……然后排队挂号”，故B正确。",
-                  "explanation_vi": "Quy trình khám bệnh trước tiên là điền biểu mẫu tại sảnh rồi xếp hàng đăng ký khám (填表并排队挂号)."
-                },
-                {
-                  "number": 17,
-                  "type": "single_passage_mcq",
-                  "passage": "经理安排小杨下周去上海出差三天，采访当地客户对新产品的看法。既然出差时间不长，小杨决定提前把问题写好，再跟客户约好见面时间，这样既省时间，也便于获得更有用的信息。",
-                  "question": "小杨提前写好采访问题并约好时间，是为了：",
-                  "options": [
-                    {
-                      "key": "A",
-                      "text": "可以早点儿去上海游玩"
-                    },
-                    {
-                      "key": "B",
-                      "text": "在短时间内获得更多有用信息"
-                    },
-                    {
-                      "key": "C",
-                      "text": "让经理陪他一起出差"
-                    },
-                    {
-                      "key": "D",
-                      "text": "少采访几个当地客户"
-                    }
-                  ],
-                  "answer": "B",
-                  "source_lessons": [
-                    "B01",
-                    "B02",
-                    "B04",
-                    "B07"
-                  ],
-                  "explanation_zh": "文中最后指出这样做“既省时间，也便于获得更有用的信息”，故B正确。",
-                  "explanation_vi": "Thời gian công tác ngắn nên Tiểu Dương chuẩn bị trước để tiết kiệm thời gian và thu thập được nhiều thông tin hữu ích hơn."
-                },
-                {
-                  "number": 18,
-                  "type": "single_passage_mcq",
-                  "passage": "很多人以为，美好的爱情只需要浪漫和礼物。实际上，两个人一起过日子，更重要的是学会经营感情。在生活中，多关心对方的感受，遇到问题时相互尊重、耐心交流，感情才能越来越深。",
-                  "question": "这段话认为，让感情越来越深最重要的是：",
-                  "options": [
-                    {
-                      "key": "A",
-                      "text": "每天都送巧克力和鲜花"
-                    },
-                    {
-                      "key": "B",
-                      "text": "从来不要说出自己想法"
-                    },
-                    {
-                      "key": "C",
-                      "text": "相互尊重并关心对方感受"
-                    },
-                    {
-                      "key": "D",
-                      "text": "找一个性格一模一样的人"
-                    }
-                  ],
-                  "answer": "C",
-                  "source_lessons": [
-                    "B01",
-                    "B05",
-                    "B08",
-                    "B09"
-                  ],
-                  "explanation_zh": "文中最后一句强调“多关心对方的感受，遇到问题时相互尊重、耐心交流，感情才能越来越深”，故C正确。",
-                  "explanation_vi": "Đoạn văn nhấn mạnh chìa khóa giúp tình cảm sâu đậm là quan tâm cảm nhận của đối phương, tôn trọng và kiên nhẫn trao đổi."
-                }
-              ]
-            },
-            {
-              "group_id": "reading-p2-multi",
-              "question_range": [
-                19,
-                25
-              ],
-              "instruction_zh": "第19-25题：请选出正确答案。",
-              "passages": [
-                {
-                  "passage_id": "reading-p2-m1",
-                  "question_range": [
-                    19,
-                    20
-                  ],
-                  "passage": "早上很多上班的人时间很紧张，常常没来得及在家吃早饭就出门了。现在，不少地铁站附近都有卖早餐的小店，乘客出门前或者下地铁后，可以很快买到热包子、牛奶和鸡蛋等食物，非常方便。有的地铁站里还卖漂亮的鲜花，下班回家时顺便买一点儿，能让一天的辛苦减轻不少，心情变得十分愉快。",
-                  "source_lessons": [
-                    "B01",
-                    "B04",
-                    "B05",
-                    "B08"
-                  ],
-                  "questions": [
-                    {
-                      "number": 19,
-                      "type": "multi_passage_mcq",
-                      "question": "为什么很多乘客喜欢在地铁站附近买早餐？",
-                      "options": [
-                        {
-                          "key": "A",
-                          "text": "地铁站的早餐都是免费的"
-                        },
-                        {
-                          "key": "B",
-                          "text": "早上时间紧，在地铁站买很方便"
-                        },
-                        {
-                          "key": "C",
-                          "text": "家里平常不买牛奶和鸡蛋"
-                        },
-                        {
-                          "key": "D",
-                          "text": "地铁站里的座位特别多"
-                        }
-                      ],
-                      "answer": "B",
-                      "explanation_zh": "文中说明早上上班的人时间紧张、没来得及在家吃早饭，在地铁站附近买早餐“非常方便”，故B正确。",
-                      "explanation_vi": "Buổi sáng thời gian gấp, nhiều người chưa kịp ăn ở nhà nên mua ở gần ga tàu điện ngầm rất tiện."
-                    },
-                    {
-                      "number": 20,
-                      "type": "multi_passage_mcq",
-                      "question": "下班时顺便在地铁站买鲜花能怎么样？",
-                      "options": [
-                        {
-                          "key": "A",
-                          "text": "可以省下很多钱"
-                        },
-                        {
-                          "key": "B",
-                          "text": "能让心情变得愉快"
-                        },
-                        {
-                          "key": "C",
-                          "text": "可以认识更多乘客"
-                        },
-                        {
-                          "key": "D",
-                          "text": "能让回家速度更快"
-                        }
-                      ],
-                      "answer": "B",
-                      "explanation_zh": "文中最后提到买鲜花“能让一天的辛苦减轻不少，心情变得十分愉快”，故B正确。",
-                      "explanation_vi": "Tiện đường mua hoa tươi giúp giảm bớt mệt mỏi cả ngày và khiến tâm trạng vui vẻ hơn (心情变得十分愉快)."
-                    }
-                  ]
-                },
-                {
-                  "passage_id": "reading-p2-m2",
-                  "question_range": [
-                    21,
-                    22
-                  ],
-                  "passage": "北京是中国的首都，这里不仅有很多有名的历史景点，比如故宫、长城，而且市区里的交通也十分方便。游客可以乘坐地铁或者公交车，很快到达很多景点。不过，如果想去郊区爬长城，最好早上早点儿出发，因为周末人特别多；同时，晴天外出时别忘了戴帽子，还要多带点儿水。",
-                  "source_lessons": [
-                    "B02",
-                    "B03",
-                    "B08"
-                  ],
-                  "questions": [
-                    {
-                      "number": 21,
-                      "type": "multi_passage_mcq",
-                      "question": "在北京市区参观景点，怎么出行比较方便？",
-                      "options": [
-                        {
-                          "key": "A",
-                          "text": "骑电动车去郊区"
-                        },
-                        {
-                          "key": "B",
-                          "text": "乘坐地铁或公交车"
-                        },
-                        {
-                          "key": "C",
-                          "text": "每天走路去每个景点"
-                        },
-                        {
-                          "key": "D",
-                          "text": "必须提前买一辆车"
-                        }
-                      ],
-                      "answer": "B",
-                      "explanation_zh": "文中明确说“游客可以乘坐地铁或者公交车，很快到达很多景点”，故B正确。",
-                      "explanation_vi": "Giao thông nội đô Bắc Kinh rất tiện, du khách có thể đi tàu điện ngầm hoặc xe buýt (乘坐地铁或者公交车)."
-                    },
-                    {
-                      "number": 22,
-                      "type": "multi_passage_mcq",
-                      "question": "关于周末去爬长城，这段话建议大家：",
-                      "options": [
-                        {
-                          "key": "A",
-                          "text": "晚上再去，风景更美"
-                        },
-                        {
-                          "key": "B",
-                          "text": "早上早点儿出发并带帽子和水"
-                        },
-                        {
-                          "key": "C",
-                          "text": "不要在晴天出去游玩"
-                        },
-                        {
-                          "key": "D",
-                          "text": "到了长城再买厚衣服"
-                        }
-                      ],
-                      "answer": "B",
-                      "explanation_zh": "文中建议去爬长城“最好早上早点儿出发……晴天外出时别忘了戴帽子，还要多带点儿水”，故B正确。",
-                      "explanation_vi": "Đoạn văn khuyên cuối tuần đi Trường Thành nên đi sớm, trời nắng nhớ đội mũ và mang thêm nước."
-                    }
-                  ]
-                },
-                {
-                  "passage_id": "reading-p2-m3",
-                  "question_range": [
-                    23,
-                    25
-                  ],
-                  "passage": "中国地方很大，不同地方的方言差别较大。有时候，南方人和北方人用方言聊天，很容易引起误会。因此，现在不管在学校还是在公司，大家一般都使用普通话交流，这样不仅能说清楚自己的意思，也方便了不同地方的人互相了解。此外，大家在日常生活中也越来越重视环保。很多学校和小区再次开展了“绿色生活”活动，提醒大家拒绝浪费、节约资源，并把每天的垃圾做好分类。",
-                  "source_lessons": [
-                    "B01",
-                    "B03",
-                    "B04",
-                    "B05",
-                    "B08",
-                    "B10"
-                  ],
-                  "questions": [
-                    {
-                      "number": 23,
-                      "type": "multi_passage_mcq",
-                      "question": "在学校和公司大家一般用普通话交流，主要是为了：",
-                      "options": [
-                        {
-                          "key": "A",
-                          "text": "减少误会，方便互相了解"
-                        },
-                        {
-                          "key": "B",
-                          "text": "学会更多地方的方言"
-                        },
-                        {
-                          "key": "C",
-                          "text": "让说话的速度变得更快"
-                        },
-                        {
-                          "key": "D",
-                          "text": "参加学校的中文比赛"
-                        }
-                      ],
-                      "answer": "A",
-                      "explanation_zh": "前文说方言容易引起误会，用普通话“不仅能说清楚自己的意思，也方便了不同地方的人互相了解”，故A正确。",
-                      "explanation_vi": "Dùng tiếng phổ thông giúp diễn đạt rõ ràng, giảm hiểu lầm và thuận tiện cho người các vùng hiểu nhau."
-                    },
-                    {
-                      "number": 24,
-                      "type": "multi_passage_mcq",
-                      "question": "下面哪一项属于“绿色生活”活动提醒大家注意的内容？",
-                      "options": [
-                        {
-                          "key": "A",
-                          "text": "每天多买新衣服和食物"
-                        },
-                        {
-                          "key": "B",
-                          "text": "拒绝浪费，做好垃圾分类"
-                        },
-                        {
-                          "key": "C",
-                          "text": "出门尽量不要乘坐公交车"
-                        },
-                        {
-                          "key": "D",
-                          "text": "冬天把空调温度开到最高"
-                        }
-                      ],
-                      "answer": "B",
-                      "explanation_zh": "文中最后一句明确提到“提醒大家拒绝浪费、节约资源，并把每天的垃圾做好分类”，故B正确。",
-                      "explanation_vi": "Hoạt động 'Sống xanh' nhắc nhở từ chối lãng phí, tiết kiệm tài nguyên và phân loại rác hằng ngày."
-                    },
-                    {
-                      "number": 25,
-                      "type": "multi_passage_mcq",
-                      "question": "这段话主要谈了哪两个方面的内容？",
-                      "options": [
-                        {
-                          "key": "A",
-                          "text": "气候差别和冬天旅游"
-                        },
-                        {
-                          "key": "B",
-                          "text": "租房价格和工作压力"
-                        },
-                        {
-                          "key": "C",
-                          "text": "语言交流和绿色环保生活"
-                        },
-                        {
-                          "key": "D",
-                          "text": "饮食习惯和医院看病"
-                        }
-                      ],
-                      "answer": "C",
-                      "explanation_zh": "前半段讲方言与普通话交流，后半段讲“绿色生活”环保活动，故C全面准确。",
-                      "explanation_vi": "Nửa đầu nói về giao tiếp bằng tiếng phổ thông/phương ngữ, nửa sau nói về hoạt động sống xanh bảo vệ môi trường."
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
+         "key": "B",
+         "text": "我的大学生活才变得这么精彩"
         },
         {
-          "part_number": 3,
-          "title_zh": "第三部分",
-          "instruction_zh": "第26-32题：请选出正确答案。",
-          "instruction_vi": "Câu 26–32: Chọn câu thích hợp điền vào chỗ trống trong đoạn văn.",
-          "passages": [
-            {
-              "passage_id": "reading-p3-1",
-              "question_range": [
-                26,
-                28
-              ],
-              "instruction_zh": "第26-28题：请选出正确答案。",
-              "passage_with_blanks": "冬天来了，气温变化很快，人很容易感冒。前几天小刘开始发烧、咳嗽，__(26)__。朋友提醒他不要一直加班熬夜，__(27)__。于是他赶快去医院做了检查，医生给他开了药，__(28)__。按医生的话休息了两天，他的身体很快就舒服多了。",
-              "options": [
-                {
-                  "key": "A",
-                  "text": "否则病可能会越来越严重"
-                },
-                {
-                  "key": "B",
-                  "text": "并让他按时吃药、多喝热水"
-                },
-                {
-                  "key": "C",
-                  "text": "晚上甚至咳得睡不着觉"
-                }
-              ],
-              "source_lessons": [
-                "B02",
-                "B03",
-                "B06",
-                "B08",
-                "B10"
-              ],
-              "questions": [
-                {
-                  "number": 26,
-                  "type": "sentence_insertion",
-                  "answer": "C",
-                  "explanation_zh": "前文说小刘“开始发烧、咳嗽”，C项用“甚至”进一步描写咳嗽的严重程度，衔接紧密。",
-                  "explanation_vi": "Nối tiếp triệu chứng sốt và ho, phương án C dùng 甚至 (thậm chí, Bài 3) nhấn mạnh mức độ nặng: tối ho đến không ngủ được."
-                },
-                {
-                  "number": 27,
-                  "type": "sentence_insertion",
-                  "answer": "A",
-                  "explanation_zh": "前文朋友提醒“不要一直加班熬夜”，A项用“否则”引出不听劝告的后果——“病可能会越来越严重”。",
-                  "explanation_vi": "Cấu trúc ……，否则…… (nếu không thì…, Bài 8) nêu hậu quả nếu vẫn tiếp tục tăng ca thức khuya."
-                },
-                {
-                  "number": 28,
-                  "type": "sentence_insertion",
-                  "answer": "B",
-                  "explanation_zh": "前文说“医生给他开了药”，B项用“并”补充医生的嘱咐“按时吃药、多喝热水”，引出后文“按医生的话休息”。",
-                  "explanation_vi": "Liên từ 并 (Bài 2) nối hành động kê đơn thuốc với lời dặn uống thuốc đúng giờ, uống nhiều nước nóng."
-                }
-              ]
-            },
-            {
-              "passage_id": "reading-p3-2",
-              "question_range": [
-                29,
-                32
-              ],
-              "instruction_zh": "第29-32题：请选出正确答案。",
-              "passage_with_blanks": "刚上大学的时候，我一个人来到新的城市读本科，心里既开心又紧张。__(29)__，在一次学校举办的交流活动中，我认识了同专业的小陈。他性格特别阳光，做事情也很负责，__(30)__。我们不仅经常一起去图书馆复习、去食堂吃饭，__(31)__。正是因为有了这样一位好朋友，__(32)__，也让我觉得非常幸运。",
-              "options": [
-                {
-                  "key": "A",
-                  "text": "还会在周末一起去郊区游玩"
-                },
-                {
-                  "key": "B",
-                  "text": "我的大学生活才变得这么精彩"
-                },
-                {
-                  "key": "C",
-                  "text": "幸运的是，入学没多久"
-                },
-                {
-                  "key": "D",
-                  "text": "我们聊得非常开心，从此成了好朋友"
-                }
-              ],
-              "source_lessons": [
-                "B01",
-                "B03",
-                "B04",
-                "B08",
-                "B09",
-                "B10"
-              ],
-              "questions": [
-                {
-                  "number": 29,
-                  "type": "sentence_insertion",
-                  "answer": "C",
-                  "explanation_zh": "承接首句“刚上大学……心里紧张”，C项“幸运的是，入学没多久”引出接下来的好转机——认识新朋友。",
-                  "explanation_vi": "Chuyển ý tự nhiên từ cảm giác hồi hộp lúc mới nhập học sang bước ngoặt may mắn: 'May mắn là nhập học chưa lâu...'."
-                },
-                {
-                  "number": 30,
-                  "type": "sentence_insertion",
-                  "answer": "D",
-                  "explanation_zh": "前句介绍小陈阳光负责的性格，D项“我们聊得非常开心，从此成了好朋友”顺理成章交代两人成为好友。",
-                  "explanation_vi": "Dùng 从此 (từ đó, Bài 9) chốt kết quả hai người nói chuyện hợp ý và trở thành bạn thân."
-                },
-                {
-                  "number": 31,
-                  "type": "sentence_insertion",
-                  "answer": "A",
-                  "explanation_zh": "前文有“不仅……”，A项以“还会……”呼应，构成“不仅……，还……”递进句式。",
-                  "explanation_vi": "Khớp cấu trúc tăng tiến 不仅……，还…… (Bài 3): không chỉ ôn bài, ăn cơm cùng nhau mà cuối tuần còn đi chơi ngoại ô."
-                },
-                {
-                  "number": 32,
-                  "type": "sentence_insertion",
-                  "answer": "B",
-                  "explanation_zh": "前文“正是因为有了这样一位好朋友”，B项“我的大学生活才变得这么精彩”构成“因为……，才……”因果句，并与后文“也让我觉得非常幸运”衔接。",
-                  "explanation_vi": "Hoàn thiện câu nhân quả 因为……，才……: nhờ có người bạn tốt này mà đời sinh viên trở nên tuyệt vời (精彩, Bài 9)."
-                }
-              ]
-            }
-          ]
+         "key": "C",
+         "text": "幸运的是，入学没多久"
+        },
+        {
+         "key": "D",
+         "text": "我们聊得非常开心，从此成了好朋友"
         }
-      ]
-    },
-    "writing": {
-      "id": "writing",
-      "title_zh": "二、写作",
-      "title_vi": "Phần II: Viết (6 câu · 25 phút)",
-      "question_range": [
-        33,
-        38
-      ],
-      "duration_minutes": 25,
-      "parts": [
+       ],
+       "source_lessons": [
+        "B01",
+        "B03",
+        "B04",
+        "B08",
+        "B09",
+        "B10"
+       ],
+       "questions": [
         {
-          "part_number": 1,
-          "title_zh": "第一部分",
-          "instruction_zh": "第33-37题：看图，用词造句。",
-          "instruction_vi": "Câu 33–37: Nhìn tranh, đặt câu với từ cho sẵn.",
-          "questions": [
-            {
-              "number": 33,
-              "type": "picture_sentence",
-              "word": "食堂",
-              "pinyin": "shítáng",
-              "meaning_vi": "nhà ăn, căng-tin",
-              "image_path": "/images/hsk4-thuong-mock-02/q33_shitang.jpg",
-              "image_file": "images/q33_shitang.jpg",
-              "image_description": "Bốn bạn sinh viên đang ngồi ăn trưa và trò chuyện vui vẻ tại nhà ăn trường đại học.",
-              "source_lessons": [
-                "B01"
-              ],
-              "sample_answers": [
-                "中午，同学们一起在学校食堂吃午饭。",
-                "学校食堂的菜很好吃，他们边吃边聊天。"
-              ]
-            },
-            {
-              "number": 34,
-              "type": "picture_sentence",
-              "word": "快递",
-              "pinyin": "kuàidì",
-              "meaning_vi": "chuyển phát nhanh, bưu kiện",
-              "image_path": "/images/hsk4-thuong-mock-02/q34_kuaidi.jpg",
-              "image_file": "images/q34_kuaidi.jpg",
-              "image_description": "Một cô gái tươi cười mở cửa nhận hộp bưu kiện từ nhân viên giao hàng.",
-              "source_lessons": [
-                "B03"
-              ],
-              "sample_answers": [
-                "她在网上买的东西，今天快递送到了。",
-                "她开心地在门口拿到了自己的快递。"
-              ]
-            },
-            {
-              "number": 35,
-              "type": "picture_sentence",
-              "word": "电动车",
-              "pinyin": "diàndòngchē",
-              "meaning_vi": "xe điện, xe máy điện",
-              "image_path": "/images/hsk4-thuong-mock-02/q35_diandongche.jpg",
-              "image_file": "images/q35_diandongche.jpg",
-              "image_description": "Một chàng trai đội mũ bảo hiểm đang đi xe điện trên làn đường rợp bóng cây vào buổi sáng.",
-              "source_lessons": [
-                "B04"
-              ],
-              "sample_answers": [
-                "他每天骑电动车去上班，既方便又省力气。",
-                "早上天气不错，小伙子正骑着电动车出行。"
-              ]
-            },
-            {
-              "number": 36,
-              "type": "picture_sentence",
-              "word": "挂号",
-              "pinyin": "guàhào",
-              "meaning_vi": "đăng ký khám bệnh",
-              "image_path": "/images/hsk4-thuong-mock-02/q36_guahao.jpg",
-              "image_file": "images/q36_guahao.jpg",
-              "image_description": "Các bệnh nhân đang xếp hàng làm thủ tục đăng ký khám với y tá tại quầy lễ tân bệnh viện.",
-              "source_lessons": [
-                "B06"
-              ],
-              "sample_answers": [
-                "去医院看病时，大家需要先在大厅排队挂号。",
-                "她正在医院大厅找护士挂号。"
-              ]
-            },
-            {
-              "number": 37,
-              "type": "picture_sentence",
-              "word": "垃圾",
-              "pinyin": "lājī",
-              "meaning_vi": "rác, phân loại rác",
-              "image_path": "/images/hsk4-thuong-mock-02/q37_laji.jpg",
-              "image_file": "images/q37_laji.jpg",
-              "image_description": "Một cô gái đang bỏ chai nhựa vào thùng phân loại rác ngoài công viên.",
-              "source_lessons": [
-                "B10"
-              ],
-              "sample_answers": [
-                "外出游玩时，我们应该做好垃圾分类，保护环境。",
-                "她把空水瓶放进了分类垃圾箱里。"
-              ]
-            }
-          ]
+         "number": 29,
+         "type": "sentence_insertion",
+         "answer": "C",
+         "explanation_zh": "承接首句“刚上大学……心里紧张”，C项“幸运的是，入学没多久”引出接下来的好转机——认识新朋友。",
+         "explanation_vi": "Chuyển ý tự nhiên từ cảm giác hồi hộp lúc mới nhập học sang bước ngoặt may mắn: 'May mắn là nhập học chưa lâu...'."
         },
         {
-          "part_number": 2,
-          "title_zh": "第二部分",
-          "instruction_zh": "第38题：请写一篇不少于80字的短文。",
-          "instruction_vi": "Câu 38: Viết một đoạn văn ngắn tối thiểu 80 chữ Hán.",
-          "questions": [
-            {
-              "number": 38,
-              "type": "short_essay",
-              "min_characters": 80,
-              "prompt_zh": "请写一篇不少于80字的短文，介绍一位你的好朋友，说说你们为什么能成为好朋友。",
-              "prompt_vi": "Hãy viết một đoạn văn ngắn ít nhất 80 chữ Hán, giới thiệu một người bạn thân của bạn và nói rõ vì sao hai bạn có thể trở thành bạn tốt.",
-              "source_lessons": [
-                "B01",
-                "B04",
-                "B05",
-                "B06",
-                "B09"
-              ],
-              "outline_vi": [
-                "Mở bài: Giới thiệu người bạn thân tên là gì, quen nhau trong hoàn cảnh nào (ví dụ lúc mới nhập học / tham gia hoạt động giao lưu).",
-                "Thân bài: Miêu tả tính cách nổi bật (幽默、耐心、细心、阳光) và kể 1–2 kỷ niệm cụ thể cho thấy sự giúp đỡ, thấu hiểu lẫn nhau (ví dụ lúc ốm đi viện cùng, hay đi ăn tụ tập cuối tuần).",
-                "Kết bài: Khẳng định tình bạn bền chặt và cảm thấy may mắn (幸运) khi gặp được người bạn đó."
-              ],
-              "sample_essay_title": "我的好朋友",
-              "sample_essay": "我最好的朋友叫李明，我们是刚入学时在学校食堂认识的。尽管我们俩的性格不太一样，我比较安静，他非常幽默、阳光，但是我们有很多共同爱好。平时学习遇到困难，他总是很耐心地给我讲清楚。记得有一次我感冒发烧，他专门陪我去医院挂号、拿药，还提醒我按时吃药，让我特别感动。我们从来没吵过架，总是相互理解、相互支持。能认识这样一位好朋友，我真觉得很幸运。",
-              "sample_essay_vi": "Người bạn thân nhất của tôi tên là Lý Minh, chúng tôi quen nhau ở nhà ăn trường hồi mới nhập học. Mặc dù tính cách hai đứa không giống nhau lắm, tôi khá trầm tĩnh còn cậu ấy rất hài hước và hoạt bát, nhưng chúng tôi có nhiều sở thích chung. Ngày thường khi học gặp khó khăn, cậu ấy luôn kiên nhẫn giải thích giúp tôi. Nhớ có lần tôi bị cảm sốt, cậu ấy đặc biệt đi bệnh viện cùng tôi để đăng ký khám, lấy thuốc, còn nhắc tôi uống thuốc đúng giờ khiến tôi vô cùng cảm động. Chúng tôi chưa từng cãi nhau, luôn thấu hiểu và ủng hộ lẫn nhau. Quen được một người bạn tốt như vậy, tôi thật sự cảm thấy rất may mắn."
-            }
-          ]
-        }
-      ]
-    },
-    "listening": {
-      "id": "listening",
-      "title_zh": "三、听力",
-      "title_vi": "Phần III: Nghe hiểu (32 câu · 20 phút)",
-      "question_range": [
-        39,
-        70
-      ],
-      "duration_minutes": 22.7,
-      "status": "active",
-      "audio_url": "/audio/hsk4-thuong-mock-02/hsk4_thuong_mock2_listening.mp3",
-      "parts": [
-        {
-          "part_number": 1,
-          "title_zh": "第一部分",
-          "question_range": [
-            39,
-            52
-          ],
-          "subgroups": [
-            {
-              "label": "Hội thoại ngắn (2 lượt)",
-              "question_range": [
-                39,
-                45
-              ],
-              "count": 7
-            },
-            {
-              "label": "Hội thoại trung bình (4 lượt)",
-              "question_range": [
-                46,
-                52
-              ],
-              "count": 7
-            }
-          ],
-          "questions": [
-            {
-              "number": 39,
-              "subgroup": "short_dialogue_2turn",
-              "lesson_tag": "B01",
-              "audio_start_sec": 17.11,
-              "audio_end_sec": 40.14,
-              "transcript": "女：同学，我的校园卡不小心弄丢了，请问要去哪儿补办一张新的？\n男：你先在手机上挂失，然后带着护照去一楼服务大厅，十分钟就能拿到新卡。\n问：请问，男的让女的先做什么？",
-              "question_zh": "请问，男的让女的先做什么？",
-              "options": {
-                "A": "先在手机上挂失",
-                "B": "马上去二楼找老师",
-                "C": "回宿舍再找一找",
-                "D": "先去银行取现金"
-              },
-              "answer": "A",
-              "explanation_vi": "Người nam bảo bạn nữ báo mất (挂失) trên điện thoại trước, rồi mang hộ chiếu ra sảnh dịch vụ tầng 1 làm lại thẻ → đáp án A. Từ vựng B01: 校园卡, 护照, 办理."
-            },
-            {
-              "number": 40,
-              "subgroup": "short_dialogue_2turn",
-              "lesson_tag": "B02",
-              "audio_start_sec": 51.12,
-              "audio_end_sec": 74.19,
-              "transcript": "男：你搬到新小区已经半个月了，住得还习惯吗？\n女：房子挺安静的，楼下就是超市和菜市场，就是厨房稍微小了一点儿，做饭不太方便。\n问：请问，女的对新房子哪一点不太满意？",
-              "question_zh": "请问，女的对新房子哪一点不太满意？",
-              "options": {
-                "A": "周围太吵睡不好",
-                "B": "离超市和菜市场远",
-                "C": "厨房稍微有点儿小",
-                "D": "每个月房租太贵了"
-              },
-              "answer": "C",
-              "explanation_vi": "Người nữ khen nhà yên tĩnh, dưới nhà có siêu thị và chợ, chỉ chê nhà bếp hơi nhỏ nên nấu ăn chưa tiện lắm → đáp án C. Từ vựng B02: 小区, 厨房, 习惯."
-            },
-            {
-              "number": 41,
-              "subgroup": "short_dialogue_2turn",
-              "lesson_tag": "B03",
-              "audio_start_sec": 85.17,
-              "audio_end_sec": 111.64,
-              "transcript": "女：喂，请问您是快递员吗？我的包裹已经送到楼下了吗？\n男：是的，刚到小区门口，不过我手里还有几件急件要送，我把您的包裹放在门口的快递柜里，行吗？\n问：请问，男的想把包裹放在哪儿？",
-              "question_zh": "请问，男的想把包裹放在哪儿？",
-              "options": {
-                "A": "直接送到女的家里",
-                "B": "小区门口的快递柜里",
-                "C": "楼下超市的前台",
-                "D": "明天上午再送过来"
-              },
-              "answer": "B",
-              "explanation_vi": "Shipper còn mấy kiện hàng gấp nên hỏi để bưu kiện vào tủ giao hàng (快递柜) ở cổng khu chung cư → đáp án B. Từ vựng B03: 快递, 包裹."
-            },
-            {
-              "number": 42,
-              "subgroup": "short_dialogue_2turn",
-              "lesson_tag": "B04",
-              "audio_start_sec": 122.62,
-              "audio_end_sec": 145.84,
-              "transcript": "男：对不起，我骑自行车过来的时候走错了一个路口，让你在太阳底下等了这么久。\n女：没关系，我也刚到没几分钟，前面有家冷饮店，我们进去歇一会儿吧。\n问：请问，男的为什么来晚了？",
-              "question_zh": "请问，男的为什么来晚了？",
-              "options": {
-                "A": "自行车半路坏了",
-                "B": "在冷饮店排队买水",
-                "C": "出门太晚没坐上车",
-                "D": "骑车时走错了路口"
-              },
-              "answer": "D",
-              "explanation_vi": "Người nam xin lỗi vì lúc đi xe điện rẽ nhầm một ngã tư (走错了一个路口) → đáp án D. Từ vựng B04: 抱歉, 电动车, 路口."
-            },
-            {
-              "number": 43,
-              "subgroup": "short_dialogue_2turn",
-              "lesson_tag": "B05",
-              "audio_start_sec": 156.82,
-              "audio_end_sec": 181.89,
-              "transcript": "女：这家食堂二楼新开的牛肉面窗口人真多，咱们还要排队吗？\n男：别排了，下午一点半还有课呢，咱们去一楼打份盖浇饭，吃完正好去教室。\n问：请问，男的为什么不想吃牛肉面？",
-              "question_zh": "请问，男的为什么不想吃牛肉面？",
-              "options": {
-                "A": "怕排队太久赶不上下午上课",
-                "B": "觉得二楼的牛肉面太贵了",
-                "C": "他平时一点儿也不吃牛肉",
-                "D": "一楼的盖浇饭今天半价"
-              },
-              "answer": "A",
-              "explanation_vi": "Quầy mì bò quá đông người xếp hàng mà 1h30 chiều có tiết học nên người nam rủ xuống tầng 1 ăn cơm cho kịp → đáp án A. Từ vựng B05: 食堂, 排队."
-            },
-            {
-              "number": 44,
-              "subgroup": "short_dialogue_2turn",
-              "lesson_tag": "B06",
-              "audio_start_sec": 192.87,
-              "audio_end_sec": 218.64,
-              "transcript": "男：妈，您明天去医院复查，我已经在手机上帮您挂好上午九点的号了。\n女：还是你细心，省得我大清早去医院大厅排队挂号了，那我八点半出门就来得及。\n问：请问，关于明天去医院，下面哪个是对的？",
-              "question_zh": "请问，关于明天去医院，下面哪个是对的？",
-              "options": {
-                "A": "妈妈打算明天下午去医院",
-                "B": "儿子明天陪妈妈一起住院",
-                "C": "明天早上必须六点去排队",
-                "D": "儿子已经在手机上挂好号了"
-              },
-              "answer": "D",
-              "explanation_vi": "Người con trai đã đăng ký số khám lúc 9 giờ sáng trên điện thoại giúp mẹ → đáp án B. Từ vựng B06: 挂号, 医院, 细心."
-            },
-            {
-              "number": 45,
-              "subgroup": "short_dialogue_2turn",
-              "lesson_tag": "B10",
-              "audio_start_sec": 229.62,
-              "audio_end_sec": 256.09,
-              "transcript": "女：刚才听天气预报说，明天晚上开始会有大风，气温要降七八度。\n男：难怪今天傍晚就觉得凉飕飕的，看来得把厚被子和冬天的衣服拿出来晒一晒了。\n问：请问，明天的天气会有什么变化？",
-              "question_zh": "请问，明天的天气会有什么变化？",
-              "options": {
-                "A": "气温会升高七八度",
-                "B": "白天会下一整天大雨",
-                "C": "晚上开始刮大风降温",
-                "D": "天气会变得特别干燥"
-              },
-              "answer": "C",
-              "explanation_vi": "Dự báo thời tiết nói từ tối mai có gió lớn và nhiệt độ giảm 7–8 độ → đáp án C. Từ vựng B10: 天气预报, 气温, 降."
-            },
-            {
-              "number": 46,
-              "subgroup": "medium_dialogue_4turn",
-              "lesson_tag": "B01",
-              "audio_start_sec": 267.07,
-              "audio_end_sec": 303.08,
-              "transcript": "男：琳琳，听说你申请去北京的交换项目已经通过了，恭喜你啊！\n女：谢谢！其实我一开始心里挺没底的，毕竟申请的同学成绩都很高。\n男：你平时那么用功，汉语又说得那么好，能通过一点儿也不奇怪。\n女：接下来我要赶紧准备机票和住宿的事，下个月底就要出发了。\n问：请问，琳琳接下来要忙什么？",
-              "question_zh": "请问，琳琳接下来要忙什么？",
-              "options": {
-                "A": "再写一份申请材料",
-                "B": "准备机票和住宿的事",
-                "C": "找老师练习汉语发音",
-                "D": "帮男的申请交换项目"
-              },
-              "answer": "B",
-              "explanation_vi": "Lâm Lâm đã trúng tuyển chương trình trao đổi Bắc Kinh, tiếp theo cần lo vé máy bay và chỗ ở (机票和住宿) → đáp án B. Từ vựng B01: 申请, 成绩, 流利."
-            },
-            {
-              "number": 47,
-              "subgroup": "medium_dialogue_4turn",
-              "lesson_tag": "B07",
-              "audio_start_sec": 314.06,
-              "audio_end_sec": 349.74,
-              "transcript": "女：小陈，上周发出去的那份市场调查问卷，现在收回多少份了？\n男：网上和店里加起来已经收回三百多份了，比我们想的还要多。\n女：太好了！大家对我们新出的那款茶饮料反应怎么样？\n男：大多数年轻人都说喝起来很清爽，但也有不少人觉得瓶子上的字太小了。\n问：请问，大家对新茶饮料有什么建议？",
-              "question_zh": "请问，大家对新茶饮料有什么建议？",
-              "options": {
-                "A": "茶喝起来应该再甜一点儿",
-                "B": "价格比别的饮料太贵了",
-                "C": "瓶子上的字印得太小了",
-                "D": "应该在网上多发些问卷"
-              },
-              "answer": "C",
-              "explanation_vi": "Đa số bạn trẻ khen trà uống thanh mát, nhưng không ít người thấy chữ in trên chai quá nhỏ → đáp án C. Từ vựng B07: 调查, 问卷, 大多数."
-            },
-            {
-              "number": 48,
-              "subgroup": "medium_dialogue_4turn",
-              "lesson_tag": "B08",
-              "audio_start_sec": 360.72,
-              "audio_end_sec": 393.49,
-              "transcript": "男：你最近下班以后怎么都不跟我们去吃烧烤了？\n女：我报了一个夜校的书法班，每周二和周四晚上都要去上课。\n男：哇，工作这么忙你还去学写毛笔字，不觉得累吗？\n女：一点儿也不累，写字的时候心里特别静，反而比回家刷手机更能减压。\n问：请问，女的为什么去学书法？",
-              "question_zh": "请问，女的为什么去学书法？",
-              "options": {
-                "A": "写字能让心静下来并减压",
-                "B": "公司要求员工必须去学",
-                "C": "她打算以后当书法老师",
-                "D": "因为最近不能吃烧烤了"
-              },
-              "answer": "A",
-              "explanation_vi": "Người nữ nói khi viết thư pháp lòng rất tĩnh, giảm áp lực còn tốt hơn về nhà lướt điện thoại → đáp án A. Từ vựng B08: 减压, 静."
-            },
-            {
-              "number": 49,
-              "subgroup": "medium_dialogue_4turn",
-              "lesson_tag": "B09",
-              "audio_start_sec": 404.47,
-              "audio_end_sec": 440.85,
-              "transcript": "女：下周六是小周的生日，咱们送他什么礼物好呢？\n男：他平时特别爱喝咖啡，要不送他一套手冲咖啡的杯子？\n女：我前几天去他家做客，看他书架上已经摆了好几个咖啡杯了。\n男：那换个思路，他最近迷上了跑步，送他一块运动手表一定实用。\n问：请问，他们最后打算送小周什么礼物？",
-              "question_zh": "请问，他们最后打算送小周什么礼物？",
-              "options": {
-                "A": "一套手冲咖啡杯",
-                "B": "一双新的运动鞋",
-                "C": "几本关于跑步的书",
-                "D": "一块运动手表"
-              },
-              "answer": "D",
-              "explanation_vi": "Tiểu Chu đã có nhiều cốc cà phê rồi, gần đây lại mê chạy bộ nên hai người quyết định tặng đồng hồ thể thao → đáp án D. Từ vựng B09: 礼物, 实用."
-            },
-            {
-              "number": 50,
-              "subgroup": "medium_dialogue_4turn",
-              "lesson_tag": "B10",
-              "audio_start_sec": 451.83,
-              "audio_end_sec": 489.19,
-              "transcript": "男：阿姨，这袋子里的空饮料瓶和旧纸箱，是扔进绿色的垃圾桶吗？\n女：不是不是，绿色的是放剩菜剩饭的厨余垃圾，瓶子和纸箱可以回收，要扔进蓝色的桶里。\n男：哦，我刚搬来没几天，还老把颜色记混。\n女：没关系，每个垃圾桶上面都贴着大字和图，多看两回就记住了。\n问：请问，空饮料瓶应该扔进哪种颜色的垃圾桶？",
-              "question_zh": "请问，空饮料瓶应该扔进哪种颜色的垃圾桶？",
-              "options": {
-                "A": "绿色的垃圾桶",
-                "B": "蓝色的垃圾桶",
-                "C": "红色的垃圾桶",
-                "D": "灰色的垃圾桶"
-              },
-              "answer": "B",
-              "explanation_vi": "Cô nhắc chai nước rỗng và thùng giấy cũ là rác tái chế, phải bỏ vào thùng màu xanh lam (蓝色的桶里) → đáp án B. Từ vựng B10: 垃圾, 回收."
-            },
-            {
-              "number": 51,
-              "subgroup": "medium_dialogue_4turn",
-              "lesson_tag": "B04",
-              "audio_start_sec": 500.17,
-              "audio_end_sec": 534.65,
-              "transcript": "女：师傅，请问去市博物馆坐这趟公交车能直接到吗？\n男：能到，坐六站，在文化广场那一站下车，往前走两百米就是。\n女：太好了！请问下车以后需要过马路吗？\n男：不用过马路，博物馆就在马路右边，门口有两棵很大的银杏树，特别好找。\n问：请问，女的要在哪一站下车？",
-              "question_zh": "请问，女的要在哪一站下车？",
-              "options": {
-                "A": "市博物馆站",
-                "B": "银杏公园站",
-                "C": "文化广场站",
-                "D": "火车南站"
-              },
-              "answer": "C",
-              "explanation_vi": "Tài xế xe buýt hướng dẫn đi 6 trạm rồi xuống ở trạm Quảng trường Văn hóa (文化广场站) → đáp án C. Từ vựng B04: 博物馆, 广场."
-            },
-            {
-              "number": 52,
-              "subgroup": "medium_dialogue_4turn",
-              "lesson_tag": "B02",
-              "audio_start_sec": 545.63,
-              "audio_end_sec": 594.12,
-              "transcript": "男：你看这套两居室怎么样？客厅宽敞，阳台朝南，家具和电器也都是新的。\n女：屋里的布置我都很喜欢，就是刚才上来的时候，我发现这栋楼没有电梯。\n男：对，这套在五楼，真的得爬楼梯，所以房租比旁边带电梯的小区便宜六百块。\n女：六百块不算少，每天爬爬楼梯就当锻炼身体了，那我决定租这套吧。\n问：请问，女的为什么最后决定租这套房子？",
-              "question_zh": "请问，女的为什么最后决定租这套房子？",
-              "options": {
-                "A": "布置喜欢且房租便宜不少",
-                "B": "这栋楼的电梯又快又新",
-                "C": "房子在一楼不用爬楼梯",
-                "D": "房东答应再送一套家具"
-              },
-              "answer": "A",
-              "explanation_vi": "Người nữ thích cách bài trí trong nhà và thấy tiền thuê rẻ hơn 600 tệ mỗi tháng (leo thang bộ coi như tập thể dục) → đáp án A. Từ vựng B02: 客厅, 家具, 房租, 锻炼."
-            }
-          ]
+         "number": 30,
+         "type": "sentence_insertion",
+         "answer": "D",
+         "explanation_zh": "前句介绍小陈阳光负责的性格，D项“我们聊得非常开心，从此成了好朋友”顺理成章交代两人成为好友。",
+         "explanation_vi": "Dùng 从此 (từ đó, Bài 9) chốt kết quả hai người nói chuyện hợp ý và trở thành bạn thân."
         },
         {
-          "part_number": 2,
-          "title_zh": "第二部分",
-          "question_range": [
-            53,
-            70
-          ],
-          "subgroups": [
-            {
-              "label": "Đoạn ngắn (1 câu hỏi/đoạn)",
-              "question_range": [
-                53,
-                57
-              ],
-              "count": 5
-            },
-            {
-              "label": "Đoạn dài (2–3 câu hỏi/đoạn)",
-              "question_range": [
-                58,
-                70
-              ],
-              "count": 13
-            }
-          ],
-          "questions": [
-            {
-              "number": 53,
-              "subgroup": "short_monologue_1q",
-              "lesson_tag": "B01",
-              "audio_start_sec": 594.12,
-              "audio_end_sec": 649.96,
-              "transcript": "不少刚来中国留学的学生，一开始在上课时不太敢发言，总怕自己说错了被别人笑话。其实，学语言最重要的就是多开口。哪怕句子不长、发音不完美，只要你大胆地说出来，老师和同学都会热心地帮助你，提高也会比只看书快得多。\n问：请问，这段话主要希望留学生怎么做？",
-              "question_zh": "请问，这段话主要希望留学生怎么做？",
-              "options": {
-                "A": "多在图书馆看书背单词",
-                "B": "上课时大胆多开口说汉语",
-                "C": "等发音完美了再去跟人聊天",
-                "D": "尽量少选需要发言的课程"
-              },
-              "answer": "B",
-              "explanation_vi": "Đoạn văn khích lệ du học sinh đừng sợ nói sai mà hãy mạnh dạn mở miệng nói nhiều, tiến bộ sẽ nhanh hơn nhiều so với chỉ đọc sách → đáp án B."
-            },
-            {
-              "number": 54,
-              "subgroup": "short_monologue_1q",
-              "lesson_tag": "B03",
-              "audio_start_sec": 660.94,
-              "audio_end_sec": 697.75,
-              "transcript": "现在很多城市都有了公共自行车，出门只要打开手机扫一下车上的码，就能直接骑走，用完停在指定的停车区就行。对离地铁站一两公里的上班族来说，骑公共自行车既不用等公交，又不会遇到塞车，非常省心。\n问：请问，骑公共自行车对上班族有什么方便的地方？",
-              "question_zh": "请问，骑公共自行车对上班族有什么方便的地方？",
-              "options": {
-                "A": "不用等公交也不怕塞车",
-                "B": "可以随便停在任何路边",
-                "C": "不需要手机就能直接骑",
-                "D": "比坐地铁的速度还要快"
-              },
-              "answer": "A",
-              "explanation_vi": "Xe đạp công cộng giúp người đi làm cách ga tàu 1–2 km không cần chờ xe buýt và không lo tắc đường → đáp án A."
-            },
-            {
-              "number": 55,
-              "subgroup": "short_monologue_1q",
-              "lesson_tag": "B05",
-              "audio_start_sec": 708.73,
-              "audio_end_sec": 746.93,
-              "transcript": "很多上班族早上起得晚，经常来不及吃早饭就匆匆忙忙出门了，到了上午十点多就饿得没有力气工作。医生提醒，早饭其实不需要做得很复杂，一杯热牛奶、一个鸡蛋再加两片面包，花不了十分钟，却能让你一整个上午都精力充沛。\n问：请问，医生对吃早饭有什么看法？",
-              "question_zh": "请问，医生对吃早饭有什么看法？",
-              "options": {
-                "A": "早饭必须花半小时认真做",
-                "B": "不吃早饭可以省下上班时间",
-                "C": "简单吃一点儿也能保持精力",
-                "D": "上午十点再吃早饭更健康"
-              },
-              "answer": "C",
-              "explanation_vi": "Bác sĩ nhắc bữa sáng không cần cầu kỳ, chỉ cần sữa nóng, trứng và bánh mì chưa tới 10 phút là đủ năng lượng cả buổi sáng → đáp án C."
-            },
-            {
-              "number": 56,
-              "subgroup": "short_monologue_1q",
-              "lesson_tag": "B08",
-              "audio_start_sec": 757.91,
-              "audio_end_sec": 798.84,
-              "transcript": "周末不想花太多钱，又想换个心情，去免费开放的城市公园或者美术馆逛一逛是个很不错的选择。在公园里听听鸟叫、看看大树，或者在美术馆里安静地欣赏几幅画，不需要买昂贵的门票，同样能让人忘掉一周的疲劳。\n问：请问，这段话推荐大家周末去哪儿放松？",
-              "question_zh": "请问，这段话推荐大家周末去哪儿放松？",
-              "options": {
-                "A": "去热闹的商场买新衣服",
-                "B": "去免费公园或美术馆逛逛",
-                "C": "买门票去远处的游乐园",
-                "D": "在家睡上一整天不出门"
-              },
-              "answer": "B",
-              "explanation_vi": "Đoạn văn gợi ý cuối tuần muốn đổi gió mà tiết kiệm thì đi công viên thành phố hoặc bảo tàng mỹ thuật mở cửa miễn phí → đáp án B."
-            },
-            {
-              "number": 57,
-              "subgroup": "short_monologue_1q",
-              "lesson_tag": "B10",
-              "audio_start_sec": 809.82,
-              "audio_end_sec": 844.34,
-              "transcript": "在中国，北方和南方的方言差别很大，有时候两个城市离得并不远，说话的口音却很不相同。好在现在大家从小就在学校里学普通话，不管来自哪个省，只要开口说普通话，工作和生活上的交流都非常顺畅。\n问：请问，这段话主要说了什么？",
-              "question_zh": "请问，这段话主要说了什么？",
-              "options": {
-                "A": "南方和北方的气候很不相同",
-                "B": "现在年轻人都会说十几种方言",
-                "C": "两个相邻的城市口音一定相同",
-                "D": "普通话让不同地方的人交流顺畅"
-              },
-              "answer": "D",
-              "explanation_vi": "Dù phương ngữ Nam–Bắc khác nhau lớn nhưng nhờ mọi người đều học tiếng Phổ thông nên giao tiếp công việc và đời sống rất thông suốt → đáp án D."
-            },
-            {
-              "number": 58,
-              "subgroup": "long_passage_multi_q",
-              "passage_id": "L2_P1",
-              "lesson_tag": "B02",
-              "audio_start_sec": 855.82,
-              "audio_end_sec": 922.23,
-              "transcript": "我大学刚毕业那年，为了省钱，在离公司很远的郊区租了一间很小的房间。那时候，我每天早上六点半就得起床，先坐二十分钟公交，再换乘四十分钟地铁，遇到下雨下雪的天气，路上经常要花一个半小时。半年以后，我发了一点儿奖金，就搬到了离公司只有两站地铁的地方。虽然房租每个月贵了八百块，但每天多出来两个小时，我可以自己做晚饭，还能去公园跑跑步，整个人开心多了。",
-              "question_zh": "说话人刚毕业时为什么要租在郊区？",
-              "options": {
-                "A": "为了省下房租钱",
-                "B": "因为郊区离公司近",
-                "C": "想和好朋友住一起",
-                "D": "郊区的房间非常大"
-              },
-              "answer": "A",
-              "explanation_vi": "Mới tốt nghiệp người nói thuê phòng nhỏ ở ngoại ô để tiết kiệm tiền (为了省钱) → đáp án A."
-            },
-            {
-              "number": 59,
-              "subgroup": "long_passage_multi_q",
-              "passage_id": "L2_P1",
-              "lesson_tag": "B02",
-              "audio_start_sec": 922.23,
-              "audio_end_sec": 927.23,
-              "transcript": "我大学刚毕业那年，为了省钱，在离公司很远的郊区租了一间很小的房间。那时候，我每天早上六点半就得起床，先坐二十分钟公交，再换乘四十分钟地铁，遇到下雨下雪的天气，路上经常要花一个半小时。半年以后，我发了一点儿奖金，就搬到了离公司只有两站地铁的地方。虽然房租每个月贵了八百块，但每天多出来两个小时，我可以自己做晚饭，还能去公园跑跑步，整个人开心多了。",
-              "question_zh": "搬到离公司近的地方以后，说话人的生活有什么变化？",
-              "options": {
-                "A": "房租比以前便宜了八百块",
-                "B": "每天多出时间做饭和跑步",
-                "C": "每天还是得六点半起床",
-                "D": "换了一份离家更远的工作"
-              },
-              "answer": "B",
-              "explanation_vi": "Chuyển đến gần công ty giúp mỗi ngày dư ra 2 tiếng để tự nấu bữa tối và đi công viên chạy bộ → đáp án B."
-            },
-            {
-              "number": 60,
-              "subgroup": "long_passage_multi_q",
-              "passage_id": "L2_P2",
-              "lesson_tag": "B03",
-              "audio_start_sec": 944.71,
-              "audio_end_sec": 999.67,
-              "transcript": "以前出门买东西，大家总要在钱包里装满现金，买完菜还要数找回来的零钱。现在在中国的大街小巷，不管是大商场还是路边卖水果的小摊，大家几乎都习惯用手机扫码付款。这种付款方式不仅速度快，还能自动记下每一笔花销，月底打开手机一看，就知道自己这个月在吃饭、交通和买衣服上各花了多少钱，对年轻人管理零花钱非常有帮助。",
-              "question_zh": "现在大家买东西最习惯用哪种方式付款？",
-              "options": {
-                "A": "带很多现金和零钱",
-                "B": "用手机扫码付款",
-                "C": "去银行柜台转账",
-                "D": "月底统一记账结清"
-              },
-              "answer": "B",
-              "explanation_vi": "Dù là trung tâm thương mại lớn hay sạp hoa quả ven đường, mọi người đều quen dùng điện thoại quét mã thanh toán → đáp án B."
-            },
-            {
-              "number": 61,
-              "subgroup": "long_passage_multi_q",
-              "passage_id": "L2_P2",
-              "lesson_tag": "B03",
-              "audio_start_sec": 999.67,
-              "audio_end_sec": 1004.67,
-              "transcript": "以前出门买东西，大家总要在钱包里装满现金，买完菜还要数找回来的零钱。现在在中国的大街小巷，不管是大商场还是路边卖水果的小摊，大家几乎都习惯用手机扫码付款。这种付款方式不仅速度快，还能自动记下每一笔花销，月底打开手机一看，就知道自己这个月在吃饭、交通和买衣服上各花了多少钱，对年轻人管理零花钱非常有帮助。",
-              "question_zh": "用手机付款对年轻人有什么额外帮助？",
-              "options": {
-                "A": "买水果可以打五折",
-                "B": "每个月能多赚一笔奖金",
-                "C": "不用再买新钱包了",
-                "D": "能自动记下花销方便管钱"
-              },
-              "answer": "D",
-              "explanation_vi": "Thanh toán qua điện thoại tự động ghi lại từng khoản chi, giúp người trẻ xem cuối tháng và quản lý chi tiêu → đáp án B."
-            },
-            {
-              "number": 62,
-              "subgroup": "long_passage_multi_q",
-              "passage_id": "L2_P3",
-              "lesson_tag": "B06",
-              "audio_start_sec": 1022.15,
-              "audio_end_sec": 1082.21,
-              "transcript": "春天天气忽冷忽热，早晚温差很大，也是最容易感冒和过敏的季节。医院的医生提醒大家，早上出门时最好多带一件薄衣服，中午热了可以脱下来，晚上起风了再穿上。对容易花粉过敏的人来说，风大的日子尽量少去花草密集的地方，出门戴上口罩，回到家以后记得及时洗脸、洗手，把衣服上的灰尘拍干净，这样能明显减少不舒服的感觉。",
-              "question_zh": "医生为什么建议春天出门多带一件薄衣服？",
-              "options": {
-                "A": "因为春天每天都会下大雨",
-                "B": "因为春天早晚温差很大",
-                "C": "因为医院里面冷气太足",
-                "D": "因为薄衣服能挡住花粉"
-              },
-              "answer": "B",
-              "explanation_vi": "Mùa xuân thời tiết lúc nóng lúc lạnh, chênh lệch nhiệt độ sáng tối lớn nên cần mang thêm áo mỏng → đáp án B."
-            },
-            {
-              "number": 63,
-              "subgroup": "long_passage_multi_q",
-              "passage_id": "L2_P3",
-              "lesson_tag": "B06",
-              "audio_start_sec": 1082.21,
-              "audio_end_sec": 1087.21,
-              "transcript": "春天天气忽冷忽热，早晚温差很大，也是最容易感冒和过敏的季节。医院的医生提醒大家，早上出门时最好多带一件薄衣服，中午热了可以脱下来，晚上起风了再穿上。对容易花粉过敏的人来说，风大的日子尽量少去花草密集的地方，出门戴上口罩，回到家以后记得及时洗脸、洗手，把衣服上的灰尘拍干净，这样能明显减少不舒服的感觉。",
-              "question_zh": "容易花粉过敏的人回到家以后应该做什么？",
-              "options": {
-                "A": "马上开窗通风",
-                "B": "立刻吃两片感冒药",
-                "C": "及时洗脸洗手拍净灰尘",
-                "D": "再去楼下花园走一走"
-              },
-              "answer": "C",
-              "explanation_vi": "Người dễ dị ứng phấn hoa về đến nhà cần rửa mặt, rửa tay kịp thời và giũ sạch bụi trên quần áo → đáp án C."
-            },
-            {
-              "number": 64,
-              "subgroup": "long_passage_multi_q",
-              "passage_id": "L2_P4",
-              "lesson_tag": "B09",
-              "audio_start_sec": 1104.69,
-              "audio_end_sec": 1156.23,
-              "transcript": "我最好的朋友叫林涛，我们从高中一年级就是同桌，到现在已经认识十多年了。虽然大学毕业后我们在不同的城市工作，平时各自都很忙，不能经常见面，但只要谁遇到不开心的事，打个电话聊上十几分钟，心里马上就踏实多了。真正的朋友不需要天天腻在一起，也不需要说很多客气话，只要在你需要的时候，知道他一直在，就已经很珍贵了。",
-              "question_zh": "说话人和林涛是怎么认识的？",
-              "options": {
-                "A": "在同一家公司工作认识的",
-                "B": "在大学宿舍里住对床",
-                "C": "高中一年级时就是同桌",
-                "D": "去外地旅游时偶然认识的"
-              },
-              "answer": "C",
-              "explanation_vi": "Người nói và Lâm Đào ngồi cùng bàn từ lớp 10 (高中一年级就是同桌), quen nhau hơn 10 năm → đáp án C."
-            },
-            {
-              "number": 65,
-              "subgroup": "long_passage_multi_q",
-              "passage_id": "L2_P4",
-              "lesson_tag": "B09",
-              "audio_start_sec": 1156.23,
-              "audio_end_sec": 1161.23,
-              "transcript": "我最好的朋友叫林涛，我们从高中一年级就是同桌，到现在已经认识十多年了。虽然大学毕业后我们在不同的城市工作，平时各自都很忙，不能经常见面，但只要谁遇到不开心的事，打个电话聊上十几分钟，心里马上就踏实多了。真正的朋友不需要天天腻在一起，也不需要说很多客气话，只要在你需要的时候，知道他一直在，就已经很珍贵了。",
-              "question_zh": "说话人觉得真正的朋友是什么样的？",
-              "options": {
-                "A": "必须每天见面一起吃饭",
-                "B": "说话要一直非常客气",
-                "C": "要在同一个城市里工作",
-                "D": "需要时一直在身边就够珍贵"
-              },
-              "answer": "D",
-              "explanation_vi": "Bạn thật sự không cần ngày nào cũng ở bên hay nói lời khách sáo, chỉ cần lúc bạn cần biết họ luôn ở đó là rất quý giá → đáp án D."
-            },
-            {
-              "number": 66,
-              "subgroup": "long_passage_multi_q",
-              "passage_id": "L2_P5",
-              "lesson_tag": "B05",
-              "audio_start_sec": 1178.71,
-              "audio_end_sec": 1237.3,
-              "transcript": "这几年，很多年轻人开始喜欢上自己在家做饭。以前他们觉得买菜、洗菜、做饭太费时间，点外卖省事得多。可是外卖吃久了，不少人觉得油太多、盐太重，对身体不太好。自己做饭虽然要花半个小时，但食材新鲜、少油少盐，每个月还能省下一大笔伙食费。而且，下班后系上围裙，听着音乐炒两道自己爱吃的家常菜，也成了一种很好的放松方式。",
-              "question_zh": "为什么很多人不再天天点外卖？",
-              "options": {
-                "A": "觉得外卖油多盐重不健康",
-                "B": "外卖送餐的速度太慢了",
-                "C": "附近没有好吃的餐厅",
-                "D": "公司禁止在办公室点外卖"
-              },
-              "answer": "A",
-              "explanation_vi": "Ăn đồ giao hàng lâu ngày nhiều người thấy quá nhiều dầu mỡ, quá mặn, không tốt cho sức khỏe → đáp án A."
-            },
-            {
-              "number": 67,
-              "subgroup": "long_passage_multi_q",
-              "passage_id": "L2_P5",
-              "lesson_tag": "B05",
-              "audio_start_sec": 1237.3,
-              "audio_end_sec": 1242.3,
-              "transcript": "这几年，很多年轻人开始喜欢上自己在家做饭。以前他们觉得买菜、洗菜、做饭太费时间，点外卖省事得多。可是外卖吃久了，不少人觉得油太多、盐太重，对身体不太好。自己做饭虽然要花半个小时，但食材新鲜、少油少盐，每个月还能省下一大笔伙食费。而且，下班后系上围裙，听着音乐炒两道自己爱吃的家常菜，也成了一种很好的放松方式。",
-              "question_zh": "这段话提到自己做饭有什么方便的地方？",
-              "options": {
-                "A": "只需要五分钟就能做好",
-                "B": "健康省钱而且能放松心情",
-                "C": "可以顺便开一家小餐馆",
-                "D": "不用洗碗也不用打扫厨房"
-              },
-              "answer": "B",
-              "explanation_vi": "Tự nấu ăn nguyên liệu tươi, ít dầu muối, tiết kiệm tiền ăn mỗi tháng và còn là cách thư giãn sau giờ làm → đáp án B."
-            },
-            {
-              "number": 68,
-              "subgroup": "long_passage_multi_q",
-              "passage_id": "L2_P6",
-              "lesson_tag": "B07",
-              "audio_start_sec": 1259.78,
-              "audio_end_sec": 1334.71,
-              "transcript": "李阿姨退休以前在中学教了三十年语文。刚退休那两个月，她一下子闲下来，每天待在家里看电视，反而觉得特别没意思。后来，社区里新开了一家公益书屋，正好缺人帮忙管理书架、组织周末读书会。李阿姨听说以后，立刻去报了名，成了书屋的志愿者。现在，她每周去书屋工作三天，不但把书架收拾得整整齐齐，还经常给附近的小学生讲故事、辅导作文。孩子们都很喜欢她，李阿姨也说，能用自己的特长再帮到别人，退休生活过得比上班时还有意思。",
-              "question_zh": "李阿姨刚退休那两个月感觉怎么样？",
-              "options": {
-                "A": "每天忙得没有时间休息",
-                "B": "闲在家里觉得特别没意思",
-                "C": "经常去外地旅游很开心",
-                "D": "一直在帮女儿照顾孩子"
-              },
-              "answer": "B",
-              "explanation_vi": "Hai tháng đầu mới nghỉ hưu cô Lý rảnh rỗi ở nhà xem TV lại thấy vô cùng nhàm chán (特别无聊) → đáp án B."
-            },
-            {
-              "number": 69,
-              "subgroup": "long_passage_multi_q",
-              "passage_id": "L2_P6",
-              "lesson_tag": "B07",
-              "audio_start_sec": 1334.71,
-              "audio_end_sec": 1339.71,
-              "transcript": "李阿姨退休以前在中学教了三十年语文。刚退休那两个月，她一下子闲下来，每天待在家里看电视，反而觉得特别没意思。后来，社区里新开了一家公益书屋，正好缺人帮忙管理书架、组织周末读书会。李阿姨听说以后，立刻去报了名，成了书屋的志愿者。现在，她每周去书屋工作三天，不但把书架收拾得整整齐齐，还经常给附近的小学生讲故事、辅导作文。孩子们都很喜欢她，李阿姨也说，能用自己的特长再帮到别人，退休生活过得比上班时还有意思。",
-              "question_zh": "李阿姨在社区书屋主要做什么？",
-              "options": {
-                "A": "在书屋门口卖咖啡和茶",
-                "B": "帮社区修电脑和打印机",
-                "C": "管理书架并给孩子讲故事",
-                "D": "每天教退休老人跳广场舞"
-              },
-              "answer": "C",
-              "explanation_vi": "Cô Lý làm tình nguyện viên 3 ngày/tuần, sắp xếp giá sách ngăn nắp, kể chuyện và kèm tập làm văn cho học sinh tiểu học → đáp án C."
-            },
-            {
-              "number": 70,
-              "subgroup": "long_passage_multi_q",
-              "passage_id": "L2_P6",
-              "lesson_tag": "B07",
-              "audio_start_sec": 1344.71,
-              "audio_end_sec": 1349.71,
-              "transcript": "李阿姨退休以前在中学教了三十年语文。刚退休那两个月，她一下子闲下来，每天待在家里看电视，反而觉得特别没意思。后来，社区里新开了一家公益书屋，正好缺人帮忙管理书架、组织周末读书会。李阿姨听说以后，立刻去报了名，成了书屋的志愿者。现在，她每周去书屋工作三天，不但把书架收拾得整整齐齐，还经常给附近的小学生讲故事、辅导作文。孩子们都很喜欢她，李阿姨也说，能用自己的特长再帮到别人，退休生活过得比上班时还有意思。",
-              "question_zh": "关于李阿姨现在的退休生活，下面哪个是对的？",
-              "options": {
-                "A": "她每周七天都要去书屋",
-                "B": "她想把书屋改成小超市",
-                "C": "她打算明年回中学再教书",
-                "D": "她觉得比上班时更有意思"
-              },
-              "answer": "D",
-              "explanation_vi": "Cô Lý nói dùng sở trường của mình giúp mọi người khiến cuộc sống nghỉ hưu còn thú vị hơn cả lúc đi làm → đáp án B."
-            }
-          ]
+         "number": 31,
+         "type": "sentence_insertion",
+         "answer": "A",
+         "explanation_zh": "前文有“不仅……”，A项以“还会……”呼应，构成“不仅……，还……”递进句式。",
+         "explanation_vi": "Khớp cấu trúc tăng tiến 不仅……，还…… (Bài 3): không chỉ ôn bài, ăn cơm cùng nhau mà cuối tuần còn đi chơi ngoại ô."
+        },
+        {
+         "number": 32,
+         "type": "sentence_insertion",
+         "answer": "B",
+         "explanation_zh": "前文“正是因为有了这样一位好朋友”，B项“我的大学生活才变得这么精彩”构成“因为……，才……”因果句，并与后文“也让我觉得非常幸运”衔接。",
+         "explanation_vi": "Hoàn thiện câu nhân quả 因为……，才……: nhờ có người bạn tốt này mà đời sinh viên trở nên tuyệt vời (精彩, Bài 9)."
         }
-      ],
-      "audio_duration_seconds": 1372.17
+       ]
+      }
+     ]
     }
+   ]
+  },
+  "writing": {
+   "id": "writing",
+   "title_zh": "二、写作",
+   "title_vi": "Phần II: Viết (6 câu · 25 phút)",
+   "question_range": [
+    33,
+    38
+   ],
+   "duration_minutes": 25,
+   "parts": [
+    {
+     "part_number": 1,
+     "title_zh": "第一部分",
+     "instruction_zh": "第33-37题：看图，用词造句。",
+     "instruction_vi": "Câu 33–37: Nhìn tranh, đặt câu với từ cho sẵn.",
+     "questions": [
+      {
+       "number": 33,
+       "type": "picture_sentence",
+       "word": "食堂",
+       "pinyin": "shítáng",
+       "meaning_vi": "nhà ăn, căng-tin",
+       "image_path": "/images/hsk4-thuong-mock-02/q33_shitang.jpg",
+       "image_file": "images/q33_shitang.jpg",
+       "image_description": "Bốn bạn sinh viên đang ngồi ăn trưa và trò chuyện vui vẻ tại nhà ăn trường đại học.",
+       "source_lessons": [
+        "B01"
+       ],
+       "sample_answers": [
+        "中午，同学们一起在学校食堂吃午饭。",
+        "学校食堂的菜很好吃，他们边吃边聊天。"
+       ]
+      },
+      {
+       "number": 34,
+       "type": "picture_sentence",
+       "word": "快递",
+       "pinyin": "kuàidì",
+       "meaning_vi": "chuyển phát nhanh, bưu kiện",
+       "image_path": "/images/hsk4-thuong-mock-02/q34_kuaidi.jpg",
+       "image_file": "images/q34_kuaidi.jpg",
+       "image_description": "Một cô gái tươi cười mở cửa nhận hộp bưu kiện từ nhân viên giao hàng.",
+       "source_lessons": [
+        "B03"
+       ],
+       "sample_answers": [
+        "她在网上买的东西，今天快递送到了。",
+        "她开心地在门口拿到了自己的快递。"
+       ]
+      },
+      {
+       "number": 35,
+       "type": "picture_sentence",
+       "word": "电动车",
+       "pinyin": "diàndòngchē",
+       "meaning_vi": "xe điện, xe máy điện",
+       "image_path": "/images/hsk4-thuong-mock-02/q35_diandongche.jpg",
+       "image_file": "images/q35_diandongche.jpg",
+       "image_description": "Một chàng trai đội mũ bảo hiểm đang đi xe điện trên làn đường rợp bóng cây vào buổi sáng.",
+       "source_lessons": [
+        "B04"
+       ],
+       "sample_answers": [
+        "他每天骑电动车去上班，既方便又省力气。",
+        "早上天气不错，小伙子正骑着电动车出行。"
+       ]
+      },
+      {
+       "number": 36,
+       "type": "picture_sentence",
+       "word": "挂号",
+       "pinyin": "guàhào",
+       "meaning_vi": "đăng ký khám bệnh",
+       "image_path": "/images/hsk4-thuong-mock-02/q36_guahao.jpg",
+       "image_file": "images/q36_guahao.jpg",
+       "image_description": "Các bệnh nhân đang xếp hàng làm thủ tục đăng ký khám với y tá tại quầy lễ tân bệnh viện.",
+       "source_lessons": [
+        "B06"
+       ],
+       "sample_answers": [
+        "去医院看病时，大家需要先在大厅排队挂号。",
+        "她正在医院大厅找护士挂号。"
+       ]
+      },
+      {
+       "number": 37,
+       "type": "picture_sentence",
+       "word": "垃圾",
+       "pinyin": "lājī",
+       "meaning_vi": "rác, phân loại rác",
+       "image_path": "/images/hsk4-thuong-mock-02/q37_laji.jpg",
+       "image_file": "images/q37_laji.jpg",
+       "image_description": "Một cô gái đang bỏ chai nhựa vào thùng phân loại rác ngoài công viên.",
+       "source_lessons": [
+        "B10"
+       ],
+       "sample_answers": [
+        "外出游玩时，我们应该做好垃圾分类，保护环境。",
+        "她把空水瓶放进了分类垃圾箱里。"
+       ]
+      }
+     ]
+    },
+    {
+     "part_number": 2,
+     "title_zh": "第二部分",
+     "instruction_zh": "第38题：请写一篇不少于80字的短文。",
+     "instruction_vi": "Câu 38: Viết một đoạn văn ngắn tối thiểu 80 chữ Hán.",
+     "questions": [
+      {
+       "number": 38,
+       "type": "short_essay",
+       "min_characters": 80,
+       "prompt_zh": "请写一篇不少于80字的短文，介绍一位你的好朋友，说说你们为什么能成为好朋友。",
+       "prompt_vi": "Hãy viết một đoạn văn ngắn ít nhất 80 chữ Hán, giới thiệu một người bạn thân của bạn và nói rõ vì sao hai bạn có thể trở thành bạn tốt.",
+       "source_lessons": [
+        "B01",
+        "B04",
+        "B05",
+        "B06",
+        "B09"
+       ],
+       "outline_vi": [
+        "Mở bài: Giới thiệu người bạn thân tên là gì, quen nhau trong hoàn cảnh nào (ví dụ lúc mới nhập học / tham gia hoạt động giao lưu).",
+        "Thân bài: Miêu tả tính cách nổi bật (幽默、耐心、细心、阳光) và kể 1–2 kỷ niệm cụ thể cho thấy sự giúp đỡ, thấu hiểu lẫn nhau (ví dụ lúc ốm đi viện cùng, hay đi ăn tụ tập cuối tuần).",
+        "Kết bài: Khẳng định tình bạn bền chặt và cảm thấy may mắn (幸运) khi gặp được người bạn đó."
+       ],
+       "sample_essay_title": "我的好朋友",
+       "sample_essay": "我最好的朋友叫李明，我们是刚入学时在学校食堂认识的。尽管我们俩的性格不太一样，我比较安静，他非常幽默、阳光，但是我们有很多共同爱好。平时学习遇到困难，他总是很耐心地给我讲清楚。记得有一次我感冒发烧，他专门陪我去医院挂号、拿药，还提醒我按时吃药，让我特别感动。我们从来没吵过架，总是相互理解、相互支持。能认识这样一位好朋友，我真觉得很幸运。",
+       "sample_essay_vi": "Người bạn thân nhất của tôi tên là Lý Minh, chúng tôi quen nhau ở nhà ăn trường hồi mới nhập học. Mặc dù tính cách hai đứa không giống nhau lắm, tôi khá trầm tĩnh còn cậu ấy rất hài hước và hoạt bát, nhưng chúng tôi có nhiều sở thích chung. Ngày thường khi học gặp khó khăn, cậu ấy luôn kiên nhẫn giải thích giúp tôi. Nhớ có lần tôi bị cảm sốt, cậu ấy đặc biệt đi bệnh viện cùng tôi để đăng ký khám, lấy thuốc, còn nhắc tôi uống thuốc đúng giờ khiến tôi vô cùng cảm động. Chúng tôi chưa từng cãi nhau, luôn thấu hiểu và ủng hộ lẫn nhau. Quen được một người bạn tốt như vậy, tôi thật sự cảm thấy rất may mắn."
+      }
+     ]
+    }
+   ]
+  },
+  "listening": {
+   "id": "listening",
+   "title_zh": "三、听力",
+   "title_vi": "Phần III: Nghe hiểu (32 câu · 20 phút)",
+   "question_range": [
+    39,
+    70
+   ],
+   "duration_minutes": 23.7,
+   "status": "active",
+   "audio_url": "/audio/hsk4-thuong-mock-02/hsk4_thuong_mock2_listening.mp3",
+   "parts": [
+    {
+     "part_number": 1,
+     "title_zh": "第一部分",
+     "question_range": [
+      39,
+      52
+     ],
+     "subgroups": [
+      {
+       "label": "Hội thoại ngắn (2 lượt)",
+       "question_range": [
+        39,
+        45
+       ],
+       "count": 7
+      },
+      {
+       "label": "Hội thoại trung bình (4 lượt)",
+       "question_range": [
+        46,
+        52
+       ],
+       "count": 7
+      }
+     ],
+     "questions": [
+      {
+       "number": 39,
+       "subgroup": "short_dialogue_2turn",
+       "lesson_tag": "B01",
+       "audio_start_sec": 17.11,
+       "audio_end_sec": 42.14,
+       "transcript": "女：同学，我的校园卡不小心弄丢了，请问要去哪儿补办一张新的？\n男：你先在手机上挂失，然后带着护照去一楼服务大厅，十分钟就能拿到新卡。\n问：请问，男的让女的先做什么？",
+       "question_zh": "请问，男的让女的先做什么？",
+       "options": {
+        "A": "先在手机上挂失",
+        "B": "马上去二楼找老师",
+        "C": "回宿舍再找一找",
+        "D": "先去银行取现金"
+       },
+       "answer": "A",
+       "explanation_vi": "Người nam bảo bạn nữ báo mất (挂失) trên điện thoại trước, rồi mang hộ chiếu ra sảnh dịch vụ tầng 1 làm lại thẻ → đáp án A. Từ vựng B01: 校园卡, 护照, 办理."
+      },
+      {
+       "number": 40,
+       "subgroup": "short_dialogue_2turn",
+       "lesson_tag": "B02",
+       "audio_start_sec": 53.12,
+       "audio_end_sec": 78.19,
+       "transcript": "男：你搬到新小区已经半个月了，住得还习惯吗？\n女：房子挺安静的，楼下就是超市和菜市场，就是厨房稍微小了一点儿，做饭不太方便。\n问：请问，女的对新房子哪一点不太满意？",
+       "question_zh": "请问，女的对新房子哪一点不太满意？",
+       "options": {
+        "A": "周围太吵睡不好",
+        "B": "离超市和菜市场远",
+        "C": "厨房稍微有点儿小",
+        "D": "每个月房租太贵了"
+       },
+       "answer": "C",
+       "explanation_vi": "Người nữ khen nhà yên tĩnh, dưới nhà có siêu thị và chợ, chỉ chê nhà bếp hơi nhỏ nên nấu ăn chưa tiện lắm → đáp án C. Từ vựng B02: 小区, 厨房, 习惯."
+      },
+      {
+       "number": 41,
+       "subgroup": "short_dialogue_2turn",
+       "lesson_tag": "B03",
+       "audio_start_sec": 89.17,
+       "audio_end_sec": 117.64,
+       "transcript": "女：喂，请问您是快递员吗？我的包裹已经送到楼下了吗？\n男：是的，刚到小区门口，不过我手里还有几件急件要送，我把您的包裹放在门口的快递柜里，行吗？\n问：请问，男的想把包裹放在哪儿？",
+       "question_zh": "请问，男的想把包裹放在哪儿？",
+       "options": {
+        "A": "直接送到女的家里",
+        "B": "小区门口的快递柜里",
+        "C": "楼下超市的前台",
+        "D": "明天上午再送过来"
+       },
+       "answer": "B",
+       "explanation_vi": "Shipper còn mấy kiện hàng gấp nên hỏi để bưu kiện vào tủ giao hàng (快递柜) ở cổng khu chung cư → đáp án B. Từ vựng B03: 快递, 包裹."
+      },
+      {
+       "number": 42,
+       "subgroup": "short_dialogue_2turn",
+       "lesson_tag": "B04",
+       "audio_start_sec": 128.62,
+       "audio_end_sec": 153.84,
+       "transcript": "男：对不起，我骑自行车过来的时候走错了一个路口，让你在太阳底下等了这么久。\n女：没关系，我也刚到没几分钟，前面有家冷饮店，我们进去歇一会儿吧。\n问：请问，男的为什么来晚了？",
+       "question_zh": "请问，男的为什么来晚了？",
+       "options": {
+        "A": "自行车半路坏了",
+        "B": "在冷饮店排队买水",
+        "C": "出门太晚没坐上车",
+        "D": "骑车时走错了路口"
+       },
+       "answer": "D",
+       "explanation_vi": "Người nam xin lỗi vì lúc đi xe điện rẽ nhầm một ngã tư (走错了一个路口) → đáp án D. Từ vựng B04: 抱歉, 电动车, 路口."
+      },
+      {
+       "number": 43,
+       "subgroup": "short_dialogue_2turn",
+       "lesson_tag": "B05",
+       "audio_start_sec": 164.82,
+       "audio_end_sec": 191.89,
+       "transcript": "女：这家食堂二楼新开的牛肉面窗口人真多，咱们还要排队吗？\n男：别排了，下午一点半还有课呢，咱们去一楼打份盖浇饭，吃完正好去教室。\n问：请问，男的为什么不想吃牛肉面？",
+       "question_zh": "请问，男的为什么不想吃牛肉面？",
+       "options": {
+        "A": "怕排队太久赶不上下午上课",
+        "B": "觉得二楼的牛肉面太贵了",
+        "C": "他平时一点儿也不吃牛肉",
+        "D": "一楼的盖浇饭今天半价"
+       },
+       "answer": "A",
+       "explanation_vi": "Quầy mì bò quá đông người xếp hàng mà 1h30 chiều có tiết học nên người nam rủ xuống tầng 1 ăn cơm cho kịp → đáp án A. Từ vựng B05: 食堂, 排队."
+      },
+      {
+       "number": 44,
+       "subgroup": "short_dialogue_2turn",
+       "lesson_tag": "B06",
+       "audio_start_sec": 202.87,
+       "audio_end_sec": 230.64,
+       "transcript": "男：妈，您明天去医院复查，我已经在手机上帮您挂好上午九点的号了。\n女：还是你细心，省得我大清早去医院大厅排队挂号了，那我八点半出门就来得及。\n问：请问，关于明天去医院，下面哪个是对的？",
+       "question_zh": "请问，关于明天去医院，下面哪个是对的？",
+       "options": {
+        "A": "妈妈打算明天下午去医院",
+        "B": "儿子明天陪妈妈一起住院",
+        "C": "明天早上必须六点去排队",
+        "D": "儿子已经在手机上挂好号了"
+       },
+       "answer": "D",
+       "explanation_vi": "Người con trai đã đăng ký số khám lúc 9 giờ sáng trên điện thoại giúp mẹ → đáp án B. Từ vựng B06: 挂号, 医院, 细心."
+      },
+      {
+       "number": 45,
+       "subgroup": "short_dialogue_2turn",
+       "lesson_tag": "B10",
+       "audio_start_sec": 241.62,
+       "audio_end_sec": 270.09,
+       "transcript": "女：刚才听天气预报说，明天晚上开始会有大风，气温要降七八度。\n男：难怪今天傍晚就觉得凉飕飕的，看来得把厚被子和冬天的衣服拿出来晒一晒了。\n问：请问，明天的天气会有什么变化？",
+       "question_zh": "请问，明天的天气会有什么变化？",
+       "options": {
+        "A": "气温会升高七八度",
+        "B": "白天会下一整天大雨",
+        "C": "晚上开始刮大风降温",
+        "D": "天气会变得特别干燥"
+       },
+       "answer": "C",
+       "explanation_vi": "Dự báo thời tiết nói từ tối mai có gió lớn và nhiệt độ giảm 7–8 độ → đáp án C. Từ vựng B10: 天气预报, 气温, 降."
+      },
+      {
+       "number": 46,
+       "subgroup": "medium_dialogue_4turn",
+       "lesson_tag": "B01",
+       "audio_start_sec": 281.07,
+       "audio_end_sec": 319.08,
+       "transcript": "男：琳琳，听说你申请去北京的交换项目已经通过了，恭喜你啊！\n女：谢谢！其实我一开始心里挺没底的，毕竟申请的同学成绩都很高。\n男：你平时那么用功，汉语又说得那么好，能通过一点儿也不奇怪。\n女：接下来我要赶紧准备机票和住宿的事，下个月底就要出发了。\n问：请问，琳琳接下来要忙什么？",
+       "question_zh": "请问，琳琳接下来要忙什么？",
+       "options": {
+        "A": "再写一份申请材料",
+        "B": "准备机票和住宿的事",
+        "C": "找老师练习汉语发音",
+        "D": "帮男的申请交换项目"
+       },
+       "answer": "B",
+       "explanation_vi": "Lâm Lâm đã trúng tuyển chương trình trao đổi Bắc Kinh, tiếp theo cần lo vé máy bay và chỗ ở (机票和住宿) → đáp án B. Từ vựng B01: 申请, 成绩, 流利."
+      },
+      {
+       "number": 47,
+       "subgroup": "medium_dialogue_4turn",
+       "lesson_tag": "B07",
+       "audio_start_sec": 330.06,
+       "audio_end_sec": 367.74,
+       "transcript": "女：小陈，上周发出去的那份市场调查问卷，现在收回多少份了？\n男：网上和店里加起来已经收回三百多份了，比我们想的还要多。\n女：太好了！大家对我们新出的那款茶饮料反应怎么样？\n男：大多数年轻人都说喝起来很清爽，但也有不少人觉得瓶子上的字太小了。\n问：请问，大家对新茶饮料有什么建议？",
+       "question_zh": "请问，大家对新茶饮料有什么建议？",
+       "options": {
+        "A": "茶喝起来应该再甜一点儿",
+        "B": "价格比别的饮料太贵了",
+        "C": "瓶子上的字印得太小了",
+        "D": "应该在网上多发些问卷"
+       },
+       "answer": "C",
+       "explanation_vi": "Đa số bạn trẻ khen trà uống thanh mát, nhưng không ít người thấy chữ in trên chai quá nhỏ → đáp án C. Từ vựng B07: 调查, 问卷, 大多数."
+      },
+      {
+       "number": 48,
+       "subgroup": "medium_dialogue_4turn",
+       "lesson_tag": "B08",
+       "audio_start_sec": 378.72,
+       "audio_end_sec": 413.49,
+       "transcript": "男：你最近下班以后怎么都不跟我们去吃烧烤了？\n女：我报了一个夜校的书法班，每周二和周四晚上都要去上课。\n男：哇，工作这么忙你还去学写毛笔字，不觉得累吗？\n女：一点儿也不累，写字的时候心里特别静，反而比回家刷手机更能减压。\n问：请问，女的为什么去学书法？",
+       "question_zh": "请问，女的为什么去学书法？",
+       "options": {
+        "A": "写字能让心静下来并减压",
+        "B": "公司要求员工必须去学",
+        "C": "她打算以后当书法老师",
+        "D": "因为最近不能吃烧烤了"
+       },
+       "answer": "A",
+       "explanation_vi": "Người nữ nói khi viết thư pháp lòng rất tĩnh, giảm áp lực còn tốt hơn về nhà lướt điện thoại → đáp án A. Từ vựng B08: 减压, 静."
+      },
+      {
+       "number": 49,
+       "subgroup": "medium_dialogue_4turn",
+       "lesson_tag": "B09",
+       "audio_start_sec": 424.47,
+       "audio_end_sec": 462.85,
+       "transcript": "女：下周六是小周的生日，咱们送他什么礼物好呢？\n男：他平时特别爱喝咖啡，要不送他一套手冲咖啡的杯子？\n女：我前几天去他家做客，看他书架上已经摆了好几个咖啡杯了。\n男：那换个思路，他最近迷上了跑步，送他一块运动手表一定实用。\n问：请问，他们最后打算送小周什么礼物？",
+       "question_zh": "请问，他们最后打算送小周什么礼物？",
+       "options": {
+        "A": "一套手冲咖啡杯",
+        "B": "一双新的运动鞋",
+        "C": "几本关于跑步的书",
+        "D": "一块运动手表"
+       },
+       "answer": "D",
+       "explanation_vi": "Tiểu Chu đã có nhiều cốc cà phê rồi, gần đây lại mê chạy bộ nên hai người quyết định tặng đồng hồ thể thao → đáp án D. Từ vựng B09: 礼物, 实用."
+      },
+      {
+       "number": 50,
+       "subgroup": "medium_dialogue_4turn",
+       "lesson_tag": "B10",
+       "audio_start_sec": 473.83,
+       "audio_end_sec": 513.19,
+       "transcript": "男：阿姨，这袋子里的空饮料瓶和旧纸箱，是扔进绿色的垃圾桶吗？\n女：不是不是，绿色的是放剩菜剩饭的厨余垃圾，瓶子和纸箱可以回收，要扔进蓝色的桶里。\n男：哦，我刚搬来没几天，还老把颜色记混。\n女：没关系，每个垃圾桶上面都贴着大字和图，多看两回就记住了。\n问：请问，空饮料瓶应该扔进哪种颜色的垃圾桶？",
+       "question_zh": "请问，空饮料瓶应该扔进哪种颜色的垃圾桶？",
+       "options": {
+        "A": "绿色的垃圾桶",
+        "B": "蓝色的垃圾桶",
+        "C": "红色的垃圾桶",
+        "D": "灰色的垃圾桶"
+       },
+       "answer": "B",
+       "explanation_vi": "Cô nhắc chai nước rỗng và thùng giấy cũ là rác tái chế, phải bỏ vào thùng màu xanh lam (蓝色的桶里) → đáp án B. Từ vựng B10: 垃圾, 回收."
+      },
+      {
+       "number": 51,
+       "subgroup": "medium_dialogue_4turn",
+       "lesson_tag": "B04",
+       "audio_start_sec": 524.17,
+       "audio_end_sec": 560.65,
+       "transcript": "女：师傅，请问去市博物馆坐这趟公交车能直接到吗？\n男：能到，坐六站，在文化广场那一站下车，往前走两百米就是。\n女：太好了！请问下车以后需要过马路吗？\n男：不用过马路，博物馆就在马路右边，门口有两棵很大的银杏树，特别好找。\n问：请问，女的要在哪一站下车？",
+       "question_zh": "请问，女的要在哪一站下车？",
+       "options": {
+        "A": "市博物馆站",
+        "B": "银杏公园站",
+        "C": "文化广场站",
+        "D": "火车南站"
+       },
+       "answer": "C",
+       "explanation_vi": "Tài xế xe buýt hướng dẫn đi 6 trạm rồi xuống ở trạm Quảng trường Văn hóa (文化广场站) → đáp án C. Từ vựng B04: 博物馆, 广场."
+      },
+      {
+       "number": 52,
+       "subgroup": "medium_dialogue_4turn",
+       "lesson_tag": "B02",
+       "audio_start_sec": 571.63,
+       "audio_end_sec": 622.12,
+       "transcript": "男：你看这套两居室怎么样？客厅宽敞，阳台朝南，家具和电器也都是新的。\n女：屋里的布置我都很喜欢，就是刚才上来的时候，我发现这栋楼没有电梯。\n男：对，这套在五楼，真的得爬楼梯，所以房租比旁边带电梯的小区便宜六百块。\n女：六百块不算少，每天爬爬楼梯就当锻炼身体了，那我决定租这套吧。\n问：请问，女的为什么最后决定租这套房子？",
+       "question_zh": "请问，女的为什么最后决定租这套房子？",
+       "options": {
+        "A": "布置喜欢且房租便宜不少",
+        "B": "这栋楼的电梯又快又新",
+        "C": "房子在一楼不用爬楼梯",
+        "D": "房东答应再送一套家具"
+       },
+       "answer": "A",
+       "explanation_vi": "Người nữ thích cách bài trí trong nhà và thấy tiền thuê rẻ hơn 600 tệ mỗi tháng (leo thang bộ coi như tập thể dục) → đáp án A. Từ vựng B02: 客厅, 家具, 房租, 锻炼."
+      }
+     ]
+    },
+    {
+     "part_number": 2,
+     "title_zh": "第二部分",
+     "question_range": [
+      53,
+      70
+     ],
+     "subgroups": [
+      {
+       "label": "Đoạn ngắn (1 câu hỏi/đoạn)",
+       "question_range": [
+        53,
+        57
+       ],
+       "count": 5
+      },
+      {
+       "label": "Đoạn dài (2–3 câu hỏi/đoạn)",
+       "question_range": [
+        58,
+        70
+       ],
+       "count": 13
+      }
+     ],
+     "questions": [
+      {
+       "number": 53,
+       "subgroup": "short_monologue_1q",
+       "lesson_tag": "B01",
+       "audio_start_sec": 622.12,
+       "audio_end_sec": 679.96,
+       "transcript": "不少刚来中国留学的学生，一开始在上课时不太敢发言，总怕自己说错了被别人笑话。其实，学语言最重要的就是多开口。哪怕句子不长、发音不完美，只要你大胆地说出来，老师和同学都会热心地帮助你，提高也会比只看书快得多。\n问：请问，这段话主要希望留学生怎么做？",
+       "question_zh": "请问，这段话主要希望留学生怎么做？",
+       "options": {
+        "A": "多在图书馆看书背单词",
+        "B": "上课时大胆多开口说汉语",
+        "C": "等发音完美了再去跟人聊天",
+        "D": "尽量少选需要发言的课程"
+       },
+       "answer": "B",
+       "explanation_vi": "Đoạn văn khích lệ du học sinh đừng sợ nói sai mà hãy mạnh dạn mở miệng nói nhiều, tiến bộ sẽ nhanh hơn nhiều so với chỉ đọc sách → đáp án B."
+      },
+      {
+       "number": 54,
+       "subgroup": "short_monologue_1q",
+       "lesson_tag": "B03",
+       "audio_start_sec": 690.94,
+       "audio_end_sec": 729.75,
+       "transcript": "现在很多城市都有了公共自行车，出门只要打开手机扫一下车上的码，就能直接骑走，用完停在指定的停车区就行。对离地铁站一两公里的上班族来说，骑公共自行车既不用等公交，又不会遇到塞车，非常省心。\n问：请问，骑公共自行车对上班族有什么方便的地方？",
+       "question_zh": "请问，骑公共自行车对上班族有什么方便的地方？",
+       "options": {
+        "A": "不用等公交也不怕塞车",
+        "B": "可以随便停在任何路边",
+        "C": "不需要手机就能直接骑",
+        "D": "比坐地铁的速度还要快"
+       },
+       "answer": "A",
+       "explanation_vi": "Xe đạp công cộng giúp người đi làm cách ga tàu 1–2 km không cần chờ xe buýt và không lo tắc đường → đáp án A."
+      },
+      {
+       "number": 55,
+       "subgroup": "short_monologue_1q",
+       "lesson_tag": "B05",
+       "audio_start_sec": 740.73,
+       "audio_end_sec": 780.93,
+       "transcript": "很多上班族早上起得晚，经常来不及吃早饭就匆匆忙忙出门了，到了上午十点多就饿得没有力气工作。医生提醒，早饭其实不需要做得很复杂，一杯热牛奶、一个鸡蛋再加两片面包，花不了十分钟，却能让你一整个上午都精力充沛。\n问：请问，医生对吃早饭有什么看法？",
+       "question_zh": "请问，医生对吃早饭有什么看法？",
+       "options": {
+        "A": "早饭必须花半小时认真做",
+        "B": "不吃早饭可以省下上班时间",
+        "C": "简单吃一点儿也能保持精力",
+        "D": "上午十点再吃早饭更健康"
+       },
+       "answer": "C",
+       "explanation_vi": "Bác sĩ nhắc bữa sáng không cần cầu kỳ, chỉ cần sữa nóng, trứng và bánh mì chưa tới 10 phút là đủ năng lượng cả buổi sáng → đáp án C."
+      },
+      {
+       "number": 56,
+       "subgroup": "short_monologue_1q",
+       "lesson_tag": "B08",
+       "audio_start_sec": 791.91,
+       "audio_end_sec": 834.84,
+       "transcript": "周末不想花太多钱，又想换个心情，去免费开放的城市公园或者美术馆逛一逛是个很不错的选择。在公园里听听鸟叫、看看大树，或者在美术馆里安静地欣赏几幅画，不需要买昂贵的门票，同样能让人忘掉一周的疲劳。\n问：请问，这段话推荐大家周末去哪儿放松？",
+       "question_zh": "请问，这段话推荐大家周末去哪儿放松？",
+       "options": {
+        "A": "去热闹的商场买新衣服",
+        "B": "去免费公园或美术馆逛逛",
+        "C": "买门票去远处的游乐园",
+        "D": "在家睡上一整天不出门"
+       },
+       "answer": "B",
+       "explanation_vi": "Đoạn văn gợi ý cuối tuần muốn đổi gió mà tiết kiệm thì đi công viên thành phố hoặc bảo tàng mỹ thuật mở cửa miễn phí → đáp án B."
+      },
+      {
+       "number": 57,
+       "subgroup": "short_monologue_1q",
+       "lesson_tag": "B10",
+       "audio_start_sec": 845.82,
+       "audio_end_sec": 882.34,
+       "transcript": "在中国，北方和南方的方言差别很大，有时候两个城市离得并不远，说话的口音却很不相同。好在现在大家从小就在学校里学普通话，不管来自哪个省，只要开口说普通话，工作和生活上的交流都非常顺畅。\n问：请问，这段话主要说了什么？",
+       "question_zh": "请问，这段话主要说了什么？",
+       "options": {
+        "A": "南方和北方的气候很不相同",
+        "B": "现在年轻人都会说十几种方言",
+        "C": "两个相邻的城市口音一定相同",
+        "D": "普通话让不同地方的人交流顺畅"
+       },
+       "answer": "D",
+       "explanation_vi": "Dù phương ngữ Nam–Bắc khác nhau lớn nhưng nhờ mọi người đều học tiếng Phổ thông nên giao tiếp công việc và đời sống rất thông suốt → đáp án D."
+      },
+      {
+       "number": 58,
+       "subgroup": "long_passage_multi_q",
+       "passage_id": "L2_P1",
+       "lesson_tag": "B02",
+       "audio_start_sec": 893.82,
+       "audio_end_sec": 962.23,
+       "transcript": "我大学刚毕业那年，为了省钱，在离公司很远的郊区租了一间很小的房间。那时候，我每天早上六点半就得起床，先坐二十分钟公交，再换乘四十分钟地铁，遇到下雨下雪的天气，路上经常要花一个半小时。半年以后，我发了一点儿奖金，就搬到了离公司只有两站地铁的地方。虽然房租每个月贵了八百块，但每天多出来两个小时，我可以自己做晚饭，还能去公园跑跑步，整个人开心多了。",
+       "question_zh": "说话人刚毕业时为什么要租在郊区？",
+       "options": {
+        "A": "为了省下房租钱",
+        "B": "因为郊区离公司近",
+        "C": "想和好朋友住一起",
+        "D": "郊区的房间非常大"
+       },
+       "answer": "A",
+       "explanation_vi": "Mới tốt nghiệp người nói thuê phòng nhỏ ở ngoại ô để tiết kiệm tiền (为了省钱) → đáp án A."
+      },
+      {
+       "number": 59,
+       "subgroup": "long_passage_multi_q",
+       "passage_id": "L2_P1",
+       "lesson_tag": "B02",
+       "audio_start_sec": 962.23,
+       "audio_end_sec": 969.23,
+       "transcript": "我大学刚毕业那年，为了省钱，在离公司很远的郊区租了一间很小的房间。那时候，我每天早上六点半就得起床，先坐二十分钟公交，再换乘四十分钟地铁，遇到下雨下雪的天气，路上经常要花一个半小时。半年以后，我发了一点儿奖金，就搬到了离公司只有两站地铁的地方。虽然房租每个月贵了八百块，但每天多出来两个小时，我可以自己做晚饭，还能去公园跑跑步，整个人开心多了。",
+       "question_zh": "搬到离公司近的地方以后，说话人的生活有什么变化？",
+       "options": {
+        "A": "房租比以前便宜了八百块",
+        "B": "每天多出时间做饭和跑步",
+        "C": "每天还是得六点半起床",
+        "D": "换了一份离家更远的工作"
+       },
+       "answer": "B",
+       "explanation_vi": "Chuyển đến gần công ty giúp mỗi ngày dư ra 2 tiếng để tự nấu bữa tối và đi công viên chạy bộ → đáp án B."
+      },
+      {
+       "number": 60,
+       "subgroup": "long_passage_multi_q",
+       "passage_id": "L2_P2",
+       "lesson_tag": "B03",
+       "audio_start_sec": 986.71,
+       "audio_end_sec": 1043.67,
+       "transcript": "以前出门买东西，大家总要在钱包里装满现金，买完菜还要数找回来的零钱。现在在中国的大街小巷，不管是大商场还是路边卖水果的小摊，大家几乎都习惯用手机扫码付款。这种付款方式不仅速度快，还能自动记下每一笔花销，月底打开手机一看，就知道自己这个月在吃饭、交通和买衣服上各花了多少钱，对年轻人管理零花钱非常有帮助。",
+       "question_zh": "现在大家买东西最习惯用哪种方式付款？",
+       "options": {
+        "A": "带很多现金和零钱",
+        "B": "用手机扫码付款",
+        "C": "去银行柜台转账",
+        "D": "月底统一记账结清"
+       },
+       "answer": "B",
+       "explanation_vi": "Dù là trung tâm thương mại lớn hay sạp hoa quả ven đường, mọi người đều quen dùng điện thoại quét mã thanh toán → đáp án B."
+      },
+      {
+       "number": 61,
+       "subgroup": "long_passage_multi_q",
+       "passage_id": "L2_P2",
+       "lesson_tag": "B03",
+       "audio_start_sec": 1043.67,
+       "audio_end_sec": 1050.67,
+       "transcript": "以前出门买东西，大家总要在钱包里装满现金，买完菜还要数找回来的零钱。现在在中国的大街小巷，不管是大商场还是路边卖水果的小摊，大家几乎都习惯用手机扫码付款。这种付款方式不仅速度快，还能自动记下每一笔花销，月底打开手机一看，就知道自己这个月在吃饭、交通和买衣服上各花了多少钱，对年轻人管理零花钱非常有帮助。",
+       "question_zh": "用手机付款对年轻人有什么额外帮助？",
+       "options": {
+        "A": "买水果可以打五折",
+        "B": "每个月能多赚一笔奖金",
+        "C": "不用再买新钱包了",
+        "D": "能自动记下花销方便管钱"
+       },
+       "answer": "D",
+       "explanation_vi": "Thanh toán qua điện thoại tự động ghi lại từng khoản chi, giúp người trẻ xem cuối tháng và quản lý chi tiêu → đáp án B."
+      },
+      {
+       "number": 62,
+       "subgroup": "long_passage_multi_q",
+       "passage_id": "L2_P3",
+       "lesson_tag": "B06",
+       "audio_start_sec": 1068.15,
+       "audio_end_sec": 1130.21,
+       "transcript": "春天天气忽冷忽热，早晚温差很大，也是最容易感冒和过敏的季节。医院的医生提醒大家，早上出门时最好多带一件薄衣服，中午热了可以脱下来，晚上起风了再穿上。对容易花粉过敏的人来说，风大的日子尽量少去花草密集的地方，出门戴上口罩，回到家以后记得及时洗脸、洗手，把衣服上的灰尘拍干净，这样能明显减少不舒服的感觉。",
+       "question_zh": "医生为什么建议春天出门多带一件薄衣服？",
+       "options": {
+        "A": "因为春天每天都会下大雨",
+        "B": "因为春天早晚温差很大",
+        "C": "因为医院里面冷气太足",
+        "D": "因为薄衣服能挡住花粉"
+       },
+       "answer": "B",
+       "explanation_vi": "Mùa xuân thời tiết lúc nóng lúc lạnh, chênh lệch nhiệt độ sáng tối lớn nên cần mang thêm áo mỏng → đáp án B."
+      },
+      {
+       "number": 63,
+       "subgroup": "long_passage_multi_q",
+       "passage_id": "L2_P3",
+       "lesson_tag": "B06",
+       "audio_start_sec": 1130.21,
+       "audio_end_sec": 1137.21,
+       "transcript": "春天天气忽冷忽热，早晚温差很大，也是最容易感冒和过敏的季节。医院的医生提醒大家，早上出门时最好多带一件薄衣服，中午热了可以脱下来，晚上起风了再穿上。对容易花粉过敏的人来说，风大的日子尽量少去花草密集的地方，出门戴上口罩，回到家以后记得及时洗脸、洗手，把衣服上的灰尘拍干净，这样能明显减少不舒服的感觉。",
+       "question_zh": "容易花粉过敏的人回到家以后应该做什么？",
+       "options": {
+        "A": "马上开窗通风",
+        "B": "立刻吃两片感冒药",
+        "C": "及时洗脸洗手拍净灰尘",
+        "D": "再去楼下花园走一走"
+       },
+       "answer": "C",
+       "explanation_vi": "Người dễ dị ứng phấn hoa về đến nhà cần rửa mặt, rửa tay kịp thời và giũ sạch bụi trên quần áo → đáp án C."
+      },
+      {
+       "number": 64,
+       "subgroup": "long_passage_multi_q",
+       "passage_id": "L2_P4",
+       "lesson_tag": "B09",
+       "audio_start_sec": 1154.69,
+       "audio_end_sec": 1208.23,
+       "transcript": "我最好的朋友叫林涛，我们从高中一年级就是同桌，到现在已经认识十多年了。虽然大学毕业后我们在不同的城市工作，平时各自都很忙，不能经常见面，但只要谁遇到不开心的事，打个电话聊上十几分钟，心里马上就踏实多了。真正的朋友不需要天天腻在一起，也不需要说很多客气话，只要在你需要的时候，知道他一直在，就已经很珍贵了。",
+       "question_zh": "说话人和林涛是怎么认识的？",
+       "options": {
+        "A": "在同一家公司工作认识的",
+        "B": "在大学宿舍里住对床",
+        "C": "高中一年级时就是同桌",
+        "D": "去外地旅游时偶然认识的"
+       },
+       "answer": "C",
+       "explanation_vi": "Người nói và Lâm Đào ngồi cùng bàn từ lớp 10 (高中一年级就是同桌), quen nhau hơn 10 năm → đáp án C."
+      },
+      {
+       "number": 65,
+       "subgroup": "long_passage_multi_q",
+       "passage_id": "L2_P4",
+       "lesson_tag": "B09",
+       "audio_start_sec": 1208.23,
+       "audio_end_sec": 1215.23,
+       "transcript": "我最好的朋友叫林涛，我们从高中一年级就是同桌，到现在已经认识十多年了。虽然大学毕业后我们在不同的城市工作，平时各自都很忙，不能经常见面，但只要谁遇到不开心的事，打个电话聊上十几分钟，心里马上就踏实多了。真正的朋友不需要天天腻在一起，也不需要说很多客气话，只要在你需要的时候，知道他一直在，就已经很珍贵了。",
+       "question_zh": "说话人觉得真正的朋友是什么样的？",
+       "options": {
+        "A": "必须每天见面一起吃饭",
+        "B": "说话要一直非常客气",
+        "C": "要在同一个城市里工作",
+        "D": "需要时一直在身边就够珍贵"
+       },
+       "answer": "D",
+       "explanation_vi": "Bạn thật sự không cần ngày nào cũng ở bên hay nói lời khách sáo, chỉ cần lúc bạn cần biết họ luôn ở đó là rất quý giá → đáp án D."
+      },
+      {
+       "number": 66,
+       "subgroup": "long_passage_multi_q",
+       "passage_id": "L2_P5",
+       "lesson_tag": "B05",
+       "audio_start_sec": 1232.71,
+       "audio_end_sec": 1293.3,
+       "transcript": "这几年，很多年轻人开始喜欢上自己在家做饭。以前他们觉得买菜、洗菜、做饭太费时间，点外卖省事得多。可是外卖吃久了，不少人觉得油太多、盐太重，对身体不太好。自己做饭虽然要花半个小时，但食材新鲜、少油少盐，每个月还能省下一大笔伙食费。而且，下班后系上围裙，听着音乐炒两道自己爱吃的家常菜，也成了一种很好的放松方式。",
+       "question_zh": "为什么很多人不再天天点外卖？",
+       "options": {
+        "A": "觉得外卖油多盐重不健康",
+        "B": "外卖送餐的速度太慢了",
+        "C": "附近没有好吃的餐厅",
+        "D": "公司禁止在办公室点外卖"
+       },
+       "answer": "A",
+       "explanation_vi": "Ăn đồ giao hàng lâu ngày nhiều người thấy quá nhiều dầu mỡ, quá mặn, không tốt cho sức khỏe → đáp án A."
+      },
+      {
+       "number": 67,
+       "subgroup": "long_passage_multi_q",
+       "passage_id": "L2_P5",
+       "lesson_tag": "B05",
+       "audio_start_sec": 1293.3,
+       "audio_end_sec": 1300.3,
+       "transcript": "这几年，很多年轻人开始喜欢上自己在家做饭。以前他们觉得买菜、洗菜、做饭太费时间，点外卖省事得多。可是外卖吃久了，不少人觉得油太多、盐太重，对身体不太好。自己做饭虽然要花半个小时，但食材新鲜、少油少盐，每个月还能省下一大笔伙食费。而且，下班后系上围裙，听着音乐炒两道自己爱吃的家常菜，也成了一种很好的放松方式。",
+       "question_zh": "这段话提到自己做饭有什么方便的地方？",
+       "options": {
+        "A": "只需要五分钟就能做好",
+        "B": "健康省钱而且能放松心情",
+        "C": "可以顺便开一家小餐馆",
+        "D": "不用洗碗也不用打扫厨房"
+       },
+       "answer": "B",
+       "explanation_vi": "Tự nấu ăn nguyên liệu tươi, ít dầu muối, tiết kiệm tiền ăn mỗi tháng và còn là cách thư giãn sau giờ làm → đáp án B."
+      },
+      {
+       "number": 68,
+       "subgroup": "long_passage_multi_q",
+       "passage_id": "L2_P6",
+       "lesson_tag": "B07",
+       "audio_start_sec": 1317.78,
+       "audio_end_sec": 1394.71,
+       "transcript": "李阿姨退休以前在中学教了三十年语文。刚退休那两个月，她一下子闲下来，每天待在家里看电视，反而觉得特别没意思。后来，社区里新开了一家公益书屋，正好缺人帮忙管理书架、组织周末读书会。李阿姨听说以后，立刻去报了名，成了书屋的志愿者。现在，她每周去书屋工作三天，不但把书架收拾得整整齐齐，还经常给附近的小学生讲故事、辅导作文。孩子们都很喜欢她，李阿姨也说，能用自己的特长再帮到别人，退休生活过得比上班时还有意思。",
+       "question_zh": "李阿姨刚退休那两个月感觉怎么样？",
+       "options": {
+        "A": "每天忙得没有时间休息",
+        "B": "闲在家里觉得特别没意思",
+        "C": "经常去外地旅游很开心",
+        "D": "一直在帮女儿照顾孩子"
+       },
+       "answer": "B",
+       "explanation_vi": "Hai tháng đầu mới nghỉ hưu cô Lý rảnh rỗi ở nhà xem TV lại thấy vô cùng nhàm chán (特别无聊) → đáp án B."
+      },
+      {
+       "number": 69,
+       "subgroup": "long_passage_multi_q",
+       "passage_id": "L2_P6",
+       "lesson_tag": "B07",
+       "audio_start_sec": 1394.71,
+       "audio_end_sec": 1401.71,
+       "transcript": "李阿姨退休以前在中学教了三十年语文。刚退休那两个月，她一下子闲下来，每天待在家里看电视，反而觉得特别没意思。后来，社区里新开了一家公益书屋，正好缺人帮忙管理书架、组织周末读书会。李阿姨听说以后，立刻去报了名，成了书屋的志愿者。现在，她每周去书屋工作三天，不但把书架收拾得整整齐齐，还经常给附近的小学生讲故事、辅导作文。孩子们都很喜欢她，李阿姨也说，能用自己的特长再帮到别人，退休生活过得比上班时还有意思。",
+       "question_zh": "李阿姨在社区书屋主要做什么？",
+       "options": {
+        "A": "在书屋门口卖咖啡和茶",
+        "B": "帮社区修电脑和打印机",
+        "C": "管理书架并给孩子讲故事",
+        "D": "每天教退休老人跳广场舞"
+       },
+       "answer": "C",
+       "explanation_vi": "Cô Lý làm tình nguyện viên 3 ngày/tuần, sắp xếp giá sách ngăn nắp, kể chuyện và kèm tập làm văn cho học sinh tiểu học → đáp án C."
+      },
+      {
+       "number": 70,
+       "subgroup": "long_passage_multi_q",
+       "passage_id": "L2_P6",
+       "lesson_tag": "B07",
+       "audio_start_sec": 1408.71,
+       "audio_end_sec": 1415.71,
+       "transcript": "李阿姨退休以前在中学教了三十年语文。刚退休那两个月，她一下子闲下来，每天待在家里看电视，反而觉得特别没意思。后来，社区里新开了一家公益书屋，正好缺人帮忙管理书架、组织周末读书会。李阿姨听说以后，立刻去报了名，成了书屋的志愿者。现在，她每周去书屋工作三天，不但把书架收拾得整整齐齐，还经常给附近的小学生讲故事、辅导作文。孩子们都很喜欢她，李阿姨也说，能用自己的特长再帮到别人，退休生活过得比上班时还有意思。",
+       "question_zh": "关于李阿姨现在的退休生活，下面哪个是对的？",
+       "options": {
+        "A": "她每周七天都要去书屋",
+        "B": "她想把书屋改成小超市",
+        "C": "她打算明年回中学再教书",
+        "D": "她觉得比上班时更有意思"
+       },
+       "answer": "D",
+       "explanation_vi": "Cô Lý nói dùng sở trường của mình giúp mọi người khiến cuộc sống nghỉ hưu còn thú vị hơn cả lúc đi làm → đáp án B."
+      }
+     ]
+    }
+   ],
+   "audio_duration_seconds": 1436.17
   }
+ }
 }

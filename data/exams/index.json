@@ -15,7 +15,7 @@
      "scope": "HSK 4 Thượng (Bài 1–10)",
      "total_questions": 70,
      "active_questions": 70,
-     "active_duration_minutes": 77.7,
+     "active_duration_minutes": 78.7,
      "status": "active",
      "file": "data/exams/exam_hsk4_thuong_mock1.json"
     },
@@ -28,7 +28,7 @@
      "scope": "HSK 4 Thượng (Bài 1–10)",
      "total_questions": 70,
      "active_questions": 70,
-     "active_duration_minutes": 77.7,
+     "active_duration_minutes": 78.7,
      "status": "active",
      "file": "data/exams/exam_hsk4_thuong_mock2.json"
     },
@@ -89,7 +89,7 @@
      "scope": "HSK 1 (Bài 1–8)",
      "total_questions": 40,
      "active_questions": 40,
-     "active_duration_minutes": 36.2,
+     "active_duration_minutes": 34.5,
      "status": "active",
      "file": "data/exams/exam_hsk1_mock1.json"
     },
@@ -102,7 +102,7 @@
      "scope": "HSK 1 (Bài 1–8)",
      "total_questions": 40,
      "active_questions": 40,
-     "active_duration_minutes": 35.7,
+     "active_duration_minutes": 34,
      "status": "active",
      "file": "data/exams/exam_hsk1_mock2.json"
     }

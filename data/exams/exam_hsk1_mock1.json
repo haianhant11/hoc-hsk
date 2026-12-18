@@ -11,8 +11,8 @@
   "total_questions": 40,
   "active_questions": 40,
   "pending_questions": 0,
-  "total_duration_minutes": 36.2,
-  "active_duration_minutes": 36.2,
+  "total_duration_minutes": 34.5,
+  "active_duration_minutes": 34.5,
   "section_order": "as_listed",
   "show_pinyin": true,
   "section_order_note_zh": "考试顺序：听力、阅读。听力录音只播放一次，不能倒回。",
@@ -28,7 +28,7 @@
      20
     ],
     "question_count": 20,
-    "duration_minutes": 16.2,
+    "duration_minutes": 14.5,
     "status": "active"
    },
    {
@@ -55,7 +55,7 @@
     1,
     20
    ],
-   "duration_minutes": 16.2,
+   "duration_minutes": 14.5,
    "status": "active",
    "audio_url": "/audio/hsk1-mock-01/hsk1_mock1_listening.mp3",
    "parts": [
@@ -103,7 +103,7 @@
         "Bài 8"
        ],
        "audio_start_sec": 41.1,
-       "audio_end_sec": 55.1
+       "audio_end_sec": 50.1
       },
       {
        "number": 2,
@@ -134,8 +134,8 @@
         "Bài 5",
         "Bài 6"
        ],
-       "audio_start_sec": 55.1,
-       "audio_end_sec": 68.1
+       "audio_start_sec": 50.1,
+       "audio_end_sec": 58.1
       },
       {
        "number": 3,
@@ -165,8 +165,8 @@
        "source_lessons": [
         "Bài 5"
        ],
-       "audio_start_sec": 68.1,
-       "audio_end_sec": 82.1
+       "audio_start_sec": 58.1,
+       "audio_end_sec": 67.1
       },
       {
        "number": 4,
@@ -197,8 +197,8 @@
         "Bài 7",
         "Bài 8"
        ],
-       "audio_start_sec": 82.1,
-       "audio_end_sec": 96.1
+       "audio_start_sec": 67.1,
+       "audio_end_sec": 76.1
       },
       {
        "number": 5,
@@ -228,8 +228,8 @@
        "source_lessons": [
         "Bài 7"
        ],
-       "audio_start_sec": 96.1,
-       "audio_end_sec": 116.1
+       "audio_start_sec": 76.1,
+       "audio_end_sec": 91.1
       }
      ],
      "instruction_py": "Dì 1-5 tí: tīng cíyǔ, xuǎn túpiàn."
@@ -277,8 +277,8 @@
        "source_lessons": [
         "Bài 5"
        ],
-       "audio_start_sec": 116.1,
-       "audio_end_sec": 193.1
+       "audio_start_sec": 91.1,
+       "audio_end_sec": 163.1
       },
       {
        "number": 7,
@@ -308,8 +308,8 @@
        "source_lessons": [
         "Bài 4"
        ],
-       "audio_start_sec": 193.1,
-       "audio_end_sec": 221.1
+       "audio_start_sec": 163.1,
+       "audio_end_sec": 186.1
       },
       {
        "number": 8,
@@ -340,8 +340,8 @@
         "Bài 6",
         "Bài 7"
        ],
-       "audio_start_sec": 221.1,
-       "audio_end_sec": 245.1
+       "audio_start_sec": 186.1,
+       "audio_end_sec": 205.1
       },
       {
        "number": 9,
@@ -373,8 +373,8 @@
         "Bài 5",
         "Bài 6"
        ],
-       "audio_start_sec": 245.1,
-       "audio_end_sec": 278.9
+       "audio_start_sec": 205.1,
+       "audio_end_sec": 233.9
       },
       {
        "number": 10,
@@ -406,8 +406,8 @@
         "Bài 2",
         "Bài 8"
        ],
-       "audio_start_sec": 278.9,
-       "audio_end_sec": 308.1
+       "audio_start_sec": 233.9,
+       "audio_end_sec": 258.1
       }
      ],
      "instruction_py": "Dì 6-10 tí: tīng wènjù, xuǎn huídá."
@@ -472,8 +472,8 @@
         "Bài 6",
         "Bài 7"
        ],
-       "audio_start_sec": 308.1,
-       "audio_end_sec": 386.1
+       "audio_start_sec": 258.1,
+       "audio_end_sec": 331.1
       },
       {
        "number": 12,
@@ -519,8 +519,8 @@
         "Bài 7",
         "Bài 8"
        ],
-       "audio_start_sec": 386.1,
-       "audio_end_sec": 404.1
+       "audio_start_sec": 331.1,
+       "audio_end_sec": 344.1
       },
       {
        "number": 13,
@@ -566,8 +566,8 @@
         "Bài 6",
         "Bài 7"
        ],
-       "audio_start_sec": 404.1,
-       "audio_end_sec": 436.1
+       "audio_start_sec": 344.1,
+       "audio_end_sec": 371.1
       },
       {
        "number": 14,
@@ -614,8 +614,8 @@
         "Bài 7",
         "Bài 8"
        ],
-       "audio_start_sec": 436.1,
-       "audio_end_sec": 464.1
+       "audio_start_sec": 371.1,
+       "audio_end_sec": 394.1
       },
       {
        "number": 15,
@@ -661,8 +661,8 @@
         "Bài 5",
         "Bài 7"
        ],
-       "audio_start_sec": 464.1,
-       "audio_end_sec": 503.1
+       "audio_start_sec": 394.1,
+       "audio_end_sec": 428.1
       }
      ],
      "instruction_py": "Dì 11-15 tí: tīng duìhuà, xuǎn túpiàn."
@@ -710,8 +710,8 @@
        "source_lessons": [
         "Bài 6"
        ],
-       "audio_start_sec": 503.1,
-       "audio_end_sec": 613.1,
+       "audio_start_sec": 428.1,
+       "audio_end_sec": 533.1,
        "question_py": "Tā de shǒujīhào shì duōshao?"
       },
       {
@@ -742,8 +742,8 @@
        "source_lessons": [
         "Bài 3"
        ],
-       "audio_start_sec": 613.1,
-       "audio_end_sec": 667.1,
+       "audio_start_sec": 533.1,
+       "audio_end_sec": 582.1,
        "question_py": "Tā de Zhōngwén lǎoshī shì nǎ guó rén?"
       },
       {
@@ -774,8 +774,8 @@
        "source_lessons": [
         "Bài 7"
        ],
-       "audio_start_sec": 667.1,
-       "audio_end_sec": 714.1,
+       "audio_start_sec": 582.1,
+       "audio_end_sec": 624.1,
        "question_py": "Tā jǐ diǎn xiàbān?"
       },
       {
@@ -806,8 +806,8 @@
        "source_lessons": [
         "Bài 8"
        ],
-       "audio_start_sec": 714.1,
-       "audio_end_sec": 744.1,
+       "audio_start_sec": 624.1,
+       "audio_end_sec": 649.1,
        "question_py": "Xiǎo māo zài nǎr?"
       },
       {
@@ -839,8 +839,8 @@
         "Bài 4",
         "Bài 5"
        ],
-       "audio_start_sec": 744.1,
-       "audio_end_sec": 811.1,
+       "audio_start_sec": 649.1,
+       "audio_end_sec": 711.1,
        "question_py": "Shéi huì zuò jiǎozi?"
       }
      ],
