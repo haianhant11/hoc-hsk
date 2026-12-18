@@ -40,9 +40,9 @@
           "title_vi": "Đề thi mô phỏng số 3",
           "scope": "HSK 4 Thượng (Bài 1–10)",
           "total_questions": 70,
-          "active_questions": 0,
+          "active_questions": 38,
           "active_duration_minutes": 55,
-          "status": "coming_soon",
+          "status": "active",
           "file": "data/exams/exam_hsk4_thuong_mock3.json"
         },
         {

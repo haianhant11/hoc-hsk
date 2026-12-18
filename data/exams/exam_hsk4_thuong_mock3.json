@@ -1,0 +1,1207 @@
+{
+  "exam_meta": {
+    "id": "hsk4-v3-thuong-mock-03",
+    "title": "中文水平考试 HSK 3.0（四级上·第1-10课）全真模拟试卷（三）",
+    "title_vi": "Đề thi mô phỏng HSK 4 (Phiên bản 3.0), Phạm vi HSK4 Thượng (Bài 1–10) · Đề 3",
+    "hsk_version": "3.0",
+    "level": 4,
+    "scope": "HSK4 Thượng (Bài 1–10)",
+    "total_questions": 70,
+    "active_questions": 38,
+    "pending_questions": 32,
+    "total_duration_minutes": 85,
+    "active_duration_minutes": 55,
+    "section_order_note": "Thứ tự thi: Đọc hiểu, Viết, cuối cùng Nghe hiểu (câu 39–70). Phần Nghe chờ audio, sẽ mở khi có băng nghe.",
+    "sections_overview": [
+      {
+        "id": "reading",
+        "order": 1,
+        "name_zh": "一、阅读",
+        "name_vi": "Phần I: Đọc hiểu",
+        "question_range": [
+          1,
+          32
+        ],
+        "question_count": 32,
+        "duration_minutes": 30,
+        "status": "active"
+      },
+      {
+        "id": "writing",
+        "order": 2,
+        "name_zh": "二、写作",
+        "name_vi": "Phần II: Viết",
+        "question_range": [
+          33,
+          38
+        ],
+        "question_count": 6,
+        "duration_minutes": 25,
+        "status": "active"
+      },
+      {
+        "id": "listening",
+        "order": 3,
+        "name_zh": "三、听力",
+        "name_vi": "Phần III: Nghe hiểu",
+        "question_range": [
+          39,
+          70
+        ],
+        "question_count": 32,
+        "duration_minutes": 20,
+        "status": "pending_audio"
+      }
+    ]
+  },
+  "sections": {
+    "reading": {
+      "id": "reading",
+      "title_zh": "一、阅读",
+      "title_vi": "Phần I: Đọc hiểu (32 câu · 30 phút)",
+      "question_range": [
+        1,
+        32
+      ],
+      "duration_minutes": 30,
+      "parts": [
+        {
+          "part_number": 1,
+          "title_zh": "第一部分",
+          "instruction_zh": "第1-10题：选词填空。",
+          "instruction_vi": "Câu 1–10: Chọn từ thích hợp điền vào chỗ trống.",
+          "groups": [
+            {
+              "group_id": "reading-p1-g1",
+              "question_range": [
+                1,
+                5
+              ],
+              "instruction_zh": "第1-5题：选词填空。",
+              "word_bank": [
+                {
+                  "key": "A",
+                  "word": "获得",
+                  "pinyin": "huòdé"
+                },
+                {
+                  "key": "B",
+                  "word": "提醒",
+                  "pinyin": "tíxǐng"
+                },
+                {
+                  "key": "C",
+                  "word": "顺利",
+                  "pinyin": "shùnlì"
+                },
+                {
+                  "key": "D",
+                  "word": "吸引",
+                  "pinyin": "xīyǐn"
+                },
+                {
+                  "key": "E",
+                  "word": "任务",
+                  "pinyin": "rènwu"
+                },
+                {
+                  "key": "F",
+                  "word": "浪费",
+                  "pinyin": "làngfèi"
+                }
+              ],
+              "example": {
+                "prompt": "出门前，妈妈（ B ）我带上雨伞。",
+                "answer": "B"
+              },
+              "questions": [
+                {
+                  "number": 1,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "老师交给我们的（   ）是采访三位留学生。",
+                  "answer": "E",
+                  "source_lessons": [
+                    "B07"
+                  ],
+                  "explanation_zh": "老师交给学生去做的事情叫“任务”，“采访三位留学生”是这次要完成的事情。",
+                  "explanation_vi": "Việc thầy giao cho làm gọi là nhiệm vụ (任务 rènwu, Bài 7), ở đây là phỏng vấn ba bạn du học sinh."
+                },
+                {
+                  "number": 2,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "这次搬家很（   ），一个下午就收拾好了。",
+                  "answer": "C",
+                  "source_lessons": [
+                    "B02"
+                  ],
+                  "explanation_zh": "一个下午就收拾好了，表示搬家进行得很顺当，用“顺利”。",
+                  "explanation_vi": "Chỉ một buổi chiều đã dọn xong, việc chuyển nhà diễn ra rất thuận lợi (顺利 shùnlì, Bài 2)."
+                },
+                {
+                  "number": 3,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "她在中文比赛中表现很好，（   ）了第一名。",
+                  "answer": "A",
+                  "source_lessons": [
+                    "B01",
+                    "B09"
+                  ],
+                  "explanation_zh": "在比赛中表现很好，拿到第一名，用“获得”，“获得第一名”是常见搭配。",
+                  "explanation_vi": "Cụm cố định 获得第一名 (huòdé, đạt giải nhất, Bài 1)."
+                },
+                {
+                  "number": 4,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "这家新开的书店环境很好，（   ）了很多年轻人。",
+                  "answer": "D",
+                  "source_lessons": [
+                    "B09"
+                  ],
+                  "explanation_zh": "书店环境好，让很多年轻人愿意来，是“吸引”了他们。",
+                  "explanation_vi": "Hiệu sách môi trường tốt nên thu hút (吸引 xīyǐn, Bài 9) nhiều bạn trẻ đến."
+                },
+                {
+                  "number": 5,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "我们点菜时不要点太多，这样就不会（   ）食物。",
+                  "answer": "F",
+                  "source_lessons": [
+                    "B10"
+                  ],
+                  "explanation_zh": "点菜太多吃不完，就是“浪费”食物，前后意思相连。",
+                  "explanation_vi": "Gọi món quá nhiều ăn không hết là lãng phí (浪费 làngfèi, Bài 10) thức ăn."
+                }
+              ]
+            },
+            {
+              "group_id": "reading-p1-g2",
+              "question_range": [
+                6,
+                10
+              ],
+              "instruction_zh": "第6-10题：选词填空。",
+              "word_bank": [
+                {
+                  "key": "A",
+                  "word": "感谢",
+                  "pinyin": "gǎnxiè"
+                },
+                {
+                  "key": "B",
+                  "word": "举办",
+                  "pinyin": "jǔbàn"
+                },
+                {
+                  "key": "C",
+                  "word": "出租",
+                  "pinyin": "chūzū"
+                },
+                {
+                  "key": "D",
+                  "word": "经营",
+                  "pinyin": "jīngyíng"
+                },
+                {
+                  "key": "E",
+                  "word": "负责",
+                  "pinyin": "fùzé"
+                },
+                {
+                  "key": "F",
+                  "word": "拒绝",
+                  "pinyin": "jùjué"
+                }
+              ],
+              "example": {
+                "dialogue": [
+                  {
+                    "speaker": "A",
+                    "text": "谢谢你帮我把行李提上楼。"
+                  },
+                  {
+                    "speaker": "B",
+                    "text": "不用（ A ），这是我应该做的。"
+                  }
+                ],
+                "answer": "A"
+              },
+              "questions": [
+                {
+                  "number": 6,
+                  "type": "fill_in_blank_dialogue",
+                  "dialogue": [
+                    {
+                      "speaker": "A",
+                      "text": "你家附近有房子（   ）吗？我想租一间。"
+                    },
+                    {
+                      "speaker": "B",
+                      "text": "有，我带你去看看。"
+                    }
+                  ],
+                  "answer": "C",
+                  "source_lessons": [
+                    "B02"
+                  ],
+                  "explanation_zh": "A想租一间房子，问附近有没有房子可以租出去，用“出租”。",
+                  "explanation_vi": "A muốn thuê một phòng, hỏi gần nhà có nhà cho thuê (出租 chūzū, Bài 2) không."
+                },
+                {
+                  "number": 7,
+                  "type": "fill_in_blank_dialogue",
+                  "dialogue": [
+                    {
+                      "speaker": "A",
+                      "text": "学校下个月要（   ）中文比赛，你参加吗？"
+                    },
+                    {
+                      "speaker": "B",
+                      "text": "参加，我已经准备好了。"
+                    }
+                  ],
+                  "answer": "B",
+                  "source_lessons": [
+                    "B10",
+                    "B01"
+                  ],
+                  "explanation_zh": "学校组织中文比赛，用“举办”，“举办比赛”是常见搭配。",
+                  "explanation_vi": "Cụm cố định 举办比赛 (jǔbàn, tổ chức cuộc thi, Bài 10)."
+                },
+                {
+                  "number": 8,
+                  "type": "fill_in_blank_dialogue",
+                  "dialogue": [
+                    {
+                      "speaker": "A",
+                      "text": "这次活动由谁（   ）？"
+                    },
+                    {
+                      "speaker": "B",
+                      "text": "小王，他做事很认真。"
+                    }
+                  ],
+                  "answer": "E",
+                  "source_lessons": [
+                    "B09"
+                  ],
+                  "explanation_zh": "问这次活动由谁来管、来做，用“负责”，“由……负责”是常见说法。",
+                  "explanation_vi": "Hỏi ai phụ trách (负责 fùzé, Bài 9) hoạt động này, mẫu 由…负责."
+                },
+                {
+                  "number": 9,
+                  "type": "fill_in_blank_dialogue",
+                  "dialogue": [
+                    {
+                      "speaker": "A",
+                      "text": "他们夫妻俩一起（   ）着一家小饭馆。"
+                    },
+                    {
+                      "speaker": "B",
+                      "text": "是啊，饭馆不大，生意却很好。"
+                    }
+                  ],
+                  "answer": "D",
+                  "source_lessons": [
+                    "B09",
+                    "B07"
+                  ],
+                  "explanation_zh": "夫妻俩一起开饭馆、做生意，用“经营”，“经营饭馆”搭配自然。",
+                  "explanation_vi": "Hai vợ chồng cùng kinh doanh (经营 jīngyíng, Bài 9) một quán ăn nhỏ."
+                },
+                {
+                  "number": 10,
+                  "type": "fill_in_blank_dialogue",
+                  "dialogue": [
+                    {
+                      "speaker": "A",
+                      "text": "他请你周末去爬山，你为什么（   ）了？"
+                    },
+                    {
+                      "speaker": "B",
+                      "text": "因为我周末要准备考试，实在没时间。"
+                    }
+                  ],
+                  "answer": "F",
+                  "source_lessons": [
+                    "B10"
+                  ],
+                  "explanation_zh": "朋友请他去爬山，他因为要准备考试没有答应，用“拒绝”。",
+                  "explanation_vi": "Được rủ đi leo núi nhưng phải ôn thi nên đã từ chối (拒绝 jùjué, Bài 10)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "part_number": 2,
+          "title_zh": "第二部分",
+          "instruction_zh": "第11-25题：请选出正确答案。",
+          "instruction_vi": "Câu 11–25: Đọc đoạn văn và chọn đáp án đúng.",
+          "groups": [
+            {
+              "group_id": "reading-p2-single",
+              "question_range": [
+                11,
+                18
+              ],
+              "instruction_zh": "第11-18题：请选出正确答案。",
+              "questions": [
+                {
+                  "number": 11,
+                  "type": "single_passage_mcq",
+                  "passage": "王小明刚上大学时学的是贸易专业。学了一年以后，他发现自己对做生意不太感兴趣，反而更喜欢跟学生交流，于是换到了教育专业。现在他一边学习专业知识，一边参加学校的交流活动，希望将来能成为一名中文教师。",
+                  "question": "关于王小明，可以知道什么？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "他一直学贸易专业"
+                    },
+                    {
+                      "key": "B",
+                      "text": "他不想当教师"
+                    },
+                    {
+                      "key": "C",
+                      "text": "他没有参加过交流活动"
+                    },
+                    {
+                      "key": "D",
+                      "text": "他现在学的是教育专业"
+                    }
+                  ],
+                  "answer": "D",
+                  "source_lessons": [
+                    "B01",
+                    "B07"
+                  ],
+                  "explanation_zh": "文中说王小明后来发现自己更喜欢教育，所以换了专业，现在学的是教育专业，故D正确。",
+                  "explanation_vi": "Vương Tiểu Minh đổi ngành vì thích giáo dục hơn, hiện học chuyên ngành giáo dục (教育专业)."
+                },
+                {
+                  "number": 12,
+                  "type": "single_passage_mcq",
+                  "passage": "李华租房子时最看重安静。她看了几套房子，最后选了一套离学校远一点儿的。虽然每天要多坐十分钟公交车，但是小区周围没有大马路，晚上十分安静，休息得很好，她觉得很理想。",
+                  "question": "李华为什么选这套房子？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "周围很安静"
+                    },
+                    {
+                      "key": "B",
+                      "text": "离学校最近"
+                    },
+                    {
+                      "key": "C",
+                      "text": "房租最便宜"
+                    },
+                    {
+                      "key": "D",
+                      "text": "客厅特别大"
+                    }
+                  ],
+                  "answer": "A",
+                  "source_lessons": [
+                    "B02",
+                    "B08"
+                  ],
+                  "explanation_zh": "文中说李华最看重安静，所以选了离学校远一点儿但周围很安静的房子，故A正确。",
+                  "explanation_vi": "Lý Hoa coi trọng sự yên tĩnh nhất nên chọn nhà xa trường hơn một chút nhưng xung quanh rất yên tĩnh (周围很安静)."
+                },
+                {
+                  "number": 13,
+                  "type": "single_passage_mcq",
+                  "passage": "小美学中文的方法很简单：上课时认真听老师讲，课后用手机软件查看生词的意思。每天晚上，她还会把当天学过的词复习一遍。就这样慢慢积累，她的词汇量越来越大，现在已经能看懂不少中文故事了。",
+                  "question": "小美的词汇量为什么越来越大？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "她每天都去图书馆"
+                    },
+                    {
+                      "key": "B",
+                      "text": "她只学最容易的词"
+                    },
+                    {
+                      "key": "C",
+                      "text": "她每天复习并慢慢积累"
+                    },
+                    {
+                      "key": "D",
+                      "text": "她从来不查生词"
+                    }
+                  ],
+                  "answer": "C",
+                  "source_lessons": [
+                    "B03",
+                    "B07"
+                  ],
+                  "explanation_zh": "文中说他每天用软件复习学过的词，慢慢积累，词汇量越来越大，故C正确。",
+                  "explanation_vi": "Mỗi ngày dùng phần mềm ôn lại từ đã học, tích lũy dần (慢慢积累) nên vốn từ ngày càng lớn."
+                },
+                {
+                  "number": 14,
+                  "type": "single_passage_mcq",
+                  "passage": "早上七点半到八点半，地铁里的人特别多，有时候连站的地方都没有。住得不太远的人，坐公交车虽然慢一点儿，但只要提前十分钟出门，就不容易迟到，还能看看路边的风景，心情也不错。",
+                  "question": "这段话建议住得不太远的人早上怎么做？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "一定要坐地铁"
+                    },
+                    {
+                      "key": "B",
+                      "text": "提前出门坐公交车"
+                    },
+                    {
+                      "key": "C",
+                      "text": "每天都骑电动车"
+                    },
+                    {
+                      "key": "D",
+                      "text": "晚一点儿再出门"
+                    }
+                  ],
+                  "answer": "B",
+                  "source_lessons": [
+                    "B04",
+                    "B08"
+                  ],
+                  "explanation_zh": "文中说早上地铁人太多，坐公交车虽然慢一点儿，但可以提前出门，不容易迟到，故B正确。",
+                  "explanation_vi": "Sáng tàu điện ngầm quá đông, đi xe buýt tuy chậm hơn nhưng ra khỏi nhà sớm thì không dễ muộn (不容易迟到)."
+                },
+                {
+                  "number": 15,
+                  "type": "single_passage_mcq",
+                  "passage": "很多年轻人早上时间紧张，常常不吃早饭就出门。到了上午十点多，他们就开始觉得饿，学习和工作时也容易累。医生提醒大家，早饭吃得好，上午才有力气，学习和工作的效率也会更高。",
+                  "question": "这段话主要想告诉我们：",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "年轻人都不喜欢吃早饭"
+                    },
+                    {
+                      "key": "B",
+                      "text": "上午十点应该休息"
+                    },
+                    {
+                      "key": "C",
+                      "text": "医生工作很辛苦"
+                    },
+                    {
+                      "key": "D",
+                      "text": "认真吃早饭很重要"
+                    }
+                  ],
+                  "answer": "D",
+                  "source_lessons": [
+                    "B05",
+                    "B06"
+                  ],
+                  "explanation_zh": "短文讲不吃早饭上午没力气、容易累，认真吃早饭学习和工作效率更高，主旨是早饭很重要，故D正确。",
+                  "explanation_vi": "Đoạn văn nói không ăn sáng thì buổi sáng không có sức, dễ mệt, ăn sáng nghiêm túc thì hiệu suất cao hơn, ý chính là bữa sáng rất quan trọng."
+                },
+                {
+                  "number": 16,
+                  "type": "single_passage_mcq",
+                  "passage": "老张以前晚上常常睡不好，白天总是没精神。朋友建议他每天晚饭后走半个小时。坚持了一个月，他发现自己晚上睡得更好了，白天工作时也不容易累了，身体感觉舒服多了。",
+                  "question": "坚持每天走半个小时以后，老张怎么样了？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "晚上睡得更好了"
+                    },
+                    {
+                      "key": "B",
+                      "text": "白天更累了"
+                    },
+                    {
+                      "key": "C",
+                      "text": "常常去医院"
+                    },
+                    {
+                      "key": "D",
+                      "text": "不喜欢走路了"
+                    }
+                  ],
+                  "answer": "A",
+                  "source_lessons": [
+                    "B06",
+                    "B08"
+                  ],
+                  "explanation_zh": "文中说坚持走路一个月后，他晚上睡得更好，白天也不容易累了，故A正确。",
+                  "explanation_vi": "Kiên trì đi bộ một tháng, tối ngủ ngon hơn, ban ngày cũng không dễ mệt nữa."
+                },
+                {
+                  "number": 17,
+                  "type": "single_passage_mcq",
+                  "passage": "小刘刚进入一家公司工作。经理告诉他，新员工不要急着联系客户，应该先认真了解公司的产品，知道产品的优点和缺点。准备好了以后，再跟客户谈生意，这样才能说清楚，客户也会更信任你。",
+                  "question": "经理让小刘联系客户以前先做什么？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "先请客户吃饭"
+                    },
+                    {
+                      "key": "B",
+                      "text": "先去外地出差"
+                    },
+                    {
+                      "key": "C",
+                      "text": "先了解公司的产品"
+                    },
+                    {
+                      "key": "D",
+                      "text": "先准备一份计划"
+                    }
+                  ],
+                  "answer": "C",
+                  "source_lessons": [
+                    "B07"
+                  ],
+                  "explanation_zh": "文中说新员工先要了解产品，再联系客户，这样谈生意时才能说清楚产品的优点，故C正确。",
+                  "explanation_vi": "Nhân viên mới phải tìm hiểu sản phẩm trước rồi mới liên hệ khách hàng, như vậy mới nói rõ được ưu điểm của sản phẩm (产品的优点)."
+                },
+                {
+                  "number": 18,
+                  "type": "single_passage_mcq",
+                  "passage": "安娜的性格很阳光，也很积极。学习上遇到困难时，她从来不放弃，总是想办法解决。朋友不开心的时候，她会耐心听对方说话，还会讲幽默的故事让大家笑起来，所以朋友们都喜欢跟她在一起。",
+                  "question": "关于安娜，可以知道什么？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "她性格很安静"
+                    },
+                    {
+                      "key": "B",
+                      "text": "她遇到困难不放弃"
+                    },
+                    {
+                      "key": "C",
+                      "text": "她不喜欢交朋友"
+                    },
+                    {
+                      "key": "D",
+                      "text": "她说话不幽默"
+                    }
+                  ],
+                  "answer": "B",
+                  "source_lessons": [
+                    "B09"
+                  ],
+                  "explanation_zh": "文中说安娜性格阳光、积极，遇到困难从不放弃，朋友们都喜欢跟她在一起，故B正确。",
+                  "explanation_vi": "Anna tính cách rạng rỡ, tích cực (阳光、积极), gặp khó khăn không bao giờ bỏ cuộc."
+                }
+              ]
+            },
+            {
+              "group_id": "reading-p2-multi",
+              "question_range": [
+                19,
+                25
+              ],
+              "instruction_zh": "第19-25题：请选出正确答案。",
+              "passages": [
+                {
+                  "passage_id": "reading-p2-m1",
+                  "question_range": [
+                    19,
+                    20
+                  ],
+                  "passage": "上个月，小陈和两个朋友一起去西安玩了三天。他们参观了有名的景点，还吃了当地很多好吃的面条和羊肉。晚上，他们在古城墙附近走一走，看着灯光下的老建筑，觉得这座城市既有历史，又很有生活气息。回来以后，小陈说，这次去西安让他对中国文化有了更深的了解。",
+                  "source_lessons": [
+                    "B08",
+                    "B05",
+                    "B01"
+                  ],
+                  "questions": [
+                    {
+                      "number": 19,
+                      "type": "multi_passage_mcq",
+                      "question": "小陈和朋友在西安玩了多长时间？",
+                      "options": [
+                        {
+                          "key": "A",
+                          "text": "两天"
+                        },
+                        {
+                          "key": "B",
+                          "text": "三天"
+                        },
+                        {
+                          "key": "C",
+                          "text": "一个星期"
+                        },
+                        {
+                          "key": "D",
+                          "text": "半个月"
+                        }
+                      ],
+                      "answer": "B",
+                      "source_lessons": [
+                        "B08"
+                      ],
+                      "explanation_zh": "文中第一句说他们去西安玩了三天，故B正确。",
+                      "explanation_vi": "Câu đầu nói rõ họ đi Tây An chơi ba ngày (玩了三天)."
+                    },
+                    {
+                      "number": 20,
+                      "type": "multi_passage_mcq",
+                      "question": "这次去西安让小陈有什么收获？",
+                      "options": [
+                        {
+                          "key": "A",
+                          "text": "更了解中国文化了"
+                        },
+                        {
+                          "key": "B",
+                          "text": "学会做羊肉了"
+                        },
+                        {
+                          "key": "C",
+                          "text": "认识了新房东"
+                        },
+                        {
+                          "key": "D",
+                          "text": "找到新工作了"
+                        }
+                      ],
+                      "answer": "A",
+                      "source_lessons": [
+                        "B08",
+                        "B01"
+                      ],
+                      "explanation_zh": "文中最后说这次去西安让他对中国文化有了更深的了解，故A正确。",
+                      "explanation_vi": "Chuyến đi giúp anh hiểu sâu hơn về văn hóa Trung Quốc (对中国文化有了更深的了解)."
+                    }
+                  ]
+                },
+                {
+                  "passage_id": "reading-p2-m2",
+                  "question_range": [
+                    21,
+                    22
+                  ],
+                  "passage": "这个学期，学校开展了“节约用水”活动。图书馆和教学楼的水房里都贴了提醒：洗手时不要让水一直流，洗完马上关好。老师们还提醒学生，宿舍里洗衣服的水可以用来打扫房间。一个月以后，学校用水的数量明显减少了，大家都觉得，保护环境要从身边的小事做起。",
+                  "source_lessons": [
+                    "B10",
+                    "B08"
+                  ],
+                  "questions": [
+                    {
+                      "number": 21,
+                      "type": "multi_passage_mcq",
+                      "question": "学校开展这个活动，主要是为了：",
+                      "options": [
+                        {
+                          "key": "A",
+                          "text": "让学生多洗衣服"
+                        },
+                        {
+                          "key": "B",
+                          "text": "让图书馆更安静"
+                        },
+                        {
+                          "key": "C",
+                          "text": "让大家节约用水"
+                        },
+                        {
+                          "key": "D",
+                          "text": "让宿舍更干净"
+                        }
+                      ],
+                      "answer": "C",
+                      "source_lessons": [
+                        "B10"
+                      ],
+                      "explanation_zh": "活动叫“节约用水”，是想让大家少浪费水，故C正确。",
+                      "explanation_vi": "Hoạt động mang tên tiết kiệm nước (节约用水), mục đích là bớt lãng phí nước."
+                    },
+                    {
+                      "number": 22,
+                      "type": "multi_passage_mcq",
+                      "question": "下面哪一项是文中提到的节约用水的方法？",
+                      "options": [
+                        {
+                          "key": "A",
+                          "text": "少喝水"
+                        },
+                        {
+                          "key": "B",
+                          "text": "不洗手"
+                        },
+                        {
+                          "key": "C",
+                          "text": "多买矿泉水"
+                        },
+                        {
+                          "key": "D",
+                          "text": "用洗衣服的水打扫房间"
+                        }
+                      ],
+                      "answer": "D",
+                      "source_lessons": [
+                        "B10"
+                      ],
+                      "explanation_zh": "文中说洗衣服的水可以用来打扫房间，这是学生可以做的小事，故D正确。",
+                      "explanation_vi": "Nước giặt quần áo có thể dùng để quét dọn vệ sinh (打扫卫生), việc nhỏ học sinh làm được."
+                    }
+                  ]
+                },
+                {
+                  "passage_id": "reading-p2-m3",
+                  "question_range": [
+                    23,
+                    25
+                  ],
+                  "passage": "大卫是学贸易专业的留学生。今年暑假，他在一家贸易公司工作了两个月。刚开始，他对很多事情都不熟悉，只能帮同事查找信息、准备文件。后来，经理让他参加采访客户的活动，他慢慢学会了怎么跟客户交流，也积累了不少经验。大卫说，这两个月虽然辛苦，但是让他更清楚自己将来想做什么工作了。",
+                  "source_lessons": [
+                    "B01",
+                    "B07",
+                    "B09"
+                  ],
+                  "questions": [
+                    {
+                      "number": 23,
+                      "type": "multi_passage_mcq",
+                      "question": "大卫暑假在哪里工作？",
+                      "options": [
+                        {
+                          "key": "A",
+                          "text": "贸易公司"
+                        },
+                        {
+                          "key": "B",
+                          "text": "学校食堂"
+                        },
+                        {
+                          "key": "C",
+                          "text": "医院"
+                        },
+                        {
+                          "key": "D",
+                          "text": "饭馆"
+                        }
+                      ],
+                      "answer": "A",
+                      "source_lessons": [
+                        "B01",
+                        "B07"
+                      ],
+                      "explanation_zh": "文中说大卫在一家贸易公司工作了两个月，故A正确。",
+                      "explanation_vi": "David làm việc hai tháng ở một công ty thương mại (贸易公司)."
+                    },
+                    {
+                      "number": 24,
+                      "type": "multi_passage_mcq",
+                      "question": "这两个月，大卫学到了什么？",
+                      "options": [
+                        {
+                          "key": "A",
+                          "text": "怎么做中国菜"
+                        },
+                        {
+                          "key": "B",
+                          "text": "怎么跟客户交流"
+                        },
+                        {
+                          "key": "C",
+                          "text": "怎么开车"
+                        },
+                        {
+                          "key": "D",
+                          "text": "怎么教中文"
+                        }
+                      ],
+                      "answer": "B",
+                      "source_lessons": [
+                        "B07"
+                      ],
+                      "explanation_zh": "文中说他慢慢学会了怎么跟客户交流，也积累了不少经验，故B正确。",
+                      "explanation_vi": "Anh dần học được cách giao tiếp với khách hàng và tích lũy không ít kinh nghiệm (积累了不少经验)."
+                    },
+                    {
+                      "number": 25,
+                      "type": "multi_passage_mcq",
+                      "question": "大卫觉得这两个月最大的收获是：",
+                      "options": [
+                        {
+                          "key": "A",
+                          "text": "认识了很多朋友"
+                        },
+                        {
+                          "key": "B",
+                          "text": "赚了很多钱"
+                        },
+                        {
+                          "key": "C",
+                          "text": "去了很多城市"
+                        },
+                        {
+                          "key": "D",
+                          "text": "更清楚将来想做什么工作"
+                        }
+                      ],
+                      "answer": "D",
+                      "source_lessons": [
+                        "B07",
+                        "B01"
+                      ],
+                      "explanation_zh": "文中最后一句说这让他更清楚自己将来想做什么工作了，故D正确。",
+                      "explanation_vi": "Hai tháng này giúp anh rõ hơn sau này mình muốn làm công việc gì (将来想做什么工作)."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "part_number": 3,
+          "title_zh": "第三部分",
+          "instruction_zh": "第26-32题：请选出正确答案。",
+          "instruction_vi": "Câu 26–32: Chọn câu thích hợp điền vào chỗ trống trong đoạn văn.",
+          "passages": [
+            {
+              "passage_id": "reading-p3-1",
+              "question_range": [
+                26,
+                28
+              ],
+              "instruction_zh": "第26-28题：请选出正确答案。",
+              "passage_with_blanks": "小王以前总觉得早上起不来，身体也常常不舒服。朋友建议他每天早起半个小时去跑步，__(26)__。刚开始的几天，他跑一会儿就累得不行，__(27)__，他慢慢能跑完三公里了。现在他每天都坚持跑步，__(28)__。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "坚持了三个月以后"
+                },
+                {
+                  "key": "B",
+                  "text": "因此他决定试一试"
+                },
+                {
+                  "key": "C",
+                  "text": "这样不仅身体更好，心情也更愉快了"
+                }
+              ],
+              "source_lessons": [
+                "B08",
+                "B06",
+                "B04"
+              ],
+              "questions": [
+                {
+                  "number": 26,
+                  "type": "sentence_insertion",
+                  "answer": "B",
+                  "source_lessons": [
+                    "B08"
+                  ],
+                  "explanation_zh": "朋友给出建议后，他决定试一试，“因此”承接前文的建议，衔接自然。",
+                  "explanation_vi": "Bạn đưa ra lời khuyên nên anh quyết định thử, 因此 (vì vậy, Bài 8) nối tiếp ý trước."
+                },
+                {
+                  "number": 27,
+                  "type": "sentence_insertion",
+                  "answer": "A",
+                  "source_lessons": [
+                    "B06"
+                  ],
+                  "explanation_zh": "前文说刚开始跑一会儿就累，后文说慢慢能跑完三公里，中间需要时间过程，“坚持了三个月以后”最合适。",
+                  "explanation_vi": "Mới đầu chạy một lúc đã mệt, sau dần chạy được ba cây số, cần quá trình kiên trì ba tháng (坚持)."
+                },
+                {
+                  "number": 28,
+                  "type": "sentence_insertion",
+                  "answer": "C",
+                  "source_lessons": [
+                    "B04",
+                    "B08"
+                  ],
+                  "explanation_zh": "结尾用“不仅……也……”说清坚持跑步带来的好影响，身体和心情都变好。",
+                  "explanation_vi": "Câu cuối dùng 不仅…也… (Bài 4) tổng kết lợi ích: cơ thể khỏe hơn, tâm trạng cũng vui vẻ hơn."
+                }
+              ]
+            },
+            {
+              "passage_id": "reading-p3-2",
+              "question_range": [
+                29,
+                32
+              ],
+              "instruction_zh": "第29-32题：请选出正确答案。",
+              "passage_with_blanks": "很多留学生来到中国以后，都想学做中国菜。__(29)__，小林第一次包饺子时，饺子皮破了好几个，看起来也不好看，__(30)__。__(31)__，他每天下课后都练习，还请中国朋友教他。__(32)__，现在他包的饺子又快又好，朋友们都爱吃。",
+              "options": [
+                {
+                  "key": "A",
+                  "text": "后来在朋友的帮助下越做越好"
+                },
+                {
+                  "key": "B",
+                  "text": "拿包饺子来说"
+                },
+                {
+                  "key": "C",
+                  "text": "虽然第一次做得不太好"
+                },
+                {
+                  "key": "D",
+                  "text": "但是他没有放弃"
+                }
+              ],
+              "source_lessons": [
+                "B07",
+                "B05",
+                "B09"
+              ],
+              "questions": [
+                {
+                  "number": 29,
+                  "type": "sentence_insertion",
+                  "answer": "B",
+                  "source_lessons": [
+                    "B07"
+                  ],
+                  "explanation_zh": "前句说留学生想学做中国菜，B项“拿包饺子来说”引出具体情况，与后文包饺子呼应。",
+                  "explanation_vi": "Mẫu 拿…来说 (lấy… mà nói, Bài 7) đưa ví dụ cụ thể là gói sủi cảo."
+                },
+                {
+                  "number": 30,
+                  "type": "sentence_insertion",
+                  "answer": "C",
+                  "source_lessons": [
+                    "B05"
+                  ],
+                  "explanation_zh": "前文写第一次包饺子皮破了、看起来不好看，C项“虽然第一次做得不太好”说清这一情况，并为后文转折做准备。",
+                  "explanation_vi": "Lần đầu gói sủi cảo vỏ rách, hình không đẹp, tóm lại là chưa thành công (不太成功)."
+                },
+                {
+                  "number": 31,
+                  "type": "sentence_insertion",
+                  "answer": "D",
+                  "source_lessons": [
+                    "B09"
+                  ],
+                  "explanation_zh": "与前文“虽然……”搭配，D项“但是他没有放弃”构成转折，表示他还接着练习。",
+                  "explanation_vi": "Khớp cặp 虽然…但是…: tuy lần đầu chưa thành công nhưng anh không bỏ cuộc (没有放弃)."
+                },
+                {
+                  "number": 32,
+                  "type": "sentence_insertion",
+                  "answer": "A",
+                  "source_lessons": [
+                    "B09",
+                    "B05"
+                  ],
+                  "explanation_zh": "结尾交代结果：在朋友帮助下越做越好，与后文“现在包得又快又好”衔接。",
+                  "explanation_vi": "Kết quả là nhờ bạn bè giúp đỡ mà làm ngày càng tốt (越做越好)."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "writing": {
+      "id": "writing",
+      "title_zh": "二、写作",
+      "title_vi": "Phần II: Viết (6 câu · 25 phút)",
+      "question_range": [
+        33,
+        38
+      ],
+      "duration_minutes": 25,
+      "parts": [
+        {
+          "part_number": 1,
+          "title_zh": "第一部分",
+          "instruction_zh": "第33-37题：看图，用词造句。",
+          "instruction_vi": "Câu 33–37: Nhìn tranh, đặt câu với từ cho sẵn.",
+          "questions": [
+            {
+              "number": 33,
+              "type": "picture_sentence",
+              "word": "充电",
+              "pinyin": "chōngdiàn",
+              "meaning_vi": "sạc điện",
+              "image_path": "/images/hsk4-thuong-mock-03/q33_chongdian.jpg",
+              "image_file": "images/q33_chongdian.jpg",
+              "image_description": "Một bạn trẻ ngồi bàn học, điện thoại đang cắm sạc bên cạnh, dây sạc nối tới ổ điện trên tường.",
+              "source_lessons": [
+                "B04"
+              ],
+              "sample_answers": [
+                "他的手机没电了，正在桌子旁边充电。",
+                "出门以前，她先给手机充了一会儿电。"
+              ]
+            },
+            {
+              "number": 34,
+              "type": "picture_sentence",
+              "word": "郊区",
+              "pinyin": "jiāoqū",
+              "meaning_vi": "ngoại ô",
+              "image_path": "/images/hsk4-thuong-mock-03/q34_jiaoqu.jpg",
+              "image_file": "images/q34_jiaoqu.jpg",
+              "image_description": "Nhóm bạn đi dạo ở ngoại ô có núi, sông, cây xanh và đồng cỏ.",
+              "source_lessons": [
+                "B08"
+              ],
+              "sample_answers": [
+                "周末，同学们一起去郊区游玩，心情十分愉快。",
+                "郊区有山有水，空气比市区新鲜多了。"
+              ]
+            },
+            {
+              "number": 35,
+              "type": "picture_sentence",
+              "word": "巧克力",
+              "pinyin": "qiǎokèlì",
+              "meaning_vi": "sô cô la",
+              "image_path": "/images/hsk4-thuong-mock-03/q35_qiaokeli.jpg",
+              "image_file": "images/q35_qiaokeli.jpg",
+              "image_description": "Một bạn tặng hộp sô cô la cho bạn mình, hai người cười tươi bên bàn.",
+              "source_lessons": [
+                "B09"
+              ],
+              "sample_answers": [
+                "生日那天，她收到了朋友送的一盒巧克力。",
+                "他把巧克力送给女朋友，女朋友非常感动。"
+              ]
+            },
+            {
+              "number": 36,
+              "type": "picture_sentence",
+              "word": "植物",
+              "pinyin": "zhíwù",
+              "meaning_vi": "thực vật, cây cối",
+              "image_path": "/images/hsk4-thuong-mock-03/q36_zhiwu.jpg",
+              "image_file": "images/q36_zhiwu.jpg",
+              "image_description": "Một bạn tưới cây trong chậu bên cửa sổ, xung quanh có nhiều chậu cây xanh.",
+              "source_lessons": [
+                "B10"
+              ],
+              "sample_answers": [
+                "她每天都给窗边的植物浇水，照顾得很细心。",
+                "房间里放了几盆绿色植物，看起来舒服多了。"
+              ]
+            },
+            {
+              "number": 37,
+              "type": "picture_sentence",
+              "word": "采访",
+              "pinyin": "cǎifǎng",
+              "meaning_vi": "phỏng vấn",
+              "image_path": "/images/hsk4-thuong-mock-03/q37_caifang.jpg",
+              "image_file": "images/q37_caifang.jpg",
+              "image_description": "Một phóng viên cầm micro và sổ tay phỏng vấn bạn trẻ trên phố.",
+              "source_lessons": [
+                "B07"
+              ],
+              "sample_answers": [
+                "记者正在街上采访一位年轻的留学生。",
+                "为了了解客户的看法，他采访了很多人。"
+              ]
+            }
+          ]
+        },
+        {
+          "part_number": 2,
+          "title_zh": "第二部分",
+          "instruction_zh": "第38题：请写一篇不少于80字的短文。",
+          "instruction_vi": "Câu 38: Viết một đoạn văn ngắn tối thiểu 80 chữ Hán.",
+          "questions": [
+            {
+              "number": 38,
+              "type": "short_essay",
+              "min_characters": 80,
+              "prompt_zh": "请写一篇不少于80字的短文，介绍一次你帮助别人或者别人帮助你的事情。",
+              "prompt_vi": "Hãy viết một đoạn văn ngắn ít nhất 80 chữ Hán, giới thiệu một lần bạn giúp đỡ người khác hoặc người khác giúp đỡ bạn.",
+              "source_lessons": [
+                "B04",
+                "B09",
+                "B03"
+              ],
+              "outline_vi": [
+                "Mở bài: Nêu thời gian, địa điểm và hoàn cảnh xảy ra chuyện (ví dụ ở ga tàu điện ngầm, trên đường đi học).",
+                "Thân bài: Kể rõ ai gặp khó khăn gì, đã giúp nhau thế nào (giúp mua vé, chỉ đường, liên hệ...).",
+                "Kết bài: Nêu cảm nhận và bài học (互相帮助, 心里很温暖, 以后也要帮助别人)."
+              ],
+              "sample_essay_title": "一次难忘的帮助",
+              "sample_essay": "上个月的一个下午，我放学回家时，在小区门口看到一位老奶奶提着两个大袋子，走得很慢，袋子里装满了食物，看起来很重。我赶快走过去，帮她把袋子提上楼。老奶奶住在五楼，楼里没有电梯，爬到三楼时她停下来休息，还笑着跟我聊天。到了她家门口，她一定要请我喝杯茶，我说不用客气，这是我应该做的。回家的路上，我心里特别愉快。我觉得，帮助别人不需要做多大的事，只要看到别人有困难时主动伸出手，就能让生活变得更温暖。",
+              "sample_essay_vi": "Một buổi chiều tháng trước, khi tan học về nhà, tôi thấy ở cổng khu dân cư một bà cụ xách hai túi lớn, đi rất chậm, trong túi đầy thức ăn, trông rất nặng. Tôi vội đi tới, giúp bà xách túi lên lầu. Bà ở tầng năm, tòa nhà không có thang máy, leo đến tầng ba bà dừng lại nghỉ, còn cười nói chuyện với tôi. Đến cửa nhà bà, bà nhất định mời tôi uống trà, tôi nói không cần khách sáo, đây là việc tôi nên làm. Trên đường về nhà, lòng tôi đặc biệt vui vẻ. Tôi nghĩ giúp đỡ người khác không cần làm việc gì lớn, chỉ cần thấy người khác gặp khó khăn thì chủ động đưa tay ra, cuộc sống sẽ trở nên ấm áp hơn"
+            }
+          ]
+        }
+      ]
+    },
+    "listening": {
+      "id": "listening",
+      "title_zh": "三、听力",
+      "title_vi": "Phần III: Nghe hiểu (32 câu · 20 phút)",
+      "question_range": [
+        39,
+        70
+      ],
+      "duration_minutes": 20,
+      "status": "pending_audio",
+      "audio_url": "/audio/hsk4-thuong-mock-03/hsk4_thuong_mock3_listening.mp3",
+      "parts": [
+        {
+          "part_number": 1,
+          "title_zh": "第一部分",
+          "question_range": [
+            39,
+            52
+          ],
+          "subgroups": [
+            {
+              "label": "Hội thoại ngắn (2 lượt)",
+              "question_range": [
+                39,
+                45
+              ],
+              "count": 7
+            },
+            {
+              "label": "Hội thoại trung bình (4 lượt)",
+              "question_range": [
+                46,
+                52
+              ],
+              "count": 7
+            }
+          ],
+          "questions": []
+        },
+        {
+          "part_number": 2,
+          "title_zh": "第二部分",
+          "question_range": [
+            53,
+            70
+          ],
+          "subgroups": [
+            {
+              "label": "Đoạn ngắn (1 câu hỏi/đoạn)",
+              "question_range": [
+                53,
+                57
+              ],
+              "count": 5
+            },
+            {
+              "label": "Đoạn dài (2–3 câu hỏi/đoạn)",
+              "question_range": [
+                58,
+                70
+              ],
+              "count": 13
+            }
+          ],
+          "questions": []
+        }
+      ]
+    }
+  }
+}
