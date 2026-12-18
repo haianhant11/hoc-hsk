@@ -1,0 +1,784 @@
+{
+  "exam_meta": {
+    "id": "hsk4-workbook-bai-06",
+    "title": "HSK（四级）3.0 课后综合练习 · 第六课《我陪你去看病》",
+    "title_vi": "Sách bài tập HSK4 Thượng · Bài 6《我陪你去看病》",
+    "hsk_version": "3.0",
+    "level": 4,
+    "scope": "HSK 1–3 + HSK 4 Thượng Bài 1–6 (trọng tâm 39 từ mới & 4 điểm ngữ pháp Bài 6)",
+    "scope_zh": "第六课",
+    "level_zh": "四级",
+    "total_questions": 28,
+    "active_questions": 28,
+    "pending_questions": 0,
+    "total_duration_minutes": 35,
+    "active_duration_minutes": 35.4,
+    "section_order": "as_listed",
+    "section_order_note": "Thứ tự làm bài theo đề: Nghe, Đọc, Viết. Phần Nghe phát một lần, mỗi câu có khoảng lặng đọc đề sẵn trong băng.",
+    "section_order_note_zh": "考试顺序：听力、阅读、写作。听力录音只播放一次，不能倒回。",
+    "lb": {
+      "type": "workbook",
+      "activity_id": "workbook:hsk4-thuong:6"
+    },
+    "sections_overview": [
+      {
+        "id": "listening",
+        "order": 1,
+        "name_zh": "一、听力",
+        "name_vi": "Phần I: Nghe hiểu",
+        "question_range": [
+          1,
+          12
+        ],
+        "question_count": 12,
+        "duration_minutes": 10.4,
+        "status": "active"
+      },
+      {
+        "id": "reading",
+        "order": 2,
+        "name_zh": "二、阅读",
+        "name_vi": "Phần II: Đọc hiểu",
+        "question_range": [
+          13,
+          25
+        ],
+        "question_count": 13,
+        "duration_minutes": 13,
+        "status": "active"
+      },
+      {
+        "id": "writing",
+        "order": 3,
+        "name_zh": "三、写作",
+        "name_vi": "Phần III: Viết",
+        "question_range": [
+          26,
+          28
+        ],
+        "question_count": 3,
+        "duration_minutes": 12,
+        "status": "active"
+      }
+    ]
+  },
+  "sections": {
+    "listening": {
+      "id": "listening",
+      "title_zh": "一、听力",
+      "title_vi": "Phần I: Nghe hiểu (12 câu)",
+      "question_range": [
+        1,
+        12
+      ],
+      "duration_minutes": 10.4,
+      "status": "active",
+      "audio_url": "/audio/hsk4-workbook-bai-06/hsk4_thuong_bai6_listening.mp3",
+      "audio_duration_seconds": 624.66,
+      "parts": [
+        {
+          "part_number": "1",
+          "title_zh": "第一部分",
+          "question_range": [
+            1,
+            6
+          ],
+          "instruction_zh": "第1-6题：请听对话，选出与对话内容一致的答案。",
+          "instruction_vi": "Câu 1 đến 6: Nghe hội thoại, chọn đáp án đúng với nội dung hội thoại.",
+          "questions": [
+            {
+              "number": 1,
+              "audio_start_sec": 23.06,
+              "audio_end_sec": 63.32,
+              "transcript": "男：你咳得这么厉害，还发烧了，别硬撑着去上课了，赶快去医院检查吧。\n女：我一开始想吃点儿感冒药休息两天就行，可现在身上一点儿力气都没有，看来真得去医院了。\n问：女的接下来最可能做什么？",
+              "question_zh": "女的接下来最可能做什么？",
+              "options": {
+                "A": "照常去教室上课",
+                "B": "去医院找医生看病",
+                "C": "在宿舍吃药睡觉",
+                "D": "去药店买退烧药"
+              },
+              "answer": "B",
+              "explanation_vi": "[Bẫy đổi ý định ban đầu] Nữ vốn định chỉ uống thuốc nghỉ ngơi (bẫy C), nhưng vì không còn chút sức lực nào nên chốt '看来真得去医院了' → B.",
+              "source_lessons": [
+                "B06"
+              ]
+            },
+            {
+              "number": 2,
+              "audio_start_sec": 63.32,
+              "audio_end_sec": 105.44,
+              "transcript": "女：护士，我刚才已经在二号窗口挂完号了，现在可以直接去找医生吗？\n男：您第一次来，还得先把这张表上的姓名、性别、国籍和家庭地址填好，然后交给旁边的护士，才能进去看医生。\n问：女的现在需要先做什么？",
+              "question_zh": "女的现在需要先做什么？",
+              "options": {
+                "A": "在表上写好自己的基本信息",
+                "B": "去二号窗口排队挂号",
+                "C": "直接进房间找医生看病",
+                "D": "回家拿护照和家庭地址"
+              },
+              "answer": "A",
+              "explanation_vi": "[Bẫy trình tự thời gian] Nữ đã lấy số xong (bẫy B đã làm rồi) và hỏi vào khám luôn được không (bẫy C bị bác bỏ); y tá bảo lần đầu đến phải điền thông tin cơ bản vào biểu mẫu trước → A.",
+              "source_lessons": [
+                "B06"
+              ]
+            },
+            {
+              "number": 3,
+              "audio_start_sec": 105.44,
+              "audio_end_sec": 145.11,
+              "transcript": "男：玛丽，你今天还发烧吗？昨天听说你烧到三十九度，吓了我一跳。\n女：昨晚按时吃了药，睡前出了一身汗，今早醒来体温降了不少，头也没昨天那么难受了。\n问：根据对话，玛丽今天的身体情况怎么样？",
+              "question_zh": "根据对话，玛丽今天的身体情况怎么样？",
+              "options": {
+                "A": "还烧到三十九度",
+                "B": "比昨天头疼得更厉害",
+                "C": "比昨天好转了不少",
+                "D": "已经全好了，不用再吃药"
+              },
+              "answer": "C",
+              "explanation_vi": "[Bẫy quá khứ vs hiện tại + mức độ] 39 độ là hôm qua (bẫy A); hôm nay hạ nhiệt nhiều và đỡ khó chịu hơn (chứ chưa nói '全好了' như bẫy D) → đỡ hơn nhiều so với hôm qua (C).",
+              "source_lessons": [
+                "B06"
+              ]
+            },
+            {
+              "number": 4,
+              "audio_start_sec": 145.11,
+              "audio_end_sec": 195.85,
+              "transcript": "女：李文，我第一次在中国看病，怕跟医生说不清楚，可让你请假陪我去，真的太不好意思了。\n男：别这么说！我今天下午正好没课，陪你去医院还能顺便当翻译呢。\n女：那太麻烦你了，真不知道怎么谢你才好。\n男：咱们是好朋友，你跟我有什么好客气的！\n问：关于男的，下面哪个是对的？",
+              "question_zh": "关于男的，下面哪个是对的？",
+              "options": {
+                "A": "他为了陪女的专门请了半天假",
+                "B": "他下午没课，愿意陪女的去当翻译",
+                "C": "他觉得去医院太麻烦，不想帮忙",
+                "D": "他自己也要去医院看病"
+              },
+              "answer": "B",
+              "explanation_vi": "[Bẫy giả định sai + câu phản vấn] Nữ tưởng Nam phải xin nghỉ học (bẫy A), nhưng Nam đính chính chiều nay vừa hay không có tiết và sẵn lòng đi cùng làm phiên dịch → B.",
+              "source_lessons": [
+                "B06"
+              ]
+            },
+            {
+              "number": 5,
+              "audio_start_sec": 195.85,
+              "audio_end_sec": 244.12,
+              "transcript": "男：医生，我的检查结果出来了吗？是不是普通的感冒，开点儿药回家吃就行了？\n女：你的情况比普通感冒严重一些，是流行性感冒，现在体温还是很高。\n男：那我不打针行不行？我从小就怕打针。\n女：光吃药降体温太慢了，先打一针更有效，回家以后还要按时吃药、多喝热水。\n问：医生为什么建议男的打针？",
+              "question_zh": "医生为什么建议男的打针？",
+              "options": {
+                "A": "因为男的平时不喜欢吃药",
+                "B": "因为只是普通感冒，打一针就行",
+                "C": "因为打完针回家就不用再吃药了",
+                "D": "因为病情较重，光吃药退烧太慢"
+              },
+              "answer": "D",
+              "explanation_vi": "[Bẫy phủ định + Paraphrase] Nam muốn chỉ uống thuốc (bẫy B/C sai chi tiết '普通感冒' và '不用吃药'); bác sĩ kết luận bệnh nặng hơn cảm thường, chỉ uống thuốc hạ sốt quá chậm → D.",
+              "source_lessons": [
+                "B06"
+              ]
+            },
+            {
+              "number": 6,
+              "audio_start_sec": 244.12,
+              "audio_end_sec": 296.07,
+              "transcript": "女：请问，我去医院看病，应该挂国际部的号还是普通部的号？\n男：国际部医生一般会说英文，交流方便，不过收费比普通部高很多。\n女：我只是有点儿小感冒，而且室友说可以陪我一起去帮我翻译。\n男：那挂普通部就够了，既能说清楚，又能省下不少钱。\n问：女的最后最可能选择哪里看病？",
+              "question_zh": "女的最后最可能选择哪里看病？",
+              "options": {
+                "A": "医院的普通部",
+                "B": "医院的国际部",
+                "C": "学校的医务室",
+                "D": "自己在家吃药，不去医院"
+              },
+              "answer": "A",
+              "explanation_vi": "[Bẫy đối chiếu 2 lựa chọn + suy luận] Nữ chỉ cảm nhẹ lại có bạn cùng phòng đi dịch giúp, Nam khuyên khám 普通部 vừa rõ vừa tiết kiệm tiền → chọn 普通部 (A).",
+              "source_lessons": [
+                "B06"
+              ]
+            }
+          ]
+        },
+        {
+          "part_number": "2",
+          "title_zh": "第二部分",
+          "question_range": [
+            7,
+            12
+          ],
+          "instruction_zh": "第7-12题：请听短文，选出与短文内容一致的答案。",
+          "instruction_vi": "Câu 7 đến 12: Nghe đoạn văn ngắn, chọn đáp án đúng.",
+          "questions": [
+            {
+              "number": 7,
+              "audio_start_sec": 307.86,
+              "audio_end_sec": 365.31,
+              "transcript": "安娜平时坚持锻炼，身体一直很健康，偶尔才会生一次小病。上星期天气预报说北京要降温，可她早上出门觉得太阳很大，没多穿衣服。结果下午突然刮起大风，她晚上回家就开始头疼、发烧。好在去医院按时吃药休息了两天，现在已经快好了。第七题，安娜上星期为什么生病了？",
+              "question_zh": "安娜上星期为什么生病了？",
+              "options": {
+                "A": "因为她平时很少锻炼身体",
+                "B": "因为出门穿得太少，后来降温受凉了",
+                "C": "因为她没有看上星期的天气预报",
+                "D": "因为她去医院后没有按时吃药"
+              },
+              "answer": "B",
+              "explanation_vi": "[Bẫy chi tiết thật bị đảo nghĩa] A ngược với '平时坚持锻炼', C ngược với việc cô có biết dự báo thời tiết nhưng chủ quan vì sáng nắng to, D ngược với '按时吃药' → B.",
+              "source_lessons": [
+                "B06"
+              ]
+            },
+            {
+              "number": 8,
+              "audio_start_sec": 365.31,
+              "audio_end_sec": 424.95,
+              "transcript": "有些病人去医院看病，觉得医生直接开药就行了，做检查既花时间又多花钱。其实，很多病表面上的症状差不多，医生先认真问情况、再让病人做一些检查，是为了弄清楚生病的问题，好给出最合适的治疗方法。只要按照看病的过程一步一步来，病才能治得更快、更有效。第八题，关于医院看病做检查，说话人是怎么想的？",
+              "question_zh": "关于医院看病做检查，说话人是怎么想的？",
+              "options": {
+                "A": "做检查既花时间又没用，还是直接开药好",
+                "B": "只要症状差不多，就可以用一样的药",
+                "C": "检查很有必要，能帮医生找出合适疗法",
+                "D": "只有病情非常严重的人才需要挂号"
+              },
+              "answer": "C",
+              "explanation_vi": "[Bẫy quan điểm người khác vs quan điểm người nói] A là suy nghĩ của '有些病人', bị người nói phản bác bằng '其实…好给出最合适的治疗方法' → C.",
+              "source_lessons": [
+                "B06"
+              ]
+            },
+            {
+              "number": 9,
+              "audio_start_sec": 424.95,
+              "audio_end_sec": 511.53,
+              "transcript": "请听下面一段话，回答第九到十题。昨天早上起床后，大卫觉得浑身难受，一直咳嗽，体温也比平时高。他一开始想自己去医院，可又担心中文不好跟医生说不明白，于是给中国朋友小明打了电话。小明听他咳得那么厉害，马上放下手里的事，赶快陪他去医院。到了大厅，小明先帮大卫在表上填好姓名、国籍和地址，又去排队挂号。见了医生，小明还当起翻译，把大卫的情况清楚地告诉了医生。大卫高兴地说，有这样的好朋友陪在身边，在国外看病一点儿也不怕了。第九题，大卫为什么没有自己一个人去医院？第十题，到了医院以后，小明帮大卫做了哪些事？",
+              "question_zh": "大卫为什么没有自己一个人去医院？第十题，到了医院以后，小明帮大卫做了哪些事？",
+              "options": {
+                "A": "因为他不知道医院的地址在哪儿",
+                "B": "因为小明不让他自己出门",
+                "C": "因为他忘了带护照和现金",
+                "D": "因为他怕语言不通，跟医生说不清"
+              },
+              "answer": "D",
+              "explanation_vi": "[Bẫy Paraphrase] Đại Vệ vốn định tự đi nhưng lo '中文不好跟医生说不明白' = sợ bất đồng ngôn ngữ, nói không rõ với bác sĩ → D.",
+              "source_lessons": [
+                "B06"
+              ]
+            },
+            {
+              "number": 10,
+              "audio_start_sec": 511.53,
+              "audio_end_sec": 523.53,
+              "transcript": "（同一段材料）问：到了医院以后，小明帮大卫做了哪些事？",
+              "question_zh": "到了医院以后，小明帮大卫做了哪些事？",
+              "options": {
+                "A": "填表、排队挂号并帮他当翻译",
+                "B": "量体温、开药并帮他打针",
+                "C": "帮他给老师打电话请病假",
+                "D": "只陪他到大厅，挂完号就回去了"
+              },
+              "answer": "A",
+              "explanation_vi": "[Bẫy ghép chéo vai trò bác sĩ/y tá] B là việc của y tá/bác sĩ, D ngược với việc Tiểu Minh vào gặp bác sĩ làm phiên dịch → A.",
+              "source_lessons": [
+                "B06"
+              ]
+            },
+            {
+              "number": 11,
+              "audio_start_sec": 523.53,
+              "audio_end_sec": 602.49,
+              "transcript": "请听下面一段话，回答第十一到十二题。上星期我得了流行性感冒，高烧到三十九度，头疼得厉害，感觉非常难受。去医院前我以为多喝点儿热水、吃两片药就能退烧，没想到医生看完检查结果后告诉我，体温太高，光吃药降得太慢，打一针才会更有效，同时嘱咐我回家按时吃药、好好休息。打完针回家，我喝了一大杯温水就躺下睡了。晚上出了一身汗，第二天早上醒来，体温终于降到正常了，头也不疼了。这次生病让我明白，平时按时吃饭、多休息，身体健康才是最重要的。第十一题，去医院以前，说话人一开始是怎么想的？第十二题，经过治疗和休息，第二天早上说话人怎么样了？",
+              "question_zh": "去医院以前，说话人一开始是怎么想的？第十二题，经过治疗和休息，第二天早上说话人怎么样了？",
+              "options": {
+                "A": "必须马上打针才能退烧",
+                "B": "自己得的是很严重的流行性感冒",
+                "C": "喝热水、吃点儿药就能好",
+                "D": "体温已经降到正常了"
+              },
+              "answer": "C",
+              "explanation_vi": "[Bẫy mốc thời gian trước vs sau] Câu hỏi hỏi '去医院以前' (trước khi đến viện): người nói tưởng uống nước nóng và uống thuốc là hạ sốt (C); A và B là sau khi bác sĩ khám, D là sáng hôm sau.",
+              "source_lessons": [
+                "B06"
+              ]
+            },
+            {
+              "number": 12,
+              "audio_start_sec": 602.49,
+              "audio_end_sec": 614.49,
+              "transcript": "（同一段材料）问：经过治疗和休息，第二天早上说话人怎么样了？",
+              "question_zh": "经过治疗和休息，第二天早上说话人怎么样了？",
+              "options": {
+                "A": "体温还是三十九度，头疼得厉害",
+                "B": "又回医院打了一针才退烧",
+                "C": "晚上没睡好，感觉比前一天更难受",
+                "D": "高烧退了，头也不疼了"
+              },
+              "answer": "D",
+              "explanation_vi": "[Bẫy Paraphrase] '体温终于降到正常了，头也不疼了' được diễn đạt lại thành '高烧退了，头也不疼了' → D.",
+              "source_lessons": [
+                "B06"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "reading": {
+      "id": "reading",
+      "title_zh": "二、阅读",
+      "title_vi": "Phần II: Đọc hiểu (13 câu · 13 phút)",
+      "question_range": [
+        13,
+        25
+      ],
+      "duration_minutes": 13,
+      "parts": [
+        {
+          "part_number": "1",
+          "title_zh": "第一部分",
+          "instruction_zh": "第13-17题：选词填空。",
+          "instruction_vi": "Câu 13 đến 17: Chọn từ thích hợp điền vào chỗ trống.",
+          "groups": [
+            {
+              "group_id": "wb6-reading-p1",
+              "question_range": [
+                13,
+                17
+              ],
+              "instruction_zh": "第13-17题：选词填空。",
+              "word_bank": [
+                {
+                  "key": "A",
+                  "word": "赶快"
+                },
+                {
+                  "key": "B",
+                  "word": "偶尔"
+                },
+                {
+                  "key": "C",
+                  "word": "按时"
+                },
+                {
+                  "key": "D",
+                  "word": "有效"
+                },
+                {
+                  "key": "E",
+                  "word": "过程"
+                },
+                {
+                  "key": "F",
+                  "word": "严重"
+                }
+              ],
+              "example": {
+                "prompt": "例如：外面天黑了，快要下大雨了，咱们（ A ）回家吧。",
+                "answer": "A"
+              },
+              "questions": [
+                {
+                  "number": 13,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "医生说我的感冒不太（   ），回家多喝水、多休息两天就好了。",
+                  "answer": "F",
+                  "source_lessons": [
+                    "B06"
+                  ],
+                  "explanation_vi": "感冒不太严重 = cảm cúm không quá nghiêm trọng (严重)."
+                },
+                {
+                  "number": 14,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "我平时基本上都在学校食堂吃饭，（   ）才会和朋友去外面的饭馆聚餐。",
+                  "answer": "B",
+                  "source_lessons": [
+                    "B06"
+                  ],
+                  "explanation_vi": "偶尔才会…… = thỉnh thoảng mới... (偶尔)."
+                },
+                {
+                  "number": 15,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "虽然学习中文的（   ）有时候挺辛苦，但是我每天都很开心。",
+                  "answer": "E",
+                  "source_lessons": [
+                    "B06"
+                  ],
+                  "explanation_vi": "学习中文的过程 = quá trình học tiếng Trung (过程)."
+                },
+                {
+                  "number": 16,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "这种新药对治疗咳嗽非常（   ），吃了两天我就不怎么咳了。",
+                  "answer": "D",
+                  "source_lessons": [
+                    "B06"
+                  ],
+                  "explanation_vi": "对治疗咳嗽非常有效 = rất có hiệu quả trong việc chữa ho (有效)."
+                },
+                {
+                  "number": 17,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "为了早点儿把病治好，你每天一定要（   ）吃药，不要忘了。",
+                  "answer": "C",
+                  "source_lessons": [
+                    "B06"
+                  ],
+                  "explanation_vi": "按时吃药 = uống thuốc đúng giờ (按时)."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "part_number": "2",
+          "title_zh": "第二部分",
+          "instruction_zh": "第18-22题：请选出正确答案。",
+          "instruction_vi": "Câu 18 đến 22: Đọc đoạn văn và chọn đáp án đúng.",
+          "groups": [
+            {
+              "group_id": "wb6-reading-p2-single",
+              "question_range": [
+                18,
+                20
+              ],
+              "instruction_zh": "第18-20题：请选出正确答案。",
+              "questions": [
+                {
+                  "number": 18,
+                  "type": "single_passage_mcq",
+                  "passage": "我平时身体很好，很少去医院。可昨天晚上睡觉忘了关窗，结果今天早上一直咳嗽，咳得特别厉害，身上也很难受。我一开始想自己打车去医院，室友小王听说后不放心，不仅陪我一起去了，还帮我在大厅排队挂号，让我开心极了。",
+                  "question": "关于今天看病的事，下面哪个是对的？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "说话人平时经常去医院看病"
+                    },
+                    {
+                      "key": "B",
+                      "text": "说话人最后是一个人打车去排队的"
+                    },
+                    {
+                      "key": "C",
+                      "text": "小王陪说话人去了医院并帮忙挂号"
+                    },
+                    {
+                      "key": "D",
+                      "text": "小王昨天晚上忘了关窗，也咳嗽了"
+                    }
+                  ],
+                  "answer": "C",
+                  "source_lessons": [
+                    "B06"
+                  ],
+                  "explanation_vi": "[Bẫy đổi ý + hoán đổi nhân vật] B là dự định ban đầu bị hủy, D gán nhầm việc của người nói sang Tiểu Vương → C."
+                },
+                {
+                  "number": 19,
+                  "type": "single_passage_mcq",
+                  "passage": "第一次去中国大医院看病，不少人一进大厅就忙着去排队挂号，结果排了半天队才发现还没填表。其实，新病人应该先在服务台拿一张表，把姓名、性别、国籍、年龄和家庭地址写好，好给医生了解基本情况，然后再拿着护照和表格去窗口挂号，这样能省下不少时间。",
+                  "question": "第一次去中国大医院看病，怎样才能省时间？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "先填好个人信息表，再去排队挂号"
+                    },
+                    {
+                      "key": "B",
+                      "text": "一进大厅就马上先去窗口排队挂号"
+                    },
+                    {
+                      "key": "C",
+                      "text": "不用带护照，直接去找医生了解情况"
+                    },
+                    {
+                      "key": "D",
+                      "text": "看完医生以后再去服务台补填表格"
+                    }
+                  ],
+                  "answer": "A",
+                  "source_lessons": [
+                    "B06"
+                  ],
+                  "explanation_vi": "[Bẫy trình tự sai vs đúng] B là sai lầm phổ biến khiến mất thời gian; cách tiết kiệm thời gian là điền biểu mẫu trước rồi mới cầm hộ chiếu đi lấy số → A."
+                },
+                {
+                  "number": 20,
+                  "type": "single_passage_mcq",
+                  "passage": "不少人感冒发烧了都不太愿意打针，总觉得光吃药就能好。其实，如果只是偶尔有点儿小感冒，按时吃药、多喝热水其实就够了；但如果发烧体温太高，或者检查结果显示病情比较严重，听医生的话打针往往退烧更快、更有效，人也不用难受那么多天。",
+                  "question": "根据这段话，下面哪种说法是对的？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "只要得了感冒，都一定要先打针"
+                    },
+                    {
+                      "key": "B",
+                      "text": "高烧或病情严重时，打针通常更有效"
+                    },
+                    {
+                      "key": "C",
+                      "text": "只要多喝热水，发高烧也不用吃药打针"
+                    },
+                    {
+                      "key": "D",
+                      "text": "吃药和打针退烧的速度都一样"
+                    }
+                  ],
+                  "answer": "B",
+                  "source_lessons": [
+                    "B06"
+                  ],
+                  "explanation_vi": "[Bẫy cực đoan 不管…都 / 只要…就] Đoạn văn phân rõ 2 trường hợp: cảm nhẹ chỉ cần uống thuốc nghỉ ngơi, còn sốt cao/bệnh nặng thì tiêm hiệu quả nhanh hơn → B."
+                }
+              ]
+            },
+            {
+              "group_id": "wb6-reading-p2-multi",
+              "question_range": [
+                21,
+                22
+              ],
+              "instruction_zh": "第21-22题：根据下面一段话回答问题。",
+              "passages": [
+                {
+                  "passage_id": "wb6-p2-21-22",
+                  "question_range": [
+                    21,
+                    22
+                  ],
+                  "passage": "很多外国留学生第一次在中国看病，都会担心语言不通，或者不了解看病的过程。其实，现在中国的大医院非常方便。如果担心中文说不清楚，可以选择医院的国际部，那里的医生一般会说英文，交流很顺畅，不过国际部的收费比普通部高一些。如果只是普通感冒，也可以挂普通部的号，收费低得多，用手机翻译软件或者请中国朋友陪着一起去，就能顺利沟通。看病时只要先在大厅挂号，再按照医生的安排一步一步检查和治疗，没有什么好担心的。",
+                  "source_lessons": [
+                    "B06"
+                  ],
+                  "questions": [
+                    {
+                      "number": 21,
+                      "type": "multi_passage_mcq",
+                      "question": "关于医院的国际部，下面哪个是对的？",
+                      "options": [
+                        {
+                          "key": "A",
+                          "text": "收费更低，但医生一般不会说英文"
+                        },
+                        {
+                          "key": "B",
+                          "text": "不用在大厅挂号，直接就能做检查"
+                        },
+                        {
+                          "key": "C",
+                          "text": "只给外国留学生看普通感冒"
+                        },
+                        {
+                          "key": "D",
+                          "text": "英文交流更方便，但收费相对高一些"
+                        }
+                      ],
+                      "answer": "D",
+                      "source_lessons": [
+                        "B06"
+                      ],
+                      "explanation_vi": "[Bẫy đảo ngược 2 đối tượng] A đảo ngược hoàn toàn đặc điểm giữa 普通部 và 国际部; đặc điểm của 国际部 là bác sĩ biết tiếng Anh, giao tiếp thuận tiện nhưng phí cao hơn → D."
+                    },
+                    {
+                      "number": 22,
+                      "type": "multi_passage_mcq",
+                      "question": "如果外国学生得了普通感冒又想省钱，这段话建议怎么做？",
+                      "options": [
+                        {
+                          "key": "A",
+                          "text": "挂普通部的号，并用翻译软件或请朋友帮忙"
+                        },
+                        {
+                          "key": "B",
+                          "text": "自己在家喝热水，不用去医院检查"
+                        },
+                        {
+                          "key": "C",
+                          "text": "去国际部看病，因为那里收费低得多"
+                        },
+                        {
+                          "key": "D",
+                          "text": "先学好医学中文，再去医院挂号"
+                        }
+                      ],
+                      "answer": "A",
+                      "source_lessons": [
+                        "B06"
+                      ],
+                      "explanation_vi": "[Bẫy ghép điều kiện] Muốn tiết kiệm tiền khi bị cảm thường → đăng ký khoa thường (普通部) và dùng app dịch hoặc nhờ bạn Trung Quốc đi cùng → A."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "part_number": "3",
+          "title_zh": "第三部分",
+          "instruction_zh": "第23-25题：请把给出的句子放到文章中合适的位置。",
+          "instruction_vi": "Câu 23 đến 25: Chọn vị trí A, B hoặc C phù hợp cho câu cho sẵn.",
+          "groups": [
+            {
+              "group_id": "wb6-reading-p3",
+              "question_range": [
+                23,
+                25
+              ],
+              "instruction_zh": "第23-25题：请选出正确答案。",
+              "questions": [
+                {
+                  "number": 23,
+                  "type": "single_passage_mcq",
+                  "passage": "前天晚上睡前我忘了关空调，半夜有点儿冷，结果昨天早上醒来就发烧了。  。我赶快让室友陪我去医院看病，护士先帮我量了体温，已经有三十八度八了。  。医生检查完以后，给我开了退烧药和治咳嗽的药，让我回家按时吃药、多喝热水。  。今天早上醒来时，我的体温已经降下来了，感觉舒服多了！",
+                  "question": "下面这句话应该放在哪个位置？\n接着我们去大厅排队挂号，等了大概十五分钟就见到医生了。",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "A 处"
+                    },
+                    {
+                      "key": "B",
+                      "text": "B 处"
+                    },
+                    {
+                      "key": "C",
+                      "text": "C 处"
+                    }
+                  ],
+                  "answer": "B",
+                  "source_lessons": [
+                    "B06"
+                  ],
+                  "explanation_vi": "Vị trí B nối giữa bước y tá đo thân nhiệt và bước bác sĩ khám bệnh."
+                },
+                {
+                  "number": 24,
+                  "type": "single_passage_mcq",
+                  "passage": "前天晚上睡前我忘了关空调，半夜有点儿冷，结果昨天早上醒来就发烧了。  。我赶快让室友陪我去医院看病，护士先帮我量了体温，已经有三十八度八了。  。医生检查完以后，给我开了退烧药和治咳嗽的药，让我回家按时吃药、多喝热水。  。今天早上醒来时，我的体温已经降下来了，感觉舒服多了！",
+                  "question": "下面这句话应该放在哪个位置？\n我不仅头疼得厉害，而且一直咳嗽，身上一点儿力气都没有。",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "A 处"
+                    },
+                    {
+                      "key": "B",
+                      "text": "B 处"
+                    },
+                    {
+                      "key": "C",
+                      "text": "C 处"
+                    }
+                  ],
+                  "answer": "A",
+                  "source_lessons": [
+                    "B06"
+                  ],
+                  "explanation_vi": "Vị trí A mô tả rõ các triệu chứng sau khi sốt (发烧了), giải thích lý do phải '赶快让室友陪我去医院看病'."
+                },
+                {
+                  "number": 25,
+                  "type": "single_passage_mcq",
+                  "passage": "前天晚上睡前我忘了关空调，半夜有点儿冷，结果昨天早上醒来就发烧了。  。我赶快让室友陪我去医院看病，护士先帮我量了体温，已经有三十八度八了。  。医生检查完以后，给我开了退烧药和治咳嗽的药，让我回家按时吃药、多喝热水。  。今天早上醒来时，我的体温已经降下来了，感觉舒服多了！",
+                  "question": "下面这句话应该放在哪个位置？\n回到宿舍后，我吃了药盖好被子睡了一觉，晚上出了一身汗。",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "A 处"
+                    },
+                    {
+                      "key": "B",
+                      "text": "B 处"
+                    },
+                    {
+                      "key": "C",
+                      "text": "C 处"
+                    }
+                  ],
+                  "answer": "C",
+                  "source_lessons": [
+                    "B06"
+                  ],
+                  "explanation_vi": "Vị trí C nối giữa lời dặn của bác sĩ và kết quả sáng hôm sau hạ sốt."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "writing": {
+      "id": "writing",
+      "title_zh": "三、写作",
+      "title_vi": "Phần III: Viết (3 câu · 12 phút)",
+      "question_range": [
+        26,
+        28
+      ],
+      "duration_minutes": 12,
+      "parts": [
+        {
+          "part_number": "1",
+          "title_zh": "第一部分",
+          "instruction_zh": "第26-27题：看图，用词造句。",
+          "instruction_vi": "Câu 26 đến 27: Nhìn tranh, đặt câu với từ cho sẵn.",
+          "questions": [
+            {
+              "number": 26,
+              "type": "picture_sentence",
+              "word": "排队",
+              "pinyin": "páiduì",
+              "meaning_vi": "排队 (xếp hàng): dùng với 排队挂号 / 在大厅排队.",
+              "image_path": "/images/hsk4-workbook-bai-06/q26_paidui.png",
+              "source_lessons": [
+                "B06"
+              ],
+              "sample_answers": [
+                "大家正在医院大厅里安静地排队挂号。",
+                "看病的人很多，请先排队挂号。"
+              ]
+            },
+            {
+              "number": 27,
+              "type": "picture_sentence",
+              "word": "体温",
+              "pinyin": "tǐwēn",
+              "meaning_vi": "体温 (thân nhiệt): dùng với 量体温 / 检查体温 / 体温降下来了.",
+              "image_path": "/images/hsk4-workbook-bai-06/q27_tiwen.png",
+              "source_lessons": [
+                "B06"
+              ],
+              "sample_answers": [
+                "医生正在帮这位年轻的病人量体温。",
+                "医生先检查了他的体温，看他是不是发烧了。"
+              ]
+            }
+          ]
+        },
+        {
+          "part_number": "2",
+          "title_zh": "第二部分",
+          "instruction_zh": "第28题：请写一篇不少于60字的短文。",
+          "instruction_vi": "Câu 28: Viết một đoạn văn ngắn tối thiểu 60 chữ Hán.",
+          "questions": [
+            {
+              "number": 28,
+              "type": "short_essay",
+              "min_characters": 60,
+              "prompt_zh": "请结合下面的问题和词语，写一篇短文，谈谈你（或朋友）一次生病看病的经过，或者平时怎么保护身体健康，不少于60字。\n1. 你平时身体怎么样？偶尔生病时一般会有什么症状？（如发烧、咳嗽等）\n2. 生病的时候你会怎么办？谁陪你去医院，或者医生给了什么建议？\n3. 你觉得平时怎么做才能少生病、保持健康？\n建议使用的词语：偶尔、按时、感觉",
+              "prompt_vi": "Bài viết mẫu đạt >60 chữ, trả lời đủ 3 câu hỏi gợi ý, dùng trọn 3 từ gợi ý (偶尔, 按时, 感觉) cùng ngữ pháp Bài 6 (咳得很厉害, 赶快, 陪, 挂号, 严重).",
+              "source_lessons": [
+                "B06"
+              ],
+              "outline_vi": [
+                "1. 你平时身体怎么样？偶尔生病时一般会有什么症状？（如发烧、咳嗽等）",
+                "2. 生病的时候你会怎么办？谁陪你去医院，或者医生给了什么建议？",
+                "3. 你觉得平时怎么做才能少生病、保持健康？"
+              ],
+              "sample_essay_title": "我陪你去看病",
+              "sample_essay": "我平时身体不错，偶尔才会感冒一次。上个月天气变冷，我咳得很厉害，身上非常难受。好朋友赶快陪我去医院挂号看病，医生说不太严重，让我回家按时吃药、多喝热水。休息了两天以后，我感觉舒服多了。以后我一定要按时吃饭、多锻炼，保护好身体。"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

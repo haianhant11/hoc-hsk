@@ -179,6 +179,19 @@
           "active_duration_minutes": 35.1,
           "status": "active",
           "file": "data/exams/exam_hsk4_workbook_bai5.json"
+        },
+        {
+          "id": "hsk4-workbook-bai-06",
+          "order": 6,
+          "label": "Bài 6",
+          "title_zh": "HSK（四级）3.0 课后综合练习 · 第六课《我陪你去看病》",
+          "title_vi": "Bài 6 · 我陪你去看病",
+          "scope": "HSK4 Thượng Bài 6",
+          "total_questions": 28,
+          "active_questions": 28,
+          "active_duration_minutes": 35.4,
+          "status": "active",
+          "file": "data/exams/exam_hsk4_workbook_bai6.json"
         }
       ],
       "unit_vi": "bài"
