@@ -205,6 +205,19 @@
           "active_duration_minutes": 36.3,
           "status": "active",
           "file": "data/exams/exam_hsk4_workbook_bai7.json"
+        },
+        {
+          "id": "hsk4-workbook-bai-08",
+          "order": 8,
+          "label": "Bài 8",
+          "title_zh": "HSK（四级）3.0 课后综合练习 · 第八课《该放松时就放松》",
+          "title_vi": "Bài 8 · 该放松时就放松",
+          "scope": "HSK4 Thượng Bài 8",
+          "total_questions": 28,
+          "active_questions": 28,
+          "active_duration_minutes": 35.7,
+          "status": "active",
+          "file": "data/exams/exam_hsk4_workbook_bai8.json"
         }
       ],
       "unit_vi": "bài"

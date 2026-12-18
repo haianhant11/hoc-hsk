@@ -1,0 +1,784 @@
+{
+  "exam_meta": {
+    "id": "hsk4-workbook-bai-08",
+    "title": "HSK（四级）3.0 课后综合练习 · 第八课《该放松时就放松》",
+    "title_vi": "Sách bài tập HSK4 Thượng · Bài 8《该放松时就放松》",
+    "hsk_version": "3.0",
+    "level": 4,
+    "scope": "HSK 1–3 + HSK 4 Thượng Bài 1–8 (trọng tâm 40 từ mới & 4 điểm ngữ pháp Bài 8)",
+    "scope_zh": "第八课",
+    "level_zh": "四级",
+    "total_questions": 28,
+    "active_questions": 28,
+    "pending_questions": 0,
+    "total_duration_minutes": 35,
+    "active_duration_minutes": 35.7,
+    "section_order": "as_listed",
+    "section_order_note": "Thứ tự làm bài theo đề: Nghe, Đọc, Viết. Phần Nghe phát một lần, mỗi câu có khoảng lặng đọc đề sẵn trong băng.",
+    "section_order_note_zh": "考试顺序：听力、阅读、写作。听力录音只播放一次，不能倒回。",
+    "lb": {
+      "type": "workbook",
+      "activity_id": "workbook:hsk4-thuong:8"
+    },
+    "sections_overview": [
+      {
+        "id": "listening",
+        "order": 1,
+        "name_zh": "一、听力",
+        "name_vi": "Phần I: Nghe hiểu",
+        "question_range": [
+          1,
+          12
+        ],
+        "question_count": 12,
+        "duration_minutes": 10.7,
+        "status": "active"
+      },
+      {
+        "id": "reading",
+        "order": 2,
+        "name_zh": "二、阅读",
+        "name_vi": "Phần II: Đọc hiểu",
+        "question_range": [
+          13,
+          25
+        ],
+        "question_count": 13,
+        "duration_minutes": 13,
+        "status": "active"
+      },
+      {
+        "id": "writing",
+        "order": 3,
+        "name_zh": "三、写作",
+        "name_vi": "Phần III: Viết",
+        "question_range": [
+          26,
+          28
+        ],
+        "question_count": 3,
+        "duration_minutes": 12,
+        "status": "active"
+      }
+    ]
+  },
+  "sections": {
+    "listening": {
+      "id": "listening",
+      "title_zh": "一、听力",
+      "title_vi": "Phần I: Nghe hiểu (12 câu)",
+      "question_range": [
+        1,
+        12
+      ],
+      "duration_minutes": 10.7,
+      "status": "active",
+      "audio_url": "/audio/hsk4-workbook-bai-08/hsk4_thuong_bai8_listening.mp3",
+      "audio_duration_seconds": 640.92,
+      "parts": [
+        {
+          "part_number": "1",
+          "title_zh": "第一部分",
+          "question_range": [
+            1,
+            6
+          ],
+          "instruction_zh": "第1-6题：请听对话，选出与对话内容一致的答案。",
+          "instruction_vi": "Câu 1 đến 6: Nghe hội thoại, chọn đáp án đúng với nội dung hội thoại.",
+          "questions": [
+            {
+              "number": 1,
+              "audio_start_sec": 20.92,
+              "audio_end_sec": 59.06,
+              "transcript": "女：最近学习太紧张了，咱们明天去郊区游玩放松一下吧！\n男：呀，下周王老师要带全班去郊区呢，明天咱们去爬长城吧？\n问：男的建议明天去哪儿？",
+              "question_zh": "男的建议明天去哪儿？",
+              "options": {
+                "A": "去郊区游玩",
+                "B": "去爬长城",
+                "C": "在学校复习",
+                "D": "去王老师家做客"
+              },
+              "answer": "B",
+              "explanation_vi": "[Bẫy đổi địa điểm] Nữ rủ mai đi ngoại ô (bẫy A), nhưng Nam nói tuần sau thầy Vương đã dẫn cả lớp đi ngoại ô rồi nên đề nghị mai đi leo Vạn Lý Trường Thành → B.",
+              "source_lessons": [
+                "B08"
+              ]
+            },
+            {
+              "number": 2,
+              "audio_start_sec": 59.06,
+              "audio_end_sec": 96.42,
+              "transcript": "男：明天天气预报说不会下雨，是个大晴天，出门就不用带雨伞了吧？\n女：雨伞可以不带，但太阳特别大，外出记得戴顶帽子，否则很容易晒头疼。\n问：女的提醒男的明天出门带什么？",
+              "question_zh": "女的提醒男的明天出门带什么？",
+              "options": {
+                "A": "带一把雨伞",
+                "B": "多穿一件厚衣服",
+                "C": "戴一顶帽子",
+                "D": "带些感冒药"
+              },
+              "answer": "C",
+              "explanation_vi": "[Bẫy phủ định vế đầu – chuyển ý vế sau] Nam hỏi không cần mang ô (bẫy A bị loại), Nữ nhắc nắng to phải đội mũ nếu không dễ đau đầu → C.",
+              "source_lessons": [
+                "B08"
+              ]
+            },
+            {
+              "number": 3,
+              "audio_start_sec": 96.42,
+              "audio_end_sec": 142.93,
+              "transcript": "女：这个项目下周才交，你怎么又准备加班熬夜了？\n男：我想早点儿做完，好再多接一个新项目。听说多干点儿能积累更多经验。\n女：经验可以慢慢积累，如果因为熬夜失去健康，那可太不值得了。\n问：女的对男的的计划怎么看？",
+              "question_zh": "女的对男的的计划怎么看？",
+              "options": {
+                "A": "不赞成他为了项目经常熬夜",
+                "B": "觉得他应该再多接几个新项目",
+                "C": "担心这个项目下周交不上去",
+                "D": "认为年轻时不应该积累经验"
+              },
+              "answer": "A",
+              "explanation_vi": "[Bẫy suy luận thái độ] Nữ khuyên kinh nghiệm tích lũy từ từ, nếu thức đêm mất sức khỏe thì không đáng → không tán thành việc anh ấy thức đêm vì dự án (A).",
+              "source_lessons": [
+                "B08"
+              ]
+            },
+            {
+              "number": 4,
+              "audio_start_sec": 142.93,
+              "audio_end_sec": 183.11,
+              "transcript": "男：周末去郊区看风景，咱们自己开车去怎么样？\n女：周末从市区开出去路上车很多，找地方停车也不方便。\n男：那你有什么好主意？\n女：北京交通这么方便，咱们乘坐公交车去吧，一路上还能看看窗外的景色。\n问：他们最后最可能怎么去郊区？",
+              "question_zh": "他们最后最可能怎么去郊区？",
+              "options": {
+                "A": "自己开车去",
+                "B": "骑自行车去",
+                "C": "坐地铁直接到",
+                "D": "乘坐公交车去"
+              },
+              "answer": "D",
+              "explanation_vi": "[Bẫy đề xuất ban đầu bị bác bỏ] Nam định tự lái xe (bẫy A), Nữ chỉ ra cuối tuần hay tắc đường khó đỗ xe và đề nghị đi xe buýt (乘坐公交车) → D.",
+              "source_lessons": [
+                "B08"
+              ]
+            },
+            {
+              "number": 5,
+              "audio_start_sec": 183.11,
+              "audio_end_sec": 230.94,
+              "transcript": "女：同乐，你最近怎么不怎么加班了？是不是工作变少了？\n男：不是，项目一点儿也没少。只是我发现，以前天天加班，休息不够，工作效率反而下降了。\n女：那现在呢？\n男：现在该暂停时就暂停，好好休息之后再干，跟以前相比，我完成得又快又好。\n问：男的现在为什么不常加班了？",
+              "question_zh": "男的现在为什么不常加班了？",
+              "options": {
+                "A": "因为公司的项目变少了很多",
+                "B": "因为经理不让他晚上留在公司",
+                "C": "因为他发现休息好再干效率更高",
+                "D": "因为他打算下个月换一份工作"
+              },
+              "answer": "C",
+              "explanation_vi": "[Bẫy phủ định câu đoán đầu + Paraphrase] Nữ đoán ít việc đi (bẫy A bị bác bỏ '不是，项目一点儿也没少'); lý do thật là nghỉ tốt rồi làm hiệu suất cao hơn trước → C.",
+              "source_lessons": [
+                "B08"
+              ]
+            },
+            {
+              "number": 6,
+              "audio_start_sec": 230.94,
+              "audio_end_sec": 282.88,
+              "transcript": "男：这是你第一次来首都北京吧？明天打算去参观哪几个景点？\n女：一开始我想一天把故宫和长城都玩完，朋友提醒我这两个地方离得挺远，一天一定来不及。\n男：对呀，故宫在市区，长城在郊区，而且每个景点都值得慢慢看。\n女：因此我改了计划，明天先去参观故宫，后天再去长城。\n问：女的明天打算去哪儿？",
+              "question_zh": "女的明天打算去哪儿？",
+              "options": {
+                "A": "去市区参观故宫",
+                "B": "一天把故宫和长城都看完",
+                "C": "先去郊区爬长城",
+                "D": "在酒店休息，后天再出门"
+              },
+              "answer": "A",
+              "explanation_vi": "[Bẫy đổi kế hoạch + mốc thời gian 明天 vs 后天] Ban đầu định đi cả hai trong 1 ngày (bẫy B), sau đổi thành mai đi Cố Cung (trong nội thành), ngày kia mới đi Trường Thành (bẫy C) → A.",
+              "source_lessons": [
+                "B08"
+              ]
+            }
+          ]
+        },
+        {
+          "part_number": "2",
+          "title_zh": "第二部分",
+          "question_range": [
+            7,
+            12
+          ],
+          "instruction_zh": "第7-12题：请听短文，选出与短文内容一致的答案。",
+          "instruction_vi": "Câu 7 đến 12: Nghe đoạn văn ngắn, chọn đáp án đúng.",
+          "questions": [
+            {
+              "number": 7,
+              "audio_start_sec": 294.67,
+              "audio_end_sec": 355.93,
+              "transcript": "很多人觉得，工作紧张的时候去郊区游玩是白白花时间。实际上，一直坐在办公室里加班、熬夜，人越来越累，工作效率也会明显下降。与不停地工作相比，周末暂停下来，到大自然里看看美丽的风景，让心情放松一下，星期一回来上班反而更有精神。因此，该放松时就应该好好放松。第七题，这段话主要想告诉我们什么？",
+              "question_zh": "这段话主要想告诉我们什么？",
+              "options": {
+                "A": "工作紧张时去郊区游玩会耽误任务",
+                "B": "适当暂停和放松反而能提高工作效率",
+                "C": "周末一定要在家睡觉，不要外出游玩",
+                "D": "加班熬夜的时间越长，效率就越高"
+              },
+              "answer": "B",
+              "explanation_vi": "[Bẫy quan điểm mở đầu bị phản bác] A là suy nghĩ sai bị bác bỏ bằng '实际上'; ý chính là tạm dừng thư giãn hợp lý giúp tinh thần tốt hơn và hiệu suất cao hơn → B.",
+              "source_lessons": [
+                "B08"
+              ]
+            },
+            {
+              "number": 8,
+              "audio_start_sec": 355.93,
+              "audio_end_sec": 426.94,
+              "transcript": "周末在北京，不管你是喜欢热闹还是喜欢安静，都能找到放松的好地方。如果不想跑太远，可以在市区公园走一走，看看眼前的美景，或者去参观故宫等有名的景点；如果时间足够，去郊区游玩也是个好主意。郊区有山有水，空气十分新鲜，跟市区相比安静多了，吃、住、玩都很方便。实际上，只要能让心情愉快，去哪儿都值得。第八题，根据这段话，跟市区相比，北京的郊区下面哪个是对的？",
+              "question_zh": "根据这段话，跟市区相比，北京的郊区下面哪个是对的？",
+              "options": {
+                "A": "离市中心很近，走几步就能到",
+                "B": "有故宫这样最有名的历史景点",
+                "C": "人比市区多，吃饭和住宿不太方便",
+                "D": "有山有水，空气新鲜而且更安静"
+              },
+              "answer": "D",
+              "explanation_vi": "[Bẫy ghép chéo 市区 vs 郊区] B là đặc điểm của nội thành (故宫), C ngược với '安静多了，吃、住、玩都很方便'; đặc điểm ngoại ô là có núi có sông, không khí trong lành và yên tĩnh hơn → D.",
+              "source_lessons": [
+                "B08"
+              ]
+            },
+            {
+              "number": 9,
+              "audio_start_sec": 426.94,
+              "audio_end_sec": 521.92,
+              "transcript": "请听下面一段话，回答第九到十题。前两个月，公司同时来了三个大项目，小王为了早点儿完成任务，几乎天天加班到半夜，周末也从不外出放松。开始他还觉得自己效率挺高，可不到一个月，他每天上班都觉得头疼，做事老是出错，效率反而明显下降了。朋友提醒他，再这样熬夜下去，失去健康可就不值得了。听了朋友的提醒，小王决定做出改变：晚上尽量按时下班，周末与朋友一起去郊区爬山、看大自然的美景。好好休息了几周之后，他的身体恢复了，工作也完成得比以前更快更好。第九题，小王天天加班不到一个月，后来怎么样了？第十题，听完朋友的提醒后，小王周末一般怎么过？",
+              "question_zh": "小王天天加班不到一个月，后来怎么样了？第十题，听完朋友的提醒后，小王周末一般怎么过？",
+              "options": {
+                "A": "经常头疼、容易出错，效率反而下降了",
+                "B": "提前把三个大项目都做完了",
+                "C": "身体越来越好，工作越来越简单",
+                "D": "决定马上暂停工作，去外地旅游一个月"
+              },
+              "answer": "A",
+              "explanation_vi": "[Bẫy kỳ vọng ban đầu vs kết quả thực] Ban đầu Tiểu Vương tưởng hiệu suất cao, nhưng chưa đầy một tháng thì đau đầu, hay sai sót, hiệu suất giảm rõ rệt → A.",
+              "source_lessons": [
+                "B08"
+              ]
+            },
+            {
+              "number": 10,
+              "audio_start_sec": 521.92,
+              "audio_end_sec": 533.92,
+              "transcript": "（同一段材料）问：听完朋友的提醒后，小王周末一般怎么过？",
+              "question_zh": "听完朋友的提醒后，小王周末一般怎么过？",
+              "options": {
+                "A": "一直留在公司加班完成项目",
+                "B": "一个人在家里看电视，不出门",
+                "C": "和朋友去郊区爬山、欣赏美景",
+                "D": "去市区参观故宫和公园"
+              },
+              "answer": "C",
+              "explanation_vi": "[Bẫy quá khứ vs hiện tại] A là thói quen cũ trước khi thay đổi; sau khi nghe bạn nhắc, cuối tuần Tiểu Vương đi leo núi ngoại ô ngắm cảnh đẹp thiên nhiên cùng bạn → C.",
+              "source_lessons": [
+                "B08"
+              ]
+            },
+            {
+              "number": 11,
+              "audio_start_sec": 533.92,
+              "audio_end_sec": 618.75,
+              "transcript": "请听下面一段话，回答第十一到十二题。上星期六，我和几个外国同学计划去爬长城。一开始大家约好早上八点出门，但同乐提醒我们，周末去长城的游客十分多，早点儿出发交通更顺畅，因此我们提前一个小时就乘坐公交车出发了。那天是个大晴天，幸好大家出门前都戴了帽子。爬上长城之后，眼前的风景美丽极了，连平时最怕累的大卫都说，虽然腿有点儿酸，但这么美的景色真值得来看一次。下山后我们在郊区找了家饭馆聚餐，每个人都玩得十分开心。第十一题，他们星期六早上几点出发去长城的？第十二题，关于大卫，下面哪个是对的？",
+              "question_zh": "他们星期六早上几点出发去长城的？第十二题，关于大卫，下面哪个是对的？",
+              "options": {
+                "A": "早上八点",
+                "B": "早上九点",
+                "C": "中午十二点",
+                "D": "早上七点"
+              },
+              "answer": "D",
+              "explanation_vi": "[Bẫy tính giờ] Ban đầu hẹn 8 giờ (bẫy A), nhưng sau đó '提前一个小时出发' (đi sớm hơn 1 tiếng) → 7 giờ sáng (D).",
+              "source_lessons": [
+                "B08"
+              ]
+            },
+            {
+              "number": 12,
+              "audio_start_sec": 618.75,
+              "audio_end_sec": 630.75,
+              "transcript": "（同一段材料）问：关于大卫，下面哪个是对的？",
+              "question_zh": "关于大卫，下面哪个是对的？",
+              "options": {
+                "A": "他觉得太累了，半路就下山了",
+                "B": "他虽然腿有点儿酸，但觉得风景很值得看",
+                "C": "他忘了戴帽子，所以没爬上长城",
+                "D": "他平时最喜欢爬山，一点儿也不觉得累"
+              },
+              "answer": "B",
+              "explanation_vi": "[Bẫy ngược nghĩa chi tiết thật] D ngược với '平时最怕累', A/C sai với bài; tuy chân hơi mỏi nhưng Đại Vệ vẫn thấy cảnh đẹp rất đáng đi xem một lần → B.",
+              "source_lessons": [
+                "B08"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "reading": {
+      "id": "reading",
+      "title_zh": "二、阅读",
+      "title_vi": "Phần II: Đọc hiểu (13 câu · 13 phút)",
+      "question_range": [
+        13,
+        25
+      ],
+      "duration_minutes": 13,
+      "parts": [
+        {
+          "part_number": "1",
+          "title_zh": "第一部分",
+          "instruction_zh": "第13-17题：选词填空。",
+          "instruction_vi": "Câu 13 đến 17: Chọn từ thích hợp điền vào chỗ trống.",
+          "groups": [
+            {
+              "group_id": "wb8-reading-p1",
+              "question_range": [
+                13,
+                17
+              ],
+              "instruction_zh": "第13-17题：选词填空。",
+              "word_bank": [
+                {
+                  "key": "A",
+                  "word": "否则"
+                },
+                {
+                  "key": "B",
+                  "word": "暂停"
+                },
+                {
+                  "key": "C",
+                  "word": "值得"
+                },
+                {
+                  "key": "D",
+                  "word": "提醒"
+                },
+                {
+                  "key": "E",
+                  "word": "十分"
+                },
+                {
+                  "key": "F",
+                  "word": "实际上"
+                }
+              ],
+              "example": {
+                "prompt": "例如：快点儿出门吧，（ A ）路上太堵我们就要迟到了。",
+                "answer": "A"
+              },
+              "questions": [
+                {
+                  "number": 13,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "出门前妈妈特意（   ）我，今天太阳很大，记得戴帽子。",
+                  "answer": "D",
+                  "source_lessons": [
+                    "B08"
+                  ],
+                  "explanation_vi": "提醒我 = nhắc nhở tôi (提醒) → D."
+                },
+                {
+                  "number": 14,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "刚才突然下起大雨，外面的足球比赛只能先（   ）半个小时。",
+                  "answer": "B",
+                  "source_lessons": [
+                    "B08"
+                  ],
+                  "explanation_vi": "暂停半个小时 = tạm dừng nửa tiếng (暂停) → B."
+                },
+                {
+                  "number": 15,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "故宫不仅风景美丽，还能了解很多历史文化，非常（   ）参观。",
+                  "answer": "C",
+                  "source_lessons": [
+                    "B08"
+                  ],
+                  "explanation_vi": "非常值得参观 = rất đáng tham quan (值得) → C."
+                },
+                {
+                  "number": 16,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "大家以为坐公交车去郊区很慢，（   ）走高速一个小时就到了。",
+                  "answer": "F",
+                  "source_lessons": [
+                    "B08"
+                  ],
+                  "explanation_vi": "实际上 = trên thực tế (đối lập với '大家以为') → F."
+                },
+                {
+                  "number": 17,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "跟热闹的市区相比，秋天郊区的早上（   ）安静，空气也很新鲜。",
+                  "answer": "E",
+                  "source_lessons": [
+                    "B08"
+                  ],
+                  "explanation_vi": "十分安静 = vô cùng yên tĩnh (十分) → E."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "part_number": "2",
+          "title_zh": "第二部分",
+          "instruction_zh": "第18-22题：请选出正确答案。",
+          "instruction_vi": "Câu 18 đến 22: Đọc đoạn văn và chọn đáp án đúng.",
+          "groups": [
+            {
+              "group_id": "wb8-reading-p2-single",
+              "question_range": [
+                18,
+                20
+              ],
+              "instruction_zh": "第18-20题：请选出正确答案。",
+              "questions": [
+                {
+                  "number": 18,
+                  "type": "single_passage_mcq",
+                  "passage": "不少刚工作的年轻人认为，每天多加班两三个小时，就能比别人多完成很多任务。实际上，如果长期熬夜、休息不好，人不仅容易生病，白天的注意力也会变差，工作效率反而会下降。与硬撑着加班相比，按时休息、保持好精神，往往能把项目做得又快又好。",
+                  "question": "根据这段话，长期熬夜加班可能会带来什么结果？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "比别人更快完成公司的每个项目"
+                    },
+                    {
+                      "key": "B",
+                      "text": "健康受影响，工作效率反而降低"
+                    },
+                    {
+                      "key": "C",
+                      "text": "白天的注意力会变得比以前更好"
+                    },
+                    {
+                      "key": "D",
+                      "text": "不用休息也能保持很好的精神"
+                    }
+                  ],
+                  "answer": "B",
+                  "source_lessons": [
+                    "B08"
+                  ],
+                  "explanation_vi": "[Bẫy bác bỏ nhận định sai + Paraphrase] A là suy nghĩ nhầm của người mới đi làm; kết quả thật là dễ ốm và hiệu suất giảm (效率反而下降 = 降低) → B."
+                },
+                {
+                  "number": 19,
+                  "type": "single_passage_mcq",
+                  "passage": "周末怎么放松，每个人的主意都不一样。有人喜欢外出游玩，与朋友一起乘坐公交车去郊区，在有山有水的大自然里看看美丽的风景；也有人觉得出门太累，更愿意在家里泡一杯茶，安安静静地看看书、听听音乐。在我看来，不管选择哪种方式，实际上都是为了减轻压力，只要能真正放松下来，就都是好主意。",
+                  "question": "关于周末放松的方式，说话人最同意下面哪种说法？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "只有去郊区看风景才能真正放松"
+                    },
+                    {
+                      "key": "B",
+                      "text": "周末在家看书听音乐没有外出游玩好"
+                    },
+                    {
+                      "key": "C",
+                      "text": "出门游玩太累，周末最好别外出"
+                    },
+                    {
+                      "key": "D",
+                      "text": "不管外出还是在家，能让自己放松就行"
+                    }
+                  ],
+                  "answer": "D",
+                  "source_lessons": [
+                    "B08"
+                  ],
+                  "explanation_vi": "[Bẫy cực đoan 只有 / 最好别] Bài viết nêu cả hai cách rồi chốt bằng '不管选择哪种方式…只要能真正放松下来，就都是好主意' → D."
+                },
+                {
+                  "number": 20,
+                  "type": "single_passage_mcq",
+                  "passage": "去长城游玩前，有几件事值得提前注意。第一，长城离市区比较远，周末路上常常很堵，最好早点儿出发；第二，长城上台阶多，一定要穿舒服的运动鞋；第三，晴天山上太阳很大，外出别忘了戴帽子，还要多带两瓶水，否则爬到一半又热又渴，很难欣赏眼前的美景。",
+                  "question": "如果明天晴天去爬长城，下面哪种准备不太合适？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "中午出发，只穿皮鞋不带水"
+                    },
+                    {
+                      "key": "B",
+                      "text": "早点儿出门，避开路上车多"
+                    },
+                    {
+                      "key": "C",
+                      "text": "戴一顶帽子，多带两瓶水"
+                    },
+                    {
+                      "key": "D",
+                      "text": "穿一双舒服的运动鞋"
+                    }
+                  ],
+                  "answer": "A",
+                  "source_lessons": [
+                    "B08"
+                  ],
+                  "explanation_vi": "[Bẫy hỏi phương án KHÔNG phù hợp ('不太合适')] B, C, D đều khớp với 3 lưu ý trong bài; A đi trưa, mang giày da và không mang nước là trái ngược hoàn toàn → A."
+                }
+              ]
+            },
+            {
+              "group_id": "wb8-reading-p2-multi",
+              "question_range": [
+                21,
+                22
+              ],
+              "instruction_zh": "第21-22题：根据下面一段话回答问题。",
+              "passages": [
+                {
+                  "passage_id": "wb8-p2-21-22",
+                  "question_range": [
+                    21,
+                    22
+                  ],
+                  "passage": "北京是中国的首都，这里既有历史文化，又有自然风光，每年都迎来很多游客前来参观游玩。在市区里，故宫是最有名的景点之一，走进里面，不仅能看到美丽的古建筑，还能了解很多中国历史故事；市区里还有很多公园，平时下班之后或者周末，人们常去走走放松。如果离开市区往郊区走，眼前的景色又很不相同了：郊区有山有水，空气十分新鲜，除了闻名世界的长城以外，还有很多安静的小村子。现在北京的交通越来越方便，不管你是想参观市区景点，还是想乘坐公交车去郊区亲近大自然，都很容易安排。因此，很多来过北京的人都说，这里非常值得多来几次。",
+                  "source_lessons": [
+                    "B08"
+                  ],
+                  "questions": [
+                    {
+                      "number": 21,
+                      "type": "multi_passage_mcq",
+                      "question": "根据这段话，在故宫参观时游客可以做什么？",
+                      "options": [
+                        {
+                          "key": "A",
+                          "text": "爬上长城欣赏郊区的山和水"
+                        },
+                        {
+                          "key": "B",
+                          "text": "住在安静的小村子里体验生活"
+                        },
+                        {
+                          "key": "C",
+                          "text": "欣赏古建筑并了解中国历史故事"
+                        },
+                        {
+                          "key": "D",
+                          "text": "乘坐公交车在公园里走走"
+                        }
+                      ],
+                      "answer": "C",
+                      "source_lessons": [
+                        "B08"
+                      ],
+                      "explanation_vi": "[Bẫy ghép chéo 市区 vs 郊区] A, B là hoạt động ở ngoại ô (郊区); tại Cố Cung du khách xem kiến trúc cổ đẹp và tìm hiểu chuyện lịch sử Trung Quốc → C."
+                    },
+                    {
+                      "number": 22,
+                      "type": "multi_passage_mcq",
+                      "question": "为什么很多来过北京的人觉得这里值得多来几次？",
+                      "options": [
+                        {
+                          "key": "A",
+                          "text": "因为北京每个景点都在市区里"
+                        },
+                        {
+                          "key": "B",
+                          "text": "因为既有文化景点又有自然美景，交通也很方便"
+                        },
+                        {
+                          "key": "C",
+                          "text": "因为北京的郊区比市区人多热闹"
+                        },
+                        {
+                          "key": "D",
+                          "text": "因为去北京游玩一直不用做计划"
+                        }
+                      ],
+                      "answer": "B",
+                      "source_lessons": [
+                        "B08"
+                      ],
+                      "explanation_vi": "[Bẫy tổng hợp lý do + cực đoan] A sai ('每个景点都在市区'), C đảo ngược ('安静的小村子'); bài chốt nhờ có cả văn hóa lẫn thiên nhiên và giao thông ngày càng tiện → B."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "part_number": "3",
+          "title_zh": "第三部分",
+          "instruction_zh": "第23-25题：请把给出的句子放到文章中合适的位置。",
+          "instruction_vi": "Câu 23 đến 25: Chọn vị trí A, B hoặc C phù hợp cho câu cho sẵn.",
+          "groups": [
+            {
+              "group_id": "wb8-reading-p3",
+              "question_range": [
+                23,
+                25
+              ],
+              "instruction_zh": "第23-25题：请选出正确答案。",
+              "questions": [
+                {
+                  "number": 23,
+                  "type": "single_passage_mcq",
+                  "passage": "这个月我们几个同事一直忙着做一个新项目，每天工作都很紧张，大家已经连续加了两周班了。  。经理笑着说，既然大家这么辛苦，这周六就暂停一下工作，全组一起去郊区游玩放松。  。周六早上，我们乘坐公交车离开市区，一个多小时后，有山有水的美丽景色就就在眼前。  。星期一回来上班时，每个人都精神满满，工作效率一下子提高了不少。",
+                  "question": "下面这句话应该放在哪个位置？\n大家在大自然里爬山、拍照、吃农家菜，聊得十分开心，把工作的压力全都忘了。",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "A 处"
+                    },
+                    {
+                      "key": "B",
+                      "text": "B 处"
+                    },
+                    {
+                      "key": "C",
+                      "text": "C 处"
+                    }
+                  ],
+                  "answer": "C",
+                  "source_lessons": [
+                    "B08"
+                  ],
+                  "explanation_vi": "Vị trí C miêu tả các hoạt động vui chơi thư giãn sau khi cảnh núi non xuất hiện trước mắt ('美丽景色就就在眼前'), dẫn sang kết quả thứ Hai đi làm đầy năng lượng → C."
+                },
+                {
+                  "number": 24,
+                  "type": "single_passage_mcq",
+                  "passage": "这个月我们几个同事一直忙着做一个新项目，每天工作都很紧张，大家已经连续加了两周班了。  。经理笑着说，既然大家这么辛苦，这周六就暂停一下工作，全组一起去郊区游玩放松。  。周六早上，我们乘坐公交车离开市区，一个多小时后，有山有水的美丽景色就就在眼前。  。星期一回来上班时，每个人都精神满满，工作效率一下子提高了不少。",
+                  "question": "下面这句话应该放在哪个位置？\n昨天项目终于顺利完成了，可每个人都累得不想说话。",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "A 处"
+                    },
+                    {
+                      "key": "B",
+                      "text": "B 处"
+                    },
+                    {
+                      "key": "C",
+                      "text": "C 处"
+                    }
+                  ],
+                  "answer": "A",
+                  "source_lessons": [
+                    "B08"
+                  ],
+                  "explanation_vi": "Vị trí A nối tiếp sau việc tăng ca 2 tuần ('连续加了两周班了'), giải thích vì sao quản lý nói '既然大家这么辛苦，这周六就暂停一下工作' → A."
+                },
+                {
+                  "number": 25,
+                  "type": "single_passage_mcq",
+                  "passage": "这个月我们几个同事一直忙着做一个新项目，每天工作都很紧张，大家已经连续加了两周班了。  。经理笑着说，既然大家这么辛苦，这周六就暂停一下工作，全组一起去郊区游玩放松。  。周六早上，我们乘坐公交车离开市区，一个多小时后，有山有水的美丽景色就就在眼前。  。星期一回来上班时，每个人都精神满满，工作效率一下子提高了不少。",
+                  "question": "下面这句话应该放在哪个位置？\n听到经理的话，大家高兴极了，马上开始计划周六要带帽子、水和吃的。",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "A 处"
+                    },
+                    {
+                      "key": "B",
+                      "text": "B 处"
+                    },
+                    {
+                      "key": "C",
+                      "text": "C 处"
+                    }
+                  ],
+                  "answer": "B",
+                  "source_lessons": [
+                    "B08"
+                  ],
+                  "explanation_vi": "Vị trí B thể hiện phản ứng vui mừng ngay sau lời thông báo của quản lý và bước chuẩn bị cho sáng thứ Bảy → B."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "writing": {
+      "id": "writing",
+      "title_zh": "三、写作",
+      "title_vi": "Phần III: Viết (3 câu · 12 phút)",
+      "question_range": [
+        26,
+        28
+      ],
+      "duration_minutes": 12,
+      "parts": [
+        {
+          "part_number": "1",
+          "title_zh": "第一部分",
+          "instruction_zh": "第26-27题：看图，用词造句。",
+          "instruction_vi": "Câu 26 đến 27: Nhìn tranh, đặt câu với từ cho sẵn.",
+          "questions": [
+            {
+              "number": 26,
+              "type": "picture_sentence",
+              "word": "帽子",
+              "pinyin": "màozi",
+              "meaning_vi": "帽子 (mũ, nón): kết hợp với động từ 戴 (戴着帽子 / 戴一顶帽子) phù hợp hình ảnh đi chơi ngoài trời nắng.",
+              "image_path": "/images/hsk4-workbook-bai-08/q26_maozi.png",
+              "source_lessons": [
+                "B08"
+              ],
+              "sample_answers": [
+                "天气很晴朗，她戴着帽子在郊区欣赏美丽的风景。",
+                "外出游玩时太阳很大，她戴了一顶好看的帽子。"
+              ]
+            },
+            {
+              "number": 27,
+              "type": "picture_sentence",
+              "word": "加班",
+              "pinyin": "jiābān",
+              "meaning_vi": "加班 (tăng ca, làm thêm giờ): kết hợp với 在办公室加班 / 加班完成项目 phù hợp hình ảnh làm việc buổi tối.",
+              "image_path": "/images/hsk4-workbook-bai-08/q27_jiaban.png",
+              "source_lessons": [
+                "B08"
+              ],
+              "sample_answers": [
+                "天已经很黑了，他还在办公室里加班完成项目。",
+                "为了按时完成任务，他今天晚上又加班了。"
+              ]
+            }
+          ]
+        },
+        {
+          "part_number": "2",
+          "title_zh": "第二部分",
+          "instruction_zh": "第28题：请写一篇不少于60字的短文。",
+          "instruction_vi": "Câu 28: Viết một đoạn văn ngắn tối thiểu 60 chữ Hán.",
+          "questions": [
+            {
+              "number": 28,
+              "type": "short_essay",
+              "min_characters": 60,
+              "prompt_zh": "请结合下面的问题和词语，写一篇短文，谈谈你在学习或工作紧张时一般怎么放松自己，不少于60字。\n1. 平时学习或工作很紧张的时候，你有什么感觉？\n2. 周末或放假时，你最喜欢去哪里、用什么方式放松？\n3. 你觉得好好放松之后，对学习或工作有什么帮助？\n建议使用的词语：紧张、放松、风景",
+              "prompt_vi": "Đoạn văn mẫu đạt >60 chữ, trả lời đủ 3 câu hỏi gợi ý, dùng trọn 3 từ khóa (紧张, 放松, 风景) cùng ngữ pháp Bài 8 (跟……相比, 因此, 之后).",
+              "source_lessons": [
+                "B08"
+              ],
+              "outline_vi": [
+                "1. 平时学习或工作很紧张的时候，你有什么感觉？",
+                "2. 周末或放假时，你最喜欢去哪里、用什么方式放松？",
+                "3. 你觉得好好放松之后，对学习或工作有什么帮助？"
+              ],
+              "sample_essay_title": "该放松时就放松",
+              "sample_essay": "平时学习或工作很紧张的时候，我常常觉得很累，如果一直熬夜，效率反而会下降。因此，一到周末我就会暂停下来好好放松一下。跟待在家里相比，我更喜欢乘坐公交车去郊区游玩，看看大自然里美丽的风景。在大自然中走一走，心情一下就愉快多了。好好休息之后再回去学习，我更有精神，效率也比以前更高了。"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
