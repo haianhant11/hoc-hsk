@@ -64,6 +64,9 @@
   function showPy() {
     return !!(activeExam && activeExam.exam_meta && activeExam.exam_meta.show_pinyin);
   }
+  function pyLine(py) {
+    return (showPy() && py) ? '<p class="ibt-q-py">' + esc(py) + '</p>' : '';
+  }
 
   /* ---------- Persistence ---------- */
   function loadSaved(examId) {
@@ -1059,14 +1062,14 @@
                 g.example.dialogue.map(function (ln) { return '<div><strong>' + esc(ln.speaker) + '：</strong>' + esc(ln.text) + '</div>'; }).join('') +
               '</div></div>';
             } else if (g.example.prompt) {
-              exHtml = '<div class="ibt-ex-box"><span class="ibt-ex-lbl">例如</span><div class="ibt-ex-body">' + esc(g.example.prompt) + '</div></div>';
+              exHtml = '<div class="ibt-ex-box"><span class="ibt-ex-lbl">例如</span><div class="ibt-ex-body">' + pyLine(g.example.prompt_py) + esc(g.example.prompt) + '</div></div>';
             }
           }
 
           partBody += '<div class="ibt-group">' +
             '<div class="ibt-wb-sticky">' +
               '<div class="ibt-wb-head">' +
-                '<strong>' + esc(g.instruction_zh) + '</strong>' +
+                '<strong>' + esc(g.instruction_zh) + '</strong>' + pyLine(g.instruction_py) +
                 (isReview ? '<button type="button" class="ibt-mini-toggle" data-ibt-wb-py>' + (state.showWordBankPy ? 'Ẩn Pinyin gợi ý' : 'Hiện Pinyin gợi ý') + '</button>' : '') +
               '</div>' +
               '<div class="ibt-wb-grid">' + wbItems + '</div>' +
@@ -1102,7 +1105,7 @@
             }).join('');
           }
           if (groupHtml) {
-            partBody += '<div class="ibt-group"><div class="ibt-group-subhead">' + esc(g.instruction_zh) + '</div><div class="ibt-qlist">' + groupHtml + '</div></div>';
+            partBody += '<div class="ibt-group"><div class="ibt-group-subhead">' + esc(g.instruction_zh) + pyLine(g.instruction_py) + '</div><div class="ibt-qlist">' + groupHtml + '</div></div>';
           }
         });
       } else if ((part.passages || []).length) {
@@ -1163,7 +1166,7 @@
 
       if (partBody) {
         html += '<section class="ibt-part">' +
-          '<div class="ibt-part-head"><h3>' + esc(part.title_zh) + '</h3><p>' + esc(part.instruction_zh) + (isReview && part.instruction_vi ? ' · ' + esc(part.instruction_vi) : '') + '</p></div>' +
+          '<div class="ibt-part-head"><h3>' + esc(part.title_zh) + '</h3>' + pyLine(part.instruction_py) + '<p>' + esc(part.instruction_zh) + (isReview && part.instruction_vi ? ' · ' + esc(part.instruction_vi) : '') + '</p></div>' +
           partBody +
         '</section>';
       }
@@ -1278,7 +1281,7 @@
       });
 
       html += '<section class="ibt-part">' +
-        '<div class="ibt-part-head"><h3>' + esc(part.title_zh) + '</h3><p>' + esc(part.instruction_zh) + (isReview && part.instruction_vi ? ' · ' + esc(part.instruction_vi) : '') + '</p></div>' +
+        '<div class="ibt-part-head"><h3>' + esc(part.title_zh) + '</h3>' + pyLine(part.instruction_py) + '<p>' + esc(part.instruction_zh) + (isReview && part.instruction_vi ? ' · ' + esc(part.instruction_vi) : '') + '</p></div>' +
         '<div class="ibt-qlist">' + body + '</div>' +
       '</section>';
     });
@@ -1343,8 +1346,8 @@
       }).join('');
       if (qsHtml) {
         var exHtml = (!isReview && part.example && part.example.prompt)
-          ? '<div class="ibt-ex-box"><span class="ibt-ex-lbl">例如</span><div class="ibt-ex-body">' + esc(part.example.prompt) + '</div></div>' : '';
-        html += '<section class="ibt-part"><div class="ibt-part-head"><h3>' + esc(part.title_zh) + '</h3><p>' + esc(part.instruction_zh || ('第 ' + part.question_range[0] + '–' + part.question_range[1] + ' 题')) + (isReview && part.instruction_vi ? ' · ' + esc(part.instruction_vi) : '') + '</p></div>' + exHtml + '<div class="ibt-qlist">' + qsHtml + '</div></section>';
+          ? '<div class="ibt-ex-box"><span class="ibt-ex-lbl">例如</span><div class="ibt-ex-body">' + pyLine(part.example.prompt_py) + esc(part.example.prompt) + '</div></div>' : '';
+        html += '<section class="ibt-part"><div class="ibt-part-head"><h3>' + esc(part.title_zh) + '</h3>' + pyLine(part.instruction_py) + '<p>' + esc(part.instruction_zh || ('第 ' + part.question_range[0] + '–' + part.question_range[1] + ' 题')) + (isReview && part.instruction_vi ? ' · ' + esc(part.instruction_vi) : '') + '</p></div>' + exHtml + '<div class="ibt-qlist">' + qsHtml + '</div></section>';
       }
     });
     return html;

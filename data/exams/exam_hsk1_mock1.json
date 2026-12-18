@@ -70,7 +70,8 @@
      ],
      "example": {
       "prompt": "例如：包子",
-      "answer": "B"
+      "answer": "B",
+      "prompt_py": "Lìrú: bāozi"
      },
      "questions": [
       {
@@ -230,7 +231,8 @@
        "audio_start_sec": 76.1,
        "audio_end_sec": 143.1
       }
-     ]
+     ],
+     "instruction_py": "Dì 1-5 tí: tīng cíyǔ, xuǎn túpiàn."
     },
     {
      "part_number": 2,
@@ -243,7 +245,8 @@
      ],
      "example": {
       "prompt": "例如：请问，你叫什么名字？ B 我叫李文",
-      "answer": "B"
+      "answer": "B",
+      "prompt_py": "Lìrú: Qǐngwèn, nǐ jiào shénme míngzi? B Wǒ jiào Lǐ Wén"
      },
      "questions": [
       {
@@ -406,7 +409,8 @@
        "audio_start_sec": 233.9,
        "audio_end_sec": 313.1
       }
-     ]
+     ],
+     "instruction_py": "Dì 6-10 tí: tīng wènjù, xuǎn huídá."
     },
     {
      "part_number": 3,
@@ -419,7 +423,8 @@
      ],
      "example": {
       "prompt": "例如：女：你好！男：你好，很高兴认识你！ A",
-      "answer": "A"
+      "answer": "A",
+      "prompt_py": "Lìrú: Nǚ: Nǐ hǎo! Nán: Nǐ hǎo, hěn gāoxìng rènshi nǐ! A"
      },
      "questions": [
       {
@@ -659,7 +664,8 @@
        "audio_start_sec": 394.1,
        "audio_end_sec": 490.1
       }
-     ]
+     ],
+     "instruction_py": "Dì 11-15 tí: tīng duìhuà, xuǎn túpiàn."
     },
     {
      "part_number": 4,
@@ -672,7 +678,8 @@
      ],
      "example": {
       "prompt": "例如：我下午想去超市买一些菜和牛奶。问：他下午去哪儿？ A 超市",
-      "answer": "A"
+      "answer": "A",
+      "prompt_py": "Lìrú: Wǒ xiàwǔ xiǎng qù chāoshì mǎi yìxiē cài hé niúnǎi. Wèn: Tā xiàwǔ qù nǎr? A chāoshì"
      },
      "questions": [
       {
@@ -704,7 +711,8 @@
         "Bài 6"
        ],
        "audio_start_sec": 490.1,
-       "audio_end_sec": 533.1
+       "audio_end_sec": 533.1,
+       "question_py": "Tā de shǒujīhào shì duōshao?"
       },
       {
        "number": 17,
@@ -735,7 +743,8 @@
         "Bài 3"
        ],
        "audio_start_sec": 533.1,
-       "audio_end_sec": 582.1
+       "audio_end_sec": 582.1,
+       "question_py": "Tā de Zhōngwén lǎoshī shì nǎ guó rén?"
       },
       {
        "number": 18,
@@ -766,7 +775,8 @@
         "Bài 7"
        ],
        "audio_start_sec": 582.1,
-       "audio_end_sec": 624.1
+       "audio_end_sec": 624.1,
+       "question_py": "Tā jǐ diǎn xiàbān?"
       },
       {
        "number": 19,
@@ -797,7 +807,8 @@
         "Bài 8"
        ],
        "audio_start_sec": 624.1,
-       "audio_end_sec": 649.1
+       "audio_end_sec": 649.1,
+       "question_py": "Xiǎo māo zài nǎr?"
       },
       {
        "number": 20,
@@ -829,9 +840,11 @@
         "Bài 5"
        ],
        "audio_start_sec": 649.1,
-       "audio_end_sec": 711.1
+       "audio_end_sec": 711.1,
+       "question_py": "Shéi huì zuò jiǎozi?"
       }
-     ]
+     ],
+     "instruction_py": "Dì 16-20 tí: tīng jùzi hé wèntí, xuǎn dá'àn."
     }
    ]
   },
@@ -898,7 +911,8 @@
         }
        ],
        "example": {
-        "prompt": "例如：我家有四口人：爸爸、妈妈、妹妹和我。 E"
+        "prompt": "例如：我家有四口人：爸爸、妈妈、妹妹和我。 E",
+        "prompt_py": "Lìrú: Wǒ jiā yǒu sì kǒu rén: bàba, māma, mèimei hé wǒ. E"
        },
        "questions": [
         {
@@ -966,9 +980,11 @@
           "Bài 6"
          ]
         }
-       ]
+       ],
+       "instruction_py": "Dì 21-25 tí: xuǎn túpiàn."
       }
-     ]
+     ],
+     "instruction_py": "Dì 21-25 tí: xuǎn túpiàn."
     },
     {
      "part_number": 2,
@@ -1016,7 +1032,8 @@
         }
        ],
        "example": {
-        "prompt": "例如：请问，你叫什么名字？ F 我叫李文。"
+        "prompt": "例如：请问，你叫什么名字？ F 我叫李文。",
+        "prompt_py": "Lìrú: Qǐngwèn, nǐ jiào shénme míngzi? F Wǒ jiào Lǐ Wén."
        },
        "questions": [
         {
@@ -1077,9 +1094,11 @@
           "Bài 6"
          ]
         }
-       ]
+       ],
+       "instruction_py": "Dì 26-30 tí: xuǎn huídá."
       }
-     ]
+     ],
+     "instruction_py": "Dì 26-30 tí: xuǎn huídá."
     },
     {
      "part_number": 3,
@@ -1127,7 +1146,8 @@
         }
        ],
        "example": {
-        "prompt": "例如：你（ D ）什么名字？"
+        "prompt": "例如：你（ D ）什么名字？",
+        "prompt_py": "Lìrú: Nǐ ( D ) shénme míngzi?"
        },
        "questions": [
         {
@@ -1188,9 +1208,11 @@
           "Bài 7"
          ]
         }
-       ]
+       ],
+       "instruction_py": "Dì 31-35 tí: xuǎn cí tiánkòng."
       }
-     ]
+     ],
+     "instruction_py": "Dì 31-35 tí: xuǎn cí tiánkòng."
     },
     {
      "part_number": 4,
@@ -1362,9 +1384,11 @@
           "Bài 8"
          ]
         }
-       ]
+       ],
+       "instruction_py": "Dì 36-40 tí: dú duǎnwén, xuǎn dá'àn."
       }
-     ]
+     ],
+     "instruction_py": "Dì 36-40 tí: dú duǎnwén, xuǎn dá'àn."
     }
    ]
   }
