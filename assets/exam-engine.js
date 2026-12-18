@@ -1236,7 +1236,7 @@
                 g.example.dialogue.map(function (ln) { return '<div><strong>' + esc(ln.speaker) + '：</strong>' + esc(ln.text) + '</div>'; }).join('') +
               '</div></div>';
             } else if (g.example.prompt) {
-              exHtml = '<div class="ibt-ex-box"' + exAttr + '><span class="ibt-ex-lbl">例如</span><div class="ibt-ex-body">' + rubyZh(g.example.prompt, g.example.prompt_py) + '</div></div>';
+              exHtml = '<div class="ibt-ex-box"' + exAttr + '><span class="ibt-ex-lbl">例如</span><div class="ibt-ex-body">' + rubyZh(String(g.example.prompt).replace(/^例如[：:]\s*/, ''), String(g.example.prompt_py || '').replace(/^Lìrú[：:]\s*/i, '')) + '</div></div>';
             }
           }
 
@@ -1523,7 +1523,7 @@
       }).join('');
       if (qsHtml) {
         var exHtml = (!isReview && part.example && part.example.prompt)
-          ? '<div class="ibt-ex-box"><span class="ibt-ex-lbl">例如</span><div class="ibt-ex-body">' + rubyZh(part.example.prompt, part.example.prompt_py) + '</div></div>' : '';
+          ? '<div class="ibt-ex-box"><span class="ibt-ex-lbl">例如</span><div class="ibt-ex-body">' + rubyZh(String(part.example.prompt).replace(/^例如[：:]\s*/, ''), String(part.example.prompt_py || '').replace(/^Lìrú[：:]\s*/i, '')) + '</div></div>' : '';
         html += '<section class="ibt-part"><div class="ibt-part-head"><h3>' + esc(part.title_zh) + '</h3>' + '<p>' + (part.instruction_zh ? rubyZh(part.instruction_zh, part.instruction_py) : esc('第 ' + part.question_range[0] + '–' + part.question_range[1] + ' 题')) + (isReview && part.instruction_vi ? ' · ' + esc(part.instruction_vi) : '') + '</p></div>' + exHtml + '<div class="ibt-qlist">' + qsHtml + '</div></section>';
       }
     });
