@@ -11,8 +11,8 @@
   "total_questions": 40,
   "active_questions": 40,
   "pending_questions": 0,
-  "total_duration_minutes": 35,
-  "active_duration_minutes": 35,
+  "total_duration_minutes": 34.5,
+  "active_duration_minutes": 34.5,
   "section_order": "as_listed",
   "show_pinyin": true,
   "section_order_note_zh": "考试顺序：听力、阅读。听力录音只播放一次，不能倒回。",
@@ -28,7 +28,7 @@
      20
     ],
     "question_count": 20,
-    "duration_minutes": 15,
+    "duration_minutes": 14.5,
     "status": "active"
    },
    {
@@ -50,12 +50,12 @@
   "listening": {
    "id": "listening",
    "title_zh": "一、听力",
-   "title_vi": "Phần I: Nghe hiểu (20 câu · 15 phút)",
+   "title_vi": "Phần I: Nghe hiểu (20 câu · 14,5 phút)",
    "question_range": [
     1,
     20
    ],
-   "duration_minutes": 15,
+   "duration_minutes": 14.5,
    "status": "active",
    "audio_url": "/audio/hsk1-mock-01/hsk1_mock1_listening.mp3",
    "parts": [
@@ -101,8 +101,8 @@
        "source_lessons": [
         "Bài 8"
        ],
-       "audio_start_sec": 70,
-       "audio_end_sec": 79
+       "audio_start_sec": 41.1,
+       "audio_end_sec": 50.1
       },
       {
        "number": 2,
@@ -133,8 +133,8 @@
         "Bài 5",
         "Bài 6"
        ],
-       "audio_start_sec": 79,
-       "audio_end_sec": 87
+       "audio_start_sec": 50.1,
+       "audio_end_sec": 58.1
       },
       {
        "number": 3,
@@ -164,8 +164,8 @@
        "source_lessons": [
         "Bài 5"
        ],
-       "audio_start_sec": 87,
-       "audio_end_sec": 96
+       "audio_start_sec": 58.1,
+       "audio_end_sec": 67.1
       },
       {
        "number": 4,
@@ -196,8 +196,8 @@
         "Bài 7",
         "Bài 8"
        ],
-       "audio_start_sec": 96,
-       "audio_end_sec": 105
+       "audio_start_sec": 67.1,
+       "audio_end_sec": 76.1
       },
       {
        "number": 5,
@@ -227,8 +227,8 @@
        "source_lessons": [
         "Bài 7"
        ],
-       "audio_start_sec": 105,
-       "audio_end_sec": 172
+       "audio_start_sec": 76.1,
+       "audio_end_sec": 143.1
       }
      ]
     },
@@ -274,8 +274,8 @@
        "source_lessons": [
         "Bài 5"
        ],
-       "audio_start_sec": 172,
-       "audio_end_sec": 192
+       "audio_start_sec": 143.1,
+       "audio_end_sec": 163.1
       },
       {
        "number": 7,
@@ -305,8 +305,8 @@
        "source_lessons": [
         "Bài 4"
        ],
-       "audio_start_sec": 192,
-       "audio_end_sec": 215
+       "audio_start_sec": 163.1,
+       "audio_end_sec": 186.1
       },
       {
        "number": 8,
@@ -337,8 +337,8 @@
         "Bài 6",
         "Bài 7"
        ],
-       "audio_start_sec": 215,
-       "audio_end_sec": 234
+       "audio_start_sec": 186.1,
+       "audio_end_sec": 205.1
       },
       {
        "number": 9,
@@ -370,8 +370,8 @@
         "Bài 5",
         "Bài 6"
        ],
-       "audio_start_sec": 234,
-       "audio_end_sec": 262.8
+       "audio_start_sec": 205.1,
+       "audio_end_sec": 233.9
       },
       {
        "number": 10,
@@ -403,8 +403,8 @@
         "Bài 2",
         "Bài 8"
        ],
-       "audio_start_sec": 262.8,
-       "audio_end_sec": 342
+       "audio_start_sec": 233.9,
+       "audio_end_sec": 313.1
       }
      ]
     },
@@ -467,8 +467,8 @@
         "Bài 6",
         "Bài 7"
        ],
-       "audio_start_sec": 342,
-       "audio_end_sec": 360
+       "audio_start_sec": 313.1,
+       "audio_end_sec": 331.1
       },
       {
        "number": 12,
@@ -514,8 +514,8 @@
         "Bài 7",
         "Bài 8"
        ],
-       "audio_start_sec": 360,
-       "audio_end_sec": 373
+       "audio_start_sec": 331.1,
+       "audio_end_sec": 344.1
       },
       {
        "number": 13,
@@ -561,8 +561,8 @@
         "Bài 6",
         "Bài 7"
        ],
-       "audio_start_sec": 373,
-       "audio_end_sec": 400
+       "audio_start_sec": 344.1,
+       "audio_end_sec": 371.1
       },
       {
        "number": 14,
@@ -609,8 +609,8 @@
         "Bài 7",
         "Bài 8"
        ],
-       "audio_start_sec": 400,
-       "audio_end_sec": 423
+       "audio_start_sec": 371.1,
+       "audio_end_sec": 394.1
       },
       {
        "number": 15,
@@ -656,8 +656,8 @@
         "Bài 5",
         "Bài 7"
        ],
-       "audio_start_sec": 423,
-       "audio_end_sec": 519
+       "audio_start_sec": 394.1,
+       "audio_end_sec": 490.1
       }
      ]
     },
@@ -703,8 +703,8 @@
        "source_lessons": [
         "Bài 6"
        ],
-       "audio_start_sec": 519,
-       "audio_end_sec": 562
+       "audio_start_sec": 490.1,
+       "audio_end_sec": 533.1
       },
       {
        "number": 17,
@@ -734,8 +734,8 @@
        "source_lessons": [
         "Bài 3"
        ],
-       "audio_start_sec": 562,
-       "audio_end_sec": 611
+       "audio_start_sec": 533.1,
+       "audio_end_sec": 582.1
       },
       {
        "number": 18,
@@ -765,8 +765,8 @@
        "source_lessons": [
         "Bài 7"
        ],
-       "audio_start_sec": 611,
-       "audio_end_sec": 653
+       "audio_start_sec": 582.1,
+       "audio_end_sec": 624.1
       },
       {
        "number": 19,
@@ -796,8 +796,8 @@
        "source_lessons": [
         "Bài 8"
        ],
-       "audio_start_sec": 653,
-       "audio_end_sec": 678
+       "audio_start_sec": 624.1,
+       "audio_end_sec": 649.1
       },
       {
        "number": 20,
@@ -828,8 +828,8 @@
         "Bài 4",
         "Bài 5"
        ],
-       "audio_start_sec": 678,
-       "audio_end_sec": 740
+       "audio_start_sec": 649.1,
+       "audio_end_sec": 711.1
       }
      ]
     }
