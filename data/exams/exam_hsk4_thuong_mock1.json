@@ -11,13 +11,13 @@
     "pending_questions": 0,
     "total_duration_minutes": 85,
     "active_duration_minutes": 75,
-    "section_order_note": "Thứ tự thi như thi thật HSK iBT: Nghe hiểu trước, rồi Đọc hiểu, cuối cùng Viết. Phần Nghe phát một lần, không tua lại.",
+    "section_order_note": "Thứ tự làm bài: Đọc hiểu trước, rồi Viết, cuối cùng Nghe hiểu. Phần Nghe phát một lần, không tua lại.",
     "sections_overview": [
       {
         "id": "listening",
-        "order": 1,
-        "name_zh": "一、听力",
-        "name_vi": "Phần I: Nghe hiểu",
+        "order": 3,
+        "name_zh": "三、听力",
+        "name_vi": "Phần III: Nghe hiểu",
         "question_range": [
           39,
           70
@@ -28,9 +28,9 @@
       },
       {
         "id": "reading",
-        "order": 2,
-        "name_zh": "二、阅读",
-        "name_vi": "Phần II: Đọc hiểu",
+        "order": 1,
+        "name_zh": "一、阅读",
+        "name_vi": "Phần I: Đọc hiểu",
         "question_range": [
           1,
           32
@@ -41,9 +41,9 @@
       },
       {
         "id": "writing",
-        "order": 3,
-        "name_zh": "三、写作",
-        "name_vi": "Phần III: Viết",
+        "order": 2,
+        "name_zh": "二、写作",
+        "name_vi": "Phần II: Viết",
         "question_range": [
           33,
           38
@@ -57,8 +57,8 @@
   "sections": {
     "listening": {
       "id": "listening",
-      "title_zh": "一、听力",
-      "title_vi": "Phần I: Nghe hiểu (32 câu · 20 phút)",
+      "title_zh": "三、听力",
+      "title_vi": "Phần III: Nghe hiểu (32 câu · 20 phút)",
       "question_range": [
         39,
         70
@@ -685,8 +685,8 @@
     },
     "reading": {
       "id": "reading",
-      "title_zh": "二、阅读",
-      "title_vi": "Phần II: Đọc hiểu (32 câu · 30 phút)",
+      "title_zh": "一、阅读",
+      "title_vi": "Phần I: Đọc hiểu (32 câu · 30 phút)",
       "question_range": [
         1,
         32
@@ -1605,8 +1605,8 @@
     },
     "writing": {
       "id": "writing",
-      "title_zh": "三、写作",
-      "title_vi": "Phần III: Viết (6 câu · 25 phút)",
+      "title_zh": "二、写作",
+      "title_vi": "Phần II: Viết (6 câu · 25 phút)",
       "question_range": [
         33,
         38

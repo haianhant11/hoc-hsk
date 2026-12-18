@@ -87,9 +87,16 @@
   }
 
   /* ---------- Data Helpers (Schema-driven) ---------- */
+  /* Thứ tự mặc định chung: Đọc, Viết, Nghe cuối cùng (audio mô phỏng là AI tạo).
+     Mọi luật phòng thi khác giữ như thi thật. */
+  var SECTION_RANK = { reading: 0, writing: 1, listening: 2 };
   function getOverview(exam) {
     return (exam && exam.exam_meta && Array.isArray(exam.exam_meta.sections_overview))
-      ? exam.exam_meta.sections_overview.slice().sort(function (a, b) { return (a.order || 0) - (b.order || 0); })
+      ? exam.exam_meta.sections_overview.slice().sort(function (a, b) {
+          var ra = SECTION_RANK[a.id], rb = SECTION_RANK[b.id];
+          if (ra !== undefined && rb !== undefined && ra !== rb) return ra - rb;
+          return (a.order || 0) - (b.order || 0);
+        })
       : [];
   }
   function isSectionActive(exam, secId) {
@@ -447,10 +454,15 @@
     var saved = loadSaved(exam.exam_meta.id);
     var firstActive = (getOverview(exam).find(function (s) { return isSectionActive(exam, s.id); }) || { id: 'reading' }).id;
     if (saved && (saved.phase === 'taking' || saved.phase === 'review')) {
+      /* Khôi phục bài dở: vào phần chưa khóa đầu tiên theo thứ tự hiện tại,
+         giữ nguyên đáp án, cờ đánh dấu, phần đã khóa và thời gian còn lại. */
+      var firstUnlocked = (getOverview(exam).find(function (s) {
+        return isSectionActive(exam, s.id) && !(saved.locked && saved.locked[s.id]);
+      }) || {}).id;
       state = {
         phase: saved.phase === 'review' ? 'review' : 'intro',
         hasDraft: saved.phase === 'taking',
-        activeSection: saved.activeSection || firstActive,
+        activeSection: (saved.phase === 'taking' && firstUnlocked) ? firstUnlocked : (saved.activeSection || firstActive),
         answers: saved.answers || {},
         flags: saved.flags || {},
         currentQ: saved.currentQ || null,
