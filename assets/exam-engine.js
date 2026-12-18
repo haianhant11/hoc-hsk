@@ -14,6 +14,8 @@
   var activeExamMeta = null;  // Manifest entry
   var state = null;           // Runtime exam state
   var timerHandle = 0;
+  var listenAudioEl = null;
+  var listenAudioExamId = null;
 
   var rootEl = null;
   var hubEl = null;
@@ -237,10 +239,16 @@
     el.textContent = fmtTime(rem);
     if (box) box.classList.toggle('is-warn', rem > 0 && rem <= 300);
   }
+  function nextSectionAfter(secId) {
+    var ov = getOverview(activeExam).filter(function (x) { return isSectionActive(activeExam, x.id); });
+    var idx = ov.findIndex(function (x) { return x.id === secId; });
+    for (var i = idx + 1; i < ov.length; i++) {
+      if (!(state.locked && state.locked[ov[i].id])) return ov[i];
+    }
+    return null;
+  }
   function onSectionTimeUp(secId) {
-    // Nếu hết giờ phần Đọc và còn thời gian phần Viết -> chuyển sang phần Viết; ngược lại tự nộp bài
-    var ov = getOverview(activeExam).filter(function (s) { return isSectionActive(activeExam, s.id); });
-    var nextSec = ov.find(function (s) { return s.id !== secId && (state.remaining[s.id] || 0) > 0; });
+    var nextSec = nextSectionAfter(secId);
     if (nextSec) {
       state.locked = state.locked || {};
       state.locked[secId] = true;
@@ -333,7 +341,7 @@
         rootEl.hidden = false;
         rootEl.innerHTML = '<div class="ibt-loading">Đang tải đề thi…</div>';
       }
-      fetch(found.file + '?v=20261218e')
+      fetch(found.file + '?v=20261218g')
         .then(function (r) {
           if (!r.ok) throw new Error('HTTP ' + r.status);
           return r.json();
@@ -354,7 +362,7 @@
 
   function ensureManifest(cb) {
     if (manifest) { cb(manifest); return; }
-    fetch(MANIFEST_URL + '?v=20261218e')
+    fetch(MANIFEST_URL + '?v=20261218g')
       .then(function (r) { return r.json(); })
       .then(function (j) { manifest = j; cb(manifest); })
       .catch(function () { cb(null); });
@@ -452,8 +460,6 @@
         submittedAt: saved.submittedAt || null,
         summary: saved.summary || null,
         paused: false,
-        currentQ: null,
-        locked: {},
         reviewFilter: 'all',
         showPinyin: {},
         showPromptVi: {},
@@ -592,6 +598,7 @@
               '<li>每部分考试结束后，系统自动进入下一部分，不能返回上一部分。Hết giờ từng phần, hệ thống tự chuyển phần tiếp theo và không quay lại phần trước được.</li>' +
               '<li>点击右上角“交卷”按钮，考试结束，无法继续作答。Bấm nút 交卷 ở góc phải trên là kết thúc bài thi, không làm tiếp được.</li>' +
               '<li>不确定的题目可点击星号标记，稍后再回来检查。Câu chưa chắc chắn, bấm ngôi sao để đánh dấu rồi quay lại kiểm tra sau.</li>' +
+              '<li>听力录音只播放一次，不能暂停、倒回或快进。Phần Nghe chỉ phát một lần, không tạm dừng, không tua lại hay tua nhanh, màn hình tự chuyển câu theo băng nghe.</li>' +
               '<li>点击底部“答题卡”可查看作答进度。Bấm 答题卡 ở thanh dưới để xem tiến độ làm bài.</li>' +
             '</ol>' +
           '</div>' +
@@ -700,7 +707,7 @@
     var secQs = sectionQuestions(state.activeSection);
     var qIdx = secQs.indexOf(state.currentQ);
     var isLastQ = qIdx >= 0 && qIdx === secQs.length - 1;
-    var nextSecObj = ov.filter(function (x) { return isSectionActive(activeExam, x.id) && !(state.locked && state.locked[x.id]) && x.id !== state.activeSection; })[0];
+    var nextSecObj = nextSectionAfter(state.activeSection);
     var bottomBar = isReview ? '' :
       '<div class="ibt-bottombar">' +
         '<button type="button" class="ibt-nav-btn" id="ibtSheetBtn">答题卡</button>' +
@@ -716,6 +723,8 @@
         renderAnswerSheet() +
       '</div></div>';
 
+    var keepAudio = listenAudioEl;
+    if (keepAudio && keepAudio.parentNode) keepAudio.parentNode.removeChild(keepAudio);
     rootEl.innerHTML =
       '<div class="ibt-room">' +
         '<div class="ibt-topbar">' +
@@ -744,6 +753,73 @@
 
     updateTimerDOM();
     applyExamPaging();
+    setupListeningAudio();
+  }
+
+  /* ---------- Listening audio: play once, no seek/pause, auto-advance ---------- */
+  function listeningQuestions() {
+    var sec = activeExam && activeExam.sections && activeExam.sections.listening;
+    var out = [];
+    if (!sec) return out;
+    (sec.parts || []).forEach(function (part) {
+      (part.questions || []).forEach(function (q) { out.push(q); });
+    });
+    return out.sort(function (a, b) { return a.number - b.number; });
+  }
+  function setupListeningAudio() {
+    var slot = $('#ibtListenSlot');
+    if (!slot || !activeExam) return;
+    var src = slot.getAttribute('data-src') || '';
+    var isReview = state.phase === 'review';
+    if (!listenAudioEl || listenAudioExamId !== activeExam.exam_meta.id) {
+      listenAudioEl = document.createElement('audio');
+      listenAudioEl.preload = 'auto';
+      listenAudioExamId = activeExam.exam_meta.id;
+      listenAudioEl.addEventListener('timeupdate', onListenTimeUpdate);
+      listenAudioEl.addEventListener('pause', function () {
+        if (state && state.phase === 'taking' && state.activeSection === 'listening' && !listenAudioEl.ended) {
+          var p = listenAudioEl.play(); if (p && p.catch) p.catch(function () {});
+        }
+      });
+      listenAudioEl.addEventListener('ended', function () {
+        var lbl = $('#ibtListenState');
+        if (lbl) lbl.textContent = '听力录音播放完毕 · Đã phát xong phần Nghe, hãy kiểm tra đáp án trước khi hết giờ phần này.';
+      });
+    }
+    if (listenAudioEl.getAttribute('src') !== src) listenAudioEl.src = src;
+    listenAudioEl.controls = isReview;
+    listenAudioEl.className = 'ibt-listen-audio-el';
+    slot.appendChild(listenAudioEl);
+    updateListenProgress();
+    if (!isReview && state.phase === 'taking' && state.activeSection === 'listening' && !listenAudioEl.ended) {
+      var pr = listenAudioEl.play();
+      if (pr && pr.catch) pr.catch(function () {
+        var lbl = $('#ibtListenState');
+        if (lbl) lbl.textContent = '录音即将播放 · Bấm vào trang một lần để bắt đầu phát băng nghe.';
+      });
+    }
+  }
+  function updateListenProgress() {
+    var bar = $('#ibtListenBarFill');
+    if (bar && listenAudioEl && listenAudioEl.duration) {
+      bar.style.width = Math.min(100, (listenAudioEl.currentTime / listenAudioEl.duration) * 100) + '%';
+    }
+  }
+  function onListenTimeUpdate() {
+    updateListenProgress();
+    if (!state || state.phase !== 'taking' || state.activeSection !== 'listening' || !listenAudioEl) return;
+    var t = listenAudioEl.currentTime;
+    var target = null;
+    listeningQuestions().forEach(function (q) {
+      if (typeof q.audio_start_sec === 'number' && q.audio_start_sec <= t) {
+        if (!target || q.audio_start_sec > target.audio_start_sec) target = q;
+      }
+    });
+    if (target && state.currentQ && target.number > state.currentQ) {
+      state.currentQ = target.number;
+      saveCurrent();
+      renderRoomScreen();
+    }
   }
 
   /* ---------- Result Summary Banner ---------- */
@@ -763,7 +839,7 @@
     return '<section class="ibt-result">' +
       '<div class="ibt-result-head">' +
         '<div>' +
-          '<span class="ibt-pill is-ready">Đã nộp bài · Tự động chấm điểm Đọc hiểu</span>' +
+          '<span class="ibt-pill is-ready">Đã nộp bài · Tự động chấm điểm Nghe và Đọc</span>' +
           '<h2>Kết quả bài thi mô phỏng</h2>' +
         '</div>' +
         '<div class="ibt-result-actions">' +
@@ -772,8 +848,8 @@
         '</div>' +
       '</div>' +
       '<div class="ibt-result-grid">' +
-        '<div class="ibt-rstat is-highlight"><strong>' + sum.correct + '/' + sum.total + '</strong><span>Đọc hiểu đúng (' + sum.pct + '%)</span></div>' +
-        '<div class="ibt-rstat"><strong>' + readingScale + '/100</strong><span>Quy đổi thang 100 Đọc hiểu</span></div>' +
+        '<div class="ibt-rstat is-highlight"><strong>' + sum.correct + '/' + sum.total + '</strong><span>Nghe và Đọc đúng (' + sum.pct + '%)</span></div>' +
+        '<div class="ibt-rstat"><strong>' + readingScale + '/100</strong><span>Quy đổi thang 100 Nghe và Đọc</span></div>' +
         '<div class="ibt-rstat"><strong>' + sum.writeDone + '/' + sum.writeTotal + '</strong><span>Phần Viết (tự đối chiếu mẫu)</span></div>' +
         '<div class="ibt-rstat"><strong>' + fmtDurationVi(state.elapsedSec) + '</strong><span>Thời gian làm bài</span></div>' +
       '</div>' +
@@ -1060,7 +1136,7 @@
     }
 
     if (!isReview && isSectionActive(activeExam, 'writing')) {
-      html += '<div class="ibt-sec-foot"><button type="button" class="ibt-btn-primary" data-ibt-sec="writing">Chuyển sang Phần II: Viết (Câu 33–38) →</button></div>';
+      html += '<div class="ibt-sec-foot"><button type="button" class="ibt-btn-primary" data-ibt-sec="writing">Chuyển sang phần Viết (Câu 33–38) →</button></div>';
     }
     return html;
   }
@@ -1167,7 +1243,7 @@
     });
 
     if (!isReview) {
-      html += '<div class="ibt-sec-foot"><button type="button" class="ibt-btn-secondary" data-ibt-sec="reading">← Quay lại Phần I: Đọc hiểu</button><button type="button" class="ibt-btn-submit" id="ibtSubmitBtnFoot">Hoàn thành &amp; Nộp bài</button></div>';
+      html += '<div class="ibt-sec-foot"><button type="button" class="ibt-btn-secondary" data-ibt-sec="reading">← Quay lại phần Đọc hiểu</button><button type="button" class="ibt-btn-submit" id="ibtSubmitBtnFoot">Hoàn thành &amp; Nộp bài</button></div>';
     }
     return html;
   }
@@ -1189,24 +1265,41 @@
       html += '<div class="ibt-pending-card">' +
         '<span class="ibt-pill is-pending">Sắp cập nhật audio</span>' +
         '<h3>Phần Nghe hiểu (Câu ' + sec.question_range[0] + '–' + sec.question_range[1] + ') đang chờ bổ sung file âm thanh</h3>' +
-        '<p>Phần này không tính vào tổng điểm hiện tại và không chặn nộp bài. Bạn có thể hoàn thành Phần I (Đọc hiểu) và Phần II (Viết) rồi bấm <strong>Nộp bài</strong> để chấm điểm ngay.</p>' +
+        '<p>Phần này không tính vào tổng điểm hiện tại và không chặn nộp bài. Bạn có thể hoàn thành các phần còn lại rồi bấm <strong>Nộp bài</strong> để chấm điểm ngay.</p>' +
         '<div class="ibt-pend-grid">' + partsPreview + '</div>' +
-        '<div class="ibt-sec-foot"><button type="button" class="ibt-btn-secondary" data-ibt-sec="reading">← Về Phần I: Đọc hiểu</button><button type="button" class="ibt-btn-secondary" data-ibt-sec="writing">Về Phần II: Viết</button></div>' +
+        '<div class="ibt-sec-foot"><button type="button" class="ibt-btn-secondary" data-ibt-sec="reading">← Về phần Đọc hiểu</button><button type="button" class="ibt-btn-secondary" data-ibt-sec="writing">Về phần Viết</button></div>' +
       '</div>';
       return html;
     }
 
-    // Future-proof active listening renderer (auto-activates once JSON has status: "active", audio_url, and questions[])
+    var isReview = state.phase === 'review';
     if (sec.audio_url) {
-      html += '<div class="orig-audio-box ibt-listen-audio"><div class="orig-audio-label">Audio phần Nghe hiểu · ' + esc(sec.title_zh) + '</div><audio class="orig-audio" controls preload="metadata" src="' + esc(resolveImgPath(sec.audio_url)) + '"></audio></div>';
+      html += '<div class="ibt-listen-box">' +
+        '<div class="ibt-listen-head"><strong>听力录音</strong><span id="ibtListenState">' +
+        (isReview ? 'Chữa bài: nghe lại tự do, transcript ở từng câu bên dưới.' : '正在播放 · 只播放一次，不能暂停或倒回。Đang phát một lần, không tạm dừng hay tua lại.') +
+        '</span></div>' +
+        '<div id="ibtListenSlot" data-src="' + esc(resolveImgPath(sec.audio_url)) + '"></div>' +
+        (isReview ? '' : '<div class="ibt-listen-bar"><div id="ibtListenBarFill"></div></div>') +
+        '</div>';
     }
     (sec.parts || []).forEach(function (part) {
       var qsHtml = (part.questions || []).map(function (q) {
         if (!shouldShowReviewItem(q.number, q.answer)) return '';
-        return renderMcqCard(q, q.script && state.phase === 'review' ? q.script : null, q.source_lessons);
+        var opts = Array.isArray(q.options) ? q.options : Object.keys(q.options || {}).sort().map(function (k) {
+          return { key: k, text: q.options[k] };
+        });
+        var nq = {
+          number: q.number,
+          question: q.question_zh || q.question || '',
+          options: opts,
+          answer: q.answer,
+          explanation_vi: q.explanation_vi || '',
+          explanation_zh: q.explanation_zh || ''
+        };
+        return renderMcqCard(nq, isReview ? (q.transcript || q.script || null) : null, q.source_lessons || (q.lesson_tag ? [q.lesson_tag] : []));
       }).join('');
       if (qsHtml) {
-        html += '<section class="ibt-part"><div class="ibt-part-head"><h3>' + esc(part.title_zh) + '</h3><p>Câu ' + part.question_range[0] + '–' + part.question_range[1] + '</p></div><div class="ibt-qlist">' + qsHtml + '</div></section>';
+        html += '<section class="ibt-part"><div class="ibt-part-head"><h3>' + esc(part.title_zh) + '</h3><p>第 ' + part.question_range[0] + '–' + part.question_range[1] + ' 题</p></div><div class="ibt-qlist">' + qsHtml + '</div></section>';
       }
     });
     return html;
@@ -1223,9 +1316,9 @@
     modal.innerHTML =
       '<div class="ibt-modal" role="dialog" aria-modal="true" aria-label="Xác nhận nộp bài">' +
         '<h3>确认提交试卷？Xác nhận nộp bài thi?</h3>' +
-        '<p class="ibt-modal-sub">提交后无法继续作答。Sau khi nộp bài, bạn không làm tiếp hay sửa đáp án được nữa. Hệ thống sẽ chấm điểm phần Đọc hiểu và mở đáp án giải thích cùng bài mẫu phần Viết.</p>' +
+        '<p class="ibt-modal-sub">提交后无法继续作答。Sau khi nộp bài, bạn không làm tiếp hay sửa đáp án được nữa. Hệ thống sẽ chấm điểm phần Nghe và Đọc, mở transcript, đáp án giải thích cùng bài mẫu phần Viết.</p>' +
         '<div class="ibt-modal-stats">' +
-          '<div><span>Đọc hiểu (Câu 1–32):</span><strong>' + c.doneAuto + '/' + c.totalAuto + ' câu' + (unAuto > 0 ? (' (còn ' + unAuto + ' câu trống)') : ' (đã đủ)') + '</strong></div>' +
+          '<div><span>Nghe và Đọc (trắc nghiệm):</span><strong>' + c.doneAuto + '/' + c.totalAuto + ' câu' + (unAuto > 0 ? (' (còn ' + unAuto + ' câu trống)') : ' (đã đủ)') + '</strong></div>' +
           '<div><span>Viết (Câu 33–38):</span><strong>' + c.doneWrite + '/' + c.totalWrite + ' câu' + (unWrite > 0 ? (' (còn ' + unWrite + ' câu trống)') : ' (đã đủ)') + '</strong></div>' +
         '</div>' +
         '<div class="ibt-modal-actions">' +
@@ -1273,7 +1366,7 @@
     }
     renderExamView();
     window.scrollTo({ top: 0, behavior: 'smooth' });
-    if (!isAuto) showToast('Đã nộp bài! Đọc hiểu đúng ' + correct + '/' + autoQs.length + ' câu (' + state.summary.pct + '%).');
+    if (!isAuto) showToast('Đã nộp bài! Nghe và Đọc đúng ' + correct + '/' + autoQs.length + ' câu (' + state.summary.pct + '%).');
   }
 
   /* ---------- Event Delegation ---------- */

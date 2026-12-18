@@ -428,3 +428,10 @@ body.exam-focus-mode .exam-wrap{max-width:none;padding:0}
 .ibt-cell.is-wrong{background:#DC2626;border-color:#DC2626;color:#FFFFFF}
 .ibt-cell.is-self{background:#D97706;border-color:#D97706;color:#FFFFFF}
 .ibt-legend .dot{border-color:#DC2626;background:#FFFFFF}
+.ibt-listen-box{background:#FFFFFF;border:1px solid #A9BED6;border-radius:4px;padding:12px 16px;margin:0 0 14px}
+.ibt-listen-head{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap;color:#143D7A}
+.ibt-listen-head strong{font-family:var(--ibt-zh);font-size:1rem}
+.ibt-listen-head span{font-size:.88rem;color:#334155}
+.ibt-listen-audio-el{width:100%;margin-top:8px}
+.ibt-listen-bar{height:8px;background:#DCE6F2;border-radius:4px;margin-top:10px;overflow:hidden}
+#ibtListenBarFill{height:100%;width:0;background:#1B4F9C;transition:width .3s linear}
