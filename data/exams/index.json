@@ -102,7 +102,7 @@
      "scope": "HSK 1 (Bài 1–8)",
      "total_questions": 40,
      "active_questions": 40,
-     "active_duration_minutes": 33,
+     "active_duration_minutes": 34,
      "status": "active",
      "file": "data/exams/exam_hsk1_mock2.json"
     }

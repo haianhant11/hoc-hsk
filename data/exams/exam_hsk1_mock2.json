@@ -11,8 +11,8 @@
   "total_questions": 40,
   "active_questions": 40,
   "pending_questions": 0,
-  "total_duration_minutes": 33,
-  "active_duration_minutes": 33,
+  "total_duration_minutes": 34,
+  "active_duration_minutes": 34,
   "section_order": "as_listed",
   "show_pinyin": true,
   "section_order_note_zh": "考试顺序：听力、阅读。听力录音只播放一次，不能倒回。",
@@ -28,7 +28,7 @@
      20
     ],
     "question_count": 20,
-    "duration_minutes": 13,
+    "duration_minutes": 14,
     "status": "active"
    },
    {
@@ -50,12 +50,12 @@
   "listening": {
    "id": "listening",
    "title_zh": "一、听力",
-   "title_vi": "Phần I: Nghe hiểu (20 câu · 13 phút)",
+   "title_vi": "Phần I: Nghe hiểu (20 câu · 14 phút)",
    "question_range": [
     1,
     20
    ],
-   "duration_minutes": 13,
+   "duration_minutes": 14,
    "status": "active",
    "audio_url": "/audio/hsk1-mock-02/hsk1_mock2_listening.mp3",
    "parts": [
