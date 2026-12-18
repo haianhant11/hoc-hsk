@@ -702,3 +702,19 @@ body.gd-open .hy3d-widget{display:none !important}
 
 /* Pinyin cao hon chu Han mot xiu */
 .ibt-ruby rt{transform:translateY(-.14em)}
+
+/* Cau 21-25 Doc HSK1 vua tron mot man hinh, chu Han net thuong 400 */
+.ibt-shell.is-taking:has(.ibt-pic-opts){padding-top:10px}
+.ibt-shell.is-taking:has(.ibt-pic-opts) .ibt-sec-banner{padding:8px 16px;margin-bottom:10px}
+.ibt-part:has(.ibt-pic-opts){margin-bottom:10px}
+.ibt-part:has(.ibt-pic-opts) .ibt-part-head{margin-bottom:6px;padding-bottom:4px}
+.ibt-part:has(.ibt-pic-opts) .ibt-ex-box{margin-bottom:8px;padding:5px 12px}
+.ibt-qcard:has(.ibt-pic-opts){padding:10px 14px}
+.ibt-qcard:has(.ibt-pic-opts) .ibt-qcard-head{margin-bottom:4px}
+.ibt-q-zh.is-pic-stem{padding:6px 14px;margin-bottom:8px}
+.ibt-pic-opts{gap:7px}
+.ibt-pic-opt{padding:4px}
+.ibt-pic-img{height:clamp(108px,19dvh,185px)}
+@media (max-width:640px){.ibt-pic-img{height:clamp(96px,16dvh,150px)}}
+.ibt-q-zh.is-pic-stem,.ibt-qcard .ibt-qstem,.ibt-qcard .ibt-q-zh,.ibt-qcard .ibt-opt-txt,.ibt-qcard .ibt-passage,.ibt-qcard .ibt-dlg,.ibt-dlg-spk,.ibt-wb-word,.ibt-wb-head,.ibt-ex-body,.ibt-p3-opt,.ibt-blank-filled,.ibt-essay-zh,.ibt-essay-title,.ibt-sample-list,.ibt-wp-word,.ibt-ins-row,.ibt-multi-card .ibt-qstem{font-weight:400}
+.ibt-qstem strong,.ibt-q-zh strong,.ibt-opt-txt strong,.ibt-passage strong,.ibt-dlg strong,.ibt-ex-body strong,.ibt-p3-opt strong,.ibt-essay-zh strong,.ibt-sample-list strong{font-weight:400}
