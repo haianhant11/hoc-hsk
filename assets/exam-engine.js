@@ -70,6 +70,8 @@
         activeSection: state.activeSection,
         answers: state.answers,
         flags: state.flags,
+        currentQ: state.currentQ || null,
+        locked: state.locked || {},
         remaining: state.remaining,
         elapsedSec: state.elapsedSec,
         submittedAt: state.submittedAt || null,
@@ -240,7 +242,10 @@
     var ov = getOverview(activeExam).filter(function (s) { return isSectionActive(activeExam, s.id); });
     var nextSec = ov.find(function (s) { return s.id !== secId && (state.remaining[s.id] || 0) > 0; });
     if (nextSec) {
+      state.locked = state.locked || {};
+      state.locked[secId] = true;
       state.activeSection = nextSec.id;
+      state.currentQ = null;
       saveCurrent();
       renderExamView();
       showToast('Hết giờ phần vừa rồi — đã chuyển sang ' + nextSec.name_zh + ' (' + nextSec.name_vi + ').');
@@ -294,7 +299,7 @@
     activeExamMeta = null;
     state = null;
     activeCourseId = courseId;
-    document.body.classList.remove('exam-focus-mode');
+    document.body.classList.add('exam-focus-mode');
     if (pushUrl) setQuery({ course: courseId }, false);
     ensureManifest(function (m) {
       var course = m && m.courses && m.courses[courseId];
@@ -328,7 +333,7 @@
         rootEl.hidden = false;
         rootEl.innerHTML = '<div class="ibt-loading">Đang tải đề thi…</div>';
       }
-      fetch(found.file + '?v=20261218a')
+      fetch(found.file + '?v=20261218d')
         .then(function (r) {
           if (!r.ok) throw new Error('HTTP ' + r.status);
           return r.json();
@@ -341,7 +346,7 @@
         })
         .catch(function (err) {
           if (rootEl) {
-            rootEl.innerHTML = '<div class="ibt-error"><h3>Không tải được đề thi</h3><p>' + esc(err.message) + '</p><button class="level-enter" type="button" data-ibt-back-list>Quay lại danh sách đề</button></div>';
+            rootEl.innerHTML = '<div class="ibt-error"><h3>Không tải được đề thi</h3><p>' + esc(err.message) + '</p><button class="ibt-btn-primary" type="button" data-ibt-back-list>Quay lại danh sách đề</button></div>';
           }
         });
     });
@@ -349,7 +354,7 @@
 
   function ensureManifest(cb) {
     if (manifest) { cb(manifest); return; }
-    fetch(MANIFEST_URL + '?v=20261218a')
+    fetch(MANIFEST_URL + '?v=20261218d')
       .then(function (r) { return r.json(); })
       .then(function (j) { manifest = j; cb(manifest); })
       .catch(function () { cb(null); });
@@ -394,21 +399,25 @@
         '</div>' +
         progressNote +
         (isReady
-          ? '<button class="level-enter ibt-enter-btn" type="button" data-ibt-open-exam="' + esc(ex.id) + '">' + btnLabel + '</button>'
-          : '<button class="level-enter ibt-enter-btn" type="button" disabled>Chưa mở</button>') +
+          ? '<button class="ibt-btn-primary ibt-enter-btn" type="button" data-ibt-open-exam="' + esc(ex.id) + '">' + btnLabel + '</button>'
+          : '<button class="ibt-btn-secondary ibt-enter-btn" type="button" disabled>Chưa mở</button>') +
       '</article>';
     }).join('');
 
     rootEl.innerHTML =
       '<div class="ibt-list-view">' +
+        '<div class="ibt-topbar">' +
+          '<div class="ibt-topbar-left"><span class="ibt-sys-title">汉语网络考试（HSK四级）</span><span class="ibt-sys-sub">Hệ thống thi máy HSK · Mô phỏng</span></div>' +
+          '<div class="ibt-topbar-right"><span class="ibt-cand-chip">考生：' + esc(candidateName()) + '</span></div>' +
+        '</div>' +
         '<div class="ibt-list-head">' +
           '<button class="ibt-back-link" type="button" data-ibt-back-hub>← Tất cả các kỳ thi</button>' +
           '<div class="ibt-list-title-row">' +
             '<div>' +
               '<h1>' + esc(course.title_vi) + '</h1>' +
-              '<p class="exam-sub">' + esc(course.subtitle_vi) + '</p>' +
+              '<p class="ibt-list-sub">' + esc(course.subtitle_vi) + '</p>' +
             '</div>' +
-            '<span class="exam-pc-tag">Đã mở ' + activeCnt + '/' + totalCnt + ' đề</span>' +
+            '<span class="ibt-pill is-ready">Đã mở ' + activeCnt + '/' + totalCnt + ' đề</span>' +
           '</div>' +
         '</div>' +
         '<div class="ibt-exam-grid">' + cards + '</div>' +
@@ -435,11 +444,15 @@
         activeSection: saved.activeSection || firstActive,
         answers: saved.answers || {},
         flags: saved.flags || {},
+        currentQ: saved.currentQ || null,
+        locked: saved.locked || {},
         remaining: Object.assign(freshRemaining(exam), saved.remaining || {}),
         elapsedSec: saved.elapsedSec || 0,
         submittedAt: saved.submittedAt || null,
         summary: saved.summary || null,
         paused: false,
+        currentQ: null,
+        locked: {},
         reviewFilter: 'all',
         showPinyin: {},
         showPromptVi: {},
@@ -457,6 +470,8 @@
         submittedAt: null,
         summary: null,
         paused: false,
+        currentQ: null,
+        locked: {},
         reviewFilter: 'all',
         showPinyin: {},
         showPromptVi: {},
@@ -480,6 +495,8 @@
       submittedAt: null,
       summary: null,
       paused: false,
+      currentQ: null,
+      locked: {},
       reviewFilter: 'all',
       showPinyin: {},
       showPromptVi: {},
@@ -505,7 +522,7 @@
   function renderExamView() {
     if (!activeExam || !state || !rootEl) return;
     if (state.phase === 'intro') {
-      document.body.classList.remove('exam-focus-mode');
+      document.body.classList.add('exam-focus-mode');
       stopTimer();
       renderIntroScreen();
       return;
@@ -537,12 +554,21 @@
     }
 
     rootEl.innerHTML =
+      '<div class="ibt-topbar">' +
+        '<div class="ibt-topbar-left"><span class="ibt-sys-title">汉语网络考试（HSK四级）</span><span class="ibt-sys-sub">Hệ thống thi máy HSK · Mô phỏng</span></div>' +
+        '<div class="ibt-topbar-right"><span class="ibt-cand-chip">考生：' + esc(candidateName()) + '</span></div>' +
+      '</div>' +
       '<div class="ibt-intro">' +
         '<button class="ibt-back-link" type="button" data-ibt-back-list>← Quay lại danh sách đề</button>' +
         '<div class="ibt-intro-card">' +
-          '<div class="ibt-intro-top">' +
-            '<span class="ibt-pill is-ready">HSK ' + esc(meta.hsk_version) + ' · Phòng thi máy tính iBT</span>' +
-            '<span class="ibt-intro-cand">Thí sinh: <strong>' + esc(candidateName()) + '</strong></span>' +
+          '<div class="ibt-cand-box">' +
+            '<div class="ibt-cand-head">考生信息 · Thông tin thí sinh</div>' +
+            '<div class="ibt-cand-grid">' +
+              '<div><span>姓名 Họ tên</span><strong>' + esc(candidateName()) + '</strong></div>' +
+              '<div><span>准考证号 Số báo danh</span><strong>MOCK-' + esc(meta.id) + '</strong></div>' +
+              '<div><span>考试级别 Cấp độ</span><strong>HSK四级 · HSK 4</strong></div>' +
+              '<div><span>考试形式 Hình thức</span><strong>网络考试 · Thi trên máy tính</strong></div>' +
+            '</div>' +
           '</div>' +
           '<h1 class="ibt-intro-zh">' + esc(meta.title) + '</h1>' +
           '<p class="ibt-intro-vi">' + esc(meta.title_vi) + '</p>' +
@@ -558,14 +584,82 @@
             '</table>' +
           '</div>' +
           (meta.section_order_note ? '<p class="ibt-intro-note">' + esc(meta.section_order_note) + '</p>' : '') +
+          '<div class="ibt-rules">' +
+            '<div class="ibt-cand-head">考场须知 · Quy định phòng thi</div>' +
+            '<ol>' +
+              '<li>考试计时由系统控制，剩余时间显示在屏幕上方。Đồng hồ do hệ thống điều khiển, thời gian còn lại hiện ở phía trên màn hình.</li>' +
+              '<li>每部分考试结束后，系统自动进入下一部分，不能返回上一部分。Hết giờ từng phần, hệ thống tự chuyển phần tiếp theo và không quay lại phần trước được.</li>' +
+              '<li>点击右上角“交卷”按钮，考试结束，无法继续作答。Bấm nút 交卷 ở góc phải trên là kết thúc bài thi, không làm tiếp được.</li>' +
+              '<li>不确定的题目可点击星号标记，稍后再回来检查。Câu chưa chắc chắn, bấm ngôi sao để đánh dấu rồi quay lại kiểm tra sau.</li>' +
+              '<li>点击底部“答题卡”可查看作答进度。Bấm 答题卡 ở thanh dưới để xem tiến độ làm bài.</li>' +
+            '</ol>' +
+          '</div>' +
           draftHtml +
           '<div class="ibt-intro-actions">' +
             (state.hasDraft
               ? '<button class="ibt-btn-primary" type="button" id="ibtResumeBtn">Tiếp tục làm bài</button><button class="ibt-btn-secondary" type="button" id="ibtFreshBtn">Làm lại từ đầu</button>'
-              : '<button class="ibt-btn-primary" type="button" id="ibtStartBtn">Bắt đầu làm bài</button>') +
+              : '<button class="ibt-btn-primary" type="button" id="ibtStartBtn">进入考试 · Vào phòng thi</button>') +
           '</div>' +
         '</div>' +
       '</div>';
+  }
+
+  /* ---------- Exam shell helpers (real iBT layout) ---------- */
+  function sectionQuestions(secId) {
+    var ov = getOverview(activeExam).find(function (x) { return x.id === secId; });
+    if (!ov || !isSectionActive(activeExam, secId)) return [];
+    var out = [];
+    for (var n = ov.question_range[0]; n <= ov.question_range[1]; n++) out.push(n);
+    return out;
+  }
+  function ensureCurrentQ() {
+    var qs = sectionQuestions(state.activeSection);
+    if (!qs.length) { state.currentQ = null; return; }
+    if (!state.currentQ || qs.indexOf(state.currentQ) < 0) state.currentQ = qs[0];
+  }
+  function renderToc() {
+    var ov = getOverview(activeExam);
+    var html = '<div class="ibt-toc"><div class="ibt-toc-head">题目列表</div>';
+    ov.forEach(function (sec) {
+      var active = isSectionActive(activeExam, sec.id);
+      var locked = !!(state.locked && state.locked[sec.id]);
+      var isCur = state.activeSection === sec.id;
+      html += '<div class="ibt-toc-sec' + (isCur ? ' is-cur' : '') + (locked ? ' is-locked' : '') + '">' +
+        '<div class="ibt-toc-sec-head"><span>' + esc(sec.name_zh) + '</span><span class="ibt-toc-range">' + sec.question_range[0] + '-' + sec.question_range[1] + '</span></div>';
+      if (!active) {
+        html += '<div class="ibt-toc-pending">等待音频 · Chờ audio</div>';
+      } else {
+        html += '<div class="ibt-toc-grid">';
+        for (var n = sec.question_range[0]; n <= sec.question_range[1]; n++) {
+          var done = state.answers[n] !== undefined && String(state.answers[n]).trim() !== '';
+          var flagged = !!state.flags[n];
+          var cls = 'ibt-toc-cell' + (done ? ' is-done' : '') + (flagged ? ' is-flagged' : '') + (isCur && state.currentQ === n ? ' is-current' : '');
+          html += '<button type="button" class="' + cls + '" data-ibt-jump="' + n + '" data-ibt-jump-sec="' + esc(sec.id) + '"' + (locked || !isCur ? ' disabled' : '') + ' title="第' + n + '题">' +
+            '<span class="ibt-toc-num">' + n + '</span>' +
+            (done ? '<span class="ibt-toc-pen" aria-hidden="true">✎</span>' : '') +
+            (flagged ? '<span class="ibt-toc-star" aria-hidden="true">★</span>' : '') +
+          '</button>';
+        }
+        html += '</div>';
+      }
+      html += '</div>';
+    });
+    html += '<div class="ibt-toc-legend"><span><i class="ibt-toc-pen">✎</i> 已答 Đã làm</span><span><i class="ibt-toc-star">★</i> 标记 Đánh dấu</span></div></div>';
+    return html;
+  }
+  function applyExamPaging() {
+    if (!state || state.phase !== 'taking') return;
+    ensureCurrentQ();
+    var cur = state.currentQ;
+    $$('.ibt-qcard, .ibt-ins-row').forEach(function (el) {
+      el.style.display = (el.id === 'ibt-q-' + cur) ? '' : 'none';
+    });
+    $$('.ibt-group, .ibt-part, .ibt-multi-card').forEach(function (el) {
+      el.style.display = el.querySelector('#ibt-q-' + cur) ? '' : 'none';
+    });
+    $$('.ibt-sec-foot').forEach(function (el) { el.style.display = 'none'; });
+    var main = $('.ibt-main');
+    if (main) main.scrollTop = 0;
   }
 
   /* ---------- Room Screen (Taking & Review) ---------- */
@@ -584,16 +678,16 @@
       '</button>';
     }).join('');
 
+    ensureCurrentQ();
+    var curSec = ov.find(function (x) { return x.id === state.activeSection; }) || {};
     var rightControls = isReview
       ? '<span class="ibt-prog-pill">Chế độ xem lại</span>' +
         '<button type="button" class="ibt-btn-secondary ibt-btn-sm" id="ibtRetakeBtn">Làm lại đề</button>'
-      : '<div class="ibt-timer" id="ibtTimerBox" title="Thời gian còn lại của phần hiện tại">' +
-          '<span class="ibt-timer-lbl">Còn lại</span>' +
+      : '<div class="ibt-timer" id="ibtTimerBox" title="剩余时间 Thời gian còn lại của phần hiện tại">' +
+          '<span class="ibt-timer-lbl">剩余时间</span>' +
           '<strong class="ibt-timer-val" id="ibtTimerVal">' + (isSectionActive(activeExam, state.activeSection) ? fmtTime(state.remaining[state.activeSection]) : '--:--') + '</strong>' +
         '</div>' +
-        '<button type="button" class="ibt-btn-ghost ibt-btn-sm" id="ibtPauseBtn">' + (state.paused ? 'Tiếp tục' : 'Tạm dừng') + '</button>' +
-        '<span class="ibt-prog-pill" id="ibtProgPill">' + counts.doneAll + '/' + counts.totalAll + ' câu</span>' +
-        '<button type="button" class="ibt-btn-submit ibt-btn-sm" id="ibtSubmitBtn">Nộp bài</button>';
+        '<button type="button" class="ibt-btn-submit ibt-btn-sm" id="ibtSubmitBtn">交卷</button>';
 
     var resultBanner = isReview ? renderResultBanner() : '';
     var mainBody = '';
@@ -601,33 +695,54 @@
     else if (state.activeSection === 'writing') mainBody = renderWritingSection();
     else if (state.activeSection === 'listening') mainBody = renderListeningSection();
 
-    var pauseVeil = (!isReview && state.paused)
-      ? '<div class="ibt-pause-veil"><div class="ibt-pause-box"><h3>Đã tạm dừng bài thi</h3><p>Đồng hồ đếm ngược đã tạm dừng và nội dung đề thi được ẩn tạm thời.</p><button type="button" class="ibt-btn-primary" id="ibtResumePauseBtn">Tiếp tục làm bài</button></div></div>'
-      : '';
+    var pauseVeil = '';
+    var secQs = sectionQuestions(state.activeSection);
+    var qIdx = secQs.indexOf(state.currentQ);
+    var isLastQ = qIdx >= 0 && qIdx === secQs.length - 1;
+    var nextSecObj = ov.filter(function (x) { return isSectionActive(activeExam, x.id) && !(state.locked && state.locked[x.id]) && x.id !== state.activeSection; })[0];
+    var bottomBar = isReview ? '' :
+      '<div class="ibt-bottombar">' +
+        '<button type="button" class="ibt-nav-btn" id="ibtSheetBtn">答题卡</button>' +
+        '<span class="ibt-bottom-pos">第 ' + (state.currentQ || '-') + ' 题 · Câu ' + (state.currentQ || '-') + ' / ' + counts.totalAll + '</span>' +
+        '<button type="button" class="ibt-nav-btn ibt-flag-nav' + (state.flags[state.currentQ] ? ' active' : '') + '" data-ibt-flag="' + state.currentQ + '">' + (state.flags[state.currentQ] ? '★ 已标记' : '☆ 标记') + '</button>' +
+        '<button type="button" class="ibt-nav-btn" id="ibtPrevBtn"' + (qIdx <= 0 ? ' disabled' : '') + '>上一题</button>' +
+        (isLastQ && nextSecObj
+          ? '<button type="button" class="ibt-nav-btn is-next-sec" id="ibtNextSecBtn" data-next-sec="' + esc(nextSecObj.id) + '">进入下一部分</button>'
+          : '<button type="button" class="ibt-nav-btn" id="ibtNextBtn"' + (isLastQ ? ' disabled' : '') + '>下一题</button>') +
+      '</div>' +
+      '<div class="ibt-sheet-overlay" id="ibtSheetOverlay" hidden><div class="ibt-sheet-pop">' +
+        '<div class="ibt-sheet-pop-head"><span>答题卡 · Phiếu trả lời</span><button type="button" class="ibt-nav-btn" id="ibtSheetClose">关闭</button></div>' +
+        renderAnswerSheet() +
+      '</div></div>';
 
     rootEl.innerHTML =
       '<div class="ibt-room">' +
         '<div class="ibt-topbar">' +
           '<div class="ibt-topbar-left">' +
-            '<button type="button" class="ibt-exit-btn" id="ibtExitBtn">← Danh sách đề</button>' +
-            '<div class="ibt-topbar-title">' +
-              '<strong>' + esc(activeExamMeta ? (activeExamMeta.label + ' · ' + meta.scope) : meta.title_vi) + '</strong>' +
-              '<span>Thí sinh: ' + esc(candidateName()) + '</span>' +
-            '</div>' +
+            '<span class="ibt-sys-title">汉语网络考试（HSK四级）</span>' +
+            '<span class="ibt-sys-sub">' + esc(curSec.name_zh || '') + ' · ' + esc(activeExamMeta ? activeExamMeta.label : '') + '</span>' +
           '</div>' +
-          '<div class="ibt-sec-tabs" role="tablist" aria-label="Các phần thi">' + tabsHtml + '</div>' +
-          '<div class="ibt-topbar-right">' + rightControls + '</div>' +
+          '<div class="ibt-topbar-right">' +
+            '<span class="ibt-cand-chip">考生：' + esc(candidateName()) + '</span>' +
+            rightControls +
+          '</div>' +
         '</div>' +
         resultBanner +
-        '<div class="ibt-shell">' +
-          '<div class="ibt-main">' + mainBody + '</div>' +
-          '<aside class="ibt-sidebar" aria-label="Phiếu trả lời">' + renderAnswerSheet() + '</aside>' +
-        '</div>' +
+        (isReview
+          ? '<div class="ibt-shell">' +
+              '<div class="ibt-main">' + mainBody + '</div>' +
+              '<aside class="ibt-sidebar" aria-label="Phiếu trả lời">' + renderAnswerSheet() + '</aside>' +
+            '</div>'
+          : '<div class="ibt-shell is-taking">' +
+              '<aside class="ibt-toc-wrap" aria-label="题目列表 Danh sách câu">' + renderToc() + '</aside>' +
+              '<div class="ibt-main">' + mainBody + '</div>' +
+            '</div>' + bottomBar) +
         pauseVeil +
         '<div class="ibt-modal-backdrop" id="ibtConfirmModal" hidden></div>' +
       '</div>';
 
     updateTimerDOM();
+    applyExamPaging();
   }
 
   /* ---------- Result Summary Banner ---------- */
@@ -750,7 +865,7 @@
   function renderFlagBtn(qNum) {
     if (state.phase === 'review') return '';
     var on = !!state.flags[qNum];
-    return '<button type="button" class="ibt-flag-btn' + (on ? ' active' : '') + '" data-ibt-flag="' + qNum + '" aria-pressed="' + (on ? 'true' : 'false') + '">' + (on ? 'Đã đánh dấu' : 'Đánh dấu') + '</button>';
+    return '<button type="button" class="ibt-flag-btn' + (on ? ' active' : '') + '" data-ibt-flag="' + qNum + '" aria-pressed="' + (on ? 'true' : 'false') + '" title="标记 Đánh dấu câu chưa chắc chắn">' + (on ? '★ 已标记' : '☆ 标记') + '</button>';
   }
 
   /* ---------- Render Section 1: Reading (1–32) ---------- */
@@ -758,7 +873,7 @@
     var sec = activeExam.sections.reading;
     if (!sec) return '';
     var isReview = state.phase === 'review';
-    var html = '<div class="ibt-sec-banner"><h2>' + esc(sec.title_zh) + '</h2><p>' + esc(sec.title_vi) + '</p></div>';
+    var html = '<div class="ibt-sec-banner"><h2>' + esc(sec.title_zh) + '</h2>' + (state.phase === 'review' ? '<p>' + esc(sec.title_vi) + '</p>' : '') + '</div>';
     var visibleCount = 0;
 
     (sec.parts || []).forEach(function (part) {
@@ -837,7 +952,7 @@
             '<div class="ibt-wb-sticky">' +
               '<div class="ibt-wb-head">' +
                 '<strong>' + esc(g.instruction_zh) + '</strong>' +
-                '<button type="button" class="ibt-mini-toggle" data-ibt-wb-py>' + (state.showWordBankPy ? 'Ẩn Pinyin gợi ý' : 'Hiện Pinyin gợi ý') + '</button>' +
+                (isReview ? '<button type="button" class="ibt-mini-toggle" data-ibt-wb-py>' + (state.showWordBankPy ? 'Ẩn Pinyin gợi ý' : 'Hiện Pinyin gợi ý') + '</button>' : '') +
               '</div>' +
               '<div class="ibt-wb-grid">' + wbItems + '</div>' +
               exHtml +
@@ -933,7 +1048,7 @@
 
       if (partBody) {
         html += '<section class="ibt-part">' +
-          '<div class="ibt-part-head"><h3>' + esc(part.title_zh) + '</h3><p>' + esc(part.instruction_zh) + ' · ' + esc(part.instruction_vi) + '</p></div>' +
+          '<div class="ibt-part-head"><h3>' + esc(part.title_zh) + '</h3><p>' + esc(part.instruction_zh) + (isReview && part.instruction_vi ? ' · ' + esc(part.instruction_vi) : '') + '</p></div>' +
           partBody +
         '</section>';
       }
@@ -980,14 +1095,14 @@
     var sec = activeExam.sections.writing;
     if (!sec) return '';
     var isReview = state.phase === 'review';
-    var html = '<div class="ibt-sec-banner"><h2>' + esc(sec.title_zh) + '</h2><p>' + esc(sec.title_vi) + '</p></div>';
+    var html = '<div class="ibt-sec-banner"><h2>' + esc(sec.title_zh) + '</h2>' + (state.phase === 'review' ? '<p>' + esc(sec.title_vi) + '</p>' : '') + '</div>';
 
     (sec.parts || []).forEach(function (part) {
       var body = '';
       (part.questions || []).forEach(function (q) {
         var val = state.answers[q.number] || '';
         if (q.type === 'picture_sentence') {
-          var showPy = isReview || !!state.showPinyin[q.number];
+          var showPy = isReview;
           var samplesHtml = isReview
             ? '<div class="ibt-sample-box">' +
                 '<div class="ibt-sample-head"><span>Câu mẫu tham khảo</span>' + renderLessonsBadges(q.source_lessons) + '</div>' +
@@ -1014,7 +1129,7 @@
           var minC = q.min_characters || 80;
           var cnt = countCJK(val);
           var reached = cnt >= minC;
-          var showVi = isReview || !!state.showPromptVi[q.number];
+          var showVi = isReview;
           var essaySample = isReview
             ? '<div class="ibt-sample-box">' +
                 '<div class="ibt-sample-head"><span>Dàn ý &amp; Bài văn mẫu tham khảo</span>' + renderLessonsBadges(q.source_lessons) + '</div>' +
@@ -1045,7 +1160,7 @@
       });
 
       html += '<section class="ibt-part">' +
-        '<div class="ibt-part-head"><h3>' + esc(part.title_zh) + '</h3><p>' + esc(part.instruction_zh) + ' · ' + esc(part.instruction_vi) + '</p></div>' +
+        '<div class="ibt-part-head"><h3>' + esc(part.title_zh) + '</h3><p>' + esc(part.instruction_zh) + (isReview && part.instruction_vi ? ' · ' + esc(part.instruction_vi) : '') + '</p></div>' +
         '<div class="ibt-qlist">' + body + '</div>' +
       '</section>';
     });
@@ -1060,7 +1175,7 @@
   function renderListeningSection() {
     var sec = activeExam.sections.listening;
     if (!sec) return '';
-    var html = '<div class="ibt-sec-banner"><h2>' + esc(sec.title_zh) + '</h2><p>' + esc(sec.title_vi) + '</p></div>';
+    var html = '<div class="ibt-sec-banner"><h2>' + esc(sec.title_zh) + '</h2>' + (state.phase === 'review' ? '<p>' + esc(sec.title_vi) + '</p>' : '') + '</div>';
 
     if (!isSectionActive(activeExam, 'listening')) {
       var partsPreview = (sec.parts || []).map(function (part) {
@@ -1106,15 +1221,15 @@
 
     modal.innerHTML =
       '<div class="ibt-modal" role="dialog" aria-modal="true" aria-label="Xác nhận nộp bài">' +
-        '<h3>Xác nhận nộp bài thi?</h3>' +
-        '<p class="ibt-modal-sub">Sau khi nộp bài, hệ thống sẽ tự động chấm điểm phần Đọc hiểu và mở đáp án giải thích chi tiết cùng bài mẫu phần Viết.</p>' +
+        '<h3>确认提交试卷？Xác nhận nộp bài thi?</h3>' +
+        '<p class="ibt-modal-sub">提交后无法继续作答。Sau khi nộp bài, bạn không làm tiếp hay sửa đáp án được nữa. Hệ thống sẽ chấm điểm phần Đọc hiểu và mở đáp án giải thích cùng bài mẫu phần Viết.</p>' +
         '<div class="ibt-modal-stats">' +
           '<div><span>Đọc hiểu (Câu 1–32):</span><strong>' + c.doneAuto + '/' + c.totalAuto + ' câu' + (unAuto > 0 ? (' (còn ' + unAuto + ' câu trống)') : ' (đã đủ)') + '</strong></div>' +
           '<div><span>Viết (Câu 33–38):</span><strong>' + c.doneWrite + '/' + c.totalWrite + ' câu' + (unWrite > 0 ? (' (còn ' + unWrite + ' câu trống)') : ' (đã đủ)') + '</strong></div>' +
         '</div>' +
         '<div class="ibt-modal-actions">' +
-          '<button type="button" class="ibt-btn-secondary" id="ibtCancelSubmit">Quay lại kiểm tra</button>' +
-          '<button type="button" class="ibt-btn-submit" id="ibtConfirmSubmit">Nộp bài ngay</button>' +
+          '<button type="button" class="ibt-btn-secondary" id="ibtCancelSubmit">取消 · Quay lại kiểm tra</button>' +
+          '<button type="button" class="ibt-btn-submit" id="ibtConfirmSubmit">确认提交 · Nộp bài ngay</button>' +
         '</div>' +
       '</div>';
     modal.hidden = false;
@@ -1212,9 +1327,62 @@
         submitExam(false);
         return;
       }
+      if (e.target.id === 'ibtPrevBtn' || e.target.id === 'ibtNextBtn') {
+        if (!state || state.phase !== 'taking') return;
+        var qsNav = sectionQuestions(state.activeSection);
+        var idxNav = qsNav.indexOf(state.currentQ);
+        var nextIdx = e.target.id === 'ibtPrevBtn' ? idxNav - 1 : idxNav + 1;
+        if (nextIdx >= 0 && nextIdx < qsNav.length) {
+          state.currentQ = qsNav[nextIdx];
+          saveCurrent();
+          renderRoomScreen();
+        }
+        return;
+      }
+      if (e.target.id === 'ibtNextSecBtn') {
+        if (!state || state.phase !== 'taking') return;
+        var targetSec = e.target.getAttribute('data-next-sec');
+        var modal2 = $('#ibtConfirmModal');
+        if (modal2) {
+          modal2.innerHTML =
+            '<div class="ibt-modal" role="dialog" aria-modal="true" aria-label="进入下一部分">' +
+              '<h3>进入下一部分？Chuyển sang phần tiếp theo?</h3>' +
+              '<p class="ibt-modal-sub">进入下一部分后，不能返回上一部分。Sang phần tiếp theo rồi sẽ không quay lại phần này được nữa, giống thi thật. Hãy chắc chắn bạn đã kiểm tra xong.</p>' +
+              '<div class="ibt-modal-actions">' +
+                '<button type="button" class="ibt-btn-secondary" id="ibtCancelSubmit">取消 · Ở lại kiểm tra</button>' +
+                '<button type="button" class="ibt-btn-primary" id="ibtConfirmNextSec" data-next-sec="' + esc(targetSec) + '">确认 · Sang phần tiếp theo</button>' +
+              '</div>' +
+            '</div>';
+          modal2.hidden = false;
+        }
+        return;
+      }
+      if (e.target.id === 'ibtConfirmNextSec') {
+        if (!state || state.phase !== 'taking') return;
+        state.locked = state.locked || {};
+        state.locked[state.activeSection] = true;
+        state.activeSection = e.target.getAttribute('data-next-sec');
+        state.currentQ = null;
+        closeSubmitModal();
+        saveCurrent();
+        renderRoomScreen();
+        window.scrollTo({ top: 0 });
+        return;
+      }
+      if (e.target.id === 'ibtSheetBtn') {
+        var ov2 = $('#ibtSheetOverlay');
+        if (ov2) ov2.hidden = false;
+        return;
+      }
+      if (e.target.id === 'ibtSheetClose' || e.target.id === 'ibtSheetOverlay') {
+        var ov3 = $('#ibtSheetOverlay');
+        if (ov3) ov3.hidden = true;
+        return;
+      }
       var secBtn = e.target.closest('[data-ibt-sec]');
       if (secBtn && state) {
         var nextSec = secBtn.getAttribute('data-ibt-sec');
+        if (state.phase === 'taking' && nextSec !== state.activeSection) return;
         if (nextSec !== state.activeSection) {
           state.activeSection = nextSec;
           saveCurrent();
@@ -1236,9 +1404,7 @@
         if (state.answers[qn] === val) delete state.answers[qn];
         else state.answers[qn] = val;
         saveCurrent();
-        var scrollY = window.scrollY;
         renderRoomScreen();
-        window.scrollTo(0, scrollY);
         return;
       }
       var flagBtn = e.target.closest('[data-ibt-flag]');
@@ -1247,15 +1413,20 @@
         if (state.flags[fq]) delete state.flags[fq];
         else state.flags[fq] = true;
         saveCurrent();
-        var sy = window.scrollY;
         renderRoomScreen();
-        window.scrollTo(0, sy);
         return;
       }
       var jumpBtn = e.target.closest('[data-ibt-jump]');
       if (jumpBtn && state) {
         var jNum = +jumpBtn.getAttribute('data-ibt-jump');
         var jSec = jumpBtn.getAttribute('data-ibt-jump-sec');
+        if (state.phase === 'taking') {
+          if (jSec && jSec !== state.activeSection) return;
+          state.currentQ = jNum;
+          saveCurrent();
+          renderRoomScreen();
+          return;
+        }
         if (jSec && jSec !== state.activeSection) {
           state.activeSection = jSec;
           if (state.phase === 'review') state.reviewFilter = 'all';

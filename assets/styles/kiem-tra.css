@@ -343,3 +343,79 @@ body.exam-focus-mode .ibt-result{margin-left:24px;margin-right:24px;max-width:no
   .exam-desktop{display:none!important}
   .exam-mobile-block{display:block}
 }
+
+/* ===== Vỏ thi máy HSK thật (汉语网络考试): từ danh sách đề trở đi bỏ màu web ===== */
+body.exam-focus-mode{background:#E8EEF4!important}
+body.exam-focus-mode .exam-wrap{max-width:none;padding:0}
+.ibt-list-view,.ibt-intro{max-width:1080px;margin:0 auto;padding:0 20px 40px}
+.ibt-list-view .ibt-topbar,.ibt-room .ibt-topbar{margin:0 -20px 18px}
+.ibt-room .ibt-topbar{margin:0 0 0}
+.ibt-sys-title{font-family:var(--ibt-zh);font-size:1.12rem;font-weight:700;letter-spacing:.04em;color:#FFFFFF}
+.ibt-sys-sub{font-size:.78rem;color:rgba(255,255,255,.82)}
+.ibt-topbar-left{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.ibt-cand-chip{font-family:var(--ibt-zh);font-size:.84rem;color:#FFFFFF;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);padding:5px 11px;border-radius:3px}
+.ibt-list-sub{margin:0;color:#4B5563;font-size:.94rem;line-height:1.55;max-width:720px}
+.ibt-list-title-row h1{color:#143D7A;font-family:var(--ibt-ui)}
+.ibt-exam-card,.ibt-intro-card,.ibt-qcard,.ibt-multi-card,.ibt-sheet,.ibt-pending-card,.ibt-result{border-radius:4px;box-shadow:none}
+.ibt-btn-primary,.ibt-btn-secondary,.ibt-btn-submit,.ibt-btn-ghost{border-radius:3px}
+.ibt-topbar{background:linear-gradient(180deg,#2563A8,#1B4F9C);box-shadow:none;padding:12px 22px}
+.ibt-timer{background:#FFFFFF;border:1px solid rgba(255,255,255,.5);padding:4px 12px;border-radius:3px}
+.ibt-timer-lbl{font-family:var(--ibt-zh);font-size:.84rem;color:#4B5563;text-transform:none;letter-spacing:.06em}
+.ibt-timer-val{color:#D32F2F;font-size:1.3rem}
+.ibt-timer.is-warn{background:#FEF2F2;border-color:#FCA5A5}
+.ibt-timer.is-warn .ibt-timer-val{color:#FF6B5E}
+.ibt-cand-box{border:1px solid #BFD7FA;background:#F2F7FD;border-radius:4px;padding:14px 16px;margin-bottom:16px}
+.ibt-cand-head{font-family:var(--ibt-zh);font-weight:700;color:#143D7A;font-size:.98rem;margin-bottom:10px}
+.ibt-cand-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 22px}
+.ibt-cand-grid div{display:flex;flex-direction:column;gap:1px}
+.ibt-cand-grid span{font-size:.76rem;color:#64748B}
+.ibt-cand-grid strong{font-size:.95rem;color:#111827}
+.ibt-rules{border:1px solid #D1DBE8;background:#FFFFFF;border-radius:4px;padding:14px 16px;margin-bottom:16px}
+.ibt-rules ol{margin:0;padding-left:20px;font-size:.88rem;line-height:1.65;color:#374151}
+.ibt-shell.is-taking{max-width:none;margin:0;padding:16px 20px 84px;grid-template-columns:218px minmax(0,1fr);gap:16px}
+.ibt-toc-wrap{position:sticky;top:70px;max-height:calc(100vh - 160px);overflow:auto}
+.ibt-toc{background:#FFFFFF;border:1px solid #B9C9DC;border-radius:4px;overflow:hidden}
+.ibt-toc-head{font-family:var(--ibt-zh);font-weight:700;color:#FFFFFF;background:#1B4F9C;padding:9px 13px;font-size:.92rem;letter-spacing:.08em}
+.ibt-toc-sec{padding:10px 12px;border-bottom:1px solid #E2E8F0}
+.ibt-toc-sec.is-cur{background:#F2F7FD}
+.ibt-toc-sec.is-locked{opacity:.55}
+.ibt-toc-sec-head{display:flex;justify-content:space-between;font-family:var(--ibt-zh);font-size:.86rem;font-weight:700;color:#143D7A;margin-bottom:8px}
+.ibt-toc-range{color:#64748B;font-weight:600}
+.ibt-toc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}
+.ibt-toc-cell{position:relative;height:34px;border:1px solid #C3D2E4;background:#FFFFFF;border-radius:3px;font:inherit;font-size:.8rem;font-weight:700;color:#1F2937;cursor:pointer}
+.ibt-toc-cell:hover:not(:disabled){border-color:#2563EB;color:#1B4F9C}
+.ibt-toc-cell:disabled{cursor:default;color:#94A3B8;background:#F8FAFC}
+.ibt-toc-cell.is-current{border-color:#1B4F9C;box-shadow:inset 0 0 0 1.5px #1B4F9C;background:#EBF3FF}
+.ibt-toc-pen{position:absolute;right:2px;top:0;color:#DC2626;font-size:.66rem;line-height:1}
+.ibt-toc-star{position:absolute;left:2px;top:0;color:#D97706;font-size:.62rem;line-height:1}
+.ibt-toc-pending{font-size:.78rem;color:#64748B}
+.ibt-toc-legend{display:flex;gap:14px;padding:9px 12px;font-size:.74rem;color:#4B5563}
+.ibt-toc-legend .ibt-toc-pen,.ibt-toc-legend .ibt-toc-star{position:static}
+.ibt-bottombar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;align-items:center;justify-content:center;gap:10px;padding:10px 20px;background:#DCE7F2;border-top:1px solid #A9BED6}
+.ibt-nav-btn{font-family:var(--ibt-zh);font-size:.92rem;font-weight:700;padding:8px 22px;border-radius:3px;border:1px solid #1B4F9C;background:#2E7CC4;color:#FFFFFF;cursor:pointer}
+.ibt-nav-btn:hover:not(:disabled){background:#2563A8}
+.ibt-nav-btn:disabled{background:#B9C9DC;border-color:#A9BED6;cursor:default}
+.ibt-nav-btn.is-next-sec{background:#B45309;border-color:#92400E}
+.ibt-flag-nav{background:#FFFFFF;color:#92400E;border-color:#D9A441}
+.ibt-flag-nav.active{background:#FFFBEB}
+.ibt-bottom-pos{font-family:var(--ibt-zh);font-size:.88rem;color:#143D7A;font-weight:700;min-width:150px;text-align:center}
+.ibt-sheet-overlay{position:fixed;inset:0;z-index:110;background:rgba(15,23,42,.45);display:grid;place-items:center;padding:20px}
+.ibt-sheet-overlay[hidden]{display:none}
+.ibt-sheet-pop{width:min(560px,94vw);max-height:88vh;overflow:auto;background:#FFFFFF;border-radius:4px;border:1px solid #A9BED6}
+.ibt-sheet-pop-head{display:flex;justify-content:space-between;align-items:center;padding:11px 16px;background:#1B4F9C;color:#FFFFFF;font-family:var(--ibt-zh);font-weight:700}
+.ibt-sheet-pop .ibt-sheet{border:0}
+.ibt-cell{border-radius:50%;width:31px;justify-self:center;background:#FFFFFF}
+.ibt-cell.is-done{background:#15803D;border-color:#15803D;color:#FFFFFF}
+.ibt-legend .dot{border-radius:50%}
+.ibt-legend .dot.is-done{background:#15803D;border-color:#15803D}
+.ibt-q-zh,.ibt-dlg,.ibt-passage,.ibt-opt-txt,.ibt-wb-word{font-family:'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif}
+.ibt-qnum{background:transparent;color:#143D7A;font-family:var(--ibt-zh);font-size:1rem;padding:0}
+.ibt-flag-btn{border:0;background:transparent;color:#92400E;font-family:var(--ibt-zh);font-size:.9rem}
+.ibt-flag-btn.active{background:transparent;border:0;color:#B45309}
+.ibt-opt{border-radius:3px}
+.ibt-opt-key{border-radius:50%}
+.ibt-key-btn{border-radius:3px}
+@media (max-width:1020px){.ibt-shell.is-taking{grid-template-columns:1fr}.ibt-toc-wrap{position:static;max-height:none}}
+
+.ibt-shell.is-taking .ibt-opts{grid-template-columns:1fr}
+.ibt-shell.is-taking .ibt-sec-banner{border-left-color:#1B4F9C}
