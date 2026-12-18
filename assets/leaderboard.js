@@ -119,6 +119,7 @@
     srs: { max: 30, mode: 'best' },
     grammar: { max: 20, mode: 'best', dbType: 'practice' },
     workbook: { mode: 'once', dbType: 'practice' },
+    exam: { mode: 'once', dbType: 'practice' },
     game: { max: 20, mode: 'capped', dailyCap: 200 }
   };
 
@@ -774,6 +775,7 @@
     POLICY: POLICY,
     profile: profile,
     award: award,
+    onceAwarded: onceAwarded,
     todayKey: todayKey,
     localTop: function () { return localSortedPlayers().slice(0, 10); },
     localMe: function () { var p = profile(); return p ? localRankInfo(p.id) : null; },

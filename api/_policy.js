@@ -17,6 +17,9 @@ const POLICY = {
      phần vượt kỷ lục của chính bài đó). Thiếu rule này thì score.js trả 400
      invalid_type và không ai được cộng điểm sách bài tập (lỗi phát hiện 05/12/2026). */
   workbook: { mode: 'best', dbType: 'practice' },
+  /* exam (Kiểm tra): nộp lần đầu mỗi đề cộng cố định 100 điểm, server award_best
+     chặn cộng trùng theo activityId exam:<mã đề>. */
+  exam: { mode: 'best', dbType: 'practice' },
   practice: { max: 30, mode: 'best' },
   quiz: { max: 30, mode: 'best' },
   srs: { max: 30, mode: 'best' },
@@ -31,6 +34,7 @@ function computePoints(activityType, correct, total) {
   if (!Number.isFinite(correct) || !Number.isFinite(total)) return null;
   if (total < 1 || total > 500 || correct < 0 || correct > total) return null;
   if (activityType === 'workbook') return correct;
+  if (activityType === 'exam') return 100;
   return Math.round(rule.max * correct / total);
 }
 
@@ -63,6 +67,9 @@ const DATE_RE = '(?:\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12][0-9]|3[01]))';
 const ACTIVITY_PATTERNS = {
   workbook: [
     new RegExp('^workbook:hsk1:' + NUM_RE + '$')
+  ],
+  exam: [
+    new RegExp('^exam:(?:hsk4-v3-thuong-mock-0[1-5]|hsk1-v3-mock-0[12])$')
   ],
   practice: [
     new RegExp('^(?:dictation|fill|cloze):' + COURSE_RE + ':' + NUM_RE + '$'),

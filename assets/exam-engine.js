@@ -898,6 +898,11 @@
         '<div class="ibt-rstat"><strong>' + readingScale + '/100</strong><span>Quy đổi thang 100 Nghe và Đọc</span></div>' +
         (sum.writeTotal ? '<div class="ibt-rstat"><strong>' + sum.writeDone + '/' + sum.writeTotal + '</strong><span>Phần Viết (tự đối chiếu mẫu)</span></div>' : '') +
         '<div class="ibt-rstat"><strong>' + fmtDurationVi(state.elapsedSec) + '</strong><span>Thời gian làm bài</span></div>' +
+        (sum.lbPoints === 100
+          ? '<div class="ibt-rstat is-highlight"><strong>+100 điểm</strong><span>Bảng xếp hạng, lần đầu nộp đề này</span></div>'
+          : sum.lbPoints === -1
+            ? '<div class="ibt-rstat"><strong>100 điểm</strong><span>Đăng nhập để nhận điểm bảng xếp hạng</span></div>'
+            : '<div class="ibt-rstat"><strong>Đã nhận</strong><span>Điểm bảng xếp hạng của đề này</span></div>') +
       '</div>' +
       filterBar +
     '</section>';
@@ -1414,12 +1419,26 @@
     state.submittedAt = Date.now();
     state.reviewFilter = 'all';
     state.activeSection = (getOverview(activeExam)[0] || {}).id || 'reading';
+    /* Điểm bảng xếp hạng: nộp lần đầu mỗi đề cộng cố định 100 điểm,
+       làm lại cùng đề không cộng nữa, đề khác cộng riêng theo mã đề. */
+    var lbActivityId = 'exam:' + activeExam.exam_meta.id;
+    var lbPoints = 0;
+    if (window.LB && typeof window.LB.award === 'function' && window.LB.profile && window.LB.profile()) {
+      var lbAlready = typeof window.LB.onceAwarded === 'function' && window.LB.onceAwarded(lbActivityId);
+      if (!lbAlready) {
+        window.LB.award('exam', lbActivityId, 100, 100);
+        lbPoints = 100;
+      }
+    } else {
+      lbPoints = -1;
+    }
     state.summary = {
       correct: correct,
       total: autoQs.length,
       pct: autoQs.length ? Math.round((correct / autoQs.length) * 100) : 0,
       writeDone: writeDone,
-      writeTotal: writeQs.length
+      writeTotal: writeQs.length,
+      lbPoints: lbPoints
     };
     saveCurrent();
     if (window.Streak && typeof window.Streak.qualify === 'function') {
