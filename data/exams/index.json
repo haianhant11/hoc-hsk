@@ -1,112 +1,135 @@
 {
- "courses": {
-  "hsk4-thuong": {
-   "id": "hsk4-thuong",
-   "title_vi": "HSK 4 · Quyển thượng (Bài 1–10)",
-   "subtitle_vi": "Bộ 5 đề thi mô phỏng chuẩn HSK 3.0 theo phạm vi kiến thức HSK 4 Thượng (Bài 1–10).",
-   "hsk_version": "3.0",
-   "exams": [
-    {
-     "id": "hsk4-v3-thuong-mock-01",
-     "order": 1,
-     "label": "Đề 1",
-     "title_zh": "HSK 3.0（四级上·第1-10课）全真模拟试卷（一）",
-     "title_vi": "Đề thi mô phỏng số 1",
-     "scope": "HSK 4 Thượng (Bài 1–10)",
-     "total_questions": 70,
-     "active_questions": 70,
-     "active_duration_minutes": 78.7,
-     "status": "active",
-     "file": "data/exams/exam_hsk4_thuong_mock1.json"
+  "courses": {
+    "hsk4-thuong": {
+      "id": "hsk4-thuong",
+      "title_vi": "HSK 4 · Quyển thượng (Bài 1–10)",
+      "subtitle_vi": "Bộ 5 đề thi mô phỏng chuẩn HSK 3.0 theo phạm vi kiến thức HSK 4 Thượng (Bài 1–10).",
+      "hsk_version": "3.0",
+      "exams": [
+        {
+          "id": "hsk4-v3-thuong-mock-01",
+          "order": 1,
+          "label": "Đề 1",
+          "title_zh": "HSK 3.0（四级上·第1-10课）全真模拟试卷（一）",
+          "title_vi": "Đề thi mô phỏng số 1",
+          "scope": "HSK 4 Thượng (Bài 1–10)",
+          "total_questions": 70,
+          "active_questions": 70,
+          "active_duration_minutes": 78.7,
+          "status": "active",
+          "file": "data/exams/exam_hsk4_thuong_mock1.json"
+        },
+        {
+          "id": "hsk4-v3-thuong-mock-02",
+          "order": 2,
+          "label": "Đề 2",
+          "title_zh": "HSK 3.0（四级上·第1-10课）全真模拟试卷（二）",
+          "title_vi": "Đề thi mô phỏng số 2",
+          "scope": "HSK 4 Thượng (Bài 1–10)",
+          "total_questions": 70,
+          "active_questions": 70,
+          "active_duration_minutes": 78.7,
+          "status": "active",
+          "file": "data/exams/exam_hsk4_thuong_mock2.json"
+        },
+        {
+          "id": "hsk4-v3-thuong-mock-03",
+          "order": 3,
+          "label": "Đề 3",
+          "title_zh": "HSK 3.0（四级上·第1-10课）全真模拟试卷（三）",
+          "title_vi": "Đề thi mô phỏng số 3",
+          "scope": "HSK 4 Thượng (Bài 1–10)",
+          "total_questions": 70,
+          "active_questions": 38,
+          "active_duration_minutes": 55,
+          "status": "active",
+          "file": "data/exams/exam_hsk4_thuong_mock3.json"
+        },
+        {
+          "id": "hsk4-v3-thuong-mock-04",
+          "order": 4,
+          "label": "Đề 4",
+          "title_zh": "HSK 3.0（四级上·第1-10课）全真模拟试卷（四）",
+          "title_vi": "Đề thi mô phỏng số 4",
+          "scope": "HSK 4 Thượng (Bài 1–10)",
+          "total_questions": 70,
+          "active_questions": 0,
+          "active_duration_minutes": 55,
+          "status": "coming_soon",
+          "file": "data/exams/exam_hsk4_thuong_mock4.json"
+        },
+        {
+          "id": "hsk4-v3-thuong-mock-05",
+          "order": 5,
+          "label": "Đề 5",
+          "title_zh": "HSK 3.0（四级上·第1-10课）全真模拟试卷（五）",
+          "title_vi": "Đề thi mô phỏng số 5",
+          "scope": "HSK 4 Thượng (Bài 1–10)",
+          "total_questions": 70,
+          "active_questions": 0,
+          "active_duration_minutes": 55,
+          "status": "coming_soon",
+          "file": "data/exams/exam_hsk4_thuong_mock5.json"
+        }
+      ]
     },
-    {
-     "id": "hsk4-v3-thuong-mock-02",
-     "order": 2,
-     "label": "Đề 2",
-     "title_zh": "HSK 3.0（四级上·第1-10课）全真模拟试卷（二）",
-     "title_vi": "Đề thi mô phỏng số 2",
-     "scope": "HSK 4 Thượng (Bài 1–10)",
-     "total_questions": 70,
-     "active_questions": 70,
-     "active_duration_minutes": 78.7,
-     "status": "active",
-     "file": "data/exams/exam_hsk4_thuong_mock2.json"
+    "hsk1": {
+      "id": "hsk1",
+      "title_vi": "HSK 1 (Bài 1–8)",
+      "subtitle_vi": "Đề kiểm tra giữa kỳ chuẩn HSK 3.0 theo phạm vi kiến thức HSK 1 (Bài 1–8).",
+      "hsk_version": "3.0",
+      "level_zh": "一级",
+      "exams": [
+        {
+          "id": "hsk1-v3-mock-01",
+          "order": 1,
+          "label": "Đề 1 (Giữa Kỳ)",
+          "title_zh": "HSK 3.0（一级·第1-8课）期中模拟试卷（一）",
+          "title_vi": "Đề 1 (Giữa Kỳ)",
+          "scope": "HSK 1 (Bài 1–8)",
+          "total_questions": 40,
+          "active_questions": 40,
+          "active_duration_minutes": 34.5,
+          "status": "active",
+          "file": "data/exams/exam_hsk1_mock1.json"
+        },
+        {
+          "id": "hsk1-v3-mock-02",
+          "order": 2,
+          "label": "Đề 2 (Giữa Kỳ)",
+          "title_zh": "HSK 3.0（一级·第1-8课）期中模拟试卷（二）",
+          "title_vi": "Đề 2 (Giữa Kỳ)",
+          "scope": "HSK 1 (Bài 1–8)",
+          "total_questions": 40,
+          "active_questions": 40,
+          "active_duration_minutes": 34,
+          "status": "active",
+          "file": "data/exams/exam_hsk1_mock2.json"
+        }
+      ]
     },
-    {
-     "id": "hsk4-v3-thuong-mock-03",
-     "order": 3,
-     "label": "Đề 3",
-     "title_zh": "HSK 3.0（四级上·第1-10课）全真模拟试卷（三）",
-     "title_vi": "Đề thi mô phỏng số 3",
-     "scope": "HSK 4 Thượng (Bài 1–10)",
-     "total_questions": 70,
-     "active_questions": 38,
-     "active_duration_minutes": 55,
-     "status": "active",
-     "file": "data/exams/exam_hsk4_thuong_mock3.json"
-    },
-    {
-     "id": "hsk4-v3-thuong-mock-04",
-     "order": 4,
-     "label": "Đề 4",
-     "title_zh": "HSK 3.0（四级上·第1-10课）全真模拟试卷（四）",
-     "title_vi": "Đề thi mô phỏng số 4",
-     "scope": "HSK 4 Thượng (Bài 1–10)",
-     "total_questions": 70,
-     "active_questions": 0,
-     "active_duration_minutes": 55,
-     "status": "coming_soon",
-     "file": "data/exams/exam_hsk4_thuong_mock4.json"
-    },
-    {
-     "id": "hsk4-v3-thuong-mock-05",
-     "order": 5,
-     "label": "Đề 5",
-     "title_zh": "HSK 3.0（四级上·第1-10课）全真模拟试卷（五）",
-     "title_vi": "Đề thi mô phỏng số 5",
-     "scope": "HSK 4 Thượng (Bài 1–10)",
-     "total_questions": 70,
-     "active_questions": 0,
-     "active_duration_minutes": 55,
-     "status": "coming_soon",
-     "file": "data/exams/exam_hsk4_thuong_mock5.json"
+    "hsk4-workbook": {
+      "id": "hsk4-workbook",
+      "title_vi": "Sách bài tập HSK4 Thượng",
+      "subtitle_vi": "Bài tập tổng hợp sau mỗi bài học HSK4 Thượng: Nghe, Đọc, Viết theo chuẩn HSK 3.0, chấm điểm và chữa bài kèm giải thích tiếng Việt.",
+      "hsk_version": "3.0",
+      "level_zh": "四级",
+      "exams": [
+        {
+          "id": "hsk4-workbook-bai-01",
+          "order": 1,
+          "label": "Bài 1",
+          "title_zh": "HSK（四级）3.0 课后综合练习 · 第一课《我们来中国学习了》",
+          "title_vi": "Bài 1 · 我们来中国学习了",
+          "scope": "HSK4 Thượng Bài 1",
+          "total_questions": 28,
+          "active_questions": 28,
+          "active_duration_minutes": 34.6,
+          "status": "active",
+          "file": "data/exams/exam_hsk4_workbook_bai1.json"
+        }
+      ],
+      "unit_vi": "bài"
     }
-   ]
-  },
-  "hsk1": {
-   "id": "hsk1",
-   "title_vi": "HSK 1 (Bài 1–8)",
-   "subtitle_vi": "Đề kiểm tra giữa kỳ chuẩn HSK 3.0 theo phạm vi kiến thức HSK 1 (Bài 1–8).",
-   "hsk_version": "3.0",
-   "level_zh": "一级",
-   "exams": [
-    {
-     "id": "hsk1-v3-mock-01",
-     "order": 1,
-     "label": "Đề 1 (Giữa Kỳ)",
-     "title_zh": "HSK 3.0（一级·第1-8课）期中模拟试卷（一）",
-     "title_vi": "Đề 1 (Giữa Kỳ)",
-     "scope": "HSK 1 (Bài 1–8)",
-     "total_questions": 40,
-     "active_questions": 40,
-     "active_duration_minutes": 34.5,
-     "status": "active",
-     "file": "data/exams/exam_hsk1_mock1.json"
-    },
-    {
-     "id": "hsk1-v3-mock-02",
-     "order": 2,
-     "label": "Đề 2 (Giữa Kỳ)",
-     "title_zh": "HSK 3.0（一级·第1-8课）期中模拟试卷（二）",
-     "title_vi": "Đề 2 (Giữa Kỳ)",
-     "scope": "HSK 1 (Bài 1–8)",
-     "total_questions": 40,
-     "active_questions": 40,
-     "active_duration_minutes": 34,
-     "status": "active",
-     "file": "data/exams/exam_hsk1_mock2.json"
-    }
-   ]
   }
- }
 }

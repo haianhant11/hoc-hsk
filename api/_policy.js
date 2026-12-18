@@ -66,7 +66,8 @@ const NUM_RE = '(?:[1-9][0-9]?)';
 const DATE_RE = '(?:\\d{4}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12][0-9]|3[01]))';
 const ACTIVITY_PATTERNS = {
   workbook: [
-    new RegExp('^workbook:hsk1:' + NUM_RE + '$')
+    new RegExp('^workbook:hsk1:' + NUM_RE + '$'),
+    new RegExp('^workbook:hsk4-thuong:' + NUM_RE + '$')
   ],
   exam: [
     new RegExp('^exam:(?:hsk4-v3-thuong-mock-0[1-5]|hsk1-v3-mock-0[12])$')

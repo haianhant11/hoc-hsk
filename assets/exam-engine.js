@@ -483,7 +483,7 @@
         rootEl.hidden = false;
         rootEl.innerHTML = '<div class="ibt-loading">正在加载试卷…</div>';
       }
-      fetch(found.file + '?v=20261218r')
+      fetch(found.file + '?v=20261218wb1')
         .then(function (r) {
           if (!r.ok) throw new Error('HTTP ' + r.status);
           return r.json();
@@ -504,7 +504,7 @@
 
   function ensureManifest(cb) {
     if (manifest) { cb(manifest); return; }
-    fetch(MANIFEST_URL + '?v=20261218r')
+    fetch(MANIFEST_URL + '?v=20261218wb1')
       .then(function (r) { return r.json(); })
       .then(function (j) { manifest = j; cb(manifest); })
       .catch(function () { cb(null); });
@@ -527,7 +527,7 @@
       var progressNote = '';
       var btnLabel = isReady ? 'Vào phòng thi' : 'Chưa mở';
       if (saved && saved.phase === 'review' && saved.summary) {
-        progressNote = '<div class="ibt-ex-saved is-done">Lần gần nhất: Đọc hiểu <strong>' + saved.summary.correct + '/' + saved.summary.total + '</strong> (' + saved.summary.pct + '%) · Viết ' + saved.summary.writeDone + '/' + saved.summary.writeTotal + '</div>';
+        progressNote = '<div class="ibt-ex-saved is-done">Lần gần nhất: Trắc nghiệm <strong>' + saved.summary.correct + '/' + saved.summary.total + '</strong> (' + saved.summary.pct + '%) · Viết ' + saved.summary.writeDone + '/' + saved.summary.writeTotal + '</div>';
         btnLabel = 'Xem lại / Thi lại';
       } else if (saved && saved.phase === 'taking') {
         var ansCount = Object.keys(saved.answers || {}).filter(function (k) { return String(saved.answers[k] || '').trim(); }).length;
@@ -568,7 +568,7 @@
               '<p class="ibt-list-sub">' + esc(course.subtitle_vi) + '</p>' +
               '<p class="ibt-list-ibt-line">Giao diện mô phỏng phòng thi máy tính HSK iBT thật.</p>' +
             '</div>' +
-            '<span class="ibt-pill is-ready">Đã mở ' + activeCnt + '/' + totalCnt + ' đề</span>' +
+            '<span class="ibt-pill is-ready">Đã mở ' + activeCnt + '/' + totalCnt + ' ' + esc(course.unit_vi || 'đề') + '</span>' +
           '</div>' +
         '</div>' +
         '<div class="ibt-exam-grid">' + cards + '</div>' +
@@ -1037,11 +1037,15 @@
         '<div class="ibt-rstat"><strong>' + readingScale + '/100</strong><span>Quy đổi thang 100 Nghe và Đọc</span></div>' +
         (sum.writeTotal ? '<div class="ibt-rstat"><strong>' + sum.writeDone + '/' + sum.writeTotal + '</strong><span>Phần Viết (tự đối chiếu mẫu)</span></div>' : '') +
         '<div class="ibt-rstat"><strong>' + fmtDurationVi(state.elapsedSec) + '</strong><span>Thời gian làm bài</span></div>' +
-        (sum.lbPoints === 100
-          ? '<div class="ibt-rstat is-highlight"><strong>+100 điểm</strong><span>Bảng xếp hạng, lần đầu nộp đề này</span></div>'
-          : sum.lbPoints === -1
-            ? '<div class="ibt-rstat"><strong>100 điểm</strong><span>Đăng nhập để nhận điểm bảng xếp hạng</span></div>'
-            : '<div class="ibt-rstat"><strong>Đã nhận</strong><span>Điểm bảng xếp hạng của đề này</span></div>') +
+        ((activeExam.exam_meta.lb)
+          ? (sum.lbPoints === -1
+            ? '<div class="ibt-rstat"><strong>' + sum.correct + ' điểm</strong><span>Đăng nhập để nhận điểm bảng xếp hạng</span></div>'
+            : '<div class="ibt-rstat is-highlight"><strong>+' + sum.lbPoints + ' điểm</strong><span>Bảng xếp hạng theo số câu đúng, chỉ cộng phần vượt kỷ lục của bài này</span></div>')
+          : (sum.lbPoints === 100
+            ? '<div class="ibt-rstat is-highlight"><strong>+100 điểm</strong><span>Bảng xếp hạng, lần đầu nộp đề này</span></div>'
+            : sum.lbPoints === -1
+              ? '<div class="ibt-rstat"><strong>100 điểm</strong><span>Đăng nhập để nhận điểm bảng xếp hạng</span></div>'
+              : '<div class="ibt-rstat"><strong>Đã nhận</strong><span>Điểm bảng xếp hạng của đề này</span></div>')) +
       '</div>' +
       filterBar +
     '</section>';
@@ -1356,8 +1360,11 @@
       html += '<div class="ibt-empty-filter">Không có câu hỏi nào khớp bộ lọc hiện tại.</div>';
     }
 
-    if (!isReview && isSectionActive(activeExam, 'writing')) {
-      html += '<div class="ibt-sec-foot"><button type="button" class="ibt-btn-primary" data-ibt-sec="writing">进入写作部分（第33-38题）→</button></div>';
+    if (!isReview) {
+      var nextSec = nextSectionAfter('reading');
+      if (nextSec) {
+        html += '<div class="ibt-sec-foot"><button type="button" class="ibt-btn-primary" data-ibt-sec="' + esc(nextSec.id) + '">进入下一部分（第' + nextSec.question_range[0] + '-' + nextSec.question_range[1] + '题）→</button></div>';
+      }
     }
     return html;
   }
@@ -1606,15 +1613,22 @@
     state.submittedAt = Date.now();
     state.reviewFilter = 'all';
     state.activeSection = (getOverview(activeExam)[0] || {}).id || 'reading';
-    /* Điểm bảng xếp hạng: nộp lần đầu mỗi đề cộng cố định 100 điểm,
-       làm lại cùng đề không cộng nữa, đề khác cộng riêng theo mã đề. */
-    var lbActivityId = 'exam:' + activeExam.exam_meta.id;
+    /* Điểm bảng xếp hạng: đề thi mô phỏng nộp lần đầu mỗi đề cộng cố định
+       100 điểm. Sách bài tập (meta.lb) cộng theo số câu trắc nghiệm đúng,
+       kỷ lục cao nhất của bài đó, như sách bài tập HSK1. */
+    var lbCfg = activeExam.exam_meta.lb || null;
+    var lbActivityId = lbCfg ? lbCfg.activity_id : ('exam:' + activeExam.exam_meta.id);
     var lbPoints = 0;
     if (window.LB && typeof window.LB.award === 'function' && window.LB.profile && window.LB.profile()) {
-      var lbAlready = typeof window.LB.onceAwarded === 'function' && window.LB.onceAwarded(lbActivityId);
-      if (!lbAlready) {
-        window.LB.award('exam', lbActivityId, 100, 100);
-        lbPoints = 100;
+      if (lbCfg) {
+        window.LB.award(lbCfg.type || 'workbook', lbActivityId, correct, autoQs.length);
+        lbPoints = correct;
+      } else {
+        var lbAlready = typeof window.LB.onceAwarded === 'function' && window.LB.onceAwarded(lbActivityId);
+        if (!lbAlready) {
+          window.LB.award('exam', lbActivityId, 100, 100);
+          lbPoints = 100;
+        }
       }
     } else {
       lbPoints = -1;
