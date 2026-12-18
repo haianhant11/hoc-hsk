@@ -333,7 +333,7 @@
         rootEl.hidden = false;
         rootEl.innerHTML = '<div class="ibt-loading">Đang tải đề thi…</div>';
       }
-      fetch(found.file + '?v=20261218d')
+      fetch(found.file + '?v=20261218e')
         .then(function (r) {
           if (!r.ok) throw new Error('HTTP ' + r.status);
           return r.json();
@@ -354,7 +354,7 @@
 
   function ensureManifest(cb) {
     if (manifest) { cb(manifest); return; }
-    fetch(MANIFEST_URL + '?v=20261218d')
+    fetch(MANIFEST_URL + '?v=20261218e')
       .then(function (r) { return r.json(); })
       .then(function (j) { manifest = j; cb(manifest); })
       .catch(function () { cb(null); });
@@ -416,6 +416,7 @@
             '<div>' +
               '<h1>' + esc(course.title_vi) + '</h1>' +
               '<p class="ibt-list-sub">' + esc(course.subtitle_vi) + '</p>' +
+              '<p class="ibt-list-ibt-line">Giao diện mô phỏng phòng thi máy tính HSK iBT thật.</p>' +
             '</div>' +
             '<span class="ibt-pill is-ready">Đã mở ' + activeCnt + '/' + totalCnt + ' đề</span>' +
           '</div>' +

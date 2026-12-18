@@ -419,3 +419,5 @@ body.exam-focus-mode .exam-wrap{max-width:none;padding:0}
 
 .ibt-shell.is-taking .ibt-opts{grid-template-columns:1fr}
 .ibt-shell.is-taking .ibt-sec-banner{border-left-color:#1B4F9C}
+
+.ibt-list-ibt-line{margin:6px 0 0;font-size:1.12rem;font-weight:800;color:#143D7A;line-height:1.45}
