@@ -831,9 +831,8 @@
       bar.style.width = Math.min(100, (listenAudioEl.currentTime / listenAudioEl.duration) * 100) + '%';
     }
   }
-  function onListenTimeUpdate() {
-    updateListenProgress();
-    if (!state || state.phase !== 'taking' || state.activeSection !== 'listening' || !listenAudioEl) return;
+  function currentListenTarget() {
+    if (!listenAudioEl) return null;
     var t = listenAudioEl.currentTime;
     var target = null;
     listeningQuestions().forEach(function (q) {
@@ -841,6 +840,20 @@
         if (!target || q.audio_start_sec > target.audio_start_sec) target = q;
       }
     });
+    return target;
+  }
+  function syncListenFollow() {
+    // Thí sinh tự nhảy câu: nhảy đúng câu băng đang phát thì bám lại để tự
+    // chuyển tiếp kể cả qua cụm; nhảy câu khác thì thôi bám, màn hình ở yên.
+    if (!state || state.activeSection !== 'listening') return;
+    var target = currentListenTarget();
+    if (!target) { listenAutoQ = null; return; }
+    listenAutoQ = (state.currentQ === target.number) ? target.number : -1;
+  }
+  function onListenTimeUpdate() {
+    updateListenProgress();
+    if (!state || state.phase !== 'taking' || state.activeSection !== 'listening' || !listenAudioEl) return;
+    var target = currentListenTarget();
     if (!target || !state.currentQ) return;
     if (target.number === state.currentQ) { listenAutoQ = target.number; return; }
     // Chỉ tự chuyển câu khi thí sinh đang bám theo băng. Nếu thí sinh tự ấn
@@ -1476,6 +1489,7 @@
         var nextIdx = e.target.id === 'ibtPrevBtn' ? idxNav - 1 : idxNav + 1;
         if (nextIdx >= 0 && nextIdx < qsNav.length) {
           state.currentQ = qsNav[nextIdx];
+          syncListenFollow();
           saveCurrent();
           renderRoomScreen();
         }
@@ -1565,6 +1579,7 @@
         if (state.phase === 'taking') {
           if (jSec && jSec !== state.activeSection) return;
           state.currentQ = jNum;
+          syncListenFollow();
           saveCurrent();
           renderRoomScreen();
           return;

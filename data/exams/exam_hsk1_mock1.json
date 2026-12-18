@@ -229,7 +229,7 @@
         "Bài 7"
        ],
        "audio_start_sec": 76.1,
-       "audio_end_sec": 143.1
+       "audio_end_sec": 91.1
       }
      ],
      "instruction_py": "Dì 1-5 tí: tīng cíyǔ, xuǎn túpiàn."
@@ -277,7 +277,7 @@
        "source_lessons": [
         "Bài 5"
        ],
-       "audio_start_sec": 143.1,
+       "audio_start_sec": 91.1,
        "audio_end_sec": 163.1
       },
       {
@@ -407,7 +407,7 @@
         "Bài 8"
        ],
        "audio_start_sec": 233.9,
-       "audio_end_sec": 313.1
+       "audio_end_sec": 258.1
       }
      ],
      "instruction_py": "Dì 6-10 tí: tīng wènjù, xuǎn huídá."
@@ -472,7 +472,7 @@
         "Bài 6",
         "Bài 7"
        ],
-       "audio_start_sec": 313.1,
+       "audio_start_sec": 258.1,
        "audio_end_sec": 331.1
       },
       {
@@ -662,7 +662,7 @@
         "Bài 7"
        ],
        "audio_start_sec": 394.1,
-       "audio_end_sec": 490.1
+       "audio_end_sec": 428.1
       }
      ],
      "instruction_py": "Dì 11-15 tí: tīng duìhuà, xuǎn túpiàn."
@@ -710,7 +710,7 @@
        "source_lessons": [
         "Bài 6"
        ],
-       "audio_start_sec": 490.1,
+       "audio_start_sec": 428.1,
        "audio_end_sec": 533.1,
        "question_py": "Tā de shǒujīhào shì duōshao?"
       },
