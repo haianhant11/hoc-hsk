@@ -16,7 +16,8 @@
   var timerHandle = 0;
   var listenAudioEl = null;
   var listenAudioExamId = null;
-  var listenAutoQ = null; // Câu băng đang phát mà màn hình đang bám theo; thí sinh tự nhảy câu khác thì thôi bám
+  var listenAutoQ = null;
+  var lastSavedListenT = 0; // Câu băng đang phát mà màn hình đang bám theo; thí sinh tự nhảy câu khác thì thôi bám
 
   var rootEl = null;
   var hubEl = null;
@@ -198,6 +199,10 @@
   }
   function saveCurrent() {
     if (!activeExam || !state) return;
+    if (listenAudioEl && listenAudioExamId === activeExam.exam_meta.id && state.phase === 'taking' && state.activeSection === 'listening') {
+      if (listenAudioEl.currentTime > 0) state.listenTime = Math.max(state.listenTime || 0, listenAudioEl.currentTime);
+      if (listenAudioEl.ended) state.listenEnded = true;
+    }
     try {
       localStorage.setItem(STORE_PREFIX + activeExam.exam_meta.id, JSON.stringify({
         phase: state.phase,
@@ -208,6 +213,8 @@
         locked: state.locked || {},
         remaining: state.remaining,
         elapsedSec: state.elapsedSec,
+        listenTime: state.listenTime || 0,
+        listenEnded: !!state.listenEnded,
         submittedAt: state.submittedAt || null,
         summary: state.summary || null,
         updatedAt: Date.now()
@@ -433,10 +440,12 @@
 
   function showHubView() {
     stopTimer();
+    if (state && state.phase === 'taking') saveCurrent();
     activeCourseId = null;
     activeExam = null;
     activeExamMeta = null;
     state = null;
+    resetListeningAudio();
     document.body.classList.remove('exam-focus-mode');
     if (hubEl) hubEl.hidden = false;
     if (rootEl) { rootEl.hidden = true; rootEl.innerHTML = ''; }
@@ -445,9 +454,11 @@
 
   function openCourseList(courseId, pushUrl) {
     stopTimer();
+    if (state && state.phase === 'taking') saveCurrent();
     activeExam = null;
     activeExamMeta = null;
     state = null;
+    resetListeningAudio();
     activeCourseId = courseId;
     document.body.classList.add('exam-focus-mode');
     if (pushUrl) setQuery({ course: courseId }, false);
@@ -605,6 +616,8 @@
         locked: saved.locked || {},
         remaining: Object.assign(freshRemaining(exam), saved.remaining || {}),
         elapsedSec: saved.elapsedSec || 0,
+        listenTime: typeof saved.listenTime === 'number' ? saved.listenTime : 0,
+        listenEnded: !!saved.listenEnded,
         submittedAt: saved.submittedAt || null,
         summary: saved.summary || null,
         paused: false,
@@ -622,6 +635,8 @@
         flags: {},
         remaining: freshRemaining(exam),
         elapsedSec: 0,
+        listenTime: 0,
+        listenEnded: false,
         submittedAt: null,
         summary: null,
         paused: false,
@@ -662,6 +677,8 @@
       flags: {},
       remaining: freshRemaining(activeExam),
       elapsedSec: 0,
+      listenTime: 0,
+      listenEnded: false,
       submittedAt: null,
       summary: null,
       paused: false,
@@ -948,6 +965,11 @@
         }
       });
       listenAudioEl.addEventListener('ended', function () {
+        if (state && state.phase === 'taking' && state.activeSection === 'listening') {
+          state.listenEnded = true;
+          if (listenAudioEl && listenAudioEl.duration) state.listenTime = listenAudioEl.duration;
+          saveCurrent();
+        }
         var lbl = $('#ibtListenState');
         if (lbl) lbl.textContent = '听力录音播放完毕，请在本部分剩余时间内检查答案。';
       });
@@ -957,12 +979,36 @@
     listenAudioEl.className = 'ibt-listen-audio-el';
     slot.appendChild(listenAudioEl);
     updateListenProgress();
-    if (!isReview && state.phase === 'taking' && state.activeSection === 'listening' && !listenAudioEl.ended) {
-      var pr = listenAudioEl.play();
-      if (pr && pr.catch) pr.catch(function () {
-        var lbl = $('#ibtListenState');
-        if (lbl) lbl.textContent = '录音即将播放，请点击页面开始播放。';
-      });
+    if (!isReview && state.phase === 'taking' && state.activeSection === 'listening') {
+      if (state.listenEnded || listenAudioEl.ended) {
+        var lblDone = $('#ibtListenState');
+        if (lblDone) lblDone.textContent = '听力录音播放完毕，请在本部分剩余时间内检查答案。';
+        var barDone = $('#ibtListenBarFill');
+        if (barDone) barDone.style.width = '100%';
+      } else {
+        var resumeT = (typeof state.listenTime === 'number' && state.listenTime > 0.5) ? state.listenTime : 0;
+        var doPlay = function () {
+          if (!listenAudioEl || !state || state.phase !== 'taking' || state.activeSection !== 'listening') return;
+          if (resumeT > 0.5 && listenAudioEl.currentTime < resumeT - 0.5) {
+            try {
+              var cap = listenAudioEl.duration ? Math.max(0, listenAudioEl.duration - 0.2) : resumeT;
+              listenAudioEl.currentTime = Math.min(resumeT, cap);
+            } catch (e) {}
+            updateListenProgress();
+          }
+          var pr = listenAudioEl.play();
+          if (pr && pr.catch) pr.catch(function () {
+            var lbl = $('#ibtListenState');
+            if (lbl) lbl.textContent = '录音即将播放，请点击页面开始播放。';
+          });
+        };
+        if (resumeT > 0.5 && listenAudioEl.readyState < 1) {
+          listenAudioEl.addEventListener('loadedmetadata', doPlay, { once: true });
+          try { listenAudioEl.load(); } catch (e) {}
+        } else {
+          doPlay();
+        }
+      }
     }
   }
   function updateListenProgress() {
@@ -993,6 +1039,13 @@
   function onListenTimeUpdate() {
     updateListenProgress();
     if (!state || state.phase !== 'taking' || state.activeSection !== 'listening' || !listenAudioEl) return;
+    if (listenAudioEl.currentTime > 0) {
+      state.listenTime = Math.max(state.listenTime || 0, listenAudioEl.currentTime);
+      if (Math.abs(state.listenTime - lastSavedListenT) >= 3) {
+        lastSavedListenT = state.listenTime;
+        saveCurrent();
+      }
+    }
     var target = currentListenTarget();
     if (!target || !state.currentQ) return;
     if (target.number === state.currentQ) { listenAutoQ = target.number; return; }
