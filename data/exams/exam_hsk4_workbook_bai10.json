@@ -1,0 +1,784 @@
+{
+  "exam_meta": {
+    "id": "hsk4-workbook-bai-10",
+    "title": "HSK（四级）3.0 课后综合练习 · 第十课《南方人不懂北方的冷》",
+    "title_vi": "Sách bài tập HSK4 Thượng · Bài 10《南方人不懂北方的冷》",
+    "hsk_version": "3.0",
+    "level": 4,
+    "scope": "HSK 1–3 + HSK 4 Thượng Bài 1–10 (trọng tâm 43 từ mới & 4 điểm ngữ pháp Bài 10)",
+    "scope_zh": "第十课",
+    "level_zh": "四级",
+    "total_questions": 28,
+    "active_questions": 28,
+    "pending_questions": 0,
+    "total_duration_minutes": 35,
+    "active_duration_minutes": 35.9,
+    "section_order": "as_listed",
+    "section_order_note": "Thứ tự làm bài theo đề: Nghe, Đọc, Viết. Phần Nghe phát một lần, mỗi câu có khoảng lặng đọc đề sẵn trong băng.",
+    "section_order_note_zh": "考试顺序：听力、阅读、写作。听力录音只播放一次，不能倒回。",
+    "lb": {
+      "type": "workbook",
+      "activity_id": "workbook:hsk4-thuong:10"
+    },
+    "sections_overview": [
+      {
+        "id": "listening",
+        "order": 1,
+        "name_zh": "一、听力",
+        "name_vi": "Phần I: Nghe hiểu",
+        "question_range": [
+          1,
+          12
+        ],
+        "question_count": 12,
+        "duration_minutes": 10.9,
+        "status": "active"
+      },
+      {
+        "id": "reading",
+        "order": 2,
+        "name_zh": "二、阅读",
+        "name_vi": "Phần II: Đọc hiểu",
+        "question_range": [
+          13,
+          25
+        ],
+        "question_count": 13,
+        "duration_minutes": 13,
+        "status": "active"
+      },
+      {
+        "id": "writing",
+        "order": 3,
+        "name_zh": "三、写作",
+        "name_vi": "Phần III: Viết",
+        "question_range": [
+          26,
+          28
+        ],
+        "question_count": 3,
+        "duration_minutes": 12,
+        "status": "active"
+      }
+    ]
+  },
+  "sections": {
+    "listening": {
+      "id": "listening",
+      "title_zh": "一、听力",
+      "title_vi": "Phần I: Nghe hiểu (12 câu)",
+      "question_range": [
+        1,
+        12
+      ],
+      "duration_minutes": 10.9,
+      "status": "active",
+      "audio_url": "/audio/hsk4-workbook-bai-10/hsk4_thuong_bai10_listening.mp3",
+      "audio_duration_seconds": 654.1,
+      "parts": [
+        {
+          "part_number": "1",
+          "title_zh": "第一部分",
+          "question_range": [
+            1,
+            6
+          ],
+          "instruction_zh": "第1-6题：请听对话，选出与对话内容一致的答案。",
+          "instruction_vi": "Câu 1 đến 6: Nghe hội thoại, chọn đáp án đúng với nội dung hội thoại.",
+          "questions": [
+            {
+              "number": 1,
+              "audio_start_sec": 23.1,
+              "audio_end_sec": 59.08,
+              "transcript": "男：明天去哈尔滨出差，我只带了一件薄衣服，应该没问题吧？\n女：零下二十摄氏度的气温，你穿那么薄，不怕冻坏呀？说什么也得换件厚衣服！\n问：女的的意思是什么？",
+              "question_zh": "女的的意思是什么？",
+              "options": {
+                "A": "男的穿薄衣服去出差没问题",
+                "B": "哈尔滨最近的气温不太低",
+                "C": "男的这次不用去哈尔滨出差",
+                "D": "天气太冷，男的一定要换厚衣服"
+              },
+              "answer": "D",
+              "explanation_vi": "[Bẫy phản vấn + khẩu ngữ 说什么也得] Nữ hỏi ngược '不怕冻坏呀？' để phản đối việc mặc áo mỏng và nhấn mạnh dù thế nào cũng phải đổi áo dày → D.",
+              "source_lessons": [
+                "B10"
+              ]
+            },
+            {
+              "number": 2,
+              "audio_start_sec": 59.08,
+              "audio_end_sec": 103.34,
+              "transcript": "女：以前我总觉得广州冬天太热，一直没想去，后来听说那里气候暖和舒服，四季都有鲜花，今年寒假我怎么着也得去看看！\n男：就是呢，我去年去过一次，花市里有各种植物，特别值得逛。\n问：关于女的，可以知道什么？",
+              "question_zh": "关于女的，可以知道什么？",
+              "options": {
+                "A": "她去年寒假已经去过广州了",
+                "B": "她改变想法，决定今年寒假去广州",
+                "C": "她觉得广州冬天太热，不想去旅游",
+                "D": "她对鲜花和植物一点儿都不感兴趣"
+              },
+              "answer": "B",
+              "explanation_vi": "[Bẫy đảo ngược suy nghĩ cũ – mới] Trước kia Nữ từng không muốn đi (bẫy C), nhưng nay đã đổi ý ('怎么着也得去看看'); người đi năm ngoái là Nam (bẫy A) → B.",
+              "source_lessons": [
+                "B10"
+              ]
+            },
+            {
+              "number": 3,
+              "audio_start_sec": 103.34,
+              "audio_end_sec": 140.49,
+              "transcript": "男：刚看了天气预报，今天最低气温降到了零下十五度，比昨天还低了六度。\n女：怪不得冷得我受不了，刚出门五分钟手都冻红了！\n问：昨天的最低气温是多少度？",
+              "question_zh": "昨天的最低气温是多少度？",
+              "options": {
+                "A": "零下九度",
+                "B": "零下十五度",
+                "C": "零下六度",
+                "D": "零下二十一度"
+              },
+              "answer": "A",
+              "explanation_vi": "[Bẫy tính toán con số] Hôm nay là -15 độ, thấp hơn hôm qua 6 độ → hôm qua ấm hơn 6 độ: -15 + 6 = -9 độ (零下九度) → A.",
+              "source_lessons": [
+                "B10"
+              ]
+            },
+            {
+              "number": 4,
+              "audio_start_sec": 140.49,
+              "audio_end_sec": 184.89,
+              "transcript": "女：小伙子，听说你寒假打算去哈尔滨看雪？\n男：不是我，是我表弟想去哈尔滨，我打算回广州的家过年。\n女：广州那时候挺暖和的吧？我前年去过一次，印象特别好。\n男：是呀，那里冬天很舒服，欢迎你寒假再次去玩儿。\n问：今年寒假男的打算去哪儿？",
+              "question_zh": "今年寒假男的打算去哪儿？",
+              "options": {
+                "A": "去哈尔滨看雪",
+                "B": "和表弟一起去北方出差",
+                "C": "回广州的家过年",
+                "D": "留在学校复习汉语"
+              },
+              "answer": "C",
+              "explanation_vi": "[Bẫy ghép chéo nhân vật] Đi Cáp Nhĩ Tân ngắm tuyết là kế hoạch của em họ ('表弟', bẫy A); bản thân Nam về quê Quảng Châu ăn Tết → C.",
+              "source_lessons": [
+                "B10"
+              ]
+            },
+            {
+              "number": 5,
+              "audio_start_sec": 184.89,
+              "audio_end_sec": 233.91,
+              "transcript": "男：刚才那位老爷爷跟我说了半天，我一句也没听懂，是不是我普通话学得太差了？\n女：你误会了，不是你普通话的问题，他刚才一直在讲当地的方言呢。\n男：原来是这样！怪不得听起来和普通话差别较大。\n女：没错，不过他也会说普通话，下次你客气地提醒他一下就行了。\n问：男的为什么没听懂老爷爷的话？",
+              "question_zh": "男的为什么没听懂老爷爷的话？",
+              "options": {
+                "A": "男的普通话说得太差了",
+                "B": "老爷爷刚才一直在使用方言",
+                "C": "老爷爷一点儿也不会说普通话",
+                "D": "周围声音太大，男的没听清楚"
+              },
+              "answer": "B",
+              "explanation_vi": "[Bẫy hiểu lầm nguyên nhân] Nam tưởng tiếng phổ thông mình kém (bẫy A), nhưng Nữ giải thích ông cụ đang nói tiếng địa phương (方言) và thực ra vẫn biết tiếng phổ thông (loại C) → B.",
+              "source_lessons": [
+                "B10"
+              ]
+            },
+            {
+              "number": 6,
+              "audio_start_sec": 233.91,
+              "audio_end_sec": 283.55,
+              "transcript": "女：你最近怎么不开车上班了？是不是车坏了？\n男：没有，车好好的。我家离公司只有两公里，骑自行车既能锻炼身体又环保，早高峰还能节约时间呢。\n女：真不错！我们小区最近也在开展绿色出行和垃圾分类活动。\n男：是呀，保护环境就得从日常小事做起。\n问：男的最近为什么改骑自行车上班？",
+              "question_zh": "男的最近为什么改骑自行车上班？",
+              "options": {
+                "A": "他的汽车坏了，正在修理",
+                "B": "他家离公司太远，开车不方便",
+                "C": "公司要求大家必须骑自行车",
+                "D": "距离很近，骑车既锻炼身体又环保省时"
+              },
+              "answer": "D",
+              "explanation_vi": "[Bẫy phủ định suy đoán + tổng hợp lý do] Xe không hỏng (loại A), nhà chỉ cách 2 km (loại B); Nam đạp xe vì gần, vừa rèn sức khỏe, thân thiện môi trường lại tiết kiệm thời gian → D.",
+              "source_lessons": [
+                "B10"
+              ]
+            }
+          ]
+        },
+        {
+          "part_number": "2",
+          "title_zh": "第二部分",
+          "question_range": [
+            7,
+            12
+          ],
+          "instruction_zh": "第7-12题：请听短文，选出与短文内容一致的答案。",
+          "instruction_vi": "Câu 7 đến 12: Nghe đoạn văn ngắn, chọn đáp án đúng.",
+          "questions": [
+            {
+              "number": 7,
+              "audio_start_sec": 295.34,
+              "audio_end_sec": 360.75,
+              "transcript": "以前我总以为，家里的水、电和粮食有的是，平时用多用少没关系。直到上周参加了一次环保讲座，我才知道很多地方的资源其实非常紧张。现在我改变了过去的习惯：离开房间一定随手关灯，洗完菜的水留着浇植物，吃饭时也坚持把菜吃光，拒绝浪费。虽然都是日常小事，但只要每个人坚持做下去，就能为保护环境出一份力。第七题，这段话主要想告诉我们什么？",
+              "question_zh": "这段话主要想告诉我们什么？",
+              "options": {
+                "A": "节约资源、拒绝浪费要从日常小事做起",
+                "B": "家里的水和电有的是，不用太在意",
+                "C": "种植物每天都需要使用很多自来水",
+                "D": "每个人每周都应该去听环保讲座"
+              },
+              "answer": "A",
+              "explanation_vi": "[Bẫy quan niệm cũ vs ý chính] B lặp nguyên cụm '有的是' nhưng là suy nghĩ sai trước đây của người nói; thông điệp chính là tiết kiệm tài nguyên và chống lãng phí từ việc nhỏ hằng ngày → A.",
+              "source_lessons": [
+                "B10"
+              ]
+            },
+            {
+              "number": 8,
+              "audio_start_sec": 360.75,
+              "audio_end_sec": 426.26,
+              "transcript": "去年冬天我第一次从南方去哈尔滨旅游，出发前朋友多次提醒我，那边气温常常低于零下二十摄氏度，说什么也得带最厚的羽绒服。可我平时在南方不怕冷，就没把他的话放在心上，只带了两件普通薄衣服。结果刚走出机场，冷风一吹我几乎冻坏了，只能立刻打车去商场现买厚衣服。现在想起来，我真后悔当时没听朋友的建议。第八题，说话人为什么觉得后悔？",
+              "question_zh": "说话人为什么觉得后悔？",
+              "options": {
+                "A": "朋友出发前没有提醒他当地的天气",
+                "B": "哈尔滨商场的厚衣服都已经卖光了",
+                "C": "出发前没听朋友劝告，衣服带少了",
+                "D": "冬天去哈尔滨旅游的机票太贵了"
+              },
+              "answer": "C",
+              "explanation_vi": "[Bẫy đảo ngược sự thật + tâm lý hối hận] Bạn đã nhắc nhiều lần (loại A), trung tâm thương mại vẫn mua được áo (loại B); người nói hối hận vì chủ quan không nghe lời khuyên nên mang thiếu áo dày → C.",
+              "source_lessons": [
+                "B10"
+              ]
+            },
+            {
+              "number": 9,
+              "audio_start_sec": 426.26,
+              "audio_end_sec": 526.46,
+              "transcript": "请听下面一段话，回答第九到十题。广州和哈尔滨是中国两座非常有名的城市，它们之间的距离有三千多公里，气候差别也很大。广州在南方，冬天比较暖和，四季都能看到各种鲜花和植物；而哈尔滨在北方，冬天又长又冷，气温常常低于零下十摄氏度，不过那里冬天会举办各种精彩的冰雪活动，每年都吸引很多游客。此外，两地的方言也不一样。哈尔滨方言和普通话听起来比较像，而广州方言和普通话差别较大。如果两地的人交流时都只使用自己的方言，不仅沟通困难，还容易引起误会。因此，为了方便全国不同地方的人们顺利交流，大家从小都要学好普通话。第九题，关于广州和哈尔滨，下面哪个是对的？第十题，根据这段话，人们为什么要学好普通话？",
+              "question_zh": "关于广州和哈尔滨，下面哪个是对的？第十题，根据这段话，人们为什么要学好普通话？",
+              "options": {
+                "A": "两座城市之间的距离只有三百公里",
+                "B": "广州方言和普通话听起来非常像",
+                "C": "哈尔滨冬天很暖和，四季开满鲜花",
+                "D": "两地的气候和方言都有明显差别"
+              },
+              "answer": "D",
+              "explanation_vi": "[Bẫy tráo đổi đặc điểm hai thành phố] A sai con số (hơn 3000 km), B và C tráo ngược đặc điểm Quảng Châu ↔ Cáp Nhĩ Tân → D.",
+              "source_lessons": [
+                "B10"
+              ]
+            },
+            {
+              "number": 10,
+              "audio_start_sec": 526.46,
+              "audio_end_sec": 538.46,
+              "transcript": "（同一段材料）问：根据这段话，人们为什么要学好普通话？",
+              "question_zh": "根据这段话，人们为什么要学好普通话？",
+              "options": {
+                "A": "方便不同地区的人顺利沟通，减少误会",
+                "B": "因为现在很多地方已经没有方言了",
+                "C": "为了去哈尔滨参加冬天的冰雪活动",
+                "D": "因为广州人听不懂自己的方言"
+              },
+              "answer": "A",
+              "explanation_vi": "[Bẫy suy luận mục đích] Cuối đoạn nêu rõ học tiếng phổ thông để người khắp cả nước giao tiếp thuận lợi, tránh gây hiểu lầm khi chỉ dùng phương ngữ → A.",
+              "source_lessons": [
+                "B10"
+              ]
+            },
+            {
+              "number": 11,
+              "audio_start_sec": 538.46,
+              "audio_end_sec": 631.93,
+              "transcript": "请听下面一段话，回答第十一到十二题。亲爱的同学们，大家好！今年的世界环境日快到了，学校决定再次开展“绿色生活”环保活动，希望每位同学都能积极参加。第一，建议大家绿色出行：如果距离比较短，可以走路或者骑自行车；如果路程较长，尽量乘坐公交车或地铁。第二，要拒绝浪费、节约资源，平时做到人走灯关，在食堂打饭时吃多少打多少，尽量把盘子里的饭菜吃光。第三，希望大家认真学习垃圾分类的知识，把不同的垃圾放进对应的垃圾箱。保护环境不是一两天的事，让我们一起努力，把绿色生活变成日常习惯吧！第十一题，这段话最可能是在什么场合说的？第十二题，关于绿色出行，说话人是怎么建议的？",
+              "question_zh": "这段话最可能是在什么场合说的？第十二题，关于绿色出行，说话人是怎么建议的？",
+              "options": {
+                "A": "在超市里向买东西的人介绍新产品",
+                "B": "在学校里向学生发出环保倡议",
+                "C": "在饭馆里提醒客人不要点太多菜",
+                "D": "在公交车上提醒乘客注意安全"
+              },
+              "answer": "B",
+              "explanation_vi": "[Bẫy suy luận bối cảnh] Các manh mối '亲爱的同学们', '学校决定再次开展', '在食堂打饭' cho thấy đây là lời kêu gọi bảo vệ môi trường trong trường học → B.",
+              "source_lessons": [
+                "B10"
+              ]
+            },
+            {
+              "number": 12,
+              "audio_start_sec": 631.93,
+              "audio_end_sec": 643.93,
+              "transcript": "（同一段材料）问：关于绿色出行，说话人是怎么建议的？",
+              "question_zh": "关于绿色出行，说话人是怎么建议的？",
+              "options": {
+                "A": "不管路程远近，出门都必须走路",
+                "B": "为了节约时间，尽量自己开车出门",
+                "C": "按距离远近选择走路、骑车或公交地铁",
+                "D": "周末尽量待在宿舍里不要出门"
+              },
+              "answer": "C",
+              "explanation_vi": "[Bẫy điều kiện phân nhánh] A cực đoan hóa ('不管路程远近都必须走路'), trong khi bài khuyên tùy quãng đường ngắn (đi bộ/đạp xe) hay dài (xe buýt/tàu điện ngầm) → C.",
+              "source_lessons": [
+                "B10"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "reading": {
+      "id": "reading",
+      "title_zh": "二、阅读",
+      "title_vi": "Phần II: Đọc hiểu (13 câu · 13 phút)",
+      "question_range": [
+        13,
+        25
+      ],
+      "duration_minutes": 13,
+      "parts": [
+        {
+          "part_number": "1",
+          "title_zh": "第一部分",
+          "instruction_zh": "第13-17题：选词填空。",
+          "instruction_vi": "Câu 13 đến 17: Chọn từ thích hợp điền vào chỗ trống.",
+          "groups": [
+            {
+              "group_id": "wb10-reading-p1",
+              "question_range": [
+                13,
+                17
+              ],
+              "instruction_zh": "第13-17题：选词填空。",
+              "word_bank": [
+                {
+                  "key": "A",
+                  "word": "差别"
+                },
+                {
+                  "key": "B",
+                  "word": "节约"
+                },
+                {
+                  "key": "C",
+                  "word": "后悔"
+                },
+                {
+                  "key": "D",
+                  "word": "举办"
+                },
+                {
+                  "key": "E",
+                  "word": "引起"
+                },
+                {
+                  "key": "F",
+                  "word": "此外"
+                }
+              ],
+              "example": {
+                "prompt": "例如：南方和北方冬天的气温有很大（ A ）。",
+                "answer": "A"
+              },
+              "questions": [
+                {
+                  "number": 13,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "听不懂当地的方言，有时候会（   ）不少误会。",
+                  "answer": "E",
+                  "source_lessons": [
+                    "B10"
+                  ],
+                  "explanation_vi": "引起误会 = gây ra hiểu lầm (引起) → E."
+                },
+                {
+                  "number": 14,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "我们学校下周将在学校里（   ）一场环保主题的足球比赛。",
+                  "answer": "D",
+                  "source_lessons": [
+                    "B10"
+                  ],
+                  "explanation_vi": "举办比赛 = tổ chức giải đấu (举办) → D."
+                },
+                {
+                  "number": 15,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "我真（   ）出门前没看天气预报，连雨伞和厚衣服都没带。",
+                  "answer": "C",
+                  "source_lessons": [
+                    "B10"
+                  ],
+                  "explanation_vi": "真后悔没看天气预报 = thật hối hận vì đã không xem dự báo thời tiết (后悔) → C."
+                },
+                {
+                  "number": 16,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "为了（   ）水电资源，每次离开教室我们都会记得关灯关水。",
+                  "answer": "B",
+                  "source_lessons": [
+                    "B10"
+                  ],
+                  "explanation_vi": "节约资源 = tiết kiệm tài nguyên (节约) → B."
+                },
+                {
+                  "number": 17,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "这座城市不仅交通方便，（   ），这里的气候也十分舒服。",
+                  "answer": "F",
+                  "source_lessons": [
+                    "B10"
+                  ],
+                  "explanation_vi": "此外 = ngoài ra, dùng nối ý bổ sung sau 不仅… → F."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "part_number": "2",
+          "title_zh": "第二部分",
+          "instruction_zh": "第18-22题：请选出正确答案。",
+          "instruction_vi": "Câu 18 đến 22: Đọc đoạn văn và chọn đáp án đúng.",
+          "groups": [
+            {
+              "group_id": "wb10-reading-p2-single",
+              "question_range": [
+                18,
+                20
+              ],
+              "instruction_zh": "第18-20题：请选出正确答案。",
+              "questions": [
+                {
+                  "number": 18,
+                  "type": "single_passage_mcq",
+                  "passage": "很多南方人第一次冬天去北方旅游，总以为那里到处都冷得让人受不了。其实，北方室外气温虽然常常低于零下十度，但房间里的温度一般都在二十摄氏度以上，进屋以后甚至可以只穿一件薄衣服。而不少南方城市冬天室外温度不算太低，房间里却和外面一样冷，所以不少北方朋友到了南方反而觉得更冷。",
+                  "question": "根据这段话，关于南北方冬天的说法，哪个是正确的？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "北方冬天不管室内还是室外都非常冷"
+                    },
+                    {
+                      "key": "B",
+                      "text": "北方室外气温很低，但室内通常比较暖和"
+                    },
+                    {
+                      "key": "C",
+                      "text": "南方冬天的房间里温度一般高于二十度"
+                    },
+                    {
+                      "key": "D",
+                      "text": "南方人到了北方以后一定会觉得很暖和"
+                    }
+                  ],
+                  "answer": "B",
+                  "source_lessons": [
+                    "B10"
+                  ],
+                  "explanation_vi": "[Bẫy đối lập trong nhà – ngoài trời] A sai vì trong nhà miền Bắc >20°C; C gán nhiệt độ trong nhà miền Bắc cho miền Nam; D dùng từ tuyệt đối '肯定' → B."
+                },
+                {
+                  "number": 19,
+                  "type": "single_passage_mcq",
+                  "passage": "小伙子小吴刚到广州工作时，因为一句当地话也听不懂，心里特别紧张，生怕使用普通话交流会引起误会。没想到住了半个月以后他发现，大街小巷的年轻人基本都会说普通话，而且热情的邻居有的是。现在他不仅适应了当地的日常生活，周末还跟着邻居学了几句简单的方言呢。",
+                  "question": "在广州生活了一段时间后，小吴有什么发现？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "广州的年轻人都听不懂普通话"
+                    },
+                    {
+                      "key": "B",
+                      "text": "不学会广州方言就没办法在当地工作"
+                    },
+                    {
+                      "key": "C",
+                      "text": "他和邻居之间因为语言产生了很多误会"
+                    },
+                    {
+                      "key": "D",
+                      "text": "用普通话沟通很顺利，而且身边热心人很多"
+                    }
+                  ],
+                  "answer": "D",
+                  "source_lessons": [
+                    "B10"
+                  ],
+                  "explanation_vi": "[Bẫy hàm ý 有的是 + tâm lý trước/sau] '热情的邻居有的是' diễn đạt lại thành '身边热心人很多'; các câu A, B, C đều lặp lại nỗi lo ban đầu bị thực tế phủ nhận → D."
+                },
+                {
+                  "number": 20,
+                  "type": "single_passage_mcq",
+                  "passage": "有些人觉得垃圾分类太麻烦，分不分类差别不大。其实，这种想法并不对。我们每天扔掉的纸箱、塑料瓶等垃圾，如果混在一起扔掉，既污染环境又浪费资源；而只要提前分好类，很多东西都能再次使用，变成有用的新产品。所以，做好垃圾分类是一件既简单又很重要的环保小事。",
+                  "question": "根据这段话，做好垃圾分类有什么帮助？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "能减少浪费，让很多垃圾再次得到利用"
+                    },
+                    {
+                      "key": "B",
+                      "text": "能让每个人每天少扔一半的垃圾"
+                    },
+                    {
+                      "key": "C",
+                      "text": "能省去清洁工打扫马路的工作"
+                    },
+                    {
+                      "key": "D",
+                      "text": "能让每个旧纸箱直接变成新衣服"
+                    }
+                  ],
+                  "answer": "A",
+                  "source_lessons": [
+                    "B10"
+                  ],
+                  "explanation_vi": "[Bẫy phản bác định kiến + suy luận chính xác] Đoạn văn bác bỏ ý nghĩ 'phân loại không khác biệt mấy' và nhấn mạnh phân loại giúp tái sử dụng (再次使用), giảm lãng phí tài nguyên → A."
+                }
+              ]
+            },
+            {
+              "group_id": "wb10-reading-p2-multi",
+              "question_range": [
+                21,
+                22
+              ],
+              "instruction_zh": "第21-22题：根据下面一段话回答问题。",
+              "passages": [
+                {
+                  "passage_id": "wb10-p2-21-22",
+                  "question_range": [
+                    21,
+                    22
+                  ],
+                  "passage": "以前，小伙子李明在生活中不太注意节约：夏天一进屋就把空调温度开得很低，出门不到两公里也要开车，吃饭时还常常剩菜。去年六月，小区再次开展“绿色生活”宣传活动，社区里负责活动的老师算了一笔账：如果每家每天节约一点儿水电、少开几次车，一年下来能省下惊人的资源。李明听完很受触动，决定从那天起改变自己的日常习惯。现在，他先看室外气温再决定开不开空调，近距离出门改骑自行车，在外面吃饭也坚持把菜吃光，家里还准备了分类垃圾箱。朋友们问他这样生活麻不麻烦，李明笑着说，不但一点儿不麻烦，反而让自己觉得更有责任感，他从来没后悔做出这个改变。",
+                  "source_lessons": [
+                    "B10"
+                  ],
+                  "questions": [
+                    {
+                      "number": 21,
+                      "type": "multi_passage_mcq",
+                      "question": "参加小区“绿色生活”活动以前，李明是什么样的？",
+                      "options": [
+                        {
+                          "key": "A",
+                          "text": "出门不到两公里就习惯骑自行车"
+                        },
+                        {
+                          "key": "B",
+                          "text": "每次在外面吃饭都能把菜吃光"
+                        },
+                        {
+                          "key": "C",
+                          "text": "不太注意节约，常有浪费水电和食物的习惯"
+                        },
+                        {
+                          "key": "D",
+                          "text": "已经把家里的垃圾分得非常清楚了"
+                        }
+                      ],
+                      "answer": "C",
+                      "source_lessons": [
+                        "B10"
+                      ],
+                      "explanation_vi": "[Bẫy mốc thời gian 以前 vs 现在] A, B, D đều là thói quen SAU KHI thay đổi ('现在'); trước khi tham gia hoạt động ('以前'), Lý Minh chưa chú ý tiết kiệm → C."
+                    },
+                    {
+                      "number": 22,
+                      "type": "multi_passage_mcq",
+                      "question": "李明的故事最想告诉我们什么？",
+                      "options": [
+                        {
+                          "key": "A",
+                          "text": "改变日常小习惯，就能慢慢过上环保生活"
+                        },
+                        {
+                          "key": "B",
+                          "text": "夏天绝对不能在家里开空调"
+                        },
+                        {
+                          "key": "C",
+                          "text": "只有小区开展活动时才需要节约资源"
+                        },
+                        {
+                          "key": "D",
+                          "text": "为了保护环境，大家以后都不要买汽车"
+                        }
+                      ],
+                      "answer": "A",
+                      "source_lessons": [
+                        "B10"
+                      ],
+                      "explanation_vi": "[Bẫy cực đoan 绝对/只有/都不要] B, C, D suy diễn cực đoan; thông điệp chính là thay đổi thói quen nhỏ hằng ngày giúp sống xanh không hề phiền phức → A."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "part_number": "3",
+          "title_zh": "第三部分",
+          "instruction_zh": "第23-25题：请把给出的句子放到文章中合适的位置。",
+          "instruction_vi": "Câu 23 đến 25: Chọn vị trí A, B hoặc C phù hợp cho câu cho sẵn.",
+          "groups": [
+            {
+              "group_id": "wb10-reading-p3",
+              "question_range": [
+                23,
+                25
+              ],
+              "instruction_zh": "第23-25题：请选出正确答案。",
+              "questions": [
+                {
+                  "number": 23,
+                  "type": "single_passage_mcq",
+                  "passage": "今年寒假，我终于实现了一直以来的愿望，坐飞机从广州去哈尔滨看雪。  。可刚走出哈尔滨机场，零下二十摄氏度的冷风一吹，我还是忍不住打了个冷战。  。后来在当地朋友的带领下，我参观了热闹的冰雪活动，还在雪地里拍了好多照片。  。这次旅游让我真正体会到，南北方的气候虽然差别很大，但各有各的美丽。",
+                  "question": "下面这句话应该放在哪个位置？\n幸好提前穿上了最厚的衣服和帽子，走了一会儿身体慢慢就暖和起来了。",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "A 处"
+                    },
+                    {
+                      "key": "B",
+                      "text": "B 处"
+                    },
+                    {
+                      "key": "C",
+                      "text": "C 处"
+                    }
+                  ],
+                  "answer": "B",
+                  "source_lessons": [
+                    "B10"
+                  ],
+                  "explanation_vi": "Vị trí B nối tiếp ngay sau khi vừa bước ra khỏi sân bay bị gió lạnh -20°C thổi rùng mình ('打了个冷战'), chuyển sang việc may mắn đã mặc áo dày nên ấm dần lên → B."
+                },
+                {
+                  "number": 24,
+                  "type": "single_passage_mcq",
+                  "passage": "今年寒假，我终于实现了一直以来的愿望，坐飞机从广州去哈尔滨看雪。  。可刚走出哈尔滨机场，零下二十摄氏度的冷风一吹，我还是忍不住打了个冷战。  。后来在当地朋友的带领下，我参观了热闹的冰雪活动，还在雪地里拍了好多照片。  。这次旅游让我真正体会到，南北方的气候虽然差别很大，但各有各的美丽。",
+                  "question": "下面这句话应该放在哪个位置？\n出发前我特地查了天气预报，还在行李箱里装满了厚衣服和手套。",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "A 处"
+                    },
+                    {
+                      "key": "B",
+                      "text": "B 处"
+                    },
+                    {
+                      "key": "C",
+                      "text": "C 处"
+                    }
+                  ],
+                  "answer": "A",
+                  "source_lessons": [
+                    "B10"
+                  ],
+                  "explanation_vi": "Vị trí A kể bước chuẩn bị trước khi khởi hành ('出发前'), đặt trước cảnh vừa bước ra khỏi sân bay Cáp Nhĩ Tân ('可刚走出哈尔滨机场') → A."
+                },
+                {
+                  "number": 25,
+                  "type": "single_passage_mcq",
+                  "passage": "今年寒假，我终于实现了一直以来的愿望，坐飞机从广州去哈尔滨看雪。  。可刚走出哈尔滨机场，零下二十摄氏度的冷风一吹，我还是忍不住打了个冷战。  。后来在当地朋友的带领下，我参观了热闹的冰雪活动，还在雪地里拍了好多照片。  。这次旅游让我真正体会到，南北方的气候虽然差别很大，但各有各的美丽。",
+                  "question": "下面这句话应该放在哪个位置？\n临走的时候，朋友热情地欢迎我明年冬天再次来哈尔滨玩儿。",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "A 处"
+                    },
+                    {
+                      "key": "B",
+                      "text": "B 处"
+                    },
+                    {
+                      "key": "C",
+                      "text": "C 处"
+                    }
+                  ],
+                  "answer": "C",
+                  "source_lessons": [
+                    "B10"
+                  ],
+                  "explanation_vi": "Vị trí C là lúc sắp rời đi ('临走的时候') sau khi đã tham quan và chụp ảnh, dẫn tự nhiên tới câu kết tổng kết chuyến đi → C."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "writing": {
+      "id": "writing",
+      "title_zh": "三、写作",
+      "title_vi": "Phần III: Viết (3 câu · 12 phút)",
+      "question_range": [
+        26,
+        28
+      ],
+      "duration_minutes": 12,
+      "parts": [
+        {
+          "part_number": "1",
+          "title_zh": "第一部分",
+          "instruction_zh": "第26-27题：看图，用词造句。",
+          "instruction_vi": "Câu 26 đến 27: Nhìn tranh, đặt câu với từ cho sẵn.",
+          "questions": [
+            {
+              "number": 26,
+              "type": "picture_sentence",
+              "word": "厚",
+              "pinyin": "hòu",
+              "meaning_vi": "厚 (dày): kết hợp tự nhiên với 穿着厚大衣 / 穿上厚衣服, bám sát bức ảnh chàng trai mặc áo khoác dày đi trên phố tuyết.",
+              "image_path": "/images/hsk4-workbook-bai-10/q26_hou.png",
+              "source_lessons": [
+                "B10"
+              ],
+              "sample_answers": [
+                "外面下雪了，这个小伙子穿着一件很厚的大衣。",
+                "冬天室外气温很低，出门说什么也得穿上厚衣服。"
+              ]
+            },
+            {
+              "number": 27,
+              "type": "picture_sentence",
+              "word": "分类",
+              "pinyin": "fēnlèi",
+              "meaning_vi": "分类 (phân loại): kết hợp với 垃圾分类 / 分类放进不同的垃圾箱, bám sát hình ảnh cô gái phân loại chai nhựa và bìa giấy vào hai thùng rác màu khác nhau.",
+              "image_path": "/images/hsk4-workbook-bai-10/q27_fenlei.png",
+              "source_lessons": [
+                "B10"
+              ],
+              "sample_answers": [
+                "她正在认真地把垃圾分类放进不同的垃圾箱里。",
+                "把塑料瓶和纸箱分类放好，是一种很好的环保习惯。"
+              ]
+            }
+          ]
+        },
+        {
+          "part_number": "2",
+          "title_zh": "第二部分",
+          "instruction_zh": "第28题：请写一篇不少于60字的短文。",
+          "instruction_vi": "Câu 28: Viết một đoạn văn ngắn tối thiểu 60 chữ Hán.",
+          "questions": [
+            {
+              "number": 28,
+              "type": "short_essay",
+              "min_characters": 60,
+              "prompt_zh": "请结合下面的问题和词语，写一篇短文，谈谈你在日常生活中是怎么做到绿色环保的，不少于60字。\n1. 你平时出门一般选择什么交通方式？\n2. 在家里或学校，你怎么做到不浪费？\n3. 你觉得大家坚持绿色生活有什么重要作用？\n建议使用的词语：环保、节约、日常",
+              "prompt_vi": "Đoạn văn mẫu >60 chữ, trả lời đủ 3 câu hỏi gợi ý, dùng trọn 3 từ khóa (环保, 节约, 日常) và kết hợp tự nhiên từ vựng Bài 10 (公里, 较, 节约资源, 光, 拒绝浪费, 此外, 垃圾分类).",
+              "source_lessons": [
+                "B10"
+              ],
+              "outline_vi": [
+                "1. 你平时出门一般选择什么交通方式？",
+                "2. 在家里或学校，你怎么做到不浪费？",
+                "3. 你觉得大家坚持绿色生活有什么重要作用？"
+              ],
+              "sample_essay_title": "南方人不懂北方的冷",
+              "sample_essay": "保护环境是每个人的责任，所以我平时很注意过绿色环保的生活。出门的时候，如果距离只有一两公里，我一般走路或者骑自行车；如果路程较远，我就坐公交车或地铁。在家里和学校，我也坚持节约资源，离开房间一定随手关灯，吃饭时吃多少打多少，尽量把菜吃光，拒绝浪费。此外，我还会认真做好垃圾分类。虽然这些都是日常小事，但只要大家一起坚持，我们的环境就会变得越来越美好。"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

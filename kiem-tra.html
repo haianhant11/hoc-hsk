@@ -1,65 +1,172 @@
 <!doctype html>
 <html lang="vi">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="color-scheme" content="light">
-<link rel="icon" href="data:,">
-<title>Kiểm tra chuẩn HSK — Hải Anh Ant</title>
-<link rel="stylesheet" href="assets/theme.css?v=20261217a">
-<link rel="stylesheet" href="assets/styles/kiem-tra.css?v=20261218wb4">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <meta name="color-scheme" content="light">
+    <link rel="icon" href="data:,">
+    <title>Kiểm tra chuẩn HSK — Hải Anh Ant</title>
+    <link rel="stylesheet" href="assets/theme.css?v=20261217a">
+    <link rel="stylesheet" href="assets/styles/kiem-tra.css?v=20261218wb4">
 </head>
+
 <body>
-<div class="app">
-<header class="site-header">
-<a class="brand" href="./"><span class="brand-mark">海英</span><span>Học HSK — Hải Anh Ant<small>Thư viện tiếng Trung theo giáo trình</small></span></a>
-<nav class="site-nav" aria-label="Điều hướng chính"><a href="./#khoa-hoc">Các khóa học</a><a href="tu-dien">Từ điển</a><a href="on-tap">Ôn tập <span class="srs-badge" data-srs-badge hidden></span></a><a href="kiem-tra" class="nav-desktop-only" aria-current="page">Kiểm tra</a><a href="bang-xep-hang">Bảng xếp hạng</a></nav><div class="header-actions"><span class="user-slot" data-user-slot></span><span class="streak-slot" data-streak-slot></span></div>
-</header>
-<main class="exam-wrap">
-<div class="exam-desktop">
-<div id="examHubView">
-<div class="exam-head">
-<h1>Kiểm tra chuẩn HSK</h1>
-<p class="exam-sub">Phòng thi mô phỏng chuẩn HSK 3.0 trên máy tính (HSK iBT), chấm điểm tự động phần Đọc hiểu kèm giải thích song ngữ và đáp án mẫu phần Viết.</p>
-<span class="exam-pc-tag">Chỉ làm bài trên máy tính</span>
-</div>
-<section class="exam-grid" aria-label="Danh sách bài kiểm tra">
-<article class="level-card exam-card exam-guide-card"><div class="level-body"><div class="level-eyebrow-row"><span class="level-eyebrow">Trước khi vào thi</span><span class="level-badge-new">Đọc trước</span></div><p class="level-title">Hướng dẫn thi</p><p class="level-desc">Hoạt cảnh zoom từng nút của phòng thi: nộp bài, đánh dấu sao, phiếu trả lời, đồng hồ và luật từng phần.</p><p class="level-meta">Giao diện thi máy HSK iBT</p><a class="level-enter" href="#huong-dan-thi">Xem hoạt cảnh hướng dẫn</a></div></article>
-<article class="level-card art-hsk1 exam-card"><div class="level-body"><div class="level-eyebrow-row"><span class="level-eyebrow">HSK 1</span><span class="ibt-pill is-ready">Mới</span></div><p class="level-title">HSK 1</p><p class="level-desc">Bài kiểm tra giữa kỳ theo chuẩn HSK 1 (Bài 1–8).</p><p class="level-meta">Chuẩn HSK 3.0 · 40 câu · Phòng thi iBT</p><button class="level-enter" type="button" data-ibt-course="hsk1">Vào danh sách đề →</button></div></article>
-<article class="level-card art-hsk4-thuong exam-card"><div class="level-body"><div class="level-eyebrow-row"><span class="level-eyebrow">HSK 4 · Sách bài tập</span><span class="ibt-pill is-ready">Mới</span></div><p class="level-title">Sách bài tập HSK 4 - Thượng</p><p class="level-desc">Bài tập tổng hợp sau mỗi bài học HSK 4 Thượng: Nghe, Đọc, Viết chuẩn HSK 3.0 kèm chữa bài.</p><p class="level-meta">Chuẩn HSK 3.0 · 28 câu mỗi bài · Phòng thi iBT</p><button class="level-enter" type="button" data-ibt-course="hsk4-workbook">Vào danh sách bài →</button></div></article>
-<article class="level-card art-hsk4-thuong exam-card"><div class="level-body"><div class="level-eyebrow-row"><span class="level-eyebrow">HSK 4 · Quyển thượng</span><span class="ibt-pill is-ready">Mới</span></div><p class="level-title">HSK 4 - Thượng</p><p class="level-desc">Bài kiểm tra tổng hợp theo chuẩn HSK 4 (Quyển thượng).</p><p class="level-meta">Chuẩn HSK 3.0 · 70 câu · Phòng thi iBT</p><button class="level-enter" type="button" data-ibt-course="hsk4-thuong">Vào danh sách đề →</button></div></article>
-<article class="level-card art-hsk4-ha soon exam-card"><div class="level-body"><div class="level-eyebrow-row"><span class="level-eyebrow">HSK 4 · Quyển hạ</span><span class="level-badge-new">Sắp ra mắt</span></div><p class="level-title">HSK 4 - Hạ</p><p class="level-desc">Bài kiểm tra tổng hợp theo chuẩn HSK 4 (Quyển hạ).</p><p class="level-meta">Thi chuẩn HSK · Máy tính</p><button class="level-enter" type="button" disabled>Chưa mở</button></div></article>
-<article class="level-card art-hsk2 soon exam-card"><div class="level-body"><div class="level-eyebrow-row"><span class="level-eyebrow">HSK 2</span><span class="level-badge-new">Sắp ra mắt</span></div><p class="level-title">HSK 2</p><p class="level-desc">Bài kiểm tra định kỳ theo chuẩn HSK 2.</p><p class="level-meta">Thi chuẩn HSK · Máy tính</p><button class="level-enter" type="button" disabled>Chưa mở</button></div></article>
-</section>
-<section class="exam-guide" id="huong-dan-thi" aria-label="Hướng dẫn thi">
-<h2>Hướng dẫn thi</h2>
-<p class="exam-guide-lead">Từ lúc ấn vào phòng thi, giao diện toàn tiếng Trung như đi thi thật. Đọc trước phần này để vào thi không bỡ ngỡ với các nút bấm.</p>
-<div class="exam-guide-grid">
-<div class="exam-guide-item"><h3>Thứ tự và thời gian</h3><p>Đọc hiểu 30 phút, Viết 25 phút, Nghe hiểu 20 phút ở cuối vì audio nghe là giọng AI. Hết giờ từng phần, hệ thống tự chuyển phần và khóa phần trước, không quay lại được.</p></div>
-<div class="exam-guide-item"><h3>Màn hình trước khi thi</h3><p><span class="exam-zh">考生信息</span> là thông tin thí sinh, <span class="exam-zh">考场须知</span> là quy định phòng thi. Kiểm tra xong ấn nút xanh <span class="exam-zh">进入考试</span> để bắt đầu làm bài.</p></div>
-<div class="exam-guide-item"><h3>Mục lục câu hỏi</h3><p>Cột <span class="exam-zh">题目列表</span> bên trái liệt kê các câu theo từng phần, ấn số câu để nhảy tới câu đó trong phần đang làm, kể cả câu đã làm để chọn lại đáp án, đổi thoải mái trước khi hết phần. Bút đỏ cạnh số câu nghĩa là câu đã làm, sao vàng nghĩa là câu đã đánh dấu.</p></div>
-<div class="exam-guide-item"><h3>Thanh nút dưới màn hình</h3><p><span class="exam-zh">答题卡</span> mở phiếu trả lời: vòng tròn xanh lá là câu đã làm, vòng tròn đỏ rỗng là câu chưa làm. <span class="exam-zh">☆ 标记</span> đánh dấu sao cho câu chưa chắc để quay lại xem. <span class="exam-zh">上一题</span> là câu trước, <span class="exam-zh">下一题</span> là câu sau.</p></div>
-<div class="exam-guide-item"><h3>Đồng hồ và nộp bài</h3><p><span class="exam-zh">剩余时间</span> số đỏ phía trên là thời gian còn lại của phần đang làm. Nút đỏ <span class="exam-zh">交卷</span> ở góc phải trên là nộp bài, ấn vào sẽ hiện hộp thoại <span class="exam-zh">确认提交试卷</span> để xác nhận, nộp rồi không sửa được nữa.</p></div>
-<div class="exam-guide-item"><h3>Phần Nghe và chữa bài</h3><p>Phần Nghe chỉ phát một lần, không tua, không tạm dừng, màn hình tự chuyển câu theo băng. Ấn về câu cũ để chọn lại đáp án vẫn được, băng cứ phát tiếp và màn hình ở yên câu đang xem. Đáp án, transcript và giải thích chỉ hiện ở màn hình chữa bài sau khi nộp.</p></div>
-</div>
-</section>
-</div>
-<div id="examAppRoot" hidden></div>
-</div>
-<section class="exam-mobile-block" aria-label="Thông báo thiết bị">
-<h2>Chỉ hỗ trợ trên máy tính</h2>
-<p>Mục Kiểm tra chỉ mở trên máy tính để đảm bảo trải nghiệm thi chuẩn HSK. Vui lòng mở trang này trên máy tính hoặc laptop.</p>
-<a class="level-enter" href="./">Quay về trang chủ</a>
-</section>
-</main>
-<p class="home-owner-line">Hải Anh Ant</p>
-</div>
-<nav class="site-mnav" aria-label="Điều hướng dưới đáy"><a href="on-tap"><span class="han">复</span>Ôn tập <span class="srs-badge" data-srs-badge hidden></span></a><a href="./#khoa-hoc"><span class="han">课</span>Khóa học</a><a href="tu-dien"><span class="han">典</span>Từ điển</a><a href="bang-xep-hang"><span class="han">榜</span>Bảng xếp hạng</a></nav>
-<script src="assets/srs.js?v=20261216a"></script>
-<script src="assets/streak.js?v=20261216a"></script>
-<script src="assets/leaderboard.js?v=20261218a"></script>
-<script src="assets/haiying-3d.js?v=20261209"></script>
-<script src="assets/exam-engine.js?v=20261219wb9"></script>
-<script src="assets/exam-guide.js?v=20261218d"></script>
+    <div class="app">
+        <header class="site-header">
+            <a class="brand" href="./"><span class="brand-mark">海英</span><span>Học HSK — Hải Anh Ant<small>Thư viện
+                        tiếng Trung theo giáo trình</small></span></a>
+            <nav class="site-nav" aria-label="Điều hướng chính"><a href="./#khoa-hoc">Các khóa học</a><a
+                    href="tu-dien">Từ điển</a><a href="on-tap">Ôn tập <span class="srs-badge" data-srs-badge
+                        hidden></span></a><a href="kiem-tra" class="nav-desktop-only" aria-current="page">Kiểm tra</a><a
+                    href="bang-xep-hang">Bảng xếp hạng</a></nav>
+            <div class="header-actions"><span class="user-slot" data-user-slot></span><span class="streak-slot"
+                    data-streak-slot></span></div>
+        </header>
+        <main class="exam-wrap">
+            <div class="exam-desktop">
+                <div id="examHubView">
+                    <div class="exam-head">
+                        <h1>Kiểm tra chuẩn HSK</h1>
+                        <p class="exam-sub">Phòng thi mô phỏng chuẩn HSK 3.0 trên máy tính (HSK iBT), chấm điểm tự động
+                            phần Đọc hiểu kèm giải thích song ngữ và đáp án mẫu phần Viết.</p>
+                        <span class="exam-pc-tag">Chỉ làm bài trên máy tính</span>
+                    </div>
+                    <section class="exam-grid" aria-label="Danh sách bài kiểm tra">
+                        <article class="level-card exam-card exam-guide-card">
+                            <div class="level-body">
+                                <div class="level-eyebrow-row"><span class="level-eyebrow">Trước khi vào thi</span><span
+                                        class="level-badge-new">Đọc trước</span></div>
+                                <p class="level-title">Hướng dẫn thi</p>
+                                <p class="level-desc">Hoạt cảnh zoom từng nút của phòng thi: nộp bài, đánh dấu sao,
+                                    phiếu trả lời, đồng hồ và luật từng phần.</p>
+                                <p class="level-meta">Giao diện thi máy HSK iBT</p><a class="level-enter"
+                                    href="#huong-dan-thi">Xem hoạt cảnh hướng dẫn</a>
+                            </div>
+                        </article>
+                        <article class="level-card art-hsk1 exam-card">
+                            <div class="level-body">
+                                <div class="level-eyebrow-row"><span class="level-eyebrow">HSK 1</span><span
+                                        class="ibt-pill is-ready">Mới</span></div>
+                                <p class="level-title">HSK 1</p>
+                                <p class="level-desc">Bài kiểm tra giữa kỳ theo chuẩn HSK 1 (Bài 1–8).</p>
+                                <p class="level-meta">Chuẩn HSK 3.0 · 40 câu · Phòng thi iBT</p><button
+                                    class="level-enter" type="button" data-ibt-course="hsk1">Vào danh sách đề →</button>
+                            </div>
+                        </article>
+                        <article class="level-card art-hsk4-thuong exam-card">
+                            <div class="level-body">
+                                <div class="level-eyebrow-row"><span class="level-eyebrow">HSK 4 · Sách bài
+                                        tập</span><span class="ibt-pill is-ready">Mới</span></div>
+                                <p class="level-title">Sách bài tập HSK 4 - Thượng</p>
+                                <p class="level-desc">Bài tập tổng hợp sau mỗi bài học HSK 4 Thượng: Nghe, Đọc, Viết
+                                    chuẩn HSK 3.0 kèm chữa bài.</p>
+                                <p class="level-meta">Chuẩn HSK 3.0 · 28 câu mỗi bài · Phòng thi iBT</p><button
+                                    class="level-enter" type="button" data-ibt-course="hsk4-workbook">Vào danh sách bài
+                                    →</button>
+                            </div>
+                        </article>
+                        <article class="level-card art-hsk4-thuong exam-card">
+                            <div class="level-body">
+                                <div class="level-eyebrow-row"><span class="level-eyebrow">HSK 4 · Quyển
+                                        thượng</span><span class="ibt-pill is-ready">Mới</span></div>
+                                <p class="level-title">HSK 4 - Thượng</p>
+                                <p class="level-desc">Bài kiểm tra tổng hợp theo chuẩn HSK 4 (Quyển thượng).</p>
+                                <p class="level-meta">Chuẩn HSK 3.0 · 70 câu · Phòng thi iBT</p><button
+                                    class="level-enter" type="button" data-ibt-course="hsk4-thuong">Vào danh sách đề
+                                    →</button>
+                            </div>
+                        </article>
+                        <article class="level-card art-hsk4-ha soon exam-card">
+                            <div class="level-body">
+                                <div class="level-eyebrow-row"><span class="level-eyebrow">HSK 4 · Quyển hạ</span><span
+                                        class="level-badge-new">Sắp ra mắt</span></div>
+                                <p class="level-title">HSK 4 - Hạ</p>
+                                <p class="level-desc">Bài kiểm tra tổng hợp theo chuẩn HSK 4 (Quyển hạ).</p>
+                                <p class="level-meta">Thi chuẩn HSK · Máy tính</p><button class="level-enter"
+                                    type="button" disabled>Chưa mở</button>
+                            </div>
+                        </article>
+                        <article class="level-card art-hsk2 soon exam-card">
+                            <div class="level-body">
+                                <div class="level-eyebrow-row"><span class="level-eyebrow">HSK 2</span><span
+                                        class="level-badge-new">Sắp ra mắt</span></div>
+                                <p class="level-title">HSK 2</p>
+                                <p class="level-desc">Bài kiểm tra định kỳ theo chuẩn HSK 2.</p>
+                                <p class="level-meta">Thi chuẩn HSK · Máy tính</p><button class="level-enter"
+                                    type="button" disabled>Chưa mở</button>
+                            </div>
+                        </article>
+                    </section>
+                    <section class="exam-guide" id="huong-dan-thi" aria-label="Hướng dẫn thi">
+                        <h2>Hướng dẫn thi</h2>
+                        <p class="exam-guide-lead">Từ lúc ấn vào phòng thi, giao diện toàn tiếng Trung như đi thi thật.
+                            Đọc trước phần này để vào thi không bỡ ngỡ với các nút bấm.</p>
+                        <div class="exam-guide-grid">
+                            <div class="exam-guide-item">
+                                <h3>Thứ tự và thời gian</h3>
+                                <p>Đọc hiểu 30 phút, Viết 25 phút, Nghe hiểu 20 phút ở cuối vì audio nghe là giọng AI.
+                                    Hết giờ từng phần, hệ thống tự chuyển phần và khóa phần trước, không quay lại được.
+                                </p>
+                            </div>
+                            <div class="exam-guide-item">
+                                <h3>Màn hình trước khi thi</h3>
+                                <p><span class="exam-zh">考生信息</span> là thông tin thí sinh, <span
+                                        class="exam-zh">考场须知</span> là quy định phòng thi. Kiểm tra xong ấn nút xanh
+                                    <span class="exam-zh">进入考试</span> để bắt đầu làm bài.</p>
+                            </div>
+                            <div class="exam-guide-item">
+                                <h3>Mục lục câu hỏi</h3>
+                                <p>Cột <span class="exam-zh">题目列表</span> bên trái liệt kê các câu theo từng phần, ấn số
+                                    câu để nhảy tới câu đó trong phần đang làm, kể cả câu đã làm để chọn lại đáp án, đổi
+                                    thoải mái trước khi hết phần. Bút đỏ cạnh số câu nghĩa là câu đã làm, sao vàng nghĩa
+                                    là câu đã đánh dấu.</p>
+                            </div>
+                            <div class="exam-guide-item">
+                                <h3>Thanh nút dưới màn hình</h3>
+                                <p><span class="exam-zh">答题卡</span> mở phiếu trả lời: vòng tròn xanh lá là câu đã làm,
+                                    vòng tròn đỏ rỗng là câu chưa làm. <span class="exam-zh">☆ 标记</span> đánh dấu sao
+                                    cho câu chưa chắc để quay lại xem. <span class="exam-zh">上一题</span> là câu trước,
+                                    <span class="exam-zh">下一题</span> là câu sau.</p>
+                            </div>
+                            <div class="exam-guide-item">
+                                <h3>Đồng hồ và nộp bài</h3>
+                                <p><span class="exam-zh">剩余时间</span> số đỏ phía trên là thời gian còn lại của phần đang
+                                    làm. Nút đỏ <span class="exam-zh">交卷</span> ở góc phải trên là nộp bài, ấn vào sẽ
+                                    hiện hộp thoại <span class="exam-zh">确认提交试卷</span> để xác nhận, nộp rồi không sửa
+                                    được nữa.</p>
+                            </div>
+                            <div class="exam-guide-item">
+                                <h3>Phần Nghe và chữa bài</h3>
+                                <p>Phần Nghe chỉ phát một lần, không tua, không tạm dừng, màn hình tự chuyển câu theo
+                                    băng. Ấn về câu cũ để chọn lại đáp án vẫn được, băng cứ phát tiếp và màn hình ở yên
+                                    câu đang xem. Đáp án, transcript và giải thích chỉ hiện ở màn hình chữa bài sau khi
+                                    nộp.</p>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+                <div id="examAppRoot" hidden></div>
+            </div>
+            <section class="exam-mobile-block" aria-label="Thông báo thiết bị">
+                <h2>Chỉ hỗ trợ trên máy tính</h2>
+                <p>Mục Kiểm tra chỉ mở trên máy tính để đảm bảo trải nghiệm thi chuẩn HSK. Vui lòng mở trang này trên
+                    máy tính hoặc laptop.</p>
+                <a class="level-enter" href="./">Quay về trang chủ</a>
+            </section>
+        </main>
+        <p class="home-owner-line">Hải Anh Ant</p>
+    </div>
+    <nav class="site-mnav" aria-label="Điều hướng dưới đáy"><a href="on-tap"><span class="han">复</span>Ôn tập <span
+                class="srs-badge" data-srs-badge hidden></span></a><a href="./#khoa-hoc"><span class="han">课</span>Khóa
+            học</a><a href="tu-dien"><span class="han">典</span>Từ điển</a><a href="bang-xep-hang"><span
+                class="han">榜</span>Bảng xếp hạng</a></nav>
+    <script src="assets/srs.js?v=20261216a"></script>
+    <script src="assets/streak.js?v=20261216a"></script>
+    <script src="assets/leaderboard.js?v=20261218a"></script>
+    <script src="assets/haiying-3d.js?v=20261209"></script>
+    <script src="assets/exam-engine.js?v=20261219wb10"></script>
+    <script src="assets/exam-guide.js?v=20261218d"></script>
 </body>
+
 </html>
