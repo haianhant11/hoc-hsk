@@ -872,6 +872,7 @@
     var curSec = ov.find(function (x) { return x.id === state.activeSection; }) || {};
     var rightControls = isReview
       ? '<span class="ibt-prog-pill">Chế độ xem lại</span>' +
+        '<button type="button" class="ibt-exit-btn" id="ibtExitBtn" data-ibt-back-list>Thoát · Về danh sách bài</button>' +
         '<button type="button" class="ibt-btn-secondary ibt-btn-sm" id="ibtRetakeBtn">Làm lại đề</button>'
       : '<div class="ibt-timer" id="ibtTimerBox" title="剩余时间">' +
           '<span class="ibt-timer-lbl">剩余时间</span>' +
@@ -1083,6 +1084,7 @@
         '</div>' +
         '<div class="ibt-result-actions">' +
           (sum.writeTotal ? '<button type="button" class="ibt-btn-secondary ibt-btn-sm" data-ibt-sec="writing">Đối chiếu phần Viết</button>' : '') +
+          '<button type="button" class="ibt-btn-secondary ibt-btn-sm" data-ibt-back-list>Thoát · Về danh sách bài</button>' +
           '<button type="button" class="ibt-btn-primary ibt-btn-sm" id="ibtRetakeBtn2">Làm lại đề này</button>' +
         '</div>' +
       '</div>' +

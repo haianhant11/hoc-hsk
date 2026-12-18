@@ -454,7 +454,7 @@
          "options": [
           {
            "key": "A",
-           "text": "办学生证不用带护照"
+           "text": "办学生证时可以先交照片以后再补护照"
           },
           {
            "key": "B",
@@ -462,18 +462,18 @@
           },
           {
            "key": "C",
-           "text": "学生证要等一个月才能拿到"
+           "text": "学生证办好以后要等一个月才能拿到"
           },
           {
            "key": "D",
-           "text": "每天都可以去食堂办学生证"
+           "text": "办学生证的材料可以到食堂去领取"
           }
          ],
          "answer": "B",
          "source_lessons": [
           "B01"
          ],
-         "explanation_vi": "Đoạn văn nhắc khi làm thẻ sinh viên nhất định phải mang đủ hộ chiếu và giấy báo nhập học, thiếu bất kỳ 任何 rènhé (bất kỳ) tài liệu nào cũng không nhận được thẻ trong ngày, nên trước khi đi phải kiểm tra lại giấy tờ trong cặp. Đáp án B."
+         "explanation_vi": "Đoạn văn nhắc khi làm thẻ sinh viên nhất định phải mang đủ hộ chiếu và giấy báo nhập học, thiếu bất kỳ 任何 rènhé (bất kỳ) tài liệu nào cũng không nhận được thẻ trong ngày, nên trước khi đi phải kiểm tra lại giấy tờ trong cặp. Đáp án B. Các phương án còn lại đều sai ở chi tiết quyết định so với đoạn văn."
         },
         {
          "number": 19,
@@ -487,22 +487,22 @@
           },
           {
            "key": "B",
-           "text": "因为中国的课程最简单"
+           "text": "因为中国大学的课程比较容易通过"
           },
           {
            "key": "C",
-           "text": "因为不用学习汉语"
+           "text": "因为在这里不用参加汉语考试"
           },
           {
            "key": "D",
-           "text": "因为他们都想当汉语教师"
+           "text": "因为他们将来都想当汉语教师"
           }
          ],
          "answer": "A",
          "source_lessons": [
           "B01"
          ],
-         "explanation_vi": "Họ thấy ở đây 不但能学好汉语，而且还能了解中国的文化 (không những học tốt tiếng Trung mà còn hiểu văn hóa Trung Quốc), 对将来找工作很有帮助 (rất có ích cho việc tìm việc sau này). Đáp án A."
+         "explanation_vi": "Họ thấy ở đây 不但能学好汉语，而且还能了解中国的文化 (không những học tốt tiếng Trung mà còn hiểu văn hóa Trung Quốc), 对将来找工作很有帮助 (rất có ích cho việc tìm việc sau này). Đáp án A. Các phương án còn lại đều sai ở chi tiết quyết định so với đoạn văn."
         },
         {
          "number": 20,
@@ -512,15 +512,15 @@
          "options": [
           {
            "key": "A",
-           "text": "选课前不能去试听"
+           "text": "选课以前不可以去教室试听"
           },
           {
            "key": "B",
-           "text": "选好课以后就不能换了"
+           "text": "选好课以后就不能再换别的课了"
           },
           {
            "key": "C",
-           "text": "这学期只有一门汉语课"
+           "text": "这学期学校只开了一门汉语课程"
           },
           {
            "key": "D",
@@ -531,7 +531,7 @@
          "source_lessons": [
           "B01"
          ],
-         "explanation_vi": "Trước khi chọn môn có thể 试听 shìtīng (học thử) một hai lần, nếu thấy môn học quá khó hoặc không hợp chuyên ngành thì trước thứ Sáu tuần sau đều có thể đổi môn khác. Đáp án D."
+         "explanation_vi": "Trước khi chọn môn có thể 试听 shìtīng (học thử) một hai lần, nếu thấy môn học quá khó hoặc không hợp chuyên ngành thì trước thứ Sáu tuần sau đều có thể đổi môn khác. Đáp án D. Các phương án còn lại đều sai ở chi tiết quyết định so với đoạn văn."
         }
        ]
       },
@@ -561,7 +561,7 @@
            "options": [
             {
              "key": "A",
-             "text": "教外国学生写书"
+             "text": "教外国学生学习专业课程"
             },
             {
              "key": "B",
@@ -569,18 +569,18 @@
             },
             {
              "key": "C",
-             "text": "在学校食堂卖饭"
+             "text": "带外国学生去食堂卖饭"
             },
             {
              "key": "D",
-             "text": "给老师发入学通知书"
+             "text": "给外国学生发入学通知书"
             }
            ],
            "answer": "B",
            "source_lessons": [
             "B01"
            ],
-           "explanation_vi": "Công việc chính của Lý Minh là 帮助刚入学的外国学生 (giúp sinh viên nước ngoài mới nhập học): đưa họ đi làm visa, nhận thẻ sinh viên, chỉ nhà ăn và thư viện. Đáp án B."
+           "explanation_vi": "Công việc chính của Lý Minh là 帮助刚入学的外国学生 (giúp sinh viên nước ngoài mới nhập học): đưa họ đi làm visa, nhận thẻ sinh viên, chỉ nhà ăn và thư viện. Đáp án B. Các phương án còn lại đều sai ở chi tiết quyết định so với đoạn văn."
           },
           {
            "number": 22,
@@ -589,11 +589,11 @@
            "options": [
             {
              "key": "A",
-             "text": "很没意思，太累了"
+             "text": "虽然很忙，但没有学到什么新知识"
             },
             {
              "key": "B",
-             "text": "以后再也不想去了"
+             "text": "虽然交了朋友，但以后不想再参加了"
             },
             {
              "key": "C",
@@ -601,14 +601,14 @@
             },
             {
              "key": "D",
-             "text": "影响了他办签证"
+             "text": "虽然学到了知识，但影响了自己的签证"
             }
            ],
            "answer": "C",
            "source_lessons": [
             "B01"
            ],
-           "explanation_vi": "Tuy rất bận nhưng qua 交流 jiāoliú (giao lưu) với bạn bè các nước, anh ấy học được nhiều kiến thức mới và kết được không ít bạn tốt, thấy việc này rất thú vị. Đáp án C."
+           "explanation_vi": "Tuy rất bận nhưng qua 交流 jiāoliú (giao lưu) với bạn bè các nước, anh ấy học được nhiều kiến thức mới và kết được không ít bạn tốt, thấy việc này rất thú vị. Đáp án C. Các phương án còn lại đều sai ở chi tiết quyết định so với đoạn văn."
           }
          ]
         }
@@ -619,91 +619,65 @@
     {
      "part_number": "3",
      "title_zh": "第三部分",
-     "instruction_zh": "第23-25题：句子还原。",
-     "instruction_vi": "Câu 23 đến 25: Đặt mỗi câu vào vị trí A, B hoặc C thích hợp trong đoạn văn.",
+     "instruction_zh": "第23-25题：选择合适的选项完成短文。",
+     "instruction_vi": "Câu 23 đến 25: Chọn phương án thích hợp hoàn thành đoạn văn (bài tập cuối bài trong giáo trình).",
      "groups": [
       {
-       "group_id": "wb1-reading-p3",
+       "group_id": "wb1-reading-p3-cloze",
        "question_range": [
         23,
         25
        ],
-       "instruction_zh": "第23-25题：请阅读下面短文，将句子分别放回文中 A、B、C 三个合适的位置。",
+       "instruction_zh": "第23-25题：选择合适的选项完成短文。",
+       "instruction_vi": "Câu 23 đến 25: Chọn phương án thích hợp hoàn thành đoạn văn.",
+       "word_bank": [
+        {
+         "key": "A",
+         "word": "也会觉得有一些压力"
+        },
+        {
+         "key": "B",
+         "word": "她除了复习大学学过的课程"
+        },
+        {
+         "key": "C",
+         "word": "她决定参加硕士研究生考试"
+        },
+        {
+         "key": "D",
+         "word": "希望拿到研究生的入学通知书"
+        }
+       ],
        "questions": [
         {
          "number": 23,
-         "type": "single_passage_mcq",
-         "passage": "刚到中国大学学习的时候，很多外国学生都会遇到一些小问题。 A 。但是别担心，学校和老师都会帮助大家。第一，入学第一周，老师会发一份清楚的通知，告诉你什么时候办学生证、什么时候选课。 B 。其次，在学习方面，你可以多参加学校的汉语交流活动，多和中国同学说话。 C 。加油！只要用心去学，你很快就会爱上这里的校园生活。",
-         "question": "下面这句话应该放在哪个位置？\n随着在中国学习的时间越来越长，你的汉语水平就会慢慢提高，也能更快地适应新生活。",
-         "options": [
-          {
-           "key": "A",
-           "text": "A 处"
-          },
-          {
-           "key": "B",
-           "text": "B 处"
-          },
-          {
-           "key": "C",
-           "text": "C 处"
-          }
-         ],
-         "answer": "C",
-         "source_lessons": [
-          "B01"
-         ],
-         "explanation_vi": "Câu này nói về kết quả học tập lâu dài với cấu trúc 随着……越来越…… suízhe... yuè lái yuè... (càng... càng...), đặt ở cuối đoạn C sau lời khuyên tham gia hoạt động giao lưu, trước câu động viên 加油 là hợp nhất. Đáp án C."
-        },
-        {
-         "number": 24,
-         "type": "single_passage_mcq",
-         "passage": "刚到中国大学学习的时候，很多外国学生都会遇到一些小问题。 A 。但是别担心，学校和老师都会帮助大家。第一，入学第一周，老师会发一份清楚的通知，告诉你什么时候办学生证、什么时候选课。 B 。其次，在学习方面，你可以多参加学校的汉语交流活动，多和中国同学说话。 C 。加油！只要用心去学，你很快就会爱上这里的校园生活。",
-         "question": "下面这句话应该放在哪个位置？\n比如听不懂中文课，不知道食堂怎么买饭，或者找不到上课的大楼。",
-         "options": [
-          {
-           "key": "A",
-           "text": "A 处"
-          },
-          {
-           "key": "B",
-           "text": "B 处"
-          },
-          {
-           "key": "C",
-           "text": "C 处"
-          }
-         ],
-         "answer": "A",
-         "source_lessons": [
-          "B01"
-         ],
-         "explanation_vi": "Câu mở đầu nói sinh viên mới sẽ gặp một số vấn đề nhỏ, câu này dùng 比如 bǐrú (ví dụ như) liệt kê cụ thể các vấn đề đó nên đặt ngay sau ở vị trí A. Đáp án A."
-        },
-        {
-         "number": 25,
-         "type": "single_passage_mcq",
-         "passage": "刚到中国大学学习的时候，很多外国学生都会遇到一些小问题。 A 。但是别担心，学校和老师都会帮助大家。第一，入学第一周，老师会发一份清楚的通知，告诉你什么时候办学生证、什么时候选课。 B 。其次，在学习方面，你可以多参加学校的汉语交流活动，多和中国同学说话。 C 。加油！只要用心去学，你很快就会爱上这里的校园生活。",
-         "question": "下面这句话应该放在哪个位置？\n要是有任何不明白的地方，都可以去办公室问老师。",
-         "options": [
-          {
-           "key": "A",
-           "text": "A 处"
-          },
-          {
-           "key": "B",
-           "text": "B 处"
-          },
-          {
-           "key": "C",
-           "text": "C 处"
-          }
-         ],
+         "type": "fill_in_blank_sentence",
+         "prompt": "李雪还有一年就本科毕业（bìyè, graduate）了，她决定参加硕士研究生考试。为了准备考试，（   ），还读了一些新的专业书，希望更多地了解这方面的知识。有时候她学习的时间很长，＿＿，但是她还是坚持每天学习。随着考试的时间越来越近，李雪也更努力地复习，＿＿，在新的学校里继续学习更多知识。",
          "answer": "B",
          "source_lessons": [
           "B01"
          ],
-         "explanation_vi": "Vị trí B nằm sau câu thầy cô gửi 通知 tōngzhī (thông báo) về lịch làm thẻ và chọn môn, câu này bổ sung 要是 yàoshi (nếu) có chỗ nào không hiểu thì đến văn phòng hỏi thầy cô. Đáp án B."
+         "explanation_vi": "Chỗ trống sau 为了准备考试 cần mệnh đề chỉ việc ôn lại môn cũ rồi mới đọc sách chuyên ngành mới: 她除了复习大学学过的课程 (ngoài ôn các môn đã học ở đại học). Đáp án B."
+        },
+        {
+         "number": 24,
+         "type": "fill_in_blank_sentence",
+         "prompt": "李雪还有一年就本科毕业（bìyè, graduate）了，她决定参加硕士研究生考试。为了准备考试，＿＿，还读了一些新的专业书，希望更多地了解这方面的知识。有时候她学习的时间很长，（   ），但是她还是坚持每天学习。随着考试的时间越来越近，李雪也更努力地复习，＿＿，在新的学校里继续学习更多知识。",
+         "answer": "A",
+         "source_lessons": [
+          "B01"
+         ],
+         "explanation_vi": "Có lúc học rất lâu, 也会觉得有一些压力 yě huì juéde yǒu yìxiē yālì (cũng sẽ cảm thấy có chút áp lực), nhưng vẫn kiên trì học mỗi ngày. Đáp án A."
+        },
+        {
+         "number": 25,
+         "type": "fill_in_blank_sentence",
+         "prompt": "李雪还有一年就本科毕业（bìyè, graduate）了，她决定参加硕士研究生考试。为了准备考试，＿＿，还读了一些新的专业书，希望更多地了解这方面的知识。有时候她学习的时间很长，＿＿，但是她还是坚持每天学习。随着考试的时间越来越近，李雪也更努力地复习，（   ），在新的学校里继续学习更多知识。",
+         "answer": "D",
+         "source_lessons": [
+          "B01"
+         ],
+         "explanation_vi": "Cuối đoạn là mong muốn sau ôn tập: 希望拿到研究生的入学通知书 (hy vọng nhận giấy báo nhập học thạc sĩ) để tiếp tục học ở trường mới. Đáp án D."
         }
        ]
       }

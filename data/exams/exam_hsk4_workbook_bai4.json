@@ -1,784 +1,758 @@
 {
-  "exam_meta": {
-    "id": "hsk4-workbook-bai-04",
-    "title": "HSK（四级）3.0 课后综合练习 · 第四课《很高兴能帮到你》",
-    "title_vi": "Sách bài tập HSK4 Thượng · Bài 4《很高兴能帮到你》",
-    "hsk_version": "3.0",
-    "level": 4,
-    "scope": "HSK 1–3 + HSK 4 Thượng Bài 1–4 (trọng tâm 40 từ mới & 4 điểm ngữ pháp Bài 4)",
-    "scope_zh": "第四课",
-    "level_zh": "四级",
-    "total_questions": 28,
-    "active_questions": 28,
-    "pending_questions": 0,
-    "total_duration_minutes": 35,
-    "active_duration_minutes": 34.7,
-    "section_order": "as_listed",
-    "section_order_note": "Thứ tự làm bài theo đề: Nghe, Đọc, Viết. Phần Nghe phát một lần, mỗi câu có khoảng lặng đọc đề sẵn trong băng.",
-    "section_order_note_zh": "考试顺序：听力、阅读、写作。听力录音只播放一次，不能倒回。",
-    "lb": {
-      "type": "workbook",
-      "activity_id": "workbook:hsk4-thuong:4"
-    },
-    "sections_overview": [
-      {
-        "id": "listening",
-        "order": 1,
-        "name_zh": "一、听力",
-        "name_vi": "Phần I: Nghe hiểu",
-        "question_range": [
-          1,
-          12
-        ],
-        "question_count": 12,
-        "duration_minutes": 9.7,
-        "status": "active"
-      },
-      {
-        "id": "reading",
-        "order": 2,
-        "name_zh": "二、阅读",
-        "name_vi": "Phần II: Đọc hiểu",
-        "question_range": [
-          13,
-          25
-        ],
-        "question_count": 13,
-        "duration_minutes": 13,
-        "status": "active"
-      },
-      {
-        "id": "writing",
-        "order": 3,
-        "name_zh": "三、写作",
-        "name_vi": "Phần III: Viết",
-        "question_range": [
-          26,
-          28
-        ],
-        "question_count": 3,
-        "duration_minutes": 12,
-        "status": "active"
-      }
-    ]
+ "exam_meta": {
+  "id": "hsk4-workbook-bai-04",
+  "title": "HSK（四级）3.0 课后综合练习 · 第四课《很高兴能帮到你》",
+  "title_vi": "Sách bài tập HSK4 Thượng · Bài 4《很高兴能帮到你》",
+  "hsk_version": "3.0",
+  "level": 4,
+  "scope": "HSK 1–3 + HSK 4 Thượng Bài 1–4 (trọng tâm 40 từ mới & 4 điểm ngữ pháp Bài 4)",
+  "scope_zh": "第四课",
+  "level_zh": "四级",
+  "total_questions": 28,
+  "active_questions": 28,
+  "pending_questions": 0,
+  "total_duration_minutes": 35,
+  "active_duration_minutes": 34.7,
+  "section_order": "as_listed",
+  "section_order_note": "Thứ tự làm bài theo đề: Nghe, Đọc, Viết. Phần Nghe phát một lần, mỗi câu có khoảng lặng đọc đề sẵn trong băng.",
+  "section_order_note_zh": "考试顺序：听力、阅读、写作。听力录音只播放一次，不能倒回。",
+  "lb": {
+   "type": "workbook",
+   "activity_id": "workbook:hsk4-thuong:4"
   },
-  "sections": {
-    "listening": {
-      "id": "listening",
-      "title_zh": "一、听力",
-      "title_vi": "Phần I: Nghe hiểu (12 câu)",
-      "question_range": [
-        1,
-        12
-      ],
-      "duration_minutes": 9.7,
-      "status": "active",
-      "audio_url": "/audio/hsk4-workbook-bai-04/hsk4_thuong_bai4_listening.mp3",
-      "audio_duration_seconds": 580.21,
-      "parts": [
-        {
-          "part_number": "1",
-          "title_zh": "第一部分",
-          "question_range": [
-            1,
-            6
-          ],
-          "instruction_zh": "第1-6题：请听对话，选出与对话内容一致的答案。",
-          "instruction_vi": "Câu 1 đến 6: Nghe hội thoại, chọn đáp án đúng với nội dung hội thoại.",
-          "questions": [
-            {
-              "number": 1,
-              "audio_start_sec": 21.86,
-              "audio_end_sec": 56.3,
-              "transcript": "男: 啊，真不好意思，我忘了交电话费，手机停机没有信号，上不了网，也买不了地铁票了。\n女: 别着急，你要去哪一站？我先帮你买张票吧。\n问：男的为什么买不了地铁票？",
-              "question_zh": "男的为什么买不了地铁票？",
-              "options": {
-                "A": "地铁站已经关门了",
-                "B": "手机停机没有信号",
-                "C": "不知道要去哪一站",
-                "D": "把地铁卡忘在家里了"
-              },
-              "answer": "B",
-              "explanation_vi": "Người nam quên đóng cước điện thoại (忘了交电话费), điện thoại bị cắt dịch vụ không có sóng (手机停机没有信号), không lên mạng và không mua vé được (买不了地铁票).",
-              "source_lessons": [
-                "B04"
-              ]
-            },
-            {
-              "number": 2,
-              "audio_start_sec": 56.3,
-              "audio_end_sec": 93.12,
-              "transcript": "女: 明天上午八点的飞机，我们六点出发来得及吗？\n男: 机场离这儿距离有点儿远，六点出发恐怕来不及，咱们五点半走吧。\n问：男的觉得几点出发比较好？",
-              "question_zh": "男的觉得几点出发比较好？",
-              "options": {
-                "A": "五点半",
-                "B": "六点",
-                "C": "七点",
-                "D": "八点"
-              },
-              "answer": "A",
-              "explanation_vi": "Dùng 来得及 / 来不及. Sân bay khoảng cách hơi xa (距离有点儿远), 6 giờ e rằng không kịp (恐怕来不及), nên 5 rưỡi đi.",
-              "source_lessons": [
-                "B04"
-              ]
-            },
-            {
-              "number": 3,
-              "audio_start_sec": 93.12,
-              "audio_end_sec": 127.12,
-              "transcript": "男: 刚才真是太感谢您帮我修好了自行车！能不能告诉我您的联系方式？\n女: 别客气，这只是一件小事，很高兴能帮到你。\n问：男的为什么感谢女的？",
-              "question_zh": "男的为什么感谢女的？",
-              "options": {
-                "A": "女的帮他买了地铁票",
-                "B": "女的借给他一辆电动车",
-                "C": "女的帮他修好了自行车",
-                "D": "女的送给他一束鲜花"
-              },
-              "answer": "C",
-              "explanation_vi": "Người nam cảm ơn (感谢) người nữ vì đã giúp sửa xong xe đạp và hỏi cách liên lạc (联系方式), người nữ bảo đừng khách sáo (别客气).",
-              "source_lessons": [
-                "B04"
-              ]
-            },
-            {
-              "number": 4,
-              "audio_start_sec": 127.12,
-              "audio_end_sec": 176.77,
-              "transcript": "女: 阿姨，您买这么多东西，这几个袋子太重了，我帮您提上楼吧。\n男: 哈哈，阿姨在后面拿剩下的水果呢，这袋米真的挺重的。\n女: 没关系，提着这些东西就算锻炼身体了，再说邻居之间就是要互相帮助啊。\n男: 谢谢你，小李！那就辛苦你了。\n问：女的为什么愿意帮忙提袋子？",
-              "question_zh": "女的为什么愿意帮忙提袋子？",
-              "options": {
-                "A": "她想吃袋子里的水果",
-                "B": "她觉得邻居之间应该互相帮助",
-                "C": "她要顺便去买大米",
-                "D": "阿姨答应付给她钱"
-              },
-              "answer": "B",
-              "explanation_vi": "Dùng 算 (coi như) và 再说 (với lại): xách đồ coi như tập thể dục, với lại hàng xóm với nhau (邻居之间) phải giúp đỡ lẫn nhau (互相帮助).",
-              "source_lessons": [
-                "B04"
-              ]
-            },
-            {
-              "number": 5,
-              "audio_start_sec": 176.77,
-              "audio_end_sec": 222.77,
-              "transcript": "男: 小王，你不是平时都骑自行车上班吗？怎么最近买了一辆电动车？\n女: 新公司离我家有点儿远，骑自行车太累了，骑电动车速度快，能省不少力气。\n男: 充电方便吗？\n女: 很方便，我们小区楼下就可以扫码充电，现在骑电动车越来越流行了。\n问：女的为什么买了电动车？",
-              "question_zh": "女的为什么买了电动车？",
-              "options": {
-                "A": "因为自行车坏了修不了",
-                "B": "因为电动车比自行车便宜",
-                "C": "因为公司要求骑电动车",
-                "D": "因为速度快而且能省力气"
-              },
-              "answer": "D",
-              "explanation_vi": "Công ty mới hơi xa, đi xe điện (电动车) tốc độ nhanh (速度快), tiết kiệm sức lực (省力气), sạc điện (充电) cũng tiện nên ngày càng thịnh hành (流行).",
-              "source_lessons": [
-                "B04"
-              ]
-            },
-            {
-              "number": 6,
-              "audio_start_sec": 222.77,
-              "audio_end_sec": 270.55,
-              "transcript": "女: 今天下班以后我顺便去地铁站里的花店买了些鲜花，你看看漂亮吗？\n男: 真漂亮！地铁站里现在连鲜花店都有了？\n女: 对啊，不仅有花店，早上还有卖热早餐的地方，没来得及吃早饭的时候特别方便。\n男: 怪不得你今天下班回来心情这么愉快！\n问：女的在哪儿买的鲜花？",
-              "question_zh": "女的在哪儿买的鲜花？",
-              "options": {
-                "A": "在地铁站里的花店",
-                "B": "在学校旁边的超市",
-                "C": "在网上订的鲜花",
-                "D": "在公园门口买的"
-              },
-              "answer": "A",
-              "explanation_vi": "Cô ấy tan làm nhân tiện (顺便) mua hoa tươi (鲜花) ở tiệm hoa ngay trong ga tàu điện ngầm, tâm trạng (心情) rất vui vẻ (愉快).",
-              "source_lessons": [
-                "B04"
-              ]
-            }
-          ]
-        },
-        {
-          "part_number": "2",
-          "title_zh": "第二部分",
-          "question_range": [
-            7,
-            12
-          ],
-          "instruction_zh": "第7-12题：请听短文，选出与短文内容一致的答案。",
-          "instruction_vi": "Câu 7 đến 12: Nghe đoạn văn ngắn, chọn đáp án đúng.",
-          "questions": [
-            {
-              "number": 7,
-              "audio_start_sec": 282.34,
-              "audio_end_sec": 336.85,
-              "transcript": "今天早上我起晚了，来不及在家吃早餐，于是赶紧跑去地铁站。到了站里才发现，门口正好有一辆早餐车，乘客可以直接扫码购买热包子和牛奶，省了我不少时间。吃上热早餐以后，我整个上午的心情都变得更加愉快了。\n问：说话人今天早上在哪儿买的早餐？",
-              "question_zh": "说话人今天早上在哪儿买的早餐？",
-              "options": {
-                "A": "在学校食堂里",
-                "B": "在自己家的厨房",
-                "C": "在地铁站的早餐车",
-                "D": "在公司楼下的饭馆"
-              },
-              "answer": "C",
-              "explanation_vi": "Sáng dậy muộn không kịp ăn sáng ở nhà (来不及吃早餐), đến ga tàu điện ngầm mua ở xe đồ ăn sáng (早餐车), tâm trạng càng thêm vui vẻ (更加愉快).",
-              "source_lessons": [
-                "B04"
-              ]
-            },
-            {
-              "number": 8,
-              "audio_start_sec": 336.85,
-              "audio_end_sec": 389.79,
-              "transcript": "在城市里，短距离出行时，很多人往往会选择骑自行车。骑自行车既不需要花很多钱，又能锻炼身体，还能保护环境。要是距离稍微远一点儿，骑电动车也很流行，因为电动车速度快、充电方便，可以帮人们省下不少时间和力气。\n问：短距离出行时，人们为什么往往选择骑自行车？",
-              "question_zh": "短距离出行时，人们为什么往往选择骑自行车？",
-              "options": {
-                "A": "既省钱又能锻炼身体、保护环境",
-                "B": "因为自行车比汽车速度更快",
-                "C": "因为城市里不能坐地铁",
-                "D": "因为自行车可以免费充电"
-              },
-              "answer": "A",
-              "explanation_vi": "Dùng 往往 (thường hay) và 既……又……还……. Đạp xe vừa không tốn nhiều tiền, vừa rèn luyện cơ thể, lại còn bảo vệ môi trường.",
-              "source_lessons": [
-                "B04"
-              ]
-            },
-            {
-              "number": 9,
-              "audio_start_sec": 389.79,
-              "audio_end_sec": 469.81,
-              "transcript": "请听下面一段话，回答第九到十题。  上星期五下班的时候，突然下起了大雨，我出门忘了带雨伞，站在地铁站门口急得不知道怎么办。这时，地铁站里的服务员走过来告诉我，站里提供免费借雨伞的服务，只要用手机扫个码就能借走，七天以内还回来就行了。后来我还发现，很多地铁站里不仅能免费借雨伞，乘客还可以扫码购买食物、饮料和鲜花。这些温暖的小服务，不仅让大家的出行更加方便，也让忙了一天的人们心情变得更加愉快。\n问：说话人上星期五下班时遇到了什么问题？  第十题，地铁站怎么帮他解决了问题？",
-              "question_zh": "说话人上星期五下班时遇到了什么问题？",
-              "options": {
-                "A": "手机停机上不了网",
-                "B": "在地铁站里丢了行李",
-                "C": "没来得及坐上最后一班地铁",
-                "D": "下大雨却忘了带雨伞"
-              },
-              "answer": "D",
-              "explanation_vi": "Thứ Sáu tuần trước lúc tan làm đột nhiên mưa to mà người nói quên mang ô (忘了带雨伞).",
-              "source_lessons": [
-                "B04"
-              ]
-            },
-            {
-              "number": 10,
-              "audio_start_sec": 469.81,
-              "audio_end_sec": 481.81,
-              "transcript": "（同一段材料）问：地铁站怎么帮他解决了问题？",
-              "question_zh": "地铁站怎么帮他解决了问题？",
-              "options": {
-                "A": "他等雨停了以后才走回家",
-                "B": "站里的人开车送他回了家",
-                "C": "他在站里花钱买了一件雨衣",
-                "D": "地铁站提供免费借雨伞的服务"
-              },
-              "answer": "D",
-              "explanation_vi": "Ga tàu điện ngầm cung cấp dịch vụ mượn ô miễn phí (免费借雨伞的服务), chỉ cần quét mã và trả trong vòng 7 ngày.",
-              "source_lessons": [
-                "B04"
-              ]
-            },
-            {
-              "number": 11,
-              "audio_start_sec": 481.81,
-              "audio_end_sec": 558.04,
-              "transcript": "请听下面一段话，回答第十一到十二题。  昨天下午，我去超市买了大米、鸡蛋和水果，一共装了三个大袋子，提起来非常重。走到小区楼下的时候，我真的提不动了，只能停下来休息一会儿。正好住在四楼的小王下班回来，他看到我站在楼下，马上笑着走过来，帮我把最重的两个袋子提上了楼。我特别感谢他，请他喝杯茶，他却客气地说不用，还说邻居之间就应该互相帮助，以后要是有任何需要帮忙的事，找他就是了。有这样热心的好邻居，我住在这个小区里觉得更加温暖了。\n问：说话人为什么停在小区楼下休息？",
-              "question_zh": "说话人为什么停在小区楼下休息？",
-              "options": {
-                "A": "在等快递员送快递",
-                "B": "忘了带家里的钥匙",
-                "C": "买的袋子太重，提不动了",
-                "D": "在楼下给电动车充电"
-              },
-              "answer": "C",
-              "explanation_vi": "Mua gạo, trứng, hoa quả đựng trong 3 túi lớn rất nặng (袋子太重), xách không nổi nên phải dừng lại nghỉ (停下来休息).",
-              "source_lessons": [
-                "B04"
-              ]
-            },
-            {
-              "number": 12,
-              "audio_start_sec": 558.04,
-              "audio_end_sec": 570.04,
-              "transcript": "（同一段材料）问：关于小王，下面哪个是对的？",
-              "question_zh": "关于小王，下面哪个是对的？",
-              "options": {
-                "A": "他是超市里的服务员",
-                "B": "他住在楼上，而且很热心帮助邻居",
-                "C": "他在说话人家里喝了很长时间的茶",
-                "D": "他觉得提两个袋子太辛苦了"
-              },
-              "answer": "B",
-              "explanation_vi": "Tiểu Vương ở tầng 4, rất nhiệt tình giúp xách hai túi nặng nhất lên lầu, khách sáo từ chối uống trà và nói hàng xóm nên giúp đỡ lẫn nhau.",
-              "source_lessons": [
-                "B04"
-              ]
-            }
-          ]
-        }
-      ]
+  "sections_overview": [
+   {
+    "id": "listening",
+    "order": 1,
+    "name_zh": "一、听力",
+    "name_vi": "Phần I: Nghe hiểu",
+    "question_range": [
+     1,
+     12
+    ],
+    "question_count": 12,
+    "duration_minutes": 9.7,
+    "status": "active"
+   },
+   {
+    "id": "reading",
+    "order": 2,
+    "name_zh": "二、阅读",
+    "name_vi": "Phần II: Đọc hiểu",
+    "question_range": [
+     13,
+     25
+    ],
+    "question_count": 13,
+    "duration_minutes": 13,
+    "status": "active"
+   },
+   {
+    "id": "writing",
+    "order": 3,
+    "name_zh": "三、写作",
+    "name_vi": "Phần III: Viết",
+    "question_range": [
+     26,
+     28
+    ],
+    "question_count": 3,
+    "duration_minutes": 12,
+    "status": "active"
+   }
+  ]
+ },
+ "sections": {
+  "listening": {
+   "id": "listening",
+   "title_zh": "一、听力",
+   "title_vi": "Phần I: Nghe hiểu (12 câu)",
+   "question_range": [
+    1,
+    12
+   ],
+   "duration_minutes": 9.7,
+   "status": "active",
+   "audio_url": "/audio/hsk4-workbook-bai-04/hsk4_thuong_bai4_listening.mp3",
+   "audio_duration_seconds": 580.21,
+   "parts": [
+    {
+     "part_number": "1",
+     "title_zh": "第一部分",
+     "question_range": [
+      1,
+      6
+     ],
+     "instruction_zh": "第1-6题：请听对话，选出与对话内容一致的答案。",
+     "instruction_vi": "Câu 1 đến 6: Nghe hội thoại, chọn đáp án đúng với nội dung hội thoại.",
+     "questions": [
+      {
+       "number": 1,
+       "audio_start_sec": 21.86,
+       "audio_end_sec": 56.3,
+       "transcript": "男: 啊，真不好意思，我忘了交电话费，手机停机没有信号，上不了网，也买不了地铁票了。\n女: 别着急，你要去哪一站？我先帮你买张票吧。\n问：男的为什么买不了地铁票？",
+       "question_zh": "男的为什么买不了地铁票？",
+       "options": {
+        "A": "地铁站已经关门了",
+        "B": "手机停机没有信号",
+        "C": "不知道要去哪一站",
+        "D": "把地铁卡忘在家里了"
+       },
+       "answer": "B",
+       "explanation_vi": "Người nam quên đóng cước điện thoại (忘了交电话费), điện thoại bị cắt dịch vụ không có sóng (手机停机没有信号), không lên mạng và không mua vé được (买不了地铁票).",
+       "source_lessons": [
+        "B04"
+       ]
+      },
+      {
+       "number": 2,
+       "audio_start_sec": 56.3,
+       "audio_end_sec": 93.12,
+       "transcript": "女: 明天上午八点的飞机，我们六点出发来得及吗？\n男: 机场离这儿距离有点儿远，六点出发恐怕来不及，咱们五点半走吧。\n问：男的觉得几点出发比较好？",
+       "question_zh": "男的觉得几点出发比较好？",
+       "options": {
+        "A": "五点半",
+        "B": "六点",
+        "C": "七点",
+        "D": "八点"
+       },
+       "answer": "A",
+       "explanation_vi": "Dùng 来得及 / 来不及. Sân bay khoảng cách hơi xa (距离有点儿远), 6 giờ e rằng không kịp (恐怕来不及), nên 5 rưỡi đi.",
+       "source_lessons": [
+        "B04"
+       ]
+      },
+      {
+       "number": 3,
+       "audio_start_sec": 93.12,
+       "audio_end_sec": 127.12,
+       "transcript": "男: 刚才真是太感谢您帮我修好了自行车！能不能告诉我您的联系方式？\n女: 别客气，这只是一件小事，很高兴能帮到你。\n问：男的为什么感谢女的？",
+       "question_zh": "男的为什么感谢女的？",
+       "options": {
+        "A": "女的帮他买了地铁票",
+        "B": "女的借给他一辆电动车",
+        "C": "女的帮他修好了自行车",
+        "D": "女的送给他一束鲜花"
+       },
+       "answer": "C",
+       "explanation_vi": "Người nam cảm ơn (感谢) người nữ vì đã giúp sửa xong xe đạp và hỏi cách liên lạc (联系方式), người nữ bảo đừng khách sáo (别客气).",
+       "source_lessons": [
+        "B04"
+       ]
+      },
+      {
+       "number": 4,
+       "audio_start_sec": 127.12,
+       "audio_end_sec": 176.77,
+       "transcript": "女: 阿姨，您买这么多东西，这几个袋子太重了，我帮您提上楼吧。\n男: 哈哈，阿姨在后面拿剩下的水果呢，这袋米真的挺重的。\n女: 没关系，提着这些东西就算锻炼身体了，再说邻居之间就是要互相帮助啊。\n男: 谢谢你，小李！那就辛苦你了。\n问：女的为什么愿意帮忙提袋子？",
+       "question_zh": "女的为什么愿意帮忙提袋子？",
+       "options": {
+        "A": "她想吃袋子里的水果",
+        "B": "她觉得邻居之间应该互相帮助",
+        "C": "她要顺便去买大米",
+        "D": "阿姨答应付给她钱"
+       },
+       "answer": "B",
+       "explanation_vi": "Dùng 算 (coi như) và 再说 (với lại): xách đồ coi như tập thể dục, với lại hàng xóm với nhau (邻居之间) phải giúp đỡ lẫn nhau (互相帮助).",
+       "source_lessons": [
+        "B04"
+       ]
+      },
+      {
+       "number": 5,
+       "audio_start_sec": 176.77,
+       "audio_end_sec": 222.77,
+       "transcript": "男: 小王，你不是平时都骑自行车上班吗？怎么最近买了一辆电动车？\n女: 新公司离我家有点儿远，骑自行车太累了，骑电动车速度快，能省不少力气。\n男: 充电方便吗？\n女: 很方便，我们小区楼下就可以扫码充电，现在骑电动车越来越流行了。\n问：女的为什么买了电动车？",
+       "question_zh": "女的为什么买了电动车？",
+       "options": {
+        "A": "因为自行车坏了修不了",
+        "B": "因为电动车比自行车便宜",
+        "C": "因为公司要求骑电动车",
+        "D": "因为速度快而且能省力气"
+       },
+       "answer": "D",
+       "explanation_vi": "Công ty mới hơi xa, đi xe điện (电动车) tốc độ nhanh (速度快), tiết kiệm sức lực (省力气), sạc điện (充电) cũng tiện nên ngày càng thịnh hành (流行).",
+       "source_lessons": [
+        "B04"
+       ]
+      },
+      {
+       "number": 6,
+       "audio_start_sec": 222.77,
+       "audio_end_sec": 270.55,
+       "transcript": "女: 今天下班以后我顺便去地铁站里的花店买了些鲜花，你看看漂亮吗？\n男: 真漂亮！地铁站里现在连鲜花店都有了？\n女: 对啊，不仅有花店，早上还有卖热早餐的地方，没来得及吃早饭的时候特别方便。\n男: 怪不得你今天下班回来心情这么愉快！\n问：女的在哪儿买的鲜花？",
+       "question_zh": "女的在哪儿买的鲜花？",
+       "options": {
+        "A": "在地铁站里的花店",
+        "B": "在学校旁边的超市",
+        "C": "在网上订的鲜花",
+        "D": "在公园门口买的"
+       },
+       "answer": "A",
+       "explanation_vi": "Cô ấy tan làm nhân tiện (顺便) mua hoa tươi (鲜花) ở tiệm hoa ngay trong ga tàu điện ngầm, tâm trạng (心情) rất vui vẻ (愉快).",
+       "source_lessons": [
+        "B04"
+       ]
+      }
+     ]
     },
-    "reading": {
-      "id": "reading",
-      "title_zh": "二、阅读",
-      "title_vi": "Phần II: Đọc hiểu (13 câu · 13 phút)",
-      "question_range": [
-        13,
-        25
-      ],
-      "duration_minutes": 13,
-      "parts": [
-        {
-          "part_number": "1",
-          "title_zh": "第一部分",
-          "instruction_zh": "第13-17题：选词填空。",
-          "instruction_vi": "Câu 13 đến 17: Chọn từ thích hợp điền vào chỗ trống.",
-          "groups": [
-            {
-              "group_id": "wb4-reading-p1",
-              "question_range": [
-                13,
-                17
-              ],
-              "instruction_zh": "第13-17题：选词填空。",
-              "word_bank": [
-                {
-                  "key": "A",
-                  "word": "客气"
-                },
-                {
-                  "key": "B",
-                  "word": "顺便"
-                },
-                {
-                  "key": "C",
-                  "word": "免费"
-                },
-                {
-                  "key": "D",
-                  "word": "互相"
-                },
-                {
-                  "key": "E",
-                  "word": "速度"
-                },
-                {
-                  "key": "F",
-                  "word": "愉快"
-                }
-              ],
-              "example": {
-                "prompt": "例如：你别（ A ），到了我这儿就像到了自己家一样，随便坐。",
-                "answer": "A"
-              },
-              "questions": [
-                {
-                  "number": 13,
-                  "type": "fill_in_blank_sentence",
-                  "prompt": "同学之间应该（   ）帮助，这样大家才能一起提高。",
-                  "answer": "D",
-                  "source_lessons": [
-                    "B04"
-                  ],
-                  "explanation_vi": "互相帮助 = giúp đỡ lẫn nhau (互相)."
-                },
-                {
-                  "number": 14,
-                  "type": "fill_in_blank_sentence",
-                  "prompt": "我下午要去图书馆还书，（   ）帮你把那本汉语词典借回来吧。",
-                  "answer": "B",
-                  "source_lessons": [
-                    "B04"
-                  ],
-                  "explanation_vi": "顺便帮你借回来 = nhân tiện mượn về giúp bạn (顺便)."
-                },
-                {
-                  "number": 15,
-                  "type": "fill_in_blank_sentence",
-                  "prompt": "骑电动车的（   ）比骑自行车快多了，而且很省力气。",
-                  "answer": "E",
-                  "source_lessons": [
-                    "B04"
-                  ],
-                  "explanation_vi": "骑电动车的速度 = tốc độ đi xe điện (速度)."
-                },
-                {
-                  "number": 16,
-                  "type": "fill_in_blank_sentence",
-                  "prompt": "这个地铁站为乘客提供（   ）借雨伞的服务，下雨天特别方便。",
-                  "answer": "C",
-                  "source_lessons": [
-                    "B04"
-                  ],
-                  "explanation_vi": "提供免费借雨伞的服务 = cung cấp dịch vụ mượn ô miễn phí (免费)."
-                },
-                {
-                  "number": 17,
-                  "type": "fill_in_blank_sentence",
-                  "prompt": "今天天气真好，我们和朋友在公园里玩得非常（   ）。",
-                  "answer": "F",
-                  "source_lessons": [
-                    "B04"
-                  ],
-                  "explanation_vi": "玩得非常愉快 = chơi vô cùng vui vẻ, thoải mái (愉快)."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "part_number": "2",
-          "title_zh": "第二部分",
-          "instruction_zh": "第18-22题：请选出正确答案。",
-          "instruction_vi": "Câu 18 đến 22: Đọc đoạn văn và chọn đáp án đúng.",
-          "groups": [
-            {
-              "group_id": "wb4-reading-p2-single",
-              "question_range": [
-                18,
-                20
-              ],
-              "instruction_zh": "第18-20题：请选出正确答案。",
-              "questions": [
-                {
-                  "number": 18,
-                  "type": "single_passage_mcq",
-                  "passage": "啊，真糟糕！我这个月忘了交电话费，手机停机没有信号，现在上不了网，也用不了微信支付了。还好包里还剩一点儿现金，我得先去买张地铁票，回家以后马上给手机交费。",
-                  "question": "说话人打算怎么买地铁票？",
-                  "options": [
-                    {
-                      "key": "A",
-                      "text": "用包里剩下的现金买"
-                    },
-                    {
-                      "key": "B",
-                      "text": "用手机微信扫码买"
-                    },
-                    {
-                      "key": "C",
-                      "text": "向路人借钱买"
-                    },
-                    {
-                      "key": "D",
-                      "text": "不坐地铁，走路回家"
-                    }
-                  ],
-                  "answer": "A",
-                  "source_lessons": [
-                    "B04"
-                  ],
-                  "explanation_vi": "Điện thoại không có sóng nên không dùng được WeChat Pay, may mắn trong túi còn thừa một ít tiền mặt (还剩一点儿现金) để mua vé."
-                },
-                {
-                  "number": 19,
-                  "type": "single_passage_mcq",
-                  "passage": "现在城市里人们出行的方式越来越多。短距离出行时，很多人往往喜欢骑自行车，因为骑车既省钱，又能锻炼身体；如果距离稍微远一点儿，骑电动车也很流行，因为电动车速度快、充电方便，省了不少力气。",
-                  "question": "关于电动车，这段话没有提到什么？",
-                  "options": [
-                    {
-                      "key": "A",
-                      "text": "速度快"
-                    },
-                    {
-                      "key": "B",
-                      "text": "充电方便"
-                    },
-                    {
-                      "key": "C",
-                      "text": "能省不少力气"
-                    },
-                    {
-                      "key": "D",
-                      "text": "价格非常贵"
-                    }
-                  ],
-                  "answer": "D",
-                  "source_lessons": [
-                    "B04"
-                  ],
-                  "explanation_vi": "Đoạn văn nhắc 速度快, 充电方便, 省了不少力气, hoàn toàn không nói 价格非常贵."
-                },
-                {
-                  "number": 20,
-                  "type": "single_passage_mcq",
-                  "passage": "下星期天我们班要去爬山，不过大卫刚给我发信息说，他脚有点儿不舒服，这次参加不了了。我安慰他说，没关系，好好在家休息，再说以后爬山的机会多着呢，下次我们再一起去。",
-                  "question": "大卫为什么参加不了下星期天的爬山活动？",
-                  "options": [
-                    {
-                      "key": "A",
-                      "text": "因为他要在家写作业"
-                    },
-                    {
-                      "key": "B",
-                      "text": "因为他脚有点儿不舒服"
-                    },
-                    {
-                      "key": "C",
-                      "text": "因为他来不及买火车票"
-                    },
-                    {
-                      "key": "D",
-                      "text": "因为他不喜欢爬山"
-                    }
-                  ],
-                  "answer": "B",
-                  "source_lessons": [
-                    "B04"
-                  ],
-                  "explanation_vi": "Dùng bổ ngữ khả năng 参加不了 (không tham gia nổi) và liên từ 再说 (với lại): chân David không khỏe nên không đi được."
-                }
-              ]
-            },
-            {
-              "group_id": "wb4-reading-p2-multi",
-              "question_range": [
-                21,
-                22
-              ],
-              "instruction_zh": "第21-22题：根据下面一段话回答问题。",
-              "passages": [
-                {
-                  "passage_id": "wb4-p2-21-22",
-                  "question_range": [
-                    21,
-                    22
-                  ],
-                  "passage": "在中国的大城市里，地铁站里有很多贴心的小服务。早上上班时间，很多年轻人起晚了，没来得及在家吃早饭，在地铁站里的早餐车就能直接扫码购买热包子和豆浆，省了不少时间。下班的时候，乘客还可以在站里的花店顺便买一束鲜花带回家。除此之外，不少地铁站还为乘客提供免费借雨伞和免费给手机充电的服务。这些方便乘客的服务，不仅让大家出行更加顺利，也让每天忙着上班的人们心情变得更加愉快。",
-                  "source_lessons": [
-                    "B04"
-                  ],
-                  "questions": [
-                    {
-                      "number": 21,
-                      "type": "multi_passage_mcq",
-                      "question": "没来得及吃早饭的乘客在地铁站可以做什么？",
-                      "options": [
-                        {
-                          "key": "A",
-                          "text": "免费吃一顿大餐"
-                        },
-                        {
-                          "key": "B",
-                          "text": "在早餐车扫码购买热早餐"
-                        },
-                        {
-                          "key": "C",
-                          "text": "借一辆电动车回家"
-                        },
-                        {
-                          "key": "D",
-                          "text": "让站里的人帮自己做饭"
-                        }
-                      ],
-                      "answer": "B",
-                      "source_lessons": [
-                        "B04"
-                      ],
-                      "explanation_vi": "Hành khách chưa kịp ăn sáng (没来得及吃早饭) có thể quét mã mua bánh bao nóng, sữa đậu nành ở xe bữa sáng (早餐车)."
-                    },
-                    {
-                      "number": 22,
-                      "type": "multi_passage_mcq",
-                      "question": "这段话主要介绍了地铁站里的什么？",
-                      "options": [
-                        {
-                          "key": "A",
-                          "text": "地铁票的价格变化"
-                        },
-                        {
-                          "key": "B",
-                          "text": "怎么在地铁站里找工作"
-                        },
-                        {
-                          "key": "C",
-                          "text": "很多方便乘客的贴心服务"
-                        },
-                        {
-                          "key": "D",
-                          "text": "为什么地铁比骑车更快"
-                        }
-                      ],
-                      "answer": "C",
-                      "source_lessons": [
-                        "B04"
-                      ],
-                      "explanation_vi": "Toàn đoạn giới thiệu các dịch vụ nhỏ chu đáo, tiện lợi cho hành khách (方便乘客的小服务) như xe đồ ăn sáng, tiệm hoa, mượn ô và sạc điện thoại miễn phí."
-                    }
-                  ]
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "part_number": "3",
-          "title_zh": "第三部分",
-          "instruction_zh": "第23-25题：请把给出的句子放到文章中合适的位置。",
-          "instruction_vi": "Câu 23 đến 25: Chọn vị trí A, B hoặc C phù hợp cho câu cho sẵn.",
-          "groups": [
-            {
-              "group_id": "wb4-reading-p3",
-              "question_range": [
-                23,
-                25
-              ],
-              "instruction_zh": "第23-25题：请选出正确答案。",
-              "questions": [
-                {
-                  "number": 23,
-                  "type": "single_passage_mcq",
-                  "passage": "昨天下午放学后，我准备坐地铁回宿舍。  。我急得满头大汗，因为马上要下大雨了，我又没带现金。正好旁边一位热心的女乘客看到了，她笑着问我去哪一站，并帮我买了一张地铁票。  。她却客气地说不用还了，还说出门在外大家就应该互相帮助。  。虽然外面下着大雨，但是那一刻我的心情却觉得格外愉快和温暖。",
-                  "question": "下面这句话应该放在哪个位置？\n我非常感谢她，想问她的联系方式，好把钱还给她。",
-                  "options": [
-                    {
-                      "key": "A",
-                      "text": "A 处"
-                    },
-                    {
-                      "key": "B",
-                      "text": "B 处"
-                    },
-                    {
-                      "key": "C",
-                      "text": "C 处"
-                    }
-                  ],
-                  "answer": "B",
-                  "source_lessons": [
-                    "B04"
-                  ],
-                  "explanation_vi": "Ngay sau khi hành khách nữ mua giúp vé ở vị trí B, người nói cảm ơn và hỏi cách liên lạc để trả tiền (问她的联系方式，好把钱还给她), nối tiếp với câu '她却客气地说不用还了'."
-                },
-                {
-                  "number": 24,
-                  "type": "single_passage_mcq",
-                  "passage": "昨天下午放学后，我准备坐地铁回宿舍。  。我急得满头大汗，因为马上要下大雨了，我又没带现金。正好旁边一位热心的女乘客看到了，她笑着问我去哪一站，并帮我买了一张地铁票。  。她却客气地说不用还了，还说出门在外大家就应该互相帮助。  。虽然外面下着大雨，但是那一刻我的心情却觉得格外愉快和温暖。",
-                  "question": "下面这句话应该放在哪个位置？\n听完她的话，我心里特别高兴，一路上都在想以后我也要多帮助别人。",
-                  "options": [
-                    {
-                      "key": "A",
-                      "text": "A 处"
-                    },
-                    {
-                      "key": "B",
-                      "text": "B 处"
-                    },
-                    {
-                      "key": "C",
-                      "text": "C 处"
-                    }
-                  ],
-                  "answer": "C",
-                  "source_lessons": [
-                    "B04"
-                  ],
-                  "explanation_vi": "Nối tiếp lời nói ấm áp của vị khách nữ ở vị trí C, thể hiện cảm xúc xúc động trước câu kết về tâm trạng vui vẻ."
-                },
-                {
-                  "number": 25,
-                  "type": "single_passage_mcq",
-                  "passage": "昨天下午放学后，我准备坐地铁回宿舍。  。我急得满头大汗，因为马上要下大雨了，我又没带现金。正好旁边一位热心的女乘客看到了，她笑着问我去哪一站，并帮我买了一张地铁票。  。她却客气地说不用还了，还说出门在外大家就应该互相帮助。  。虽然外面下着大雨，但是那一刻我的心情却觉得格外愉快和温暖。",
-                  "question": "下面这句话应该放在哪个位置？\n到了地铁站我才发现，手机忘了交费已经停机了，没有信号买不了票。",
-                  "options": [
-                    {
-                      "key": "A",
-                      "text": "A 处"
-                    },
-                    {
-                      "key": "B",
-                      "text": "B 处"
-                    },
-                    {
-                      "key": "C",
-                      "text": "C 处"
-                    }
-                  ],
-                  "answer": "A",
-                  "source_lessons": [
-                    "B04"
-                  ],
-                  "explanation_vi": "Giải thích nguyên nhân '我急得满头大汗' ở vị trí A: đến ga mới phát hiện điện thoại bị cắt dịch vụ không có sóng nên không mua vé được."
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    "writing": {
-      "id": "writing",
-      "title_zh": "三、写作",
-      "title_vi": "Phần III: Viết (3 câu · 12 phút)",
-      "question_range": [
-        26,
-        28
-      ],
-      "duration_minutes": 12,
-      "parts": [
-        {
-          "part_number": "1",
-          "title_zh": "第一部分",
-          "instruction_zh": "第26-27题：看图，用词造句。",
-          "instruction_vi": "Câu 26 đến 27: Nhìn tranh, đặt câu với từ cho sẵn.",
-          "questions": [
-            {
-              "number": 26,
-              "type": "picture_sentence",
-              "word": "提",
-              "pinyin": "tí",
-              "meaning_vi": "提 (xách, cầm nâng lên): thường dùng với 提袋子 / 提东西 / 提上楼.",
-              "image_path": "/images/hsk4-workbook-bai-04/q26_ti.png",
-              "source_lessons": [
-                "B04"
-              ],
-              "sample_answers": [
-                "他正在帮邻居阿姨提两个很重的袋子。",
-                "这个袋子太重了，我帮您提上去吧。"
-              ]
-            },
-            {
-              "number": 27,
-              "type": "picture_sentence",
-              "word": "鲜花",
-              "pinyin": "xiānhuā",
-              "meaning_vi": "鲜花 (hoa tươi): dùng với 买鲜花 / 送鲜花 / 鲜花很漂亮.",
-              "image_path": "/images/hsk4-workbook-bai-04/q27_xianhua.png",
-              "source_lessons": [
-                "B04"
-              ],
-              "sample_answers": [
-                "她下班后顺便买了一束漂亮的鲜花，心情非常愉快。",
-                "她手里拿着鲜花，笑得很开心。"
-              ]
-            }
-          ]
-        },
-        {
-          "part_number": "2",
-          "title_zh": "第二部分",
-          "instruction_zh": "第28题：请写一篇不少于60字的短文。",
-          "instruction_vi": "Câu 28: Viết một đoạn văn ngắn tối thiểu 60 chữ Hán.",
-          "questions": [
-            {
-              "number": 28,
-              "type": "short_essay",
-              "min_characters": 60,
-              "prompt_zh": "请结合下面的问题和词语，写一篇短文，谈谈你平时常用的出行方式，或者一次互相帮助的小事，不少于60字。\n1. 你平时上学或上班一般用什么出行方式？（如走路、骑车、坐地铁等）\n2. 为什么喜欢这种出行方式？（或：那次别人怎么帮了你 / 你怎么帮了别人？）\n3. 这件事或这种出行方式让你的心情怎么样？\n建议使用的词语：出行、既、愉快",
-              "prompt_vi": "Bài viết mẫu đạt >60 chữ, trả lời đủ 3 câu hỏi gợi ý, dùng trọn 3 từ gợi ý (出行, 既, 愉快) cùng ngữ pháp Bài 4 (既……又……还……, 来不及, 顺便, 更加).",
-              "source_lessons": [
-                "B04"
-              ],
-              "outline_vi": [
-                "1. 你平时上学或上班一般用什么出行方式？（如走路、骑车、坐地铁等）",
-                "2. 为什么喜欢这种出行方式？（或：那次别人怎么帮了你 / 你怎么帮了别人？）",
-                "3. 这件事或这种出行方式让你的心情怎么样？"
-              ],
-              "sample_essay_title": "很高兴能帮到你",
-              "sample_essay": "我平时上学和去公园时，短距离出行往往喜欢骑自行车。骑自行车既省钱又方便，还能锻炼身体、保护环境。要是早上起晚了，来不及骑车，我就去坐地铁，顺便在地铁站购买热早餐。这些方便的出行方式不仅省了我不少时间，也让我的心情变得更加愉快。"
-            }
-          ]
-        }
-      ]
+    {
+     "part_number": "2",
+     "title_zh": "第二部分",
+     "question_range": [
+      7,
+      12
+     ],
+     "instruction_zh": "第7-12题：请听短文，选出与短文内容一致的答案。",
+     "instruction_vi": "Câu 7 đến 12: Nghe đoạn văn ngắn, chọn đáp án đúng.",
+     "questions": [
+      {
+       "number": 7,
+       "audio_start_sec": 282.34,
+       "audio_end_sec": 336.85,
+       "transcript": "今天早上我起晚了，来不及在家吃早餐，于是赶紧跑去地铁站。到了站里才发现，门口正好有一辆早餐车，乘客可以直接扫码购买热包子和牛奶，省了我不少时间。吃上热早餐以后，我整个上午的心情都变得更加愉快了。\n问：说话人今天早上在哪儿买的早餐？",
+       "question_zh": "说话人今天早上在哪儿买的早餐？",
+       "options": {
+        "A": "在学校食堂里",
+        "B": "在自己家的厨房",
+        "C": "在地铁站的早餐车",
+        "D": "在公司楼下的饭馆"
+       },
+       "answer": "C",
+       "explanation_vi": "Sáng dậy muộn không kịp ăn sáng ở nhà (来不及吃早餐), đến ga tàu điện ngầm mua ở xe đồ ăn sáng (早餐车), tâm trạng càng thêm vui vẻ (更加愉快).",
+       "source_lessons": [
+        "B04"
+       ]
+      },
+      {
+       "number": 8,
+       "audio_start_sec": 336.85,
+       "audio_end_sec": 389.79,
+       "transcript": "在城市里，短距离出行时，很多人往往会选择骑自行车。骑自行车既不需要花很多钱，又能锻炼身体，还能保护环境。要是距离稍微远一点儿，骑电动车也很流行，因为电动车速度快、充电方便，可以帮人们省下不少时间和力气。\n问：短距离出行时，人们为什么往往选择骑自行车？",
+       "question_zh": "短距离出行时，人们为什么往往选择骑自行车？",
+       "options": {
+        "A": "既省钱又能锻炼身体、保护环境",
+        "B": "因为自行车比汽车速度更快",
+        "C": "因为城市里不能坐地铁",
+        "D": "因为自行车可以免费充电"
+       },
+       "answer": "A",
+       "explanation_vi": "Dùng 往往 (thường hay) và 既……又……还……. Đạp xe vừa không tốn nhiều tiền, vừa rèn luyện cơ thể, lại còn bảo vệ môi trường.",
+       "source_lessons": [
+        "B04"
+       ]
+      },
+      {
+       "number": 9,
+       "audio_start_sec": 389.79,
+       "audio_end_sec": 469.81,
+       "transcript": "请听下面一段话，回答第九到十题。  上星期五下班的时候，突然下起了大雨，我出门忘了带雨伞，站在地铁站门口急得不知道怎么办。这时，地铁站里的服务员走过来告诉我，站里提供免费借雨伞的服务，只要用手机扫个码就能借走，七天以内还回来就行了。后来我还发现，很多地铁站里不仅能免费借雨伞，乘客还可以扫码购买食物、饮料和鲜花。这些温暖的小服务，不仅让大家的出行更加方便，也让忙了一天的人们心情变得更加愉快。\n问：说话人上星期五下班时遇到了什么问题？  第十题，地铁站怎么帮他解决了问题？",
+       "question_zh": "说话人上星期五下班时遇到了什么问题？",
+       "options": {
+        "A": "手机停机上不了网",
+        "B": "在地铁站里丢了行李",
+        "C": "没来得及坐上最后一班地铁",
+        "D": "下大雨却忘了带雨伞"
+       },
+       "answer": "D",
+       "explanation_vi": "Thứ Sáu tuần trước lúc tan làm đột nhiên mưa to mà người nói quên mang ô (忘了带雨伞).",
+       "source_lessons": [
+        "B04"
+       ]
+      },
+      {
+       "number": 10,
+       "audio_start_sec": 469.81,
+       "audio_end_sec": 481.81,
+       "transcript": "（同一段材料）问：地铁站怎么帮他解决了问题？",
+       "question_zh": "地铁站怎么帮他解决了问题？",
+       "options": {
+        "A": "他等雨停了以后才走回家",
+        "B": "站里的人开车送他回了家",
+        "C": "他在站里花钱买了一件雨衣",
+        "D": "地铁站提供免费借雨伞的服务"
+       },
+       "answer": "D",
+       "explanation_vi": "Ga tàu điện ngầm cung cấp dịch vụ mượn ô miễn phí (免费借雨伞的服务), chỉ cần quét mã và trả trong vòng 7 ngày.",
+       "source_lessons": [
+        "B04"
+       ]
+      },
+      {
+       "number": 11,
+       "audio_start_sec": 481.81,
+       "audio_end_sec": 558.04,
+       "transcript": "请听下面一段话，回答第十一到十二题。  昨天下午，我去超市买了大米、鸡蛋和水果，一共装了三个大袋子，提起来非常重。走到小区楼下的时候，我真的提不动了，只能停下来休息一会儿。正好住在四楼的小王下班回来，他看到我站在楼下，马上笑着走过来，帮我把最重的两个袋子提上了楼。我特别感谢他，请他喝杯茶，他却客气地说不用，还说邻居之间就应该互相帮助，以后要是有任何需要帮忙的事，找他就是了。有这样热心的好邻居，我住在这个小区里觉得更加温暖了。\n问：说话人为什么停在小区楼下休息？",
+       "question_zh": "说话人为什么停在小区楼下休息？",
+       "options": {
+        "A": "在等快递员送快递",
+        "B": "忘了带家里的钥匙",
+        "C": "买的袋子太重，提不动了",
+        "D": "在楼下给电动车充电"
+       },
+       "answer": "C",
+       "explanation_vi": "Mua gạo, trứng, hoa quả đựng trong 3 túi lớn rất nặng (袋子太重), xách không nổi nên phải dừng lại nghỉ (停下来休息).",
+       "source_lessons": [
+        "B04"
+       ]
+      },
+      {
+       "number": 12,
+       "audio_start_sec": 558.04,
+       "audio_end_sec": 570.04,
+       "transcript": "（同一段材料）问：关于小王，下面哪个是对的？",
+       "question_zh": "关于小王，下面哪个是对的？",
+       "options": {
+        "A": "他是超市里的服务员",
+        "B": "他住在楼上，而且很热心帮助邻居",
+        "C": "他在说话人家里喝了很长时间的茶",
+        "D": "他觉得提两个袋子太辛苦了"
+       },
+       "answer": "B",
+       "explanation_vi": "Tiểu Vương ở tầng 4, rất nhiệt tình giúp xách hai túi nặng nhất lên lầu, khách sáo từ chối uống trà và nói hàng xóm nên giúp đỡ lẫn nhau.",
+       "source_lessons": [
+        "B04"
+       ]
+      }
+     ]
     }
+   ]
+  },
+  "reading": {
+   "id": "reading",
+   "title_zh": "二、阅读",
+   "title_vi": "Phần II: Đọc hiểu (13 câu · 13 phút)",
+   "question_range": [
+    13,
+    25
+   ],
+   "duration_minutes": 13,
+   "parts": [
+    {
+     "part_number": "1",
+     "title_zh": "第一部分",
+     "instruction_zh": "第13-17题：选词填空。",
+     "instruction_vi": "Câu 13 đến 17: Chọn từ thích hợp điền vào chỗ trống.",
+     "groups": [
+      {
+       "group_id": "wb4-reading-p1",
+       "question_range": [
+        13,
+        17
+       ],
+       "instruction_zh": "第13-17题：选词填空。",
+       "word_bank": [
+        {
+         "key": "A",
+         "word": "客气"
+        },
+        {
+         "key": "B",
+         "word": "顺便"
+        },
+        {
+         "key": "C",
+         "word": "免费"
+        },
+        {
+         "key": "D",
+         "word": "互相"
+        },
+        {
+         "key": "E",
+         "word": "速度"
+        },
+        {
+         "key": "F",
+         "word": "愉快"
+        }
+       ],
+       "example": {
+        "prompt": "例如：你别（ A ），到了我这儿就像到了自己家一样，随便坐。",
+        "answer": "A"
+       },
+       "questions": [
+        {
+         "number": 13,
+         "type": "fill_in_blank_sentence",
+         "prompt": "同学之间应该（   ）帮助，这样大家才能一起提高。",
+         "answer": "D",
+         "source_lessons": [
+          "B04"
+         ],
+         "explanation_vi": "互相帮助 = giúp đỡ lẫn nhau (互相)."
+        },
+        {
+         "number": 14,
+         "type": "fill_in_blank_sentence",
+         "prompt": "我下午要去图书馆还书，（   ）帮你把那本汉语词典借回来吧。",
+         "answer": "B",
+         "source_lessons": [
+          "B04"
+         ],
+         "explanation_vi": "顺便帮你借回来 = nhân tiện mượn về giúp bạn (顺便)."
+        },
+        {
+         "number": 15,
+         "type": "fill_in_blank_sentence",
+         "prompt": "骑电动车的（   ）比骑自行车快多了，而且很省力气。",
+         "answer": "E",
+         "source_lessons": [
+          "B04"
+         ],
+         "explanation_vi": "骑电动车的速度 = tốc độ đi xe điện (速度)."
+        },
+        {
+         "number": 16,
+         "type": "fill_in_blank_sentence",
+         "prompt": "这个地铁站为乘客提供（   ）借雨伞的服务，下雨天特别方便。",
+         "answer": "C",
+         "source_lessons": [
+          "B04"
+         ],
+         "explanation_vi": "提供免费借雨伞的服务 = cung cấp dịch vụ mượn ô miễn phí (免费)."
+        },
+        {
+         "number": 17,
+         "type": "fill_in_blank_sentence",
+         "prompt": "今天天气真好，我们和朋友在公园里玩得非常（   ）。",
+         "answer": "F",
+         "source_lessons": [
+          "B04"
+         ],
+         "explanation_vi": "玩得非常愉快 = chơi vô cùng vui vẻ, thoải mái (愉快)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "part_number": "2",
+     "title_zh": "第二部分",
+     "instruction_zh": "第18-22题：请选出正确答案。",
+     "instruction_vi": "Câu 18 đến 22: Đọc đoạn văn và chọn đáp án đúng.",
+     "groups": [
+      {
+       "group_id": "wb4-reading-p2-single",
+       "question_range": [
+        18,
+        20
+       ],
+       "instruction_zh": "第18-20题：请选出正确答案。",
+       "questions": [
+        {
+         "number": 18,
+         "type": "single_passage_mcq",
+         "passage": "啊，真糟糕！我这个月忘了交电话费，手机停机没有信号，现在上不了网，也用不了微信支付了。还好包里还剩一点儿现金，我得先去买张地铁票，回家以后马上给手机交费。",
+         "question": "说话人打算怎么买地铁票？",
+         "options": [
+          {
+           "key": "A",
+           "text": "用包里剩下的现金买"
+          },
+          {
+           "key": "B",
+           "text": "用手机微信扫码买票"
+          },
+          {
+           "key": "C",
+           "text": "向路人借钱买地铁票"
+          },
+          {
+           "key": "D",
+           "text": "不坐地铁，走路回宿舍"
+          }
+         ],
+         "answer": "A",
+         "source_lessons": [
+          "B04"
+         ],
+         "explanation_vi": "Điện thoại không có sóng nên không dùng được WeChat Pay, may mắn trong túi còn thừa một ít tiền mặt (还剩一点儿现金) để mua vé. Các phương án còn lại đều sai ở chi tiết quyết định so với đoạn văn."
+        },
+        {
+         "number": 19,
+         "type": "single_passage_mcq",
+         "passage": "现在城市里人们出行的方式越来越多。短距离出行时，很多人往往喜欢骑自行车，因为骑车既省钱，又能锻炼身体；如果距离稍微远一点儿，骑电动车也很流行，因为电动车速度快、充电方便，省了不少力气。",
+         "question": "关于电动车，这段话没有提到什么？",
+         "options": [
+          {
+           "key": "A",
+           "text": "速度快"
+          },
+          {
+           "key": "B",
+           "text": "充电方便"
+          },
+          {
+           "key": "C",
+           "text": "很省力气"
+          },
+          {
+           "key": "D",
+           "text": "价格非常贵"
+          }
+         ],
+         "answer": "D",
+         "source_lessons": [
+          "B04"
+         ],
+         "explanation_vi": "Đoạn văn nhắc 速度快, 充电方便, 省了不少力气, hoàn toàn không nói 价格非常贵. Các phương án còn lại đều sai ở chi tiết quyết định so với đoạn văn."
+        },
+        {
+         "number": 20,
+         "type": "single_passage_mcq",
+         "passage": "下星期天我们班要去爬山，不过大卫刚给我发信息说，他脚有点儿不舒服，这次参加不了了。我安慰他说，没关系，好好在家休息，再说以后爬山的机会多着呢，下次我们再一起去。",
+         "question": "大卫为什么参加不了下星期天的爬山活动？",
+         "options": [
+          {
+           "key": "A",
+           "text": "因为他要在家准备专业课考试"
+          },
+          {
+           "key": "B",
+           "text": "因为他脚有点儿不舒服"
+          },
+          {
+           "key": "C",
+           "text": "因为他来不及买去爬山的车票"
+          },
+          {
+           "key": "D",
+           "text": "因为他不喜欢和同学们一起爬山"
+          }
+         ],
+         "answer": "B",
+         "source_lessons": [
+          "B04"
+         ],
+         "explanation_vi": "Dùng bổ ngữ khả năng 参加不了 (không tham gia nổi) và liên từ 再说 (với lại): chân David không khỏe nên không đi được. Các phương án còn lại đều sai ở chi tiết quyết định so với đoạn văn."
+        }
+       ]
+      },
+      {
+       "group_id": "wb4-reading-p2-multi",
+       "question_range": [
+        21,
+        22
+       ],
+       "instruction_zh": "第21-22题：根据下面一段话回答问题。",
+       "passages": [
+        {
+         "passage_id": "wb4-p2-21-22",
+         "question_range": [
+          21,
+          22
+         ],
+         "passage": "在中国的大城市里，地铁站里有很多贴心的小服务。早上上班时间，很多年轻人起晚了，没来得及在家吃早饭，在地铁站里的早餐车就能直接扫码购买热包子和豆浆，省了不少时间。下班的时候，乘客还可以在站里的花店顺便买一束鲜花带回家。除此之外，不少地铁站还为乘客提供免费借雨伞和免费给手机充电的服务。这些方便乘客的服务，不仅让大家出行更加顺利，也让每天忙着上班的人们心情变得更加愉快。",
+         "source_lessons": [
+          "B04"
+         ],
+         "questions": [
+          {
+           "number": 21,
+           "type": "multi_passage_mcq",
+           "question": "没来得及吃早饭的乘客在地铁站可以做什么？",
+           "options": [
+            {
+             "key": "A",
+             "text": "在花店免费吃一顿大早餐"
+            },
+            {
+             "key": "B",
+             "text": "在早餐车扫码购买热早餐"
+            },
+            {
+             "key": "C",
+             "text": "借一辆电动车骑回家吃饭"
+            },
+            {
+             "key": "D",
+             "text": "让站里的人帮自己做早饭"
+            }
+           ],
+           "answer": "B",
+           "source_lessons": [
+            "B04"
+           ],
+           "explanation_vi": "Hành khách chưa kịp ăn sáng (没来得及吃早饭) có thể quét mã mua bánh bao nóng, sữa đậu nành ở xe bữa sáng (早餐车). Các phương án còn lại đều sai ở chi tiết quyết định so với đoạn văn."
+          },
+          {
+           "number": 22,
+           "type": "multi_passage_mcq",
+           "question": "这段话主要介绍了地铁站里的什么？",
+           "options": [
+            {
+             "key": "A",
+             "text": "地铁票价格最近的变化情况"
+            },
+            {
+             "key": "B",
+             "text": "怎么在地铁站里找一份工作"
+            },
+            {
+             "key": "C",
+             "text": "很多方便乘客的贴心服务"
+            },
+            {
+             "key": "D",
+             "text": "为什么地铁比骑自行车更快"
+            }
+           ],
+           "answer": "C",
+           "source_lessons": [
+            "B04"
+           ],
+           "explanation_vi": "Toàn đoạn giới thiệu các dịch vụ nhỏ chu đáo, tiện lợi cho hành khách (方便乘客的小服务) như xe đồ ăn sáng, tiệm hoa, mượn ô và sạc điện thoại miễn phí. Các phương án còn lại đều sai ở chi tiết quyết định so với đoạn văn."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "part_number": "3",
+     "title_zh": "第三部分",
+     "instruction_zh": "第23-25题：选择合适的选项完成短文。",
+     "instruction_vi": "Câu 23 đến 25: Chọn phương án thích hợp hoàn thành đoạn văn (bài tập cuối bài trong giáo trình).",
+     "groups": [
+      {
+       "group_id": "wb4-reading-p3-cloze",
+       "question_range": [
+        23,
+        25
+       ],
+       "instruction_zh": "第23-25题：选择合适的选项完成短文。",
+       "instruction_vi": "Câu 23 đến 25: Chọn phương án thích hợp hoàn thành đoạn văn.",
+       "word_bank": [
+        {
+         "key": "A",
+         "word": "扫不了码"
+        },
+        {
+         "key": "B",
+         "word": "一天的心情都非常愉快"
+        },
+        {
+         "key": "C",
+         "word": "小王非常感谢她"
+        },
+        {
+         "key": "D",
+         "word": "没来得及吃早饭就去上班了"
+        }
+       ],
+       "questions": [
+        {
+         "number": 23,
+         "type": "fill_in_blank_sentence",
+         "prompt": "小王今天早上起晚了，没来得及吃早饭就去上班了。她坐地铁到了公司附近，想在地铁站买点儿吃的。小王选好早餐后，突然发现手机没电了，（   ）。她正要把吃的放回去，一位乘客看到了，问她需不需要帮忙。小王把事情告诉了她，她就给小王买了一份（fèn, portion）早餐。＿＿，一直向她说“谢谢”。小王因为这件事，＿＿。",
+         "answer": "A",
+         "source_lessons": [
+          "B04"
+         ],
+         "explanation_vi": "Chọn xong bữa sáng mới phát hiện điện thoại hết pin, 扫不了码 (không quét mã được). Đáp án A."
+        },
+        {
+         "number": 24,
+         "type": "fill_in_blank_sentence",
+         "prompt": "小王今天早上起晚了，没来得及吃早饭就去上班了。她坐地铁到了公司附近，想在地铁站买点儿吃的。小王选好早餐后，突然发现手机没电了，＿＿。她正要把吃的放回去，一位乘客看到了，问她需不需要帮忙。小王把事情告诉了她，她就给小王买了一份（fèn, portion）早餐。（   ），一直向她说“谢谢”。小王因为这件事，＿＿。",
+         "answer": "C",
+         "source_lessons": [
+          "B04"
+         ],
+         "explanation_vi": "Được mua giúp bữa sáng, 小王非常感谢她 (Tiểu Vương rất cảm ơn cô ấy), liên tục nói cảm ơn. Đáp án C."
+        },
+        {
+         "number": 25,
+         "type": "fill_in_blank_sentence",
+         "prompt": "小王今天早上起晚了，没来得及吃早饭就去上班了。她坐地铁到了公司附近，想在地铁站买点儿吃的。小王选好早餐后，突然发现手机没电了，＿＿。她正要把吃的放回去，一位乘客看到了，问她需不需要帮忙。小王把事情告诉了她，她就给小王买了一份（fèn, portion）早餐。＿＿，一直向她说“谢谢”。小王因为这件事，（   ）。",
+         "answer": "B",
+         "source_lessons": [
+          "B04"
+         ],
+         "explanation_vi": "Vì việc này mà 一天的心情都非常愉快 (tâm trạng cả ngày đều rất vui vẻ). Đáp án B."
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "writing": {
+   "id": "writing",
+   "title_zh": "三、写作",
+   "title_vi": "Phần III: Viết (3 câu · 12 phút)",
+   "question_range": [
+    26,
+    28
+   ],
+   "duration_minutes": 12,
+   "parts": [
+    {
+     "part_number": "1",
+     "title_zh": "第一部分",
+     "instruction_zh": "第26-27题：看图，用词造句。",
+     "instruction_vi": "Câu 26 đến 27: Nhìn tranh, đặt câu với từ cho sẵn.",
+     "questions": [
+      {
+       "number": 26,
+       "type": "picture_sentence",
+       "word": "提",
+       "pinyin": "tí",
+       "meaning_vi": "提 (xách, cầm nâng lên): thường dùng với 提袋子 / 提东西 / 提上楼.",
+       "image_path": "/images/hsk4-workbook-bai-04/q26_ti.png",
+       "source_lessons": [
+        "B04"
+       ],
+       "sample_answers": [
+        "他正在帮邻居阿姨提两个很重的袋子。",
+        "这个袋子太重了，我帮您提上去吧。"
+       ]
+      },
+      {
+       "number": 27,
+       "type": "picture_sentence",
+       "word": "鲜花",
+       "pinyin": "xiānhuā",
+       "meaning_vi": "鲜花 (hoa tươi): dùng với 买鲜花 / 送鲜花 / 鲜花很漂亮.",
+       "image_path": "/images/hsk4-workbook-bai-04/q27_xianhua.png",
+       "source_lessons": [
+        "B04"
+       ],
+       "sample_answers": [
+        "她下班后顺便买了一束漂亮的鲜花，心情非常愉快。",
+        "她手里拿着鲜花，笑得很开心。"
+       ]
+      }
+     ]
+    },
+    {
+     "part_number": "2",
+     "title_zh": "第二部分",
+     "instruction_zh": "第28题：请写一篇不少于60字的短文。",
+     "instruction_vi": "Câu 28: Viết một đoạn văn ngắn tối thiểu 60 chữ Hán.",
+     "questions": [
+      {
+       "number": 28,
+       "type": "short_essay",
+       "min_characters": 60,
+       "prompt_zh": "请结合下面的问题和词语，写一篇短文，谈谈你平时常用的出行方式，或者一次互相帮助的小事，不少于60字。\n1. 你平时上学或上班一般用什么出行方式？（如走路、骑车、坐地铁等）\n2. 为什么喜欢这种出行方式？（或：那次别人怎么帮了你 / 你怎么帮了别人？）\n3. 这件事或这种出行方式让你的心情怎么样？\n建议使用的词语：出行、既、愉快",
+       "prompt_vi": "Bài viết mẫu đạt >60 chữ, trả lời đủ 3 câu hỏi gợi ý, dùng trọn 3 từ gợi ý (出行, 既, 愉快) cùng ngữ pháp Bài 4 (既……又……还……, 来不及, 顺便, 更加).",
+       "source_lessons": [
+        "B04"
+       ],
+       "outline_vi": [
+        "1. 你平时上学或上班一般用什么出行方式？（如走路、骑车、坐地铁等）",
+        "2. 为什么喜欢这种出行方式？（或：那次别人怎么帮了你 / 你怎么帮了别人？）",
+        "3. 这件事或这种出行方式让你的心情怎么样？"
+       ],
+       "sample_essay_title": "很高兴能帮到你",
+       "sample_essay": "我平时上学和去公园时，短距离出行往往喜欢骑自行车。骑自行车既省钱又方便，还能锻炼身体、保护环境。要是早上起晚了，来不及骑车，我就去坐地铁，顺便在地铁站购买热早餐。这些方便的出行方式不仅省了我不少时间，也让我的心情变得更加愉快。"
+      }
+     ]
+    }
+   ]
   }
+ }
 }
