@@ -627,3 +627,49 @@ body.gd-open .hy3d-widget{display:none !important}
 .ibt-pic-img{width:100%;height:auto;border-radius:4px;display:block}
 .ibt-group>.ibt-ex-box{margin:0 0 14px}
 @media (max-width:640px){.ibt-pic-opts{grid-template-columns:repeat(2,minmax(0,1fr))}.ibt-q-zh.is-pic-stem{font-size:1.18rem}}
+
+/* Phong to chu Han va pinyin phong thi, doc thoai mai ca HSK1 lan HSK4 */
+.ibt-ruby rt{font-size:.55em}
+.ibt-sec-banner h2{font-size:1.55rem}
+.ibt-part-head h3{font-size:1.4rem}
+.ibt-part-head p{font-size:1.25rem;color:#1F2937}
+.ibt-group-subhead{font-size:1.25rem}
+.ibt-wb-head{font-size:1.2rem}
+.ibt-wb-word{font-size:1.4rem}
+.ibt-wb-py{font-size:1.05rem}
+.ibt-wb-key{font-size:1.05rem}
+.ibt-ex-box{font-size:1.25rem}
+.ibt-ex-lbl{font-size:1.1rem}
+.ibt-qnum{font-size:1.15rem}
+.ibt-q-zh{font-size:1.5rem;line-height:2}
+.ibt-q-zh.is-pic-stem{font-size:1.6rem}
+.ibt-dlg{font-size:1.45rem;line-height:2}
+.ibt-passage{font-size:1.45rem;line-height:2.1}
+.ibt-qstem{font-size:1.5rem;line-height:1.9}
+.ibt-opt-txt{font-size:1.4rem;line-height:1.8}
+.ibt-opt-key{width:30px;height:30px;font-size:1rem}
+.ibt-p3-opt{font-size:1.35rem;line-height:1.9}
+.ibt-blank-filled{font-size:1.2rem}
+.ibt-textarea{font-size:1.3rem;line-height:1.9}
+.ibt-sample-list{font-size:1.3rem;line-height:2}
+.ibt-essay-zh{font-size:1.35rem;line-height:2.05}
+.ibt-essay-title{font-size:1.3rem}
+.ibt-explain-vi{font-size:1.08rem;line-height:1.75}
+.ibt-explain-zh{font-size:1.2rem;line-height:1.9}
+.ibt-explain-vi .ibt-ruby rt,.ibt-explain-zh .ibt-ruby rt{font-size:.62em}
+.ibt-qstem:has(.ibt-ruby),.ibt-q-zh:has(.ibt-ruby),.ibt-dlg:has(.ibt-ruby){line-height:2.25}
+.ibt-passage:has(.ibt-ruby){line-height:2.35}
+.ibt-opt-txt:has(.ibt-ruby),.ibt-wb-word:has(.ibt-ruby){line-height:2.15}
+.ibt-part-head p:has(.ibt-ruby),.ibt-group-subhead:has(.ibt-ruby),.ibt-wb-head:has(.ibt-ruby),.ibt-ex-body:has(.ibt-ruby){line-height:2.2}
+.ibt-explain-vi:has(.ibt-ruby),.ibt-explain-zh:has(.ibt-ruby){line-height:2.15}
+@media (max-width:640px){
+.ibt-part-head p{font-size:1.12rem}
+.ibt-ex-box{font-size:1.12rem}
+.ibt-q-zh,.ibt-qstem{font-size:1.34rem}
+.ibt-q-zh.is-pic-stem{font-size:1.38rem}
+.ibt-dlg{font-size:1.3rem}
+.ibt-passage{font-size:1.3rem}
+.ibt-opt-txt{font-size:1.26rem}
+.ibt-wb-word{font-size:1.26rem}
+.ibt-p3-opt{font-size:1.22rem}
+}
