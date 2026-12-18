@@ -673,3 +673,24 @@ body.gd-open .hy3d-widget{display:none !important}
 .ibt-wb-word{font-size:1.26rem}
 .ibt-p3-opt{font-size:1.22rem}
 }
+
+/* Huong dan va vi du to cung chuan cau hoi, tranh Doc HSK1 vua mot man hinh */
+.ibt-part-head h3{font-size:1.55rem}
+.ibt-part-head p,.ibt-group-subhead,.ibt-ex-box{font-size:1.45rem}
+.ibt-ex-lbl{font-size:1.25rem}
+.ibt-part-head p .ibt-ruby rt,.ibt-group-subhead .ibt-ruby rt,.ibt-ex-body .ibt-ruby rt{font-size:.62em}
+.ibt-part:has(.ibt-pic-opts) .ibt-part-head{margin-bottom:8px;padding-bottom:6px}
+.ibt-part:has(.ibt-pic-opts) .ibt-ex-box{margin-bottom:10px;padding:7px 12px}
+.ibt-qcard:has(.ibt-pic-opts){padding:12px 16px}
+.ibt-qcard:has(.ibt-pic-opts) .ibt-qcard-head{margin-bottom:6px}
+.ibt-q-zh.is-pic-stem{padding:8px 14px;margin-bottom:10px;line-height:2.05}
+.ibt-pic-opts{gap:8px}
+.ibt-pic-opt{position:relative;padding:5px;gap:0;align-items:center}
+.ibt-pic-key{position:absolute;top:9px;left:9px;z-index:2;min-width:30px;height:30px;line-height:30px;font-size:1rem;box-shadow:0 1px 4px rgba(15,23,42,.25)}
+.ibt-pic-img{width:auto;max-width:100%;height:clamp(118px,26dvh,225px);object-fit:contain}
+@media (max-width:640px){
+.ibt-part-head p,.ibt-group-subhead,.ibt-ex-box{font-size:1.28rem}
+.ibt-ex-lbl{font-size:1.12rem}
+.ibt-pic-img{height:clamp(104px,18dvh,160px)}
+.ibt-qcard:has(.ibt-pic-opts){padding:10px}
+}
