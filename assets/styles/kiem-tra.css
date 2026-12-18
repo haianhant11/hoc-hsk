@@ -745,3 +745,10 @@ body.gd-open .hy3d-widget{display:none !important}
 .ibt-opts:has(>.ibt-opt.is-img:nth-child(3):last-child) .ibt-opt-img{height:clamp(130px,24dvh,200px)}
 .ibt-qcard:has(.ibt-opt.is-img){padding:10px}
 }
+
+/* Phương án ví dụ 例如: chỉ để xem, không bấm chọn được */
+.ibt-pic-opt.is-example,.ibt-opt.is-example,.ibt-key-btn.is-example{cursor:default;opacity:.55;border-style:dashed;background:#F1F5F9;box-shadow:none}
+.ibt-pic-opt.is-example:hover,.ibt-opt.is-example:hover,.ibt-key-btn.is-example:hover{border-color:#CBD5E1;background:#F1F5F9}
+.ibt-ex-tag{font-family:var(--ibt-zh);font-size:.78rem;font-weight:700;color:#1B4F9C;background:#DBEAFE;border-radius:4px;padding:1px 6px;align-self:flex-start}
+.ibt-key-btn.is-example .ibt-ex-tag{margin-left:5px}
+.ibt-wb-chip.is-example{opacity:.55;border-style:dashed;cursor:default}

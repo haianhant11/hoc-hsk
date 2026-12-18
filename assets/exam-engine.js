@@ -1157,6 +1157,8 @@
           var wordMap = {};
           (g.word_bank || []).forEach(function (w) { wordMap[w.key] = w; });
           var isImgBank = (g.word_bank || []).some(function (w) { return w.image_path; });
+          var exKey = exampleKeyOf(g.example, g.questions || [], (g.word_bank || []).map(function (w) { return w.key; }));
+          if (exKey) (g.questions || []).forEach(function (q) { if (state.answers[q.number] === exKey) delete state.answers[q.number]; });
 
           var qsHtml = (g.questions || []).map(function (q) {
             if (!shouldShowReviewItem(q.number, q.answer)) return '';
@@ -1179,28 +1181,28 @@
             var optsHtml;
             if (isImgBank) {
               optsHtml = '<div class="ibt-pic-opts">' + (g.word_bank || []).map(function (w) {
-                var cls = 'ibt-pic-opt';
+                var cls = 'ibt-pic-opt' + (w.key === exKey ? ' is-example' : '');
                 if (isReview) {
                   if (w.key === q.answer) cls += ' is-right';
                   else if (w.key === picked && picked !== q.answer) cls += ' is-wrong';
                 } else if (w.key === picked) {
                   cls += ' active';
                 }
-                return '<button type="button" class="' + cls + '" data-ibt-ans="' + q.number + ':' + esc(w.key) + '"' + (isReview ? ' disabled' : '') + ' aria-label="' + esc(w.key) + '">' +
-                  '<span class="ibt-pic-key">' + esc(w.key) + '</span>' +
+                return '<button type="button" class="' + cls + '"' + (w.key === exKey ? ' disabled aria-disabled="true" title="例如"' : ' data-ibt-ans="' + q.number + ':' + esc(w.key) + '"') + (isReview ? ' disabled' : '') + ' aria-label="' + esc(w.key) + (w.key === exKey ? ' 例如' : '') + '">' +
+                  '<span class="ibt-pic-key">' + esc(w.key) + '</span>' + (w.key === exKey ? '<span class="ibt-ex-tag">例如</span>' : '') +
                   '<img class="ibt-pic-img" src="' + esc(resolveImgPath(w.image_path)) + '" alt="' + esc(w.key) + '" loading="lazy">' +
                 '</button>';
               }).join('') + '</div>';
             } else {
               optsHtml = '<div class="ibt-key-row">' + (g.word_bank || []).map(function (w) {
-                var cls = 'ibt-key-btn';
+                var cls = 'ibt-key-btn' + (w.key === exKey ? ' is-example' : '');
                 if (isReview) {
                   if (w.key === q.answer) cls += ' is-right';
                   else if (w.key === picked && picked !== q.answer) cls += ' is-wrong';
                 } else if (w.key === picked) {
                   cls += ' active';
                 }
-                return '<button type="button" class="' + cls + '" data-ibt-ans="' + q.number + ':' + esc(w.key) + '"' + (isReview ? ' disabled' : '') + '>' + esc(w.key) + '</button>';
+                return '<button type="button" class="' + cls + '"' + (w.key === exKey ? ' disabled aria-disabled="true" title="例如"' : ' data-ibt-ans="' + q.number + ':' + esc(w.key) + '"') + (isReview ? ' disabled' : '') + '>' + esc(w.key) + (w.key === exKey ? '<span class="ibt-ex-tag">例如</span>' : '') + '</button>';
               }).join('') + '</div>';
             }
 
@@ -1217,12 +1219,12 @@
           var wbItems = (g.word_bank || []).map(function (w) {
             var isUsed = !isReview && !!usedKeys[w.key];
             if (w.image_path) {
-              return '<div class="ibt-wb-chip is-img' + (isUsed ? ' is-used' : '') + '">' +
+              return '<div class="ibt-wb-chip is-img' + (isUsed ? ' is-used' : '') + (w.key === exKey ? ' is-example' : '') + '">' +
                 '<span class="ibt-wb-key">' + esc(w.key) + '</span>' +
                 '<img class="ibt-wb-img" src="' + esc(resolveImgPath(w.image_path)) + '" alt="' + esc(w.key) + '" loading="lazy">' +
               '</div>';
             }
-            return '<div class="ibt-wb-chip' + (isUsed ? ' is-used' : '') + '">' +
+            return '<div class="ibt-wb-chip' + (isUsed ? ' is-used' : '') + (w.key === exKey ? ' is-example' : '') + '">' +
               '<span class="ibt-wb-key">' + esc(w.key) + '</span>' +
               '<span class="ibt-wb-word">' + rubyZh(w.word, w.pinyin, state.showWordBankPy) + '</span>' +
             '</div>';
@@ -1360,19 +1362,43 @@
     return html;
   }
 
-  function renderMcqCard(q, passage, lessonsArr, isNested) {
+
+  /* Phương án ví dụ 例如 trong ngân hàng chung A-F (6 phương án, 5 câu thật):
+     ví dụ đã dùng mất một phương án, phương án đó chỉ để xem, không chọn được.
+     Chỉ áp khi số phương án bằng số câu cộng 1 và không câu thật nào có đáp án đó,
+     nên ví dụ phần Nghe chọn A-C từng câu riêng không bị khóa nhầm. */
+  function exampleKeyOf(example, questions, keys) {
+    if (!example || !questions || !keys) return '';
+    if (keys.length !== questions.length + 1) return '';
+    var cand = example.answer || '';
+    if (!cand && example.prompt) {
+      var m = String(example.prompt).match(/[（(]\s*([A-F])\s*[）)]/) ||
+              String(example.prompt).match(/[？?。！!]\s*([A-F])(?:\s|$)/) ||
+              String(example.prompt).match(/\b([A-F])\s*$/);
+      if (m) cand = m[1];
+    }
+    if (!cand || keys.indexOf(cand) < 0) return '';
+    for (var i = 0; i < questions.length; i++) {
+      if (questions[i].answer === cand) return '';
+    }
+    return cand;
+  }
+
+  function renderMcqCard(q, passage, lessonsArr, isNested, exKey) {
     var isReview = state.phase === 'review';
     var picked = state.answers[q.number] || '';
+    if (exKey && state.answers[q.number] === exKey) delete state.answers[q.number];
+    picked = state.answers[q.number] || '';
     var optsHtml = (q.options || []).map(function (opt) {
-      var cls = 'ibt-opt';
+      var cls = 'ibt-opt' + (opt.key === exKey ? ' is-example' : '');
       if (isReview) {
         if (opt.key === q.answer) cls += ' is-right';
         else if (opt.key === picked && picked !== q.answer) cls += ' is-wrong';
       } else if (opt.key === picked) {
         cls += ' active';
       }
-      return '<button type="button" class="' + cls + (opt.image_path ? ' is-img' : '') + '" data-ibt-ans="' + q.number + ':' + esc(opt.key) + '"' + (isReview ? ' disabled' : '') + '>' +
-        '<span class="ibt-opt-key">' + esc(opt.key) + '</span>' +
+      return '<button type="button" class="' + cls + (opt.image_path ? ' is-img' : '') + '"' + (opt.key === exKey ? ' disabled aria-disabled="true" title="例如"' : ' data-ibt-ans="' + q.number + ':' + esc(opt.key) + '"') + (isReview ? ' disabled' : '') + '>' +
+        '<span class="ibt-opt-key">' + esc(opt.key) + '</span>' + (opt.key === exKey ? '<span class="ibt-ex-tag">例如</span>' : '') +
         (opt.image_path
           ? '<img class="ibt-opt-img" src="' + esc(resolveImgPath(opt.image_path)) + '" alt="' + esc(opt.key) + '" loading="lazy">'
           : '<span class="ibt-opt-txt">' + rubyZh(opt.text, opt.pinyin) + '</span>') +
@@ -1504,6 +1530,8 @@
         '</div>';
     }
     (sec.parts || []).forEach(function (part) {
+      var firstOpts = (part.questions && part.questions[0] && Array.isArray(part.questions[0].options)) ? part.questions[0].options : [];
+      var partExKey = exampleKeyOf(part.example, part.questions || [], firstOpts.map(function (o) { return o.key; }));
       var qsHtml = (part.questions || []).map(function (q) {
         if (!shouldShowReviewItem(q.number, q.answer)) return '';
         var opts = Array.isArray(q.options) ? q.options : Object.keys(q.options || {}).sort().map(function (k) {
@@ -1519,7 +1547,7 @@
           explanation_vi: q.explanation_vi || '',
           explanation_zh: q.explanation_zh || ''
         };
-        return renderMcqCard(nq, isReview ? (q.transcript || q.script || null) : null, q.source_lessons || (q.lesson_tag ? [q.lesson_tag] : []));
+        return renderMcqCard(nq, isReview ? (q.transcript || q.script || null) : null, q.source_lessons || (q.lesson_tag ? [q.lesson_tag] : []), false, partExKey);
       }).join('');
       if (qsHtml) {
         var exHtml = (!isReview && part.example && part.example.prompt)
@@ -1732,6 +1760,7 @@
         return;
       }
       var ansBtn = e.target.closest('[data-ibt-ans]');
+      if (ansBtn && ansBtn.disabled) return;
       if (ansBtn && state && state.phase === 'taking') {
         var parts = ansBtn.getAttribute('data-ibt-ans').split(':');
         var qn = +parts[0], val = parts[1];
