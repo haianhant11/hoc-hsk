@@ -513,9 +513,24 @@
     }
   }
 
+  function resetListeningAudio() {
+    /* Lượt thi mới phải có băng mới: phần tử audio cũ sau khi phát hết giữ
+       trạng thái ended và currentTime ở cuối băng, setupListeningAudio thấy
+       ended nên không phát lại, làm lại đề vào Nghe sẽ im lặng. Bỏ hẳn phần
+       tử cũ để lượt mới tạo audio mới, phát từ đầu một lần như thi thật. */
+    if (listenAudioEl) {
+      try { listenAudioEl.pause(); } catch (e) {}
+      if (listenAudioEl.parentNode) listenAudioEl.parentNode.removeChild(listenAudioEl);
+    }
+    listenAudioEl = null;
+    listenAudioExamId = null;
+    listenAutoQ = null;
+  }
+
   function resetExamAndStart() {
     if (!activeExam) return;
     clearSaved(activeExam.exam_meta.id);
+    resetListeningAudio();
     var firstActive = (getOverview(activeExam).find(function (s) { return isSectionActive(activeExam, s.id); }) || { id: 'reading' }).id;
     state = {
       phase: 'taking',
