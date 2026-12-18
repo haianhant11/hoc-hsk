@@ -127,6 +127,45 @@
           "active_duration_minutes": 34.6,
           "status": "active",
           "file": "data/exams/exam_hsk4_workbook_bai1.json"
+        },
+        {
+          "id": "hsk4-workbook-bai-02",
+          "order": 2,
+          "label": "Bài 2",
+          "title_zh": "HSK（四级）3.0 课后综合练习 · 第二课《租到了合适的房子》",
+          "title_vi": "Bài 2 · 租到了合适的房子",
+          "scope": "HSK4 Thượng Bài 2",
+          "total_questions": 28,
+          "active_questions": 28,
+          "active_duration_minutes": 34.8,
+          "status": "active",
+          "file": "data/exams/exam_hsk4_workbook_bai2.json"
+        },
+        {
+          "id": "hsk4-workbook-bai-03",
+          "order": 3,
+          "label": "Bài 3",
+          "title_zh": "HSK（四级）3.0 课后综合练习 · 第三课《手机扫一下》",
+          "title_vi": "Bài 3 · 手机扫一下",
+          "scope": "HSK4 Thượng Bài 3",
+          "total_questions": 28,
+          "active_questions": 28,
+          "active_duration_minutes": 34.6,
+          "status": "active",
+          "file": "data/exams/exam_hsk4_workbook_bai3.json"
+        },
+        {
+          "id": "hsk4-workbook-bai-04",
+          "order": 4,
+          "label": "Bài 4",
+          "title_zh": "HSK（四级）3.0 课后综合练习 · 第四课《很高兴能帮到你》",
+          "title_vi": "Bài 4 · 很高兴能帮到你",
+          "scope": "HSK4 Thượng Bài 4",
+          "total_questions": 28,
+          "active_questions": 28,
+          "active_duration_minutes": 34.7,
+          "status": "active",
+          "file": "data/exams/exam_hsk4_workbook_bai4.json"
         }
       ],
       "unit_vi": "bài"

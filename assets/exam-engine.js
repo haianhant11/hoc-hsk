@@ -483,7 +483,7 @@
         rootEl.hidden = false;
         rootEl.innerHTML = '<div class="ibt-loading">正在加载试卷…</div>';
       }
-      fetch(found.file + '?v=20261218wb1')
+      fetch(found.file + '?v=20261218wb2')
         .then(function (r) {
           if (!r.ok) throw new Error('HTTP ' + r.status);
           return r.json();
@@ -504,7 +504,7 @@
 
   function ensureManifest(cb) {
     if (manifest) { cb(manifest); return; }
-    fetch(MANIFEST_URL + '?v=20261218wb1')
+    fetch(MANIFEST_URL + '?v=20261218wb2')
       .then(function (r) { return r.json(); })
       .then(function (j) { manifest = j; cb(manifest); })
       .catch(function () { cb(null); });
@@ -518,6 +518,7 @@
     var activeCnt = (course.exams || []).filter(function (e) { return e.status === 'active'; }).length;
     var totalCnt = (course.exams || []).length;
 
+    var isWbCourse = course.unit_vi === 'bài';
     var cards = (course.exams || []).map(function (ex) {
       var isReady = ex.status === 'active';
       var saved = isReady ? loadSaved(ex.id) : null;
@@ -525,10 +526,10 @@
         ? '<span class="ibt-pill is-ready">Sẵn sàng</span>'
         : '<span class="ibt-pill is-soon">Sắp ra mắt</span>';
       var progressNote = '';
-      var btnLabel = isReady ? 'Vào phòng thi' : 'Chưa mở';
+      var btnLabel = isReady ? (isWbCourse ? 'Vào làm bài' : 'Vào phòng thi') : 'Chưa mở';
       if (saved && saved.phase === 'review' && saved.summary) {
         progressNote = '<div class="ibt-ex-saved is-done">Lần gần nhất: Trắc nghiệm <strong>' + saved.summary.correct + '/' + saved.summary.total + '</strong> (' + saved.summary.pct + '%) · Viết ' + saved.summary.writeDone + '/' + saved.summary.writeTotal + '</div>';
-        btnLabel = 'Xem lại / Thi lại';
+        btnLabel = isWbCourse ? 'Xem lại / Làm lại' : 'Xem lại / Thi lại';
       } else if (saved && saved.phase === 'taking') {
         var ansCount = Object.keys(saved.answers || {}).filter(function (k) { return String(saved.answers[k] || '').trim(); }).length;
         progressNote = '<div class="ibt-ex-saved">Đang làm dở · Đã trả lời <strong>' + ansCount + '/' + (ex.active_questions || 38) + '</strong> câu</div>';
@@ -1412,9 +1413,15 @@
       '</button>';
     }).join('');
 
+    var passageHtml = passage ? rubyZh(passage, q.passage_py, isReview) : '';
+    var isPosInsert = passageHtml && (q.options || []).length === 3 && (q.options || []).every(function (o) { return /^[ABC]\s*处$/.test(String(o.text || '').trim()); });
+    if (isPosInsert) {
+      passageHtml = passageHtml.replace(/([\s\u3000]+)([ABC])([\s\u3000]+)/g, ' <span class="ibt-pos-blank">$2</span> ');
+    }
+
     return '<div class="ibt-qcard' + (isNested ? ' is-nested' : '') + '" id="ibt-q-' + q.number + '">' +
       '<div class="ibt-qcard-head"><span class="ibt-qnum">' + (isReview ? ('Câu ' + q.number) : ('第' + q.number + '题')) + '</span>' + renderFlagBtn(q.number) + '</div>' +
-      (passage ? '<p class="ibt-passage">' + rubyZh(passage, q.passage_py, isReview) + '</p>' : '') +
+      (passageHtml ? '<p class="ibt-passage">' + passageHtml + '</p>' : '') +
       (q.question ? '<p class="ibt-qstem"><span class="ibt-star">★</span> ' + rubyZh(q.question, q.question_py) + '</p>' : '') +
       '<div class="ibt-opts">' + optsHtml + '</div>' +
       renderReviewExplain(q.number, q.answer, q.explanation_vi, q.explanation_zh, lessonsArr) +
