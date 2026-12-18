@@ -1,0 +1,1372 @@
+{
+ "exam_meta": {
+  "id": "hsk1-v3-mock-01",
+  "title": "中文水平考试 HSK 3.0（一级·第1-8课）期中模拟试卷（一）",
+  "title_vi": "Đề 1 (Giữa Kỳ) · HSK 1 (Bài 1-8)",
+  "hsk_version": "3.0",
+  "level": 1,
+  "level_zh": "一级",
+  "scope": "HSK 1 (Bài 1-8)",
+  "scope_zh": "第1-8课",
+  "total_questions": 40,
+  "active_questions": 40,
+  "pending_questions": 0,
+  "total_duration_minutes": 35,
+  "active_duration_minutes": 35,
+  "section_order": "as_listed",
+  "show_pinyin": true,
+  "section_order_note_zh": "考试顺序：听力、阅读。听力录音只播放一次，不能倒回。",
+  "section_order_note": "Thứ tự thi: Nghe hiểu trước, rồi Đọc hiểu, đúng đề giấy giữa kỳ.",
+  "sections_overview": [
+   {
+    "id": "listening",
+    "order": 1,
+    "name_zh": "一、听力",
+    "name_vi": "Phần I: Nghe hiểu",
+    "question_range": [
+     1,
+     20
+    ],
+    "question_count": 20,
+    "duration_minutes": 15,
+    "status": "active"
+   },
+   {
+    "id": "reading",
+    "order": 2,
+    "name_zh": "二、阅读",
+    "name_vi": "Phần II: Đọc hiểu",
+    "question_range": [
+     21,
+     40
+    ],
+    "question_count": 20,
+    "duration_minutes": 20,
+    "status": "active"
+   }
+  ]
+ },
+ "sections": {
+  "listening": {
+   "id": "listening",
+   "title_zh": "一、听力",
+   "title_vi": "Phần I: Nghe hiểu (20 câu · 15 phút)",
+   "question_range": [
+    1,
+    20
+   ],
+   "duration_minutes": 15,
+   "status": "active",
+   "audio_url": "/audio/hsk1-mock-01/hsk1_mock1_listening.mp3",
+   "parts": [
+    {
+     "part_number": 1,
+     "title_zh": "第一部分",
+     "instruction_zh": "第1-5题：听词语，选图片。",
+     "instruction_vi": "Câu 1-5: Nghe cụm từ, chọn hình ảnh đúng.",
+     "question_range": [
+      1,
+      5
+     ],
+     "example": {
+      "prompt": "例如：包子",
+      "answer": "B"
+     },
+     "questions": [
+      {
+       "number": 1,
+       "type": "listening_mcq",
+       "transcript": "一只小猫",
+       "transcript_py": "yì zhī xiǎo māo",
+       "question_zh": "",
+       "options": [
+        {
+         "key": "A",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q01a.jpg"
+        },
+        {
+         "key": "B",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q01b.jpg"
+        },
+        {
+         "key": "C",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q01c.jpg"
+        }
+       ],
+       "answer": "B",
+       "explanation_vi": "Nghe được 一只小猫 yì zhī xiǎo māo, một con mèo nhỏ, chọn tranh B một con mèo con. Tranh A có hai con mèo lớn là bẫy số lượng.",
+       "source_lessons": [
+        "Bài 8"
+       ],
+       "audio_start_sec": 70,
+       "audio_end_sec": 79
+      },
+      {
+       "number": 2,
+       "type": "listening_mcq",
+       "transcript": "新手机",
+       "transcript_py": "xīn shǒujī",
+       "question_zh": "",
+       "options": [
+        {
+         "key": "A",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q02a.jpg"
+        },
+        {
+         "key": "B",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q02b.jpg"
+        },
+        {
+         "key": "C",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q02c.jpg"
+        }
+       ],
+       "answer": "A",
+       "explanation_vi": "Nghe được 新手机 xīn shǒujī, điện thoại di động mới, chọn tranh A. Tranh B là máy tính 电脑 diànnǎo.",
+       "source_lessons": [
+        "Bài 5",
+        "Bài 6"
+       ],
+       "audio_start_sec": 79,
+       "audio_end_sec": 87
+      },
+      {
+       "number": 3,
+       "type": "listening_mcq",
+       "transcript": "做面条儿",
+       "transcript_py": "zuò miàntiáor",
+       "question_zh": "",
+       "options": [
+        {
+         "key": "A",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q03a.jpg"
+        },
+        {
+         "key": "B",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q03b.jpg"
+        },
+        {
+         "key": "C",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q03c.jpg"
+        }
+       ],
+       "answer": "B",
+       "explanation_vi": "Nghe được 做面条儿 zuò miàntiáor, làm mì sợi, chọn tranh B. Tranh A ăn cơm, tranh C gói sủi cảo.",
+       "source_lessons": [
+        "Bài 5"
+       ],
+       "audio_start_sec": 87,
+       "audio_end_sec": 96
+      },
+      {
+       "number": 4,
+       "type": "listening_mcq",
+       "transcript": "在医院工作",
+       "transcript_py": "zài yīyuàn gōngzuò",
+       "question_zh": "",
+       "options": [
+        {
+         "key": "A",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q04a.jpg"
+        },
+        {
+         "key": "B",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q04b.jpg"
+        },
+        {
+         "key": "C",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q04c.jpg"
+        }
+       ],
+       "answer": "A",
+       "explanation_vi": "Nghe được 在医院工作 zài yīyuàn gōngzuò, làm việc ở bệnh viện, chọn tranh A. Tranh B siêu thị, tranh C rạp chiếu phim.",
+       "source_lessons": [
+        "Bài 7",
+        "Bài 8"
+       ],
+       "audio_start_sec": 96,
+       "audio_end_sec": 105
+      },
+      {
+       "number": 5,
+       "type": "listening_mcq",
+       "transcript": "早上八点半",
+       "transcript_py": "zǎoshang bā diǎn bàn",
+       "question_zh": "",
+       "options": [
+        {
+         "key": "A",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q05a.jpg"
+        },
+        {
+         "key": "B",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q05b.jpg"
+        },
+        {
+         "key": "C",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q05c.jpg"
+        }
+       ],
+       "answer": "C",
+       "explanation_vi": "Nghe được 早上八点半 zǎoshang bā diǎn bàn, tám giờ rưỡi sáng, chọn tranh C đồng hồ 8 giờ rưỡi. Tranh A 8 giờ đúng, tranh B 6 giờ rưỡi.",
+       "source_lessons": [
+        "Bài 7"
+       ],
+       "audio_start_sec": 105,
+       "audio_end_sec": 172
+      }
+     ]
+    },
+    {
+     "part_number": 2,
+     "title_zh": "第二部分",
+     "instruction_zh": "第6-10题：听问句，选回答。",
+     "instruction_vi": "Câu 6-10: Nghe câu hỏi, chọn câu trả lời đúng.",
+     "question_range": [
+      6,
+      10
+     ],
+     "example": {
+      "prompt": "例如：请问，你叫什么名字？ B 我叫李文",
+      "answer": "B"
+     },
+     "questions": [
+      {
+       "number": 6,
+       "type": "listening_mcq",
+       "transcript": "今天几号？",
+       "transcript_py": "Jīntiān jǐ hào?",
+       "question_zh": "",
+       "options": [
+        {
+         "key": "A",
+         "text": "九月八号",
+         "pinyin": "jiǔ yuè bā hào"
+        },
+        {
+         "key": "B",
+         "text": "星期日",
+         "pinyin": "Xīngqīrì"
+        },
+        {
+         "key": "C",
+         "text": "下午三点",
+         "pinyin": "xiàwǔ sān diǎn"
+        }
+       ],
+       "answer": "A",
+       "explanation_vi": "Câu hỏi 今天几号 Jīntiān jǐ hào hỏi ngày mấy, trả lời 九月八号 jiǔ yuè bā hào, ngày 8 tháng 9. 星期日 là thứ, 下午三点 là giờ.",
+       "source_lessons": [
+        "Bài 5"
+       ],
+       "audio_start_sec": 172,
+       "audio_end_sec": 192
+      },
+      {
+       "number": 7,
+       "type": "listening_mcq",
+       "transcript": "你家有几口人？",
+       "transcript_py": "Nǐ jiā yǒu jǐ kǒu rén?",
+       "question_zh": "",
+       "options": [
+        {
+         "key": "A",
+         "text": "我妹妹七岁",
+         "pinyin": "wǒ mèimei qī suì"
+        },
+        {
+         "key": "B",
+         "text": "有二十个学生",
+         "pinyin": "yǒu èrshí gè xuéshēng"
+        },
+        {
+         "key": "C",
+         "text": "有四口人",
+         "pinyin": "yǒu sì kǒu rén"
+        }
+       ],
+       "answer": "C",
+       "explanation_vi": "Câu hỏi 你家有几口人 Nǐ jiā yǒu jǐ kǒu rén hỏi nhà có mấy người, trả lời 有四口人 yǒu sì kǒu rén, có 4 người.",
+       "source_lessons": [
+        "Bài 4"
+       ],
+       "audio_start_sec": 192,
+       "audio_end_sec": 215
+      },
+      {
+       "number": 8,
+       "type": "listening_mcq",
+       "transcript": "请问，我们怎么去电影院？",
+       "transcript_py": "Qǐngwèn, wǒmen zěnme qù diànyǐngyuàn?",
+       "question_zh": "",
+       "options": [
+        {
+         "key": "A",
+         "text": "下午两点半",
+         "pinyin": "xiàwǔ liǎng diǎn bàn"
+        },
+        {
+         "key": "B",
+         "text": "坐出租车去吧",
+         "pinyin": "zuò chūzūchē qù ba"
+        },
+        {
+         "key": "C",
+         "text": "在书店前",
+         "pinyin": "zài shūdiàn qián"
+        }
+       ],
+       "answer": "B",
+       "explanation_vi": "Câu hỏi dùng 怎么 zěnme hỏi cách thức đi rạp chiếu phim, trả lời 坐出租车去吧 zuò chūzūchē qù ba, đi taxi nhé.",
+       "source_lessons": [
+        "Bài 6",
+        "Bài 7"
+       ],
+       "audio_start_sec": 215,
+       "audio_end_sec": 234
+      },
+      {
+       "number": 9,
+       "type": "listening_mcq",
+       "transcript": "你哥哥工作还忙吗？",
+       "transcript_py": "Nǐ gēge gōngzuò hái máng ma?",
+       "question_zh": "",
+       "options": [
+        {
+         "key": "A",
+         "text": "非常好吃",
+         "pinyin": "fēicháng hǎochī"
+        },
+        {
+         "key": "B",
+         "text": "真好看",
+         "pinyin": "zhēn hǎokàn"
+        },
+        {
+         "key": "C",
+         "text": "非常忙",
+         "pinyin": "fēicháng máng"
+        }
+       ],
+       "answer": "C",
+       "explanation_vi": "Câu hỏi công việc anh trai còn bận không, trả lời 非常忙 fēicháng máng, rất bận.",
+       "source_lessons": [
+        "Bài 3",
+        "Bài 5",
+        "Bài 6"
+       ],
+       "audio_start_sec": 234,
+       "audio_end_sec": 262.8
+      },
+      {
+       "number": 10,
+       "type": "listening_mcq",
+       "transcript": "对不起，我没看见你的手机。",
+       "transcript_py": "Duìbuqǐ, wǒ méi kànjiàn nǐ de shǒujī.",
+       "question_zh": "",
+       "options": [
+        {
+         "key": "A",
+         "text": "没关系",
+         "pinyin": "méi guānxi"
+        },
+        {
+         "key": "B",
+         "text": "不客气",
+         "pinyin": "bú kèqi"
+        },
+        {
+         "key": "C",
+         "text": "再见",
+         "pinyin": "zàijiàn"
+        }
+       ],
+       "answer": "A",
+       "explanation_vi": "Nghe lời xin lỗi 对不起 duìbuqǐ thì đáp 没关系 méi guānxi, không sao đâu. 不客气 dùng đáp lời cảm ơn.",
+       "source_lessons": [
+        "Bài 1",
+        "Bài 2",
+        "Bài 8"
+       ],
+       "audio_start_sec": 262.8,
+       "audio_end_sec": 342
+      }
+     ]
+    },
+    {
+     "part_number": 3,
+     "title_zh": "第三部分",
+     "instruction_zh": "第11-15题：听对话，选图片。",
+     "instruction_vi": "Câu 11-15: Nghe hội thoại, chọn hình ảnh phù hợp A-F.",
+     "question_range": [
+      11,
+      15
+     ],
+     "example": {
+      "prompt": "例如：女：你好！男：你好，很高兴认识你！ A",
+      "answer": "A"
+     },
+     "questions": [
+      {
+       "number": 11,
+       "type": "listening_mcq",
+       "transcript": "男：晚上我们吃面条儿吧？\n女：我不想吃面条儿，我想吃饺子。",
+       "transcript_py": "Nán: Wǎnshang wǒmen chī miàntiáor ba?\nNǚ: Wǒ bù xiǎng chī miàntiáor, wǒ xiǎng chī jiǎozi.",
+       "question_zh": "",
+       "options": [
+        {
+         "key": "A",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q11a.jpg"
+        },
+        {
+         "key": "B",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q11b.jpg"
+        },
+        {
+         "key": "C",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q11c.jpg"
+        },
+        {
+         "key": "D",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q11d.jpg"
+        },
+        {
+         "key": "E",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q11e.jpg"
+        },
+        {
+         "key": "F",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q11f.jpg"
+        }
+       ],
+       "answer": "C",
+       "explanation_vi": "Người nữ nói không muốn ăn mì sợi, muốn ăn sủi cảo 饺子 jiǎozi, chọn tranh C ăn sủi cảo.",
+       "source_lessons": [
+        "Bài 5",
+        "Bài 6",
+        "Bài 7"
+       ],
+       "audio_start_sec": 342,
+       "audio_end_sec": 360
+      },
+      {
+       "number": 12,
+       "type": "listening_mcq",
+       "transcript": "女：下午三点我们在电影院见吗？\n男：不在电影院，在学校书店前见吧。",
+       "transcript_py": "Nǚ: Xiàwǔ sān diǎn wǒmen zài diànyǐngyuàn jiàn ma?\nNán: Bú zài diànyǐngyuàn, zài xuéxiào shūdiàn qián jiàn ba.",
+       "question_zh": "",
+       "options": [
+        {
+         "key": "A",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q11a.jpg"
+        },
+        {
+         "key": "B",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q11b.jpg"
+        },
+        {
+         "key": "C",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q11c.jpg"
+        },
+        {
+         "key": "D",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q11d.jpg"
+        },
+        {
+         "key": "E",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q11e.jpg"
+        },
+        {
+         "key": "F",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q11f.jpg"
+        }
+       ],
+       "answer": "F",
+       "explanation_vi": "Địa điểm đổi từ rạp chiếu phim sang trước hiệu sách trường 书店前 shūdiàn qián, chọn tranh F hiệu sách.",
+       "source_lessons": [
+        "Bài 7",
+        "Bài 8"
+       ],
+       "audio_start_sec": 360,
+       "audio_end_sec": 373
+      },
+      {
+       "number": 13,
+       "type": "listening_mcq",
+       "transcript": "男：明天上午你去超市买什么？\n女：我想买些牛奶，不买菜。",
+       "transcript_py": "Nán: Míngtiān shàngwǔ nǐ qù chāoshì mǎi shénme?\nNǚ: Wǒ xiǎng mǎi xiē niúnǎi, bù mǎi cài.",
+       "question_zh": "",
+       "options": [
+        {
+         "key": "A",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q11a.jpg"
+        },
+        {
+         "key": "B",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q11b.jpg"
+        },
+        {
+         "key": "C",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q11c.jpg"
+        },
+        {
+         "key": "D",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q11d.jpg"
+        },
+        {
+         "key": "E",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q11e.jpg"
+        },
+        {
+         "key": "F",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q11f.jpg"
+        }
+       ],
+       "answer": "B",
+       "explanation_vi": "Người nữ muốn mua sữa bò 牛奶 niúnǎi, không mua rau, chọn tranh B mua sữa ở siêu thị.",
+       "source_lessons": [
+        "Bài 6",
+        "Bài 7"
+       ],
+       "audio_start_sec": 373,
+       "audio_end_sec": 400
+      },
+      {
+       "number": 14,
+       "type": "listening_mcq",
+       "transcript": "女：王老师现在休息吗？\n男：不休息，她上午十点有课，在学校上课呢。",
+       "transcript_py": "Nǚ: Wáng lǎoshī xiànzài xiūxi ma?\nNán: Bù xiūxi, tā shàngwǔ shí diǎn yǒu kè, zài xuéxiào shàngkè ne.",
+       "question_zh": "",
+       "options": [
+        {
+         "key": "A",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q11a.jpg"
+        },
+        {
+         "key": "B",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q11b.jpg"
+        },
+        {
+         "key": "C",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q11c.jpg"
+        },
+        {
+         "key": "D",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q11d.jpg"
+        },
+        {
+         "key": "E",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q11e.jpg"
+        },
+        {
+         "key": "F",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q11f.jpg"
+        }
+       ],
+       "answer": "D",
+       "explanation_vi": "Cô Vương không nghỉ, đang lên lớp ở trường 上课 shàngkè, chọn tranh D cô giáo dạy học.",
+       "source_lessons": [
+        "Bài 5",
+        "Bài 7",
+        "Bài 8"
+       ],
+       "audio_start_sec": 400,
+       "audio_end_sec": 423
+      },
+      {
+       "number": 15,
+       "type": "listening_mcq",
+       "transcript": "男：今天星期天，你去医院上班吗？\n女：不去，今天我休息，在家里呢。",
+       "transcript_py": "Nán: Jīntiān Xīngqītiān, nǐ qù yīyuàn shàngbān ma?\nNǚ: Bú qù, jīntiān wǒ xiūxi, zài jiā li ne.",
+       "question_zh": "",
+       "options": [
+        {
+         "key": "A",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q11a.jpg"
+        },
+        {
+         "key": "B",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q11b.jpg"
+        },
+        {
+         "key": "C",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q11c.jpg"
+        },
+        {
+         "key": "D",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q11d.jpg"
+        },
+        {
+         "key": "E",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q11e.jpg"
+        },
+        {
+         "key": "F",
+         "text": "",
+         "image_path": "/images/hsk1-mock-01/q11f.jpg"
+        }
+       ],
+       "answer": "E",
+       "explanation_vi": "Chủ nhật không đi làm ở bệnh viện, nghỉ ngơi ở nhà 休息 xiūxi, chọn tranh E nghỉ trên sofa.",
+       "source_lessons": [
+        "Bài 5",
+        "Bài 7"
+       ],
+       "audio_start_sec": 423,
+       "audio_end_sec": 519
+      }
+     ]
+    },
+    {
+     "part_number": 4,
+     "title_zh": "第四部分",
+     "instruction_zh": "第16-20题：听句子和问题，选答案。",
+     "instruction_vi": "Câu 16-20: Nghe câu và câu hỏi, chọn đáp án đúng.",
+     "question_range": [
+      16,
+      20
+     ],
+     "example": {
+      "prompt": "例如：我下午想去超市买一些菜和牛奶。问：他下午去哪儿？ A 超市",
+      "answer": "A"
+     },
+     "questions": [
+      {
+       "number": 16,
+       "type": "listening_mcq",
+       "transcript": "白家月，我的手机号是138 5270 1169。\n问：他的手机号是多少？",
+       "transcript_py": "Bái Jiāyuè, wǒ de shǒujīhào shì yāo sān bā, wǔ èr qī líng, yāo yāo liù jiǔ.\nWèn: Tā de shǒujīhào shì duōshao?",
+       "question_zh": "他的手机号是多少？",
+       "options": [
+        {
+         "key": "A",
+         "text": "138 5270 1169",
+         "pinyin": ""
+        },
+        {
+         "key": "B",
+         "text": "138 5720 1169",
+         "pinyin": ""
+        },
+        {
+         "key": "C",
+         "text": "138 5270 1619",
+         "pinyin": ""
+        }
+       ],
+       "answer": "A",
+       "explanation_vi": "Số điện thoại đọc là 138 5270 1169, số 1 đọc yāo. Hai phương án còn lại đảo chữ số.",
+       "source_lessons": [
+        "Bài 6"
+       ],
+       "audio_start_sec": 519,
+       "audio_end_sec": 562
+      },
+      {
+       "number": 17,
+       "type": "listening_mcq",
+       "transcript": "我是越南人，我的中文老师是中国人，我的同学白家月是法国人。\n问：他的中文老师是哪国人？",
+       "transcript_py": "Wǒ shì Yuènán rén, wǒ de Zhōngwén lǎoshī shì Zhōngguó rén, wǒ de tóngxué Bái Jiāyuè shì Fǎguó rén.\nWèn: Tā de Zhōngwén lǎoshī shì nǎ guó rén?",
+       "question_zh": "他的中文老师是哪国人？",
+       "options": [
+        {
+         "key": "A",
+         "text": "越南人",
+         "pinyin": "Yuènán rén"
+        },
+        {
+         "key": "B",
+         "text": "中国人",
+         "pinyin": "Zhōngguó rén"
+        },
+        {
+         "key": "C",
+         "text": "法国人",
+         "pinyin": "Fǎguó rén"
+        }
+       ],
+       "answer": "B",
+       "explanation_vi": "Cô giáo tiếng Trung là người Trung Quốc 中国人 Zhōngguó rén. Người nói là người Việt Nam, bạn học là người Pháp.",
+       "source_lessons": [
+        "Bài 3"
+       ],
+       "audio_start_sec": 562,
+       "audio_end_sec": 611
+      },
+      {
+       "number": 18,
+       "type": "listening_mcq",
+       "transcript": "我早上八点上班，下午五点半下班，晚上六点半在家里吃晚饭。\n问：他几点下班？",
+       "transcript_py": "Wǒ zǎoshang bā diǎn shàngbān, xiàwǔ wǔ diǎn bàn xiàbān, wǎnshang liù diǎn bàn zài jiā li chī wǎnfàn.\nWèn: Tā jǐ diǎn xiàbān?",
+       "question_zh": "他几点下班？",
+       "options": [
+        {
+         "key": "A",
+         "text": "早上八点",
+         "pinyin": "zǎoshang bā diǎn"
+        },
+        {
+         "key": "B",
+         "text": "下午五点半",
+         "pinyin": "xiàwǔ wǔ diǎn bàn"
+        },
+        {
+         "key": "C",
+         "text": "晚上六点半",
+         "pinyin": "wǎnshang liù diǎn bàn"
+        }
+       ],
+       "answer": "B",
+       "explanation_vi": "Tan làm 下班 xiàbān lúc 下午五点半 xiàwǔ wǔ diǎn bàn, 5 giờ rưỡi chiều. 8 giờ sáng là đi làm, 6 giờ rưỡi tối là ăn tối.",
+       "source_lessons": [
+        "Bài 7"
+       ],
+       "audio_start_sec": 611,
+       "audio_end_sec": 653
+      },
+      {
+       "number": 19,
+       "type": "listening_mcq",
+       "transcript": "房间外没有小猫。你看，它在房间里的桌子下呢！\n问：小猫在哪儿？",
+       "transcript_py": "Fángjiān wài méiyǒu xiǎo māo. Nǐ kàn, tā zài fángjiān li de zhuōzi xià ne!\nWèn: Xiǎo māo zài nǎr?",
+       "question_zh": "小猫在哪儿？",
+       "options": [
+        {
+         "key": "A",
+         "text": "房间外",
+         "pinyin": "fángjiān wài"
+        },
+        {
+         "key": "B",
+         "text": "书店前",
+         "pinyin": "shūdiàn qián"
+        },
+        {
+         "key": "C",
+         "text": "桌子下",
+         "pinyin": "zhuōzi xià"
+        }
+       ],
+       "answer": "C",
+       "explanation_vi": "Mèo nhỏ ở dưới bàn 桌子下 zhuōzi xià trong phòng, ngoài phòng không có mèo.",
+       "source_lessons": [
+        "Bài 8"
+       ],
+       "audio_start_sec": 653,
+       "audio_end_sec": 678
+      },
+      {
+       "number": 20,
+       "type": "listening_mcq",
+       "transcript": "我不会做饭。我姐姐会做面条儿，我妈妈会做饺子和一些菜。\n问：谁会做饺子？",
+       "transcript_py": "Wǒ bú huì zuò fàn. Wǒ jiějie huì zuò miàntiáor, wǒ māma huì zuò jiǎozi hé yìxiē cài.\nWèn: Shéi huì zuò jiǎozi?",
+       "question_zh": "谁会做饺子？",
+       "options": [
+        {
+         "key": "A",
+         "text": "妈妈",
+         "pinyin": "māma"
+        },
+        {
+         "key": "B",
+         "text": "姐姐",
+         "pinyin": "jiějie"
+        },
+        {
+         "key": "C",
+         "text": "我",
+         "pinyin": "wǒ"
+        }
+       ],
+       "answer": "A",
+       "explanation_vi": "Mẹ 妈妈 māma biết làm sủi cảo. Chị biết làm mì sợi, người nói không biết nấu cơm.",
+       "source_lessons": [
+        "Bài 4",
+        "Bài 5"
+       ],
+       "audio_start_sec": 678,
+       "audio_end_sec": 740
+      }
+     ]
+    }
+   ]
+  },
+  "reading": {
+   "id": "reading",
+   "title_zh": "二、阅读",
+   "title_vi": "Phần II: Đọc hiểu (20 câu · 20 phút)",
+   "question_range": [
+    21,
+    40
+   ],
+   "duration_minutes": 20,
+   "status": "active",
+   "parts": [
+    {
+     "part_number": 1,
+     "title_zh": "第一部分",
+     "instruction_zh": "第21-25题：选图片。",
+     "instruction_vi": "Câu 21-25: Chọn hình ảnh A-F phù hợp với mỗi câu.",
+     "question_range": [
+      21,
+      25
+     ],
+     "groups": [
+      {
+       "group_id": "reading-p1",
+       "instruction_zh": "第21-25题：选图片。",
+       "word_bank": [
+        {
+         "key": "A",
+         "word": "",
+         "pinyin": "",
+         "image_path": "/images/hsk1-mock-01/q21a.jpg"
+        },
+        {
+         "key": "B",
+         "word": "",
+         "pinyin": "",
+         "image_path": "/images/hsk1-mock-01/q21b.jpg"
+        },
+        {
+         "key": "C",
+         "word": "",
+         "pinyin": "",
+         "image_path": "/images/hsk1-mock-01/q21c.jpg"
+        },
+        {
+         "key": "D",
+         "word": "",
+         "pinyin": "",
+         "image_path": "/images/hsk1-mock-01/q21d.jpg"
+        },
+        {
+         "key": "E",
+         "word": "",
+         "pinyin": "",
+         "image_path": "/images/hsk1-mock-01/q21e.jpg"
+        },
+        {
+         "key": "F",
+         "word": "",
+         "pinyin": "",
+         "image_path": "/images/hsk1-mock-01/q21f.jpg"
+        }
+       ],
+       "example": {
+        "prompt": "例如：我家有四口人：爸爸、妈妈、妹妹和我。 E"
+       },
+       "questions": [
+        {
+         "number": 21,
+         "type": "bank_match",
+         "prompt": "我爸爸是医生，他在医院工作。",
+         "prompt_py": "Wǒ bàba shì yīshēng, tā zài yīyuàn gōngzuò.",
+         "answer": "B",
+         "explanation_vi": "Bố tôi là bác sĩ 医生 yīshēng, ông làm việc ở bệnh viện 医院 yīyuàn, chọn tranh B.",
+         "source_lessons": [
+          "Bài 3",
+          "Bài 4",
+          "Bài 7",
+          "Bài 8"
+         ]
+        },
+        {
+         "number": 22,
+         "type": "bank_match",
+         "prompt": "这是我的新电脑，真好看！",
+         "prompt_py": "Zhè shì wǒ de xīn diànnǎo, zhēn hǎokàn!",
+         "answer": "F",
+         "explanation_vi": "Đây là máy tính mới 新电脑 xīn diànnǎo của tôi, chọn tranh F máy tính xách tay.",
+         "source_lessons": [
+          "Bài 3",
+          "Bài 5"
+         ]
+        },
+        {
+         "number": 23,
+         "type": "bank_match",
+         "prompt": "房间里有一只小猫，它在桌子下呢。",
+         "prompt_py": "Fángjiān li yǒu yì zhī xiǎo māo, tā zài zhuōzi xià ne.",
+         "answer": "A",
+         "explanation_vi": "Trong phòng có một con mèo nhỏ ở dưới bàn 桌子下 zhuōzi xià, chọn tranh A.",
+         "source_lessons": [
+          "Bài 4",
+          "Bài 7",
+          "Bài 8"
+         ]
+        },
+        {
+         "number": 24,
+         "type": "bank_match",
+         "prompt": "妈妈会做饺子，非常好吃。",
+         "prompt_py": "Māma huì zuò jiǎozi, fēicháng hǎochī.",
+         "answer": "D",
+         "explanation_vi": "Mẹ biết làm sủi cảo 会做饺子 huì zuò jiǎozi, chọn tranh D mẹ làm sủi cảo.",
+         "source_lessons": [
+          "Bài 4",
+          "Bài 5",
+          "Bài 6"
+         ]
+        },
+        {
+         "number": 25,
+         "type": "bank_match",
+         "prompt": "我和同学坐出租车去超市。",
+         "prompt_py": "Wǒ hé tóngxué zuò chūzūchē qù chāoshì.",
+         "answer": "C",
+         "explanation_vi": "Tôi và bạn học đi taxi 坐出租车 zuò chūzūchē đến siêu thị, chọn tranh C lên taxi.",
+         "source_lessons": [
+          "Bài 1",
+          "Bài 4",
+          "Bài 6"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "part_number": 2,
+     "title_zh": "第二部分",
+     "instruction_zh": "第26-30题：选回答。",
+     "instruction_vi": "Câu 26-30: Ghép câu hỏi hoặc lời nói với câu trả lời A-F.",
+     "question_range": [
+      26,
+      30
+     ],
+     "groups": [
+      {
+       "group_id": "reading-p2",
+       "instruction_zh": "第26-30题：选回答。",
+       "word_bank": [
+        {
+         "key": "A",
+         "word": "今天星期天，我休息。",
+         "pinyin": "Jīntiān Xīngqītiān, wǒ xiūxi."
+        },
+        {
+         "key": "B",
+         "word": "我想去超市买些牛奶。",
+         "pinyin": "Wǒ xiǎng qù chāoshì mǎi xiē niúnǎi."
+        },
+        {
+         "key": "C",
+         "word": "她今年八岁。",
+         "pinyin": "Tā jīnnián bā suì."
+        },
+        {
+         "key": "D",
+         "word": "好的，下午两点见！",
+         "pinyin": "Hǎo de, xiàwǔ liǎng diǎn jiàn!"
+        },
+        {
+         "key": "E",
+         "word": "她是中国人。",
+         "pinyin": "Tā shì Zhōngguó rén."
+        },
+        {
+         "key": "F",
+         "word": "我叫李文。",
+         "pinyin": "Wǒ jiào Lǐ Wén."
+        }
+       ],
+       "example": {
+        "prompt": "例如：请问，你叫什么名字？ F 我叫李文。"
+       },
+       "questions": [
+        {
+         "number": 26,
+         "type": "bank_match",
+         "prompt": "请问，您的中文老师是哪国人？",
+         "prompt_py": "Qǐngwèn, nín de Zhōngwén lǎoshī shì nǎ guó rén?",
+         "answer": "E",
+         "explanation_vi": "Hỏi cô giáo tiếng Trung là người nước nào 哪国人 nǎ guó rén, đáp 她是中国人 Tā shì Zhōngguó rén, cô ấy là người Trung Quốc.",
+         "source_lessons": [
+          "Bài 1",
+          "Bài 2",
+          "Bài 3"
+         ]
+        },
+        {
+         "number": 27,
+         "type": "bank_match",
+         "prompt": "你妹妹今年几岁？",
+         "prompt_py": "Nǐ mèimei jīnnián jǐ suì?",
+         "answer": "C",
+         "explanation_vi": "Hỏi em gái mấy tuổi 几岁 jǐ suì, đáp 她今年八岁 Tā jīnnián bā suì, em ấy năm nay 8 tuổi.",
+         "source_lessons": [
+          "Bài 4"
+         ]
+        },
+        {
+         "number": 28,
+         "type": "bank_match",
+         "prompt": "今天星期几？",
+         "prompt_py": "Jīntiān xīngqī jǐ?",
+         "answer": "A",
+         "explanation_vi": "Hỏi hôm nay thứ mấy 星期几 xīngqī jǐ, đáp 今天星期天，我休息 Jīntiān Xīngqītiān, wǒ xiūxi.",
+         "source_lessons": [
+          "Bài 5"
+         ]
+        },
+        {
+         "number": 29,
+         "type": "bank_match",
+         "prompt": "我们下午两点在书店前见吧。",
+         "prompt_py": "Wǒmen xiàwǔ liǎng diǎn zài shūdiàn qián jiàn ba.",
+         "answer": "D",
+         "explanation_vi": "Đề nghị chiều 2 giờ gặp trước hiệu sách, đáp 好的，下午两点见 Hǎo de, xiàwǔ liǎng diǎn jiàn, được rồi, chiều 2 giờ gặp.",
+         "source_lessons": [
+          "Bài 7",
+          "Bài 8"
+         ]
+        },
+        {
+         "number": 30,
+         "type": "bank_match",
+         "prompt": "你明天去哪儿？",
+         "prompt_py": "Nǐ míngtiān qù nǎr?",
+         "answer": "B",
+         "explanation_vi": "Hỏi ngày mai đi đâu 去哪儿 qù nǎr, đáp 我想去超市买些牛奶 Wǒ xiǎng qù chāoshì mǎi xiē niúnǎi.",
+         "source_lessons": [
+          "Bài 6"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "part_number": 3,
+     "title_zh": "第三部分",
+     "instruction_zh": "第31-35题：选词填空。",
+     "instruction_vi": "Câu 31-35: Chọn từ thích hợp A-F điền vào chỗ trống.",
+     "question_range": [
+      31,
+      35
+     ],
+     "groups": [
+      {
+       "group_id": "reading-p3",
+       "instruction_zh": "第31-35题：选词填空。",
+       "word_bank": [
+        {
+         "key": "A",
+         "word": "会",
+         "pinyin": "huì"
+        },
+        {
+         "key": "B",
+         "word": "多少",
+         "pinyin": "duōshao"
+        },
+        {
+         "key": "C",
+         "word": "怎么",
+         "pinyin": "zěnme"
+        },
+        {
+         "key": "D",
+         "word": "叫",
+         "pinyin": "jiào"
+        },
+        {
+         "key": "E",
+         "word": "看见",
+         "pinyin": "kànjiàn"
+        },
+        {
+         "key": "F",
+         "word": "下班",
+         "pinyin": "xiàbān"
+        }
+       ],
+       "example": {
+        "prompt": "例如：你（ D ）什么名字？"
+       },
+       "questions": [
+        {
+         "number": 31,
+         "type": "bank_match",
+         "prompt": "我姐姐（ ）做面条儿，也会做一些菜。",
+         "prompt_py": "Wǒ jiějie ( ) zuò miàntiáor, yě huì zuò yìxiē cài.",
+         "answer": "A",
+         "explanation_vi": "Chị gái biết làm mì sợi, dùng 会 huì chỉ khả năng, song song với 也会做一些菜 ở vế sau.",
+         "source_lessons": [
+          "Bài 5"
+         ]
+        },
+        {
+         "number": 32,
+         "type": "bank_match",
+         "prompt": "我爸爸晚上六点半（ ），七点在家里吃晚饭。",
+         "prompt_py": "Wǒ bàba wǎnshang liù diǎn bàn ( ), qī diǎn zài jiā li chī wǎnfàn.",
+         "answer": "F",
+         "explanation_vi": "Bố 6 giờ rưỡi tối tan làm 下班 xiàbān, 7 giờ ăn tối ở nhà.",
+         "source_lessons": [
+          "Bài 5",
+          "Bài 7"
+         ]
+        },
+        {
+         "number": 33,
+         "type": "bank_match",
+         "prompt": "房间外有一只小猫，你（ ）它吗？",
+         "prompt_py": "Fángjiān wài yǒu yì zhī xiǎo māo, nǐ ( ) tā ma?",
+         "answer": "E",
+         "explanation_vi": "Ngoài phòng có mèo nhỏ, hỏi bạn có nhìn thấy nó không, dùng 看见 kànjiàn.",
+         "source_lessons": [
+          "Bài 8"
+         ]
+        },
+        {
+         "number": 34,
+         "type": "bank_match",
+         "prompt": "A：你的手机号是（ ）？\nB：我的手机号是 13552721160。",
+         "prompt_py": "A: Nǐ de shǒujīhào shì ( )?\nB: Wǒ de shǒujīhào shì 13552721160.",
+         "answer": "B",
+         "explanation_vi": "Hỏi số điện thoại dùng 多少 duōshao, bao nhiêu.",
+         "source_lessons": [
+          "Bài 4",
+          "Bài 6"
+         ]
+        },
+        {
+         "number": 35,
+         "type": "bank_match",
+         "prompt": "A：明天下午我们（ ）去电影院？\nB：我们坐出租车去吧。",
+         "prompt_py": "A: Míngtiān xiàwǔ wǒmen ( ) qù diànyǐngyuàn?\nB: Wǒmen zuò chūzūchē qù ba.",
+         "answer": "C",
+         "explanation_vi": "Hỏi cách thức đi rạp chiếu phim dùng 怎么 zěnme, trả lời đi taxi.",
+         "source_lessons": [
+          "Bài 6",
+          "Bài 7"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "part_number": 4,
+     "title_zh": "第四部分",
+     "instruction_zh": "第36-40题：读短文，选答案。",
+     "instruction_vi": "Câu 36-40: Đọc đoạn văn hoặc hội thoại và chọn đáp án đúng.",
+     "question_range": [
+      36,
+      40
+     ],
+     "groups": [
+      {
+       "group_id": "reading-p4",
+       "instruction_zh": "第36-40题：读短文，选答案。",
+       "questions": [
+        {
+         "number": 36,
+         "type": "single_passage_mcq",
+         "passage": "王老师有两个孩子，一个儿子，一个女儿。她儿子今年六岁，女儿今年三岁。",
+         "passage_py": "Wáng lǎoshī yǒu liǎng gè háizi, yí gè érzi, yí gè nǚ'ér. Tā érzi jīnnián liù suì, nǚ'ér jīnnián sān suì.",
+         "question": "王老师的女儿今年几岁？",
+         "question_py": "Wáng lǎoshī de nǚ'ér jīnnián jǐ suì?",
+         "options": [
+          {
+           "key": "A",
+           "text": "两岁",
+           "pinyin": "liǎng suì"
+          },
+          {
+           "key": "B",
+           "text": "三岁",
+           "pinyin": "sān suì"
+          },
+          {
+           "key": "C",
+           "text": "六岁",
+           "pinyin": "liù suì"
+          }
+         ],
+         "answer": "B",
+         "explanation_vi": "Con gái 女儿 nǚ'ér năm nay 三岁 sān suì, 3 tuổi. Con trai 6 tuổi.",
+         "source_lessons": [
+          "Bài 4"
+         ]
+        },
+        {
+         "number": 37,
+         "type": "single_passage_mcq",
+         "passage": "今天是九月八号，星期日。李文不去学校上课，他在家里休息，还做面条儿吃。",
+         "passage_py": "Jīntiān shì jiǔ yuè bā hào, Xīngqīrì. Lǐ Wén bú qù xuéxiào shàngkè, tā zài jiā li xiūxi, hái zuò miàntiáor chī.",
+         "question": "李文今天在哪儿？",
+         "question_py": "Lǐ Wén jīntiān zài nǎr?",
+         "options": [
+          {
+           "key": "A",
+           "text": "在学校",
+           "pinyin": "zài xuéxiào"
+          },
+          {
+           "key": "B",
+           "text": "在医院",
+           "pinyin": "zài yīyuàn"
+          },
+          {
+           "key": "C",
+           "text": "在家里",
+           "pinyin": "zài jiā li"
+          }
+         ],
+         "answer": "C",
+         "explanation_vi": "Lý Văn ở nhà 在家里 zài jiā li nghỉ ngơi và nấu mì, không đi học.",
+         "source_lessons": [
+          "Bài 5",
+          "Bài 7",
+          "Bài 8"
+         ]
+        },
+        {
+         "number": 38,
+         "type": "single_passage_mcq",
+         "passage": "A：下午我想去电影院看电影，你去吗？\nB：我不想去，我下午两点上课，四点半下课。",
+         "passage_py": "A: Xiàwǔ wǒ xiǎng qù diànyǐngyuàn kàn diànyǐng, nǐ qù ma?\nB: Wǒ bù xiǎng qù, wǒ xiàwǔ liǎng diǎn shàngkè, sì diǎn bàn xiàkè.",
+         "question": "B下午几点下课？",
+         "question_py": "B xiàwǔ jǐ diǎn xiàkè?",
+         "options": [
+          {
+           "key": "A",
+           "text": "两点",
+           "pinyin": "liǎng diǎn"
+          },
+          {
+           "key": "B",
+           "text": "四点",
+           "pinyin": "sì diǎn"
+          },
+          {
+           "key": "C",
+           "text": "四点半",
+           "pinyin": "sì diǎn bàn"
+          }
+         ],
+         "answer": "C",
+         "explanation_vi": "B tan học 下课 xiàkè lúc 四点半 sì diǎn bàn, 4 giờ rưỡi chiều. 2 giờ là giờ vào học.",
+         "source_lessons": [
+          "Bài 6",
+          "Bài 7"
+         ]
+        },
+        {
+         "number": 39,
+         "type": "single_passage_mcq",
+         "passage": "那边的店有包子和米饭，包子非常好吃。晚上我和哥哥去那边的店吃晚饭。",
+         "passage_py": "Nàbiān de diàn yǒu bāozi hé mǐfàn, bāozi fēicháng hǎochī. Wǎnshang wǒ hé gēge qù nàbiān de diàn chī wǎnfàn.",
+         "question": "他们晚上去哪儿吃晚饭？",
+         "question_py": "Tāmen wǎnshang qù nǎr chī wǎnfàn?",
+         "options": [
+          {
+           "key": "A",
+           "text": "超市",
+           "pinyin": "chāoshì"
+          },
+          {
+           "key": "B",
+           "text": "那边的店",
+           "pinyin": "nàbiān de diàn"
+          },
+          {
+           "key": "C",
+           "text": "家里",
+           "pinyin": "jiā li"
+          }
+         ],
+         "answer": "B",
+         "explanation_vi": "Buổi tối hai anh em đến cửa hàng bên đó 那边的店 nàbiān de diàn ăn tối.",
+         "source_lessons": [
+          "Bài 6",
+          "Bài 7"
+         ]
+        },
+        {
+         "number": 40,
+         "type": "single_passage_mcq",
+         "passage": "我哥哥在医院工作，他是医生。今天医院里的病人很多，他非常忙，下午五点不能到书店。",
+         "passage_py": "Wǒ gēge zài yīyuàn gōngzuò, tā shì yīshēng. Jīntiān yīyuàn li de bìngrén hěn duō, tā fēicháng máng, xiàwǔ wǔ diǎn bù néng dào shūdiàn.",
+         "question": "他哥哥做什么工作？",
+         "question_py": "Tā gēge zuò shénme gōngzuò?",
+         "options": [
+          {
+           "key": "A",
+           "text": "医生",
+           "pinyin": "yīshēng"
+          },
+          {
+           "key": "B",
+           "text": "老师",
+           "pinyin": "lǎoshī"
+          },
+          {
+           "key": "C",
+           "text": "学生",
+           "pinyin": "xuéshēng"
+          }
+         ],
+         "answer": "A",
+         "explanation_vi": "Anh trai làm việc ở bệnh viện, là bác sĩ 医生 yīshēng.",
+         "source_lessons": [
+          "Bài 3",
+          "Bài 7",
+          "Bài 8"
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

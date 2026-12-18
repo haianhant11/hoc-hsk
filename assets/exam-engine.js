@@ -57,6 +57,13 @@
     return p.replace(/^\/+/, '');
   }
 
+  function levelZh() {
+    return (activeExam && activeExam.exam_meta && activeExam.exam_meta.level_zh) || '四级';
+  }
+  function showPy() {
+    return !!(activeExam && activeExam.exam_meta && activeExam.exam_meta.show_pinyin);
+  }
+
   /* ---------- Persistence ---------- */
   function loadSaved(examId) {
     try {
@@ -91,6 +98,9 @@
      Mọi luật phòng thi khác giữ như thi thật. */
   var SECTION_RANK = { reading: 0, writing: 1, listening: 2 };
   function getOverview(exam) {
+    if (exam && exam.exam_meta && exam.exam_meta.section_order === 'as_listed' && Array.isArray(exam.exam_meta.sections_overview)) {
+      return exam.exam_meta.sections_overview.slice().sort(function (a, b) { return (a.order || 0) - (b.order || 0); });
+    }
     return (exam && exam.exam_meta && Array.isArray(exam.exam_meta.sections_overview))
       ? exam.exam_meta.sections_overview.slice().sort(function (a, b) {
           var ra = SECTION_RANK[a.id], rb = SECTION_RANK[b.id];
@@ -422,7 +432,7 @@
     rootEl.innerHTML =
       '<div class="ibt-list-view">' +
         '<div class="ibt-topbar">' +
-          '<div class="ibt-topbar-left"><span class="ibt-sys-title">汉语网络考试（HSK四级）</span><span class="ibt-sys-sub">Hệ thống thi máy HSK · Mô phỏng</span></div>' +
+          '<div class="ibt-topbar-left"><span class="ibt-sys-title">汉语网络考试（HSK' + esc(course.level_zh || '四级') + '）</span><span class="ibt-sys-sub">Hệ thống thi máy HSK · Mô phỏng</span></div>' +
           '<div class="ibt-topbar-right"><span class="ibt-cand-chip">考生：' + esc(candidateName()) + '</span></div>' +
         '</div>' +
         '<div class="ibt-list-head">' +
@@ -574,7 +584,7 @@
 
     rootEl.innerHTML =
       '<div class="ibt-topbar">' +
-        '<div class="ibt-topbar-left"><span class="ibt-sys-title">汉语网络考试（HSK四级）</span></div>' +
+        '<div class="ibt-topbar-left"><span class="ibt-sys-title">汉语网络考试（HSK' + levelZh() + '）</span></div>' +
         '<div class="ibt-topbar-right"><span class="ibt-cand-chip">考生：' + esc(candidateName()) + '</span></div>' +
       '</div>' +
       '<div class="ibt-intro">' +
@@ -585,7 +595,7 @@
             '<div class="ibt-cand-grid">' +
               '<div><span>姓名</span><strong>' + esc(candidateName()) + '</strong></div>' +
               '<div><span>准考证号</span><strong>未填写</strong></div>' +
-              '<div><span>考试级别</span><strong>HSK四级</strong></div>' +
+              '<div><span>考试级别</span><strong>HSK' + esc(meta.level_zh || '四级') + '</strong></div>' +
               '<div><span>考试形式</span><strong>网络考试</strong></div>' +
             '</div>' +
           '</div>' +
@@ -593,7 +603,7 @@
           '<div class="ibt-intro-stats">' +
             '<div class="ibt-istat"><strong>' + meta.active_questions + '/' + meta.total_questions + '</strong><span>题目总数</span></div>' +
             '<div class="ibt-istat"><strong>' + meta.active_duration_minutes + '分钟</strong><span>考试时间</span></div>' +
-            '<div class="ibt-istat"><strong>第1-10课</strong><span>考试范围</span></div>' +
+            '<div class="ibt-istat"><strong>' + esc(meta.scope_zh || '第1-10课') + '</strong><span>考试范围</span></div>' +
           '</div>' +
           '<div class="ibt-tbl-wrap">' +
             '<table class="ibt-tbl">' +
@@ -601,7 +611,7 @@
               '<tbody>' + rows + '</tbody>' +
             '</table>' +
           '</div>' +
-          '<p class="ibt-intro-note">考试顺序：阅读、写作，最后听力（第39-70题）。听力录音只播放一次，不能倒回。</p>' +
+          '<p class="ibt-intro-note">' + esc(meta.section_order_note_zh || '考试顺序：阅读、写作，最后听力（第39-70题）。听力录音只播放一次，不能倒回。') + '</p>' +
           '<div class="ibt-rules">' +
             '<div class="ibt-cand-head">考场须知</div>' +
             '<ol>' +
@@ -740,7 +750,7 @@
       '<div class="ibt-room">' +
         '<div class="ibt-topbar">' +
           '<div class="ibt-topbar-left">' +
-            '<span class="ibt-sys-title">汉语网络考试（HSK四级）</span>' +
+            '<span class="ibt-sys-title">汉语网络考试（HSK' + levelZh() + '）</span>' +
             '<span class="ibt-sys-sub">' + esc(curSec.name_zh || '') + '</span>' +
           '</div>' +
           '<div class="ibt-topbar-right">' +
@@ -839,7 +849,7 @@
     if (!sum) return '';
     var wrongCnt = sum.total - sum.correct;
     var readingScale = sum.total ? Math.round((sum.correct / sum.total) * 100) : 0;
-    var filterBar = state.activeSection === 'reading'
+    var filterBar = (state.activeSection === 'reading' || state.activeSection === 'listening')
       ? '<div class="ibt-filter-bar" role="group" aria-label="Lọc câu hỏi">' +
           '<button type="button" class="ibt-filter-btn' + (state.reviewFilter === 'all' ? ' active' : '') + '" data-ibt-filter="all">Tất cả (' + sum.total + ')</button>' +
           '<button type="button" class="ibt-filter-btn' + (state.reviewFilter === 'wrong' ? ' active' : '') + '" data-ibt-filter="wrong">Chỉ câu sai (' + wrongCnt + ')</button>' +
@@ -854,14 +864,14 @@
           '<h2>Kết quả bài thi mô phỏng</h2>' +
         '</div>' +
         '<div class="ibt-result-actions">' +
-          '<button type="button" class="ibt-btn-secondary ibt-btn-sm" data-ibt-sec="writing">Đối chiếu phần Viết (33–38)</button>' +
+          (sum.writeTotal ? '<button type="button" class="ibt-btn-secondary ibt-btn-sm" data-ibt-sec="writing">Đối chiếu phần Viết</button>' : '') +
           '<button type="button" class="ibt-btn-primary ibt-btn-sm" id="ibtRetakeBtn2">Làm lại đề này</button>' +
         '</div>' +
       '</div>' +
       '<div class="ibt-result-grid">' +
         '<div class="ibt-rstat is-highlight"><strong>' + sum.correct + '/' + sum.total + '</strong><span>Nghe và Đọc đúng (' + sum.pct + '%)</span></div>' +
         '<div class="ibt-rstat"><strong>' + readingScale + '/100</strong><span>Quy đổi thang 100 Nghe và Đọc</span></div>' +
-        '<div class="ibt-rstat"><strong>' + sum.writeDone + '/' + sum.writeTotal + '</strong><span>Phần Viết (tự đối chiếu mẫu)</span></div>' +
+        (sum.writeTotal ? '<div class="ibt-rstat"><strong>' + sum.writeDone + '/' + sum.writeTotal + '</strong><span>Phần Viết (tự đối chiếu mẫu)</span></div>' : '') +
         '<div class="ibt-rstat"><strong>' + fmtDurationVi(state.elapsedSec) + '</strong><span>Thời gian làm bài</span></div>' +
       '</div>' +
       filterBar +
@@ -967,7 +977,7 @@
     (sec.parts || []).forEach(function (part) {
       var partBody = '';
 
-      if (part.part_number === 1) {
+      if ((part.groups || []).some(function (g) { return g.word_bank; })) {
         // Part 1: Word bank groups (1–5 sentence, 6–10 dialogue)
         (part.groups || []).forEach(function (g) {
           var usedKeys = {};
@@ -992,7 +1002,8 @@
                 return '<div class="ibt-dlg-line"><span class="ibt-dlg-spk">' + esc(ln.speaker) + '：</span><span>' + txt + '</span></div>';
               }).join('') + '</div>';
             } else {
-              stemHtml = '<p class="ibt-q-zh">' + esc(q.prompt).replace(/（\s+）/g, fillTag) + '</p>';
+              stemHtml = (showPy() && q.prompt_py ? '<p class="ibt-q-py">' + esc(q.prompt_py) + '</p>' : '') +
+                '<p class="ibt-q-zh">' + esc(q.prompt).replace(/（\s+）/g, fillTag) + '</p>';
             }
 
             var pills = (g.word_bank || []).map(function (w) {
@@ -1018,10 +1029,16 @@
 
           var wbItems = (g.word_bank || []).map(function (w) {
             var isUsed = !isReview && !!usedKeys[w.key];
+            if (w.image_path) {
+              return '<div class="ibt-wb-chip is-img' + (isUsed ? ' is-used' : '') + '">' +
+                '<span class="ibt-wb-key">' + esc(w.key) + '</span>' +
+                '<img class="ibt-wb-img" src="' + esc(resolveImgPath(w.image_path)) + '" alt="' + esc(w.key) + '" loading="lazy">' +
+              '</div>';
+            }
             return '<div class="ibt-wb-chip' + (isUsed ? ' is-used' : '') + '">' +
               '<span class="ibt-wb-key">' + esc(w.key) + '</span>' +
               '<span class="ibt-wb-word">' + esc(w.word) + '</span>' +
-              (state.showWordBankPy ? '<span class="ibt-wb-py">' + esc(w.pinyin) + '</span>' : '') +
+              ((state.showWordBankPy || showPy()) && w.pinyin ? '<span class="ibt-wb-py">' + esc(w.pinyin) + '</span>' : '') +
             '</div>';
           }).join('');
 
@@ -1048,7 +1065,7 @@
             '<div class="ibt-qlist">' + qsHtml + '</div>' +
           '</div>';
         });
-      } else if (part.part_number === 2) {
+      } else if ((part.groups || []).length) {
         // Part 2: Single passages (11–18) & Multi-question passages (19–25)
         (part.groups || []).forEach(function (g) {
           var groupHtml = '';
@@ -1078,7 +1095,7 @@
             partBody += '<div class="ibt-group"><div class="ibt-group-subhead">' + esc(g.instruction_zh) + '</div><div class="ibt-qlist">' + groupHtml + '</div></div>';
           }
         });
-      } else if (part.part_number === 3) {
+      } else if ((part.passages || []).length) {
         // Part 3: Sentence insertion (26–32)
         (part.passages || []).forEach(function (p) {
           var subRows = (p.questions || []).map(function (q) {
@@ -1163,16 +1180,19 @@
       } else if (opt.key === picked) {
         cls += ' active';
       }
-      return '<button type="button" class="' + cls + '" data-ibt-ans="' + q.number + ':' + esc(opt.key) + '"' + (isReview ? ' disabled' : '') + '>' +
+      return '<button type="button" class="' + cls + (opt.image_path ? ' is-img' : '') + '" data-ibt-ans="' + q.number + ':' + esc(opt.key) + '"' + (isReview ? ' disabled' : '') + '>' +
         '<span class="ibt-opt-key">' + esc(opt.key) + '</span>' +
-        '<span class="ibt-opt-txt">' + esc(opt.text) + '</span>' +
+        (opt.image_path
+          ? '<img class="ibt-opt-img" src="' + esc(resolveImgPath(opt.image_path)) + '" alt="' + esc(opt.key) + '" loading="lazy">'
+          : '<span class="ibt-opt-txt">' + (showPy() && opt.pinyin ? '<span class="ibt-opt-py">' + esc(opt.pinyin) + '</span>' : '') + esc(opt.text) + '</span>') +
       '</button>';
     }).join('');
 
     return '<div class="ibt-qcard' + (isNested ? ' is-nested' : '') + '" id="ibt-q-' + q.number + '">' +
       '<div class="ibt-qcard-head"><span class="ibt-qnum">' + (isReview ? ('Câu ' + q.number) : ('第' + q.number + '题')) + '</span>' + renderFlagBtn(q.number) + '</div>' +
-      (passage ? '<p class="ibt-passage">' + esc(passage) + '</p>' : '') +
-      '<p class="ibt-qstem"><span class="ibt-star">★</span> ' + esc(q.question) + '</p>' +
+      (passage ? ((showPy() || isReview) && q.passage_py ? '<p class="ibt-q-py">' + esc(q.passage_py) + '</p>' : '') + '<p class="ibt-passage">' + esc(passage) + '</p>' : '') +
+      (q.question ? ((showPy() && q.question_py) ? '<p class="ibt-q-py">' + esc(q.question_py) + '</p>' : '') +
+        '<p class="ibt-qstem"><span class="ibt-star">★</span> ' + esc(q.question) + '</p>' : '') +
       '<div class="ibt-opts">' + optsHtml + '</div>' +
       renderReviewExplain(q.number, q.answer, q.explanation_vi, q.explanation_zh, lessonsArr) +
     '</div>';
@@ -1302,6 +1322,8 @@
         var nq = {
           number: q.number,
           question: q.question_zh || q.question || '',
+          question_py: q.question_py || '',
+          passage_py: q.transcript_py || '',
           options: opts,
           answer: q.answer,
           explanation_vi: q.explanation_vi || '',
@@ -1310,7 +1332,9 @@
         return renderMcqCard(nq, isReview ? (q.transcript || q.script || null) : null, q.source_lessons || (q.lesson_tag ? [q.lesson_tag] : []));
       }).join('');
       if (qsHtml) {
-        html += '<section class="ibt-part"><div class="ibt-part-head"><h3>' + esc(part.title_zh) + '</h3><p>第 ' + part.question_range[0] + '–' + part.question_range[1] + ' 题</p></div><div class="ibt-qlist">' + qsHtml + '</div></section>';
+        var exHtml = (!isReview && part.example && part.example.prompt)
+          ? '<div class="ibt-ex-box"><span class="ibt-ex-lbl">例如</span><div class="ibt-ex-body">' + esc(part.example.prompt) + '</div></div>' : '';
+        html += '<section class="ibt-part"><div class="ibt-part-head"><h3>' + esc(part.title_zh) + '</h3><p>' + esc(part.instruction_zh || ('第 ' + part.question_range[0] + '–' + part.question_range[1] + ' 题')) + (isReview && part.instruction_vi ? ' · ' + esc(part.instruction_vi) : '') + '</p></div>' + exHtml + '<div class="ibt-qlist">' + qsHtml + '</div></section>';
       }
     });
     return html;
@@ -1330,7 +1354,7 @@
         '<p class="ibt-modal-sub">提交后无法继续作答，也不能修改答案。</p>' +
         '<div class="ibt-modal-stats">' +
           '<div><span>听力与阅读（选择题）：</span><strong>' + c.doneAuto + '/' + c.totalAuto + '题' + (unAuto > 0 ? ('（还有' + unAuto + '题未答）') : '（已全部作答）') + '</strong></div>' +
-          '<div><span>写作（第33-38题）：</span><strong>' + c.doneWrite + '/' + c.totalWrite + '题' + (unWrite > 0 ? ('（还有' + unWrite + '题未答）') : '（已全部作答）') + '</strong></div>' +
+          (c.totalWrite ? '<div><span>写作：</span><strong>' + c.doneWrite + '/' + c.totalWrite + '题' + (unWrite > 0 ? ('（还有' + unWrite + '题未答）') : '（已全部作答）') + '</strong></div>' : '') +
         '</div>' +
         '<div class="ibt-modal-actions">' +
           '<button type="button" class="ibt-btn-secondary" id="ibtCancelSubmit">取消</button>' +
@@ -1363,7 +1387,7 @@
     state.paused = false;
     state.submittedAt = Date.now();
     state.reviewFilter = 'all';
-    state.activeSection = 'reading';
+    state.activeSection = (getOverview(activeExam)[0] || {}).id || 'reading';
     state.summary = {
       correct: correct,
       total: autoQs.length,
