@@ -411,6 +411,35 @@
     if (!isOnce) return delta;
   }
 
+  /* Đồng bộ chuỗi ngày học lên database và nhập bản đã gộp từ server.
+     Người khác chỉ có chuỗi trên máy của họ trước đây, nên lịch sử chỉ lên
+     server khi chính họ vào web bản mới và còn dữ liệu local, hoặc khi họ
+     học tiếp. Lỗi 503 lúc chưa chạy SQL được bỏ qua lặng lẽ. */
+  var streakSyncing = false;
+  var streakLastSent = '';
+  function syncStreak() {
+    var p = profile();
+    if (!p || String(p.id).indexOf('local-') === 0 || typeof fetch !== 'function') return;
+    if (!window.Streak || !window.Streak.exportData) return;
+    var data = window.Streak.exportData();
+    var payload = JSON.stringify({ playerId: p.id, token: p.token, data: data });
+    if (streakSyncing || payload === streakLastSent) return;
+    streakSyncing = true;
+    streakLastSent = payload;
+    fetch('/api/streak', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: payload
+    }).then(function (r) {
+      if (!r.ok) throw new Error('http ' + r.status);
+      return r.json();
+    }).then(function (r) {
+      if (r && r.data && window.Streak.importData) window.Streak.importData(r.data);
+    }).catch(function () {
+      streakLastSent = '';
+    }).then(function () { streakSyncing = false; });
+  }
+
   /* Cache người chơi hiện tại */
   function getCachedMe() {
     try { return JSON.parse(localStorage.getItem(CACHE_ME) || 'null'); } catch (e) { return null; }
@@ -477,6 +506,7 @@
       setCachedMe(meData);
       syncNameInTopCache(meData.id, meData.name);
       renderUserSlots();
+      syncStreak();
       window.dispatchEvent(new CustomEvent('hoc-hsk:user-updated', { detail: meData }));
       if (typeof cb === 'function') cb(null, meData);
     }).catch(function () {
@@ -1069,6 +1099,7 @@
         return '<li class="lb-row lb-top' + p.rank + (mine ? ' is-me' : '') + '">' +
           badge +
           '<span class="lb-name">' + esc(p.name) + titleTag + (mine ? ' <span class="lb-you">Bạn</span>' : '') + '</span>' +
+          (p.streak ? '<span class="lb-streak" title="Chuỗi ngày học">Chuỗi ' + p.streak + ' ngày</span>' : '') +
           '<span class="lb-points">' + p.points + ' <small>điểm</small></span></li>';
       }).join('');
     }
@@ -1340,6 +1371,7 @@
   /* Khởi chạy chung cho tất cả các trang */
   function initAll() {
     renderUserSlots();
+    syncStreak();
     refreshMe();
     initHeaderGuidance();
     initEntryNameGate();
@@ -1360,5 +1392,6 @@
         renderUserSlots();
       }
     });
+    window.addEventListener('hy-streak-change', function () { syncStreak(); });
   }
 })();

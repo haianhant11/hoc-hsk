@@ -58,6 +58,9 @@
   function save() {
     try { localStorage.setItem(KEY, JSON.stringify(data)); } catch (e) {}
   }
+  function emitChange() {
+    try { window.dispatchEvent(new CustomEvent('hy-streak-change')); } catch (e) {}
+  }
   function daySet() {
     var s = {};
     load().days.forEach(function (d) { s[d] = 1; });
@@ -171,6 +174,7 @@
     });
     save();
     paint(true);
+    emitChange();
     var st = state();
     toast('Đã khôi phục chuỗi! Chuỗi hiện tại: ' + st.count + ' ngày.');
     return { ok: true, recovered: info.gap.slice(), count: st.count, left: st.recovery.left };
@@ -199,6 +203,7 @@
     d.days.push(t);
     save();
     paint(true);
+    emitChange();
     toast('Bạn đã giữ lửa hôm nay!');
     return true;
   }
@@ -370,7 +375,7 @@
           });
         }
       }
-      if (changed) { save(); paint(false); }
+      if (changed) { save(); paint(false); emitChange(); }
     }
   };
 
