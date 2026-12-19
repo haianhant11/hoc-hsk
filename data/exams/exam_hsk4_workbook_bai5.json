@@ -506,7 +506,7 @@
                   "options": [
                     {
                       "key": "A",
-                      "text": "闻起来一点儿也不香"
+                      "text": "闻起来一点儿也不香，汤也不酸"
                     },
                     {
                       "key": "B",
@@ -525,7 +525,7 @@
                   "source_lessons": [
                     "B05"
                   ],
-                  "explanation_vi": "[Bẫy khen trước – chê sau] Câu đầu khen thơm và chua (bẫy A đảo ngược), nhưng sau '可是' nêu 2 điểm chưa ưng là ít ớt chưa đủ cay và hơi nguội → C."
+                  "explanation_vi": "[Bẫy khen trước, chê sau] Câu đầu khen thơm và chua (bẫy A đảo ngược), nhưng sau '可是' nêu 2 điểm chưa ưng là ít ớt chưa đủ cay và hơi nguội → C."
                 }
               ]
             },
