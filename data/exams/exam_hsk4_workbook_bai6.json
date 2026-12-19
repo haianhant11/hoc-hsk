@@ -673,7 +673,10 @@
                   ],
                   "explanation_vi": "Làm theo lời bác sĩ, 按时吃药 ànshí chī yào (uống thuốc đúng giờ), nghỉ ngơi nhiều thì bệnh khỏi nhanh hơn. Đáp án A."
                 }
-              ]
+              ],
+              "example": {
+                "answer": "C"
+              }
             }
           ]
         }

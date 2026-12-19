@@ -1,767 +1,770 @@
 {
- "exam_meta": {
-  "id": "hsk4-workbook-bai-01",
-  "title": "HSK（四级）3.0 课后综合练习 · 第一课《我们来中国学习了》",
-  "title_vi": "Sách bài tập HSK4 Thượng · Bài 1《我们来中国学习了》",
-  "hsk_version": "3.0",
-  "level": 4,
-  "scope": "HSK4 Thượng Bài 1 (40 từ và 4 điểm ngữ pháp trọng tâm)",
-  "scope_zh": "第一课",
-  "level_zh": "四级",
-  "total_questions": 28,
-  "active_questions": 28,
-  "pending_questions": 0,
-  "total_duration_minutes": 35,
-  "active_duration_minutes": 34.6,
-  "section_order": "as_listed",
-  "section_order_note": "Thứ tự làm bài theo đề: Nghe, Đọc, Viết. Phần Nghe phát một lần, mỗi câu có khoảng lặng đọc đề sẵn trong băng.",
-  "section_order_note_zh": "考试顺序：听力、阅读、写作。听力录音只播放一次，不能倒回。",
-  "lb": {
-   "type": "workbook",
-   "activity_id": "workbook:hsk4-thuong:1"
-  },
-  "sections_overview": [
-   {
-    "id": "listening",
-    "order": 1,
-    "name_zh": "一、听力",
-    "name_vi": "Phần I: Nghe hiểu",
-    "question_range": [
-     1,
-     12
-    ],
-    "question_count": 12,
-    "duration_minutes": 9.6,
-    "status": "active"
-   },
-   {
-    "id": "reading",
-    "order": 2,
-    "name_zh": "二、阅读",
-    "name_vi": "Phần II: Đọc hiểu",
-    "question_range": [
-     13,
-     25
-    ],
-    "question_count": 13,
-    "duration_minutes": 13,
-    "status": "active"
-   },
-   {
-    "id": "writing",
-    "order": 3,
-    "name_zh": "三、写作",
-    "name_vi": "Phần III: Viết",
-    "question_range": [
-     26,
-     28
-    ],
-    "question_count": 3,
-    "duration_minutes": 12,
-    "status": "active"
-   }
-  ]
- },
- "sections": {
-  "listening": {
-   "id": "listening",
-   "title_zh": "一、听力",
-   "title_vi": "Phần I: Nghe hiểu (12 câu)",
-   "question_range": [
-    1,
-    12
-   ],
-   "duration_minutes": 9.6,
-   "status": "active",
-   "audio_url": "/audio/hsk4-workbook-bai-01/hsk4_thuong_bai1_listening.mp3",
-   "audio_duration_seconds": 576.14,
-   "parts": [
-    {
-     "part_number": "1",
-     "title_zh": "第一部分",
-     "question_range": [
-      1,
-      6
-     ],
-     "instruction_zh": "第1-6题：请听对话，选出与对话内容一致的答案。",
-     "instruction_vi": "Câu 1 đến 6: Nghe hội thoại, chọn đáp án đúng với nội dung hội thoại.",
-     "questions": [
-      {
-       "number": 1,
-       "audio_start_sec": 24.45,
-       "audio_end_sec": 49.55,
-       "transcript": "男：明天上午去学校办学生证，我要带什么东西？\n女：别忘了带护照、入学通知书，还有两张照片，这些材料都很重要。\n问：男的明天去办学生证，需要带什么？",
-       "question_zh": "男的明天去办学生证，需要带什么？",
-       "options": {
-        "A": "银行卡和地图",
-        "B": "护照和入学通知书",
-        "C": "书和电脑",
-        "D": "手机和字典"
-       },
-       "answer": "B",
-       "explanation_vi": "Người nữ dặn đừng quên mang 护照 hùzhào (hộ chiếu), 入学通知书 rùxué tōngzhīshū (giấy báo nhập học) và hai tấm ảnh, các 材料 cáiliào (tài liệu, hồ sơ) này đều rất quan trọng, nên đáp án B.",
-       "source_lessons": [
-        "B01"
-       ]
-      },
-      {
-       "number": 2,
-       "audio_start_sec": 59.62,
-       "audio_end_sec": 84.48,
-       "transcript": "男：请问，离我们宿舍最近的食堂在哪儿？\n女：在图书馆后面那座白色的楼里，一楼有食堂，菜很好吃，也很便宜。\n问：关于那个食堂，可以知道什么？",
-       "question_zh": "关于那个食堂，可以知道什么？",
-       "options": {
-        "A": "在图书馆前面",
-        "B": "离宿舍很远",
-        "C": "在白色楼的一楼",
-        "D": "菜特别贵"
-       },
-       "answer": "C",
-       "explanation_vi": "Nhà ăn ở tầng một của tòa nhà màu trắng phía sau thư viện: 那座白色的楼 nà zuò báisè de lóu (tòa nhà màu trắng đó), lượng từ 座 zuò dùng cho tòa nhà. A sai vì là 后面 (phía sau), B sai vì đây là nhà ăn gần ký túc xá nhất, D sai vì đồ ăn rẻ. Đáp án C.",
-       "source_lessons": [
-        "B01"
-       ]
-      },
-      {
-       "number": 3,
-       "audio_start_sec": 94.53,
-       "audio_end_sec": 120.52,
-       "transcript": "女：我的签证下个月就不能用了，要是现在不去办，到时候就太晚了。\n男：别着急，明天上午我陪你一起去，材料准备好了很快就能办完。\n问：男的打算明天做什么？",
-       "question_zh": "男的打算明天做什么？",
-       "options": {
-        "A": "帮女的写作业",
-        "B": "自己去办学生证",
-        "C": "去机场接朋友",
-        "D": "陪女的去办签证"
-       },
-       "answer": "D",
-       "explanation_vi": "Người nữ nói 签证 qiānzhèng (visa) tháng sau hết hạn, nếu bây giờ không đi làm thì sẽ quá muộn, cấu trúc 要是……就…… yàoshi... jiù... (nếu... thì...). Người nam nói mai sẽ 陪 péi (đi cùng) cô ấy đi làm, nên đáp án D.",
-       "source_lessons": [
-        "B01"
-       ]
-      },
-      {
-       "number": 4,
-       "audio_start_sec": 130.76,
-       "audio_end_sec": 164.06,
-       "transcript": "女：大卫，听说你今年申请了学校的奖学金？\n男：对啊。要是能获得奖学金，就能减轻家里的经济压力。\n女：你平时上课表现那么好，作业也都完成得很不错，一定没问题！\n男：谢谢你，我会一直努力的。\n问：男的为什么想申请奖学金？",
-       "question_zh": "男的为什么想申请奖学金？",
-       "options": {
-        "A": "想减轻家里的经济压力",
-        "B": "想去别的城市旅游",
-        "C": "想买一台新电脑",
-        "D": "想多认识中国朋友"
-       },
-       "answer": "A",
-       "explanation_vi": "Đại Vệ nói nếu 获得 huòdé (đạt được) 奖学金 jiǎngxuéjīn (học bổng) thì có thể 减轻 jiǎnqīng (giảm nhẹ) 经济压力 jīngjì yālì (áp lực kinh tế) cho gia đình. Đáp án A. Chú ý 申请 shēnqǐng (xin, đăng ký) là động từ đi với 奖学金.",
-       "source_lessons": [
-        "B01"
-       ]
-      },
-      {
-       "number": 5,
-       "audio_start_sec": 174.1,
-       "audio_end_sec": 207.57,
-       "transcript": "男：玛丽，你来中国以后选好专业了吗？\n女：我本科是学国际贸易的，这次来中国想读硕士研究生，还是选这个专业。\n男：那你这学期的课程多不多？\n女：还可以，上午有三门专业课，下午主要学习汉语。\n问：女的这次来中国打算读什么？",
-       "question_zh": "女的这次来中国打算读什么？",
-       "options": {
-        "A": "汉语本科",
-        "B": "国际贸易硕士研究生",
-        "C": "国际教育博士",
-        "D": "历史专业本科"
-       },
-       "answer": "B",
-       "explanation_vi": "Mary 本科 běnkē (bậc đại học) học 国际贸易 guójì màoyì (thương mại quốc tế), lần này sang Trung Quốc muốn học 硕士研究生 shuòshì yánjiūshēng (học viên cao học, thạc sĩ), vẫn chọn chuyên ngành này. Đáp án B.",
-       "source_lessons": [
-        "B01"
-       ]
-      },
-      {
-       "number": 6,
-       "audio_start_sec": 217.61,
-       "audio_end_sec": 259.34,
-       "transcript": "女：你刚来北京两个星期，现在适应这儿的生活了吗？\n男：刚开始觉得有点儿不习惯，但是这里的老师和同学都很热情，任何问题都可以问他们。\n女：那太好了！周末学校有一个汉语交流活动，你要不要一起去参加？\n男：好啊，我也想多练习说汉语，多交几个新朋友。\n问：男的为什么愿意参加周末的活动？",
-       "question_zh": "男的为什么愿意参加周末的活动？",
-       "options": {
-        "A": "想找一份新工作",
-        "B": "老师要求他必须去",
-        "C": "想去食堂吃中国菜",
-        "D": "想练习汉语并交新朋友"
-       },
-       "answer": "D",
-       "explanation_vi": "Người nam muốn luyện nói tiếng Trung nhiều hơn và kết thêm bạn mới nên đồng ý tham gia 交流活动 jiāoliú huódòng (hoạt động giao lưu). Đáp án D. Từ 适应 shìyìng (thích nghi) và 任何 rènhé (bất kỳ) là từ Bài 1.",
-       "source_lessons": [
-        "B01"
-       ]
-      }
-     ]
+  "exam_meta": {
+    "id": "hsk4-workbook-bai-01",
+    "title": "HSK（四级）3.0 课后综合练习 · 第一课《我们来中国学习了》",
+    "title_vi": "Sách bài tập HSK4 Thượng · Bài 1《我们来中国学习了》",
+    "hsk_version": "3.0",
+    "level": 4,
+    "scope": "HSK4 Thượng Bài 1 (40 từ và 4 điểm ngữ pháp trọng tâm)",
+    "scope_zh": "第一课",
+    "level_zh": "四级",
+    "total_questions": 28,
+    "active_questions": 28,
+    "pending_questions": 0,
+    "total_duration_minutes": 35,
+    "active_duration_minutes": 34.6,
+    "section_order": "as_listed",
+    "section_order_note": "Thứ tự làm bài theo đề: Nghe, Đọc, Viết. Phần Nghe phát một lần, mỗi câu có khoảng lặng đọc đề sẵn trong băng.",
+    "section_order_note_zh": "考试顺序：听力、阅读、写作。听力录音只播放一次，不能倒回。",
+    "lb": {
+      "type": "workbook",
+      "activity_id": "workbook:hsk4-thuong:1"
     },
-    {
-     "part_number": "2",
-     "title_zh": "第二部分",
-     "question_range": [
-      7,
-      12
-     ],
-     "instruction_zh": "第7-12题：请听短文，选出正确答案。",
-     "instruction_vi": "Câu 7 đến 12: Nghe đoạn văn ngắn, chọn đáp án đúng.",
-     "questions": [
+    "sections_overview": [
       {
-       "number": 7,
-       "audio_start_sec": 270.37,
-       "audio_end_sec": 318.25,
-       "transcript": "同学们请注意，下星期一上午九点到十一点，请大家带好护照、入学通知书和其他需要的材料，到三号楼二层办公室领学生证。要是星期一上午有课，也可以星期二下午再去。\n问：同学们去办公室做什么？",
-       "question_zh": "同学们去办公室做什么？",
-       "options": {
-        "A": "交作业",
-        "B": "办新签证",
-        "C": "领学生证",
-        "D": "参加考试"
-       },
-       "answer": "C",
-       "explanation_vi": "Thông báo nói mang hộ chiếu, giấy báo nhập học và các tài liệu cần thiết đến văn phòng tầng hai tòa nhà số 3 để 领学生证 lǐng xuéshēngzhèng (nhận thẻ sinh viên). Đáp án C.",
-       "source_lessons": [
-        "B01"
-       ]
+        "id": "listening",
+        "order": 1,
+        "name_zh": "一、听力",
+        "name_vi": "Phần I: Nghe hiểu",
+        "question_range": [
+          1,
+          12
+        ],
+        "question_count": 12,
+        "duration_minutes": 9.6,
+        "status": "active"
       },
       {
-       "number": 8,
-       "audio_start_sec": 328.28,
-       "audio_end_sec": 367.35,
-       "transcript": "刚来中国的时候，安娜一句话也不敢说，买东西、去食堂吃饭都觉得很不方便。随着在中国生活的时间越来越长，她每天都和中国同学用汉语交流，现在不但已经适应了校园生活，而且汉语水平也提高了很多。\n问：安娜现在怎么样？",
-       "question_zh": "安娜现在怎么样？",
-       "options": {
-        "A": "已经适应了校园生活",
-        "B": "还是不敢说汉语",
-        "C": "打算下个月回国",
-        "D": "每天都在宿舍看电视"
-       },
-       "answer": "A",
-       "explanation_vi": "Cấu trúc 随着……越来越…… suízhe... yuè lái yuè... (càng... càng...) và 不但……而且…… búdàn... érqiě... (không những... mà còn...): Anna giờ đã 适应 shìyìng (thích nghi) với đời sống trong trường và trình độ tiếng Trung cũng nâng cao nhiều. Đáp án A.",
-       "source_lessons": [
-        "B01"
-       ]
+        "id": "reading",
+        "order": 2,
+        "name_zh": "二、阅读",
+        "name_vi": "Phần II: Đọc hiểu",
+        "question_range": [
+          13,
+          25
+        ],
+        "question_count": 13,
+        "duration_minutes": 13,
+        "status": "active"
       },
       {
-       "number": 9,
-       "audio_start_sec": 377.47,
-       "audio_end_sec": 452.0,
-       "transcript": "请听下面一段话，回答第九到十题。小明今年大三，他在大学学习国际教育专业。说到将来的打算，他希望读完大学后能成为一名汉语教师。为了早点儿当上汉语教师，他现在非常努力：一方面每天学习汉语知识，多听多看中文书；另一方面经常参加学校的国际交流活动，帮助刚入学的外国学生适应中国的生活。他觉得，每天和大家一起学习、一起提高，虽然有点儿累，但是特别快乐。\n问：小明将来想做什么工作？",
-       "question_zh": "小明将来想做什么工作？",
-       "options": {
-        "A": "当一名汉语教师",
-        "B": "做国际贸易工作",
-        "C": "在学校食堂工作",
-        "D": "当一名医院医生"
-       },
-       "answer": "A",
-       "explanation_vi": "Tiểu Minh học chuyên ngành 国际教育 guójì jiàoyù (giáo dục quốc tế), hy vọng học xong đại học có thể trở thành 教师 jiàoshī (giáo viên) tiếng Trung. Đáp án A.",
-       "source_lessons": [
-        "B01"
-       ]
-      },
-      {
-       "number": 10,
-       "audio_start_sec": 452.0,
-       "audio_end_sec": 457.79,
-       "transcript": "（同一段材料）问：小明现在是怎么努力的？",
-       "question_zh": "小明现在是怎么努力的？",
-       "options": {
-        "A": "每天只在宿舍看电影",
-        "B": "每天去图书馆找工作",
-        "C": "已经申请去国外读博士",
-        "D": "一方面学习汉语知识，另一方面参加交流活动"
-       },
-       "answer": "D",
-       "explanation_vi": "Cấu trúc 一方面……另一方面…… yì fāngmiàn... lìng yì fāngmiàn... (một mặt... mặt khác...): một mặt học kiến thức tiếng Trung, mặt khác thường xuyên tham gia hoạt động giao lưu quốc tế. Đáp án D.",
-       "source_lessons": [
-        "B01"
-       ]
-      },
-      {
-       "number": 11,
-       "audio_start_sec": 473.93,
-       "audio_end_sec": 543.7,
-       "transcript": "请听下面一段话，回答第十一到十二题。我的好朋友林林去年读完大学本科，今年秋天要到上海读硕士研究生，她学习的是经济方面的知识。前几天，她给我打电话说，她已经通过了学校的考试，获得了今年的奖学金。听到这件事，我真为她高兴！有了奖学金，一方面能减轻她家里的经济压力，另一方面也能让她更专心地学习。她说，要是读完硕士后成绩不错，她还想读博士，做更多有意思的研究。我对她说：“加油，你一定行！”\n问：林林为什么特别高兴？",
-       "question_zh": "林林为什么特别高兴？",
-       "options": {
-        "A": "她租到了新房子",
-        "B": "她获得了学校的奖学金",
-        "C": "她买到了便宜的火车票",
-        "D": "她去了北京旅游"
-       },
-       "answer": "B",
-       "explanation_vi": "Lâm Lâm đã qua kỳ thi của trường và 获得 huòdé (đạt được) 奖学金 jiǎngxuéjīn (học bổng) năm nay nên rất vui. Đáp án B.",
-       "source_lessons": [
-        "B01"
-       ]
-      },
-      {
-       "number": 12,
-       "audio_start_sec": 543.7,
-       "audio_end_sec": 549.84,
-       "transcript": "（同一段材料）问：关于林林将来的打算，下面哪个是对的？",
-       "question_zh": "关于林林将来的打算，下面哪个是对的？",
-       "options": {
-        "A": "读完硕士后马上回家",
-        "B": "以后不想再学习经济了",
-        "C": "要是成绩不错，还想读博士",
-        "D": "打算明天就去上海工作"
-       },
-       "answer": "C",
-       "explanation_vi": "Cô ấy nói 要是 yàoshi (nếu) học xong thạc sĩ mà thành tích tốt thì còn muốn học 博士 bóshì (tiến sĩ), làm thêm nhiều nghiên cứu thú vị. Đáp án C.",
-       "source_lessons": [
-        "B01"
-       ]
+        "id": "writing",
+        "order": 3,
+        "name_zh": "三、写作",
+        "name_vi": "Phần III: Viết",
+        "question_range": [
+          26,
+          28
+        ],
+        "question_count": 3,
+        "duration_minutes": 12,
+        "status": "active"
       }
-     ]
-    }
-   ]
+    ]
   },
-  "reading": {
-   "id": "reading",
-   "title_zh": "二、阅读",
-   "title_vi": "Phần II: Đọc hiểu (13 câu · 13 phút)",
-   "question_range": [
-    13,
-    25
-   ],
-   "duration_minutes": 13,
-   "parts": [
-    {
-     "part_number": "1",
-     "title_zh": "第一部分",
-     "instruction_zh": "第13-17题：选词填空。",
-     "instruction_vi": "Câu 13 đến 17: Chọn từ thích hợp điền vào chỗ trống.",
-     "groups": [
-      {
-       "group_id": "wb1-reading-p1",
-       "question_range": [
+  "sections": {
+    "listening": {
+      "id": "listening",
+      "title_zh": "一、听力",
+      "title_vi": "Phần I: Nghe hiểu (12 câu)",
+      "question_range": [
+        1,
+        12
+      ],
+      "duration_minutes": 9.6,
+      "status": "active",
+      "audio_url": "/audio/hsk4-workbook-bai-01/hsk4_thuong_bai1_listening.mp3",
+      "audio_duration_seconds": 576.14,
+      "parts": [
+        {
+          "part_number": "1",
+          "title_zh": "第一部分",
+          "question_range": [
+            1,
+            6
+          ],
+          "instruction_zh": "第1-6题：请听对话，选出与对话内容一致的答案。",
+          "instruction_vi": "Câu 1 đến 6: Nghe hội thoại, chọn đáp án đúng với nội dung hội thoại.",
+          "questions": [
+            {
+              "number": 1,
+              "audio_start_sec": 24.45,
+              "audio_end_sec": 49.55,
+              "transcript": "男：明天上午去学校办学生证，我要带什么东西？\n女：别忘了带护照、入学通知书，还有两张照片，这些材料都很重要。\n问：男的明天去办学生证，需要带什么？",
+              "question_zh": "男的明天去办学生证，需要带什么？",
+              "options": {
+                "A": "银行卡和地图",
+                "B": "护照和入学通知书",
+                "C": "书和电脑",
+                "D": "手机和字典"
+              },
+              "answer": "B",
+              "explanation_vi": "Người nữ dặn đừng quên mang 护照 hùzhào (hộ chiếu), 入学通知书 rùxué tōngzhīshū (giấy báo nhập học) và hai tấm ảnh, các 材料 cáiliào (tài liệu, hồ sơ) này đều rất quan trọng, nên đáp án B.",
+              "source_lessons": [
+                "B01"
+              ]
+            },
+            {
+              "number": 2,
+              "audio_start_sec": 59.62,
+              "audio_end_sec": 84.48,
+              "transcript": "男：请问，离我们宿舍最近的食堂在哪儿？\n女：在图书馆后面那座白色的楼里，一楼有食堂，菜很好吃，也很便宜。\n问：关于那个食堂，可以知道什么？",
+              "question_zh": "关于那个食堂，可以知道什么？",
+              "options": {
+                "A": "在图书馆前面",
+                "B": "离宿舍很远",
+                "C": "在白色楼的一楼",
+                "D": "菜特别贵"
+              },
+              "answer": "C",
+              "explanation_vi": "Nhà ăn ở tầng một của tòa nhà màu trắng phía sau thư viện: 那座白色的楼 nà zuò báisè de lóu (tòa nhà màu trắng đó), lượng từ 座 zuò dùng cho tòa nhà. A sai vì là 后面 (phía sau), B sai vì đây là nhà ăn gần ký túc xá nhất, D sai vì đồ ăn rẻ. Đáp án C.",
+              "source_lessons": [
+                "B01"
+              ]
+            },
+            {
+              "number": 3,
+              "audio_start_sec": 94.53,
+              "audio_end_sec": 120.52,
+              "transcript": "女：我的签证下个月就不能用了，要是现在不去办，到时候就太晚了。\n男：别着急，明天上午我陪你一起去，材料准备好了很快就能办完。\n问：男的打算明天做什么？",
+              "question_zh": "男的打算明天做什么？",
+              "options": {
+                "A": "帮女的写作业",
+                "B": "自己去办学生证",
+                "C": "去机场接朋友",
+                "D": "陪女的去办签证"
+              },
+              "answer": "D",
+              "explanation_vi": "Người nữ nói 签证 qiānzhèng (visa) tháng sau hết hạn, nếu bây giờ không đi làm thì sẽ quá muộn, cấu trúc 要是……就…… yàoshi... jiù... (nếu... thì...). Người nam nói mai sẽ 陪 péi (đi cùng) cô ấy đi làm, nên đáp án D.",
+              "source_lessons": [
+                "B01"
+              ]
+            },
+            {
+              "number": 4,
+              "audio_start_sec": 130.76,
+              "audio_end_sec": 164.06,
+              "transcript": "女：大卫，听说你今年申请了学校的奖学金？\n男：对啊。要是能获得奖学金，就能减轻家里的经济压力。\n女：你平时上课表现那么好，作业也都完成得很不错，一定没问题！\n男：谢谢你，我会一直努力的。\n问：男的为什么想申请奖学金？",
+              "question_zh": "男的为什么想申请奖学金？",
+              "options": {
+                "A": "想减轻家里的经济压力",
+                "B": "想去别的城市旅游",
+                "C": "想买一台新电脑",
+                "D": "想多认识中国朋友"
+              },
+              "answer": "A",
+              "explanation_vi": "Đại Vệ nói nếu 获得 huòdé (đạt được) 奖学金 jiǎngxuéjīn (học bổng) thì có thể 减轻 jiǎnqīng (giảm nhẹ) 经济压力 jīngjì yālì (áp lực kinh tế) cho gia đình. Đáp án A. Chú ý 申请 shēnqǐng (xin, đăng ký) là động từ đi với 奖学金.",
+              "source_lessons": [
+                "B01"
+              ]
+            },
+            {
+              "number": 5,
+              "audio_start_sec": 174.1,
+              "audio_end_sec": 207.57,
+              "transcript": "男：玛丽，你来中国以后选好专业了吗？\n女：我本科是学国际贸易的，这次来中国想读硕士研究生，还是选这个专业。\n男：那你这学期的课程多不多？\n女：还可以，上午有三门专业课，下午主要学习汉语。\n问：女的这次来中国打算读什么？",
+              "question_zh": "女的这次来中国打算读什么？",
+              "options": {
+                "A": "汉语本科",
+                "B": "国际贸易硕士研究生",
+                "C": "国际教育博士",
+                "D": "历史专业本科"
+              },
+              "answer": "B",
+              "explanation_vi": "Mary 本科 běnkē (bậc đại học) học 国际贸易 guójì màoyì (thương mại quốc tế), lần này sang Trung Quốc muốn học 硕士研究生 shuòshì yánjiūshēng (học viên cao học, thạc sĩ), vẫn chọn chuyên ngành này. Đáp án B.",
+              "source_lessons": [
+                "B01"
+              ]
+            },
+            {
+              "number": 6,
+              "audio_start_sec": 217.61,
+              "audio_end_sec": 259.34,
+              "transcript": "女：你刚来北京两个星期，现在适应这儿的生活了吗？\n男：刚开始觉得有点儿不习惯，但是这里的老师和同学都很热情，任何问题都可以问他们。\n女：那太好了！周末学校有一个汉语交流活动，你要不要一起去参加？\n男：好啊，我也想多练习说汉语，多交几个新朋友。\n问：男的为什么愿意参加周末的活动？",
+              "question_zh": "男的为什么愿意参加周末的活动？",
+              "options": {
+                "A": "想找一份新工作",
+                "B": "老师要求他必须去",
+                "C": "想去食堂吃中国菜",
+                "D": "想练习汉语并交新朋友"
+              },
+              "answer": "D",
+              "explanation_vi": "Người nam muốn luyện nói tiếng Trung nhiều hơn và kết thêm bạn mới nên đồng ý tham gia 交流活动 jiāoliú huódòng (hoạt động giao lưu). Đáp án D. Từ 适应 shìyìng (thích nghi) và 任何 rènhé (bất kỳ) là từ Bài 1.",
+              "source_lessons": [
+                "B01"
+              ]
+            }
+          ]
+        },
+        {
+          "part_number": "2",
+          "title_zh": "第二部分",
+          "question_range": [
+            7,
+            12
+          ],
+          "instruction_zh": "第7-12题：请听短文，选出正确答案。",
+          "instruction_vi": "Câu 7 đến 12: Nghe đoạn văn ngắn, chọn đáp án đúng.",
+          "questions": [
+            {
+              "number": 7,
+              "audio_start_sec": 270.37,
+              "audio_end_sec": 318.25,
+              "transcript": "同学们请注意，下星期一上午九点到十一点，请大家带好护照、入学通知书和其他需要的材料，到三号楼二层办公室领学生证。要是星期一上午有课，也可以星期二下午再去。\n问：同学们去办公室做什么？",
+              "question_zh": "同学们去办公室做什么？",
+              "options": {
+                "A": "交作业",
+                "B": "办新签证",
+                "C": "领学生证",
+                "D": "参加考试"
+              },
+              "answer": "C",
+              "explanation_vi": "Thông báo nói mang hộ chiếu, giấy báo nhập học và các tài liệu cần thiết đến văn phòng tầng hai tòa nhà số 3 để 领学生证 lǐng xuéshēngzhèng (nhận thẻ sinh viên). Đáp án C.",
+              "source_lessons": [
+                "B01"
+              ]
+            },
+            {
+              "number": 8,
+              "audio_start_sec": 328.28,
+              "audio_end_sec": 367.35,
+              "transcript": "刚来中国的时候，安娜一句话也不敢说，买东西、去食堂吃饭都觉得很不方便。随着在中国生活的时间越来越长，她每天都和中国同学用汉语交流，现在不但已经适应了校园生活，而且汉语水平也提高了很多。\n问：安娜现在怎么样？",
+              "question_zh": "安娜现在怎么样？",
+              "options": {
+                "A": "已经适应了校园生活",
+                "B": "还是不敢说汉语",
+                "C": "打算下个月回国",
+                "D": "每天都在宿舍看电视"
+              },
+              "answer": "A",
+              "explanation_vi": "Cấu trúc 随着……越来越…… suízhe... yuè lái yuè... (càng... càng...) và 不但……而且…… búdàn... érqiě... (không những... mà còn...): Anna giờ đã 适应 shìyìng (thích nghi) với đời sống trong trường và trình độ tiếng Trung cũng nâng cao nhiều. Đáp án A.",
+              "source_lessons": [
+                "B01"
+              ]
+            },
+            {
+              "number": 9,
+              "audio_start_sec": 377.47,
+              "audio_end_sec": 452,
+              "transcript": "请听下面一段话，回答第九到十题。小明今年大三，他在大学学习国际教育专业。说到将来的打算，他希望读完大学后能成为一名汉语教师。为了早点儿当上汉语教师，他现在非常努力：一方面每天学习汉语知识，多听多看中文书；另一方面经常参加学校的国际交流活动，帮助刚入学的外国学生适应中国的生活。他觉得，每天和大家一起学习、一起提高，虽然有点儿累，但是特别快乐。\n问：小明将来想做什么工作？",
+              "question_zh": "小明将来想做什么工作？",
+              "options": {
+                "A": "当一名汉语教师",
+                "B": "做国际贸易工作",
+                "C": "在学校食堂工作",
+                "D": "当一名医院医生"
+              },
+              "answer": "A",
+              "explanation_vi": "Tiểu Minh học chuyên ngành 国际教育 guójì jiàoyù (giáo dục quốc tế), hy vọng học xong đại học có thể trở thành 教师 jiàoshī (giáo viên) tiếng Trung. Đáp án A.",
+              "source_lessons": [
+                "B01"
+              ]
+            },
+            {
+              "number": 10,
+              "audio_start_sec": 452,
+              "audio_end_sec": 457.79,
+              "transcript": "（同一段材料）问：小明现在是怎么努力的？",
+              "question_zh": "小明现在是怎么努力的？",
+              "options": {
+                "A": "每天只在宿舍看电影",
+                "B": "每天去图书馆找工作",
+                "C": "已经申请去国外读博士",
+                "D": "一方面学习汉语知识，另一方面参加交流活动"
+              },
+              "answer": "D",
+              "explanation_vi": "Cấu trúc 一方面……另一方面…… yì fāngmiàn... lìng yì fāngmiàn... (một mặt... mặt khác...): một mặt học kiến thức tiếng Trung, mặt khác thường xuyên tham gia hoạt động giao lưu quốc tế. Đáp án D.",
+              "source_lessons": [
+                "B01"
+              ]
+            },
+            {
+              "number": 11,
+              "audio_start_sec": 473.93,
+              "audio_end_sec": 543.7,
+              "transcript": "请听下面一段话，回答第十一到十二题。我的好朋友林林去年读完大学本科，今年秋天要到上海读硕士研究生，她学习的是经济方面的知识。前几天，她给我打电话说，她已经通过了学校的考试，获得了今年的奖学金。听到这件事，我真为她高兴！有了奖学金，一方面能减轻她家里的经济压力，另一方面也能让她更专心地学习。她说，要是读完硕士后成绩不错，她还想读博士，做更多有意思的研究。我对她说：“加油，你一定行！”\n问：林林为什么特别高兴？",
+              "question_zh": "林林为什么特别高兴？",
+              "options": {
+                "A": "她租到了新房子",
+                "B": "她获得了学校的奖学金",
+                "C": "她买到了便宜的火车票",
+                "D": "她去了北京旅游"
+              },
+              "answer": "B",
+              "explanation_vi": "Lâm Lâm đã qua kỳ thi của trường và 获得 huòdé (đạt được) 奖学金 jiǎngxuéjīn (học bổng) năm nay nên rất vui. Đáp án B.",
+              "source_lessons": [
+                "B01"
+              ]
+            },
+            {
+              "number": 12,
+              "audio_start_sec": 543.7,
+              "audio_end_sec": 549.84,
+              "transcript": "（同一段材料）问：关于林林将来的打算，下面哪个是对的？",
+              "question_zh": "关于林林将来的打算，下面哪个是对的？",
+              "options": {
+                "A": "读完硕士后马上回家",
+                "B": "以后不想再学习经济了",
+                "C": "要是成绩不错，还想读博士",
+                "D": "打算明天就去上海工作"
+              },
+              "answer": "C",
+              "explanation_vi": "Cô ấy nói 要是 yàoshi (nếu) học xong thạc sĩ mà thành tích tốt thì còn muốn học 博士 bóshì (tiến sĩ), làm thêm nhiều nghiên cứu thú vị. Đáp án C.",
+              "source_lessons": [
+                "B01"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "reading": {
+      "id": "reading",
+      "title_zh": "二、阅读",
+      "title_vi": "Phần II: Đọc hiểu (13 câu · 13 phút)",
+      "question_range": [
         13,
-        17
-       ],
-       "instruction_zh": "第13-17题：选词填空。",
-       "word_bank": [
-        {
-         "key": "A",
-         "word": "表现",
-         "pinyin": "biǎoxiàn"
-        },
-        {
-         "key": "B",
-         "word": "压力",
-         "pinyin": "yālì"
-        },
-        {
-         "key": "C",
-         "word": "适应",
-         "pinyin": "shìyìng"
-        },
-        {
-         "key": "D",
-         "word": "通知",
-         "pinyin": "tōngzhī"
-        },
-        {
-         "key": "E",
-         "word": "申请",
-         "pinyin": "shēnqǐng"
-        },
-        {
-         "key": "F",
-         "word": "座",
-         "pinyin": "zuò"
-        }
-       ],
-       "example": {
-        "prompt": "她每天都很认真地学习，这学期在班里的（ A ）非常好。",
-        "answer": "A"
-       },
-       "questions": [
-        {
-         "number": 13,
-         "type": "fill_in_blank_sentence",
-         "prompt": "学校昨天发了一个（   ），说下星期三下午每个外国学生都要去二号楼开会。",
-         "answer": "D",
-         "source_lessons": [
-          "B01"
-         ],
-         "explanation_vi": "Trường hôm qua gửi một 通知 tōngzhī (thông báo) nói chiều thứ Tư tuần sau mọi sinh viên nước ngoài đều phải đến tòa nhà số 2 họp. 发通知 là cụm cố định gửi thông báo. Đáp án D."
-        },
-        {
-         "number": 14,
-         "type": "fill_in_blank_sentence",
-         "prompt": "我刚来中国一个月，已经慢慢（   ）了这里的天气和生活。",
-         "answer": "C",
-         "source_lessons": [
-          "B01"
-         ],
-         "explanation_vi": "Mới đến Trung Quốc một tháng đã dần 适应 shìyìng (thích nghi) với thời tiết và cuộc sống ở đây. 适应 đi với 了 chỉ trạng thái đã quen dần. Đáp án C."
-        },
-        {
-         "number": 15,
-         "type": "fill_in_blank_sentence",
-         "prompt": "图书馆旁边那（   ）红色的大楼，是我们平时上课的教室楼。",
-         "answer": "F",
-         "source_lessons": [
-          "B01"
-         ],
-         "explanation_vi": "座 zuò là lượng từ dùng cho tòa nhà, núi, cầu: 那座大楼 nà zuò dàlóu (tòa nhà đó). Đáp án F."
-        },
-        {
-         "number": 16,
-         "type": "fill_in_blank_sentence",
-         "prompt": "听说只要成绩好，外国学生就可以（   ）学校的奖学金。",
-         "answer": "E",
-         "source_lessons": [
-          "B01"
-         ],
-         "explanation_vi": "Cụm cố định 申请奖学金 shēnqǐng jiǎngxuéjīn (xin học bổng). Cấu trúc 只要……就…… zhǐyào... jiù... (chỉ cần... là...). Đáp án E."
-        },
-        {
-         "number": 17,
-         "type": "fill_in_blank_sentence",
-         "prompt": "最近考试特别多，我觉得学习（   ）有点儿大，周末想去公园走走。",
-         "answer": "B",
-         "source_lessons": [
-          "B01"
-         ],
-         "explanation_vi": "Dạo này thi rất nhiều nên cảm thấy 学习压力 xuéxí yālì (áp lực học tập) hơi lớn. 压力大 là cách nói áp lực lớn. Đáp án B."
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "part_number": "2",
-     "title_zh": "第二部分",
-     "instruction_zh": "第18-22题：请选出正确答案。",
-     "instruction_vi": "Câu 18 đến 22: Đọc đoạn văn và chọn đáp án đúng.",
-     "groups": [
-      {
-       "group_id": "wb1-reading-p2-single",
-       "question_range": [
-        18,
-        20
-       ],
-       "instruction_zh": "第18-20题：请选出正确答案。",
-       "questions": [
-        {
-         "number": 18,
-         "type": "single_passage_mcq",
-         "passage": "办理学生证的时候，一定要带好护照和入学通知书。要是少了任何一样材料，都不能当天拿到学生证。所以出发前，大家最好再检查一遍包里的证件。",
-         "question": "这段话主要告诉大家什么？",
-         "options": [
-          {
-           "key": "A",
-           "text": "办学生证时可以先交照片以后再补护照"
-          },
-          {
-           "key": "B",
-           "text": "出发前要检查好要带的材料和证件"
-          },
-          {
-           "key": "C",
-           "text": "学生证办好以后要等一个月才能拿到"
-          },
-          {
-           "key": "D",
-           "text": "办学生证的材料可以到食堂去领取"
-          }
-         ],
-         "answer": "B",
-         "source_lessons": [
-          "B01"
-         ],
-         "explanation_vi": "Đoạn văn nhắc khi làm thẻ sinh viên nhất định phải mang đủ hộ chiếu và giấy báo nhập học, thiếu bất kỳ 任何 rènhé (bất kỳ) tài liệu nào cũng không nhận được thẻ trong ngày, nên trước khi đi phải kiểm tra lại giấy tờ trong cặp. Đáp án B. Các phương án còn lại đều sai ở chi tiết quyết định so với đoạn văn."
-        },
-        {
-         "number": 19,
-         "type": "single_passage_mcq",
-         "passage": "随着中国经济的发展，现在越来越多的外国学生来到中国，学习国际贸易方面的知识。他们觉得，在这里不但能学好汉语，而且还能了解中国的文化，对将来找工作很有帮助。",
-         "question": "为什么很多外国学生来中国学习国际贸易？",
-         "options": [
-          {
-           "key": "A",
-           "text": "因为对将来找工作很有帮助"
-          },
-          {
-           "key": "B",
-           "text": "因为中国大学的课程比较容易通过"
-          },
-          {
-           "key": "C",
-           "text": "因为在这里不用参加汉语考试"
-          },
-          {
-           "key": "D",
-           "text": "因为他们将来都想当汉语教师"
-          }
-         ],
-         "answer": "A",
-         "source_lessons": [
-          "B01"
-         ],
-         "explanation_vi": "Họ thấy ở đây 不但能学好汉语，而且还能了解中国的文化 (không những học tốt tiếng Trung mà còn hiểu văn hóa Trung Quốc), 对将来找工作很有帮助 (rất có ích cho việc tìm việc sau này). Đáp án A. Các phương án còn lại đều sai ở chi tiết quyết định so với đoạn văn."
-        },
-        {
-         "number": 20,
-         "type": "single_passage_mcq",
-         "passage": "这学期学校开了很多有意思的汉语课程。同学们在选课以前，可以先去教室试听一两次。要是觉得这门课太难，或者和自己的专业不太一样，下星期五以前都可以换别的课。",
-         "question": "根据这段话，可以知道什么？",
-         "options": [
-          {
-           "key": "A",
-           "text": "选课以前不可以去教室试听"
-          },
-          {
-           "key": "B",
-           "text": "选好课以后就不能再换别的课了"
-          },
-          {
-           "key": "C",
-           "text": "这学期学校只开了一门汉语课程"
-          },
-          {
-           "key": "D",
-           "text": "下星期五前可以换别的课"
-          }
-         ],
-         "answer": "D",
-         "source_lessons": [
-          "B01"
-         ],
-         "explanation_vi": "Trước khi chọn môn có thể 试听 shìtīng (học thử) một hai lần, nếu thấy môn học quá khó hoặc không hợp chuyên ngành thì trước thứ Sáu tuần sau đều có thể đổi môn khác. Đáp án D. Các phương án còn lại đều sai ở chi tiết quyết định so với đoạn văn."
-        }
-       ]
-      },
-      {
-       "group_id": "wb1-reading-p2-multi",
-       "question_range": [
-        21,
-        22
-       ],
-       "instruction_zh": "第21-22题：请选出正确答案。",
-       "passages": [
-        {
-         "passage_id": "wb1-reading-p2-m1",
-         "question_range": [
-          21,
-          22
-         ],
-         "passage": "我叫李明，是一名中国硕士研究生。今年九月，我参加了一个校园活动，主要工作是帮助刚入学的外国学生。每天我都特别忙：一方面要带他们去办签证、领学生证，告诉他们食堂和图书馆在哪儿；另一方面，晚上我还要回宿舍准备自己的专业课和研究材料。虽然每天都很忙，但是通过和各国同学的交流，我学到了很多新知识，也交了不少好朋友。我觉得这件事非常有意思。",
-         "source_lessons": [
-          "B01"
-         ],
-         "questions": [
-          {
-           "number": 21,
-           "type": "multi_passage_mcq",
-           "question": "李明在校园活动里主要做什么？",
-           "options": [
-            {
-             "key": "A",
-             "text": "教外国学生学习专业课程"
-            },
-            {
-             "key": "B",
-             "text": "帮助刚入学的外国学生"
-            },
-            {
-             "key": "C",
-             "text": "带外国学生去食堂卖饭"
-            },
-            {
-             "key": "D",
-             "text": "给外国学生发入学通知书"
-            }
-           ],
-           "answer": "B",
-           "source_lessons": [
-            "B01"
-           ],
-           "explanation_vi": "Công việc chính của Lý Minh là 帮助刚入学的外国学生 (giúp sinh viên nước ngoài mới nhập học): đưa họ đi làm visa, nhận thẻ sinh viên, chỉ nhà ăn và thư viện. Đáp án B. Các phương án còn lại đều sai ở chi tiết quyết định so với đoạn văn."
-          },
-          {
-           "number": 22,
-           "type": "multi_passage_mcq",
-           "question": "李明觉得参加这个活动怎么样？",
-           "options": [
-            {
-             "key": "A",
-             "text": "虽然很忙，但没有学到什么新知识"
-            },
-            {
-             "key": "B",
-             "text": "虽然交了朋友，但以后不想再参加了"
-            },
-            {
-             "key": "C",
-             "text": "虽然很忙，但学到了新知识、交了朋友"
-            },
-            {
-             "key": "D",
-             "text": "虽然学到了知识，但影响了自己的签证"
-            }
-           ],
-           "answer": "C",
-           "source_lessons": [
-            "B01"
-           ],
-           "explanation_vi": "Tuy rất bận nhưng qua 交流 jiāoliú (giao lưu) với bạn bè các nước, anh ấy học được nhiều kiến thức mới và kết được không ít bạn tốt, thấy việc này rất thú vị. Đáp án C. Các phương án còn lại đều sai ở chi tiết quyết định so với đoạn văn."
-          }
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "part_number": "3",
-     "title_zh": "第三部分",
-     "instruction_zh": "第23-25题：选择合适的选项完成短文。",
-     "instruction_vi": "Câu 23 đến 25: Chọn phương án thích hợp hoàn thành đoạn văn (bài tập cuối bài trong giáo trình).",
-     "groups": [
-      {
-       "group_id": "wb1-reading-p3-cloze",
-       "question_range": [
-        23,
         25
-       ],
-       "instruction_zh": "第23-25题：选择合适的选项完成短文。",
-       "instruction_vi": "Câu 23 đến 25: Chọn phương án thích hợp hoàn thành đoạn văn.",
-       "word_bank": [
+      ],
+      "duration_minutes": 13,
+      "parts": [
         {
-         "key": "A",
-         "word": "也会觉得有一些压力"
+          "part_number": "1",
+          "title_zh": "第一部分",
+          "instruction_zh": "第13-17题：选词填空。",
+          "instruction_vi": "Câu 13 đến 17: Chọn từ thích hợp điền vào chỗ trống.",
+          "groups": [
+            {
+              "group_id": "wb1-reading-p1",
+              "question_range": [
+                13,
+                17
+              ],
+              "instruction_zh": "第13-17题：选词填空。",
+              "word_bank": [
+                {
+                  "key": "A",
+                  "word": "表现",
+                  "pinyin": "biǎoxiàn"
+                },
+                {
+                  "key": "B",
+                  "word": "压力",
+                  "pinyin": "yālì"
+                },
+                {
+                  "key": "C",
+                  "word": "适应",
+                  "pinyin": "shìyìng"
+                },
+                {
+                  "key": "D",
+                  "word": "通知",
+                  "pinyin": "tōngzhī"
+                },
+                {
+                  "key": "E",
+                  "word": "申请",
+                  "pinyin": "shēnqǐng"
+                },
+                {
+                  "key": "F",
+                  "word": "座",
+                  "pinyin": "zuò"
+                }
+              ],
+              "example": {
+                "prompt": "她每天都很认真地学习，这学期在班里的（ A ）非常好。",
+                "answer": "A"
+              },
+              "questions": [
+                {
+                  "number": 13,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "学校昨天发了一个（   ），说下星期三下午每个外国学生都要去二号楼开会。",
+                  "answer": "D",
+                  "source_lessons": [
+                    "B01"
+                  ],
+                  "explanation_vi": "Trường hôm qua gửi một 通知 tōngzhī (thông báo) nói chiều thứ Tư tuần sau mọi sinh viên nước ngoài đều phải đến tòa nhà số 2 họp. 发通知 là cụm cố định gửi thông báo. Đáp án D."
+                },
+                {
+                  "number": 14,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "我刚来中国一个月，已经慢慢（   ）了这里的天气和生活。",
+                  "answer": "C",
+                  "source_lessons": [
+                    "B01"
+                  ],
+                  "explanation_vi": "Mới đến Trung Quốc một tháng đã dần 适应 shìyìng (thích nghi) với thời tiết và cuộc sống ở đây. 适应 đi với 了 chỉ trạng thái đã quen dần. Đáp án C."
+                },
+                {
+                  "number": 15,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "图书馆旁边那（   ）红色的大楼，是我们平时上课的教室楼。",
+                  "answer": "F",
+                  "source_lessons": [
+                    "B01"
+                  ],
+                  "explanation_vi": "座 zuò là lượng từ dùng cho tòa nhà, núi, cầu: 那座大楼 nà zuò dàlóu (tòa nhà đó). Đáp án F."
+                },
+                {
+                  "number": 16,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "听说只要成绩好，外国学生就可以（   ）学校的奖学金。",
+                  "answer": "E",
+                  "source_lessons": [
+                    "B01"
+                  ],
+                  "explanation_vi": "Cụm cố định 申请奖学金 shēnqǐng jiǎngxuéjīn (xin học bổng). Cấu trúc 只要……就…… zhǐyào... jiù... (chỉ cần... là...). Đáp án E."
+                },
+                {
+                  "number": 17,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "最近考试特别多，我觉得学习（   ）有点儿大，周末想去公园走走。",
+                  "answer": "B",
+                  "source_lessons": [
+                    "B01"
+                  ],
+                  "explanation_vi": "Dạo này thi rất nhiều nên cảm thấy 学习压力 xuéxí yālì (áp lực học tập) hơi lớn. 压力大 là cách nói áp lực lớn. Đáp án B."
+                }
+              ]
+            }
+          ]
         },
         {
-         "key": "B",
-         "word": "她除了复习大学学过的课程"
+          "part_number": "2",
+          "title_zh": "第二部分",
+          "instruction_zh": "第18-22题：请选出正确答案。",
+          "instruction_vi": "Câu 18 đến 22: Đọc đoạn văn và chọn đáp án đúng.",
+          "groups": [
+            {
+              "group_id": "wb1-reading-p2-single",
+              "question_range": [
+                18,
+                20
+              ],
+              "instruction_zh": "第18-20题：请选出正确答案。",
+              "questions": [
+                {
+                  "number": 18,
+                  "type": "single_passage_mcq",
+                  "passage": "办理学生证的时候，一定要带好护照和入学通知书。要是少了任何一样材料，都不能当天拿到学生证。所以出发前，大家最好再检查一遍包里的证件。",
+                  "question": "这段话主要告诉大家什么？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "办学生证时可以先交照片以后再补护照"
+                    },
+                    {
+                      "key": "B",
+                      "text": "出发前要检查好要带的材料和证件"
+                    },
+                    {
+                      "key": "C",
+                      "text": "学生证办好以后要等一个月才能拿到"
+                    },
+                    {
+                      "key": "D",
+                      "text": "办学生证的材料可以到食堂去领取"
+                    }
+                  ],
+                  "answer": "B",
+                  "source_lessons": [
+                    "B01"
+                  ],
+                  "explanation_vi": "Đoạn văn nhắc khi làm thẻ sinh viên nhất định phải mang đủ hộ chiếu và giấy báo nhập học, thiếu bất kỳ 任何 rènhé (bất kỳ) tài liệu nào cũng không nhận được thẻ trong ngày, nên trước khi đi phải kiểm tra lại giấy tờ trong cặp. Đáp án B. Các phương án còn lại đều sai ở chi tiết quyết định so với đoạn văn."
+                },
+                {
+                  "number": 19,
+                  "type": "single_passage_mcq",
+                  "passage": "随着中国经济的发展，现在越来越多的外国学生来到中国，学习国际贸易方面的知识。他们觉得，在这里不但能学好汉语，而且还能了解中国的文化，对将来找工作很有帮助。",
+                  "question": "为什么很多外国学生来中国学习国际贸易？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "因为对将来找工作很有帮助"
+                    },
+                    {
+                      "key": "B",
+                      "text": "因为中国大学的课程比较容易通过"
+                    },
+                    {
+                      "key": "C",
+                      "text": "因为在这里不用参加汉语考试"
+                    },
+                    {
+                      "key": "D",
+                      "text": "因为他们将来都想当汉语教师"
+                    }
+                  ],
+                  "answer": "A",
+                  "source_lessons": [
+                    "B01"
+                  ],
+                  "explanation_vi": "Họ thấy ở đây 不但能学好汉语，而且还能了解中国的文化 (không những học tốt tiếng Trung mà còn hiểu văn hóa Trung Quốc), 对将来找工作很有帮助 (rất có ích cho việc tìm việc sau này). Đáp án A. Các phương án còn lại đều sai ở chi tiết quyết định so với đoạn văn."
+                },
+                {
+                  "number": 20,
+                  "type": "single_passage_mcq",
+                  "passage": "这学期学校开了很多有意思的汉语课程。同学们在选课以前，可以先去教室试听一两次。要是觉得这门课太难，或者和自己的专业不太一样，下星期五以前都可以换别的课。",
+                  "question": "根据这段话，可以知道什么？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "选课以前不可以去教室试听"
+                    },
+                    {
+                      "key": "B",
+                      "text": "选好课以后就不能再换别的课了"
+                    },
+                    {
+                      "key": "C",
+                      "text": "这学期学校只开了一门汉语课程"
+                    },
+                    {
+                      "key": "D",
+                      "text": "下星期五前可以换别的课"
+                    }
+                  ],
+                  "answer": "D",
+                  "source_lessons": [
+                    "B01"
+                  ],
+                  "explanation_vi": "Trước khi chọn môn có thể 试听 shìtīng (học thử) một hai lần, nếu thấy môn học quá khó hoặc không hợp chuyên ngành thì trước thứ Sáu tuần sau đều có thể đổi môn khác. Đáp án D. Các phương án còn lại đều sai ở chi tiết quyết định so với đoạn văn."
+                }
+              ]
+            },
+            {
+              "group_id": "wb1-reading-p2-multi",
+              "question_range": [
+                21,
+                22
+              ],
+              "instruction_zh": "第21-22题：请选出正确答案。",
+              "passages": [
+                {
+                  "passage_id": "wb1-reading-p2-m1",
+                  "question_range": [
+                    21,
+                    22
+                  ],
+                  "passage": "我叫李明，是一名中国硕士研究生。今年九月，我参加了一个校园活动，主要工作是帮助刚入学的外国学生。每天我都特别忙：一方面要带他们去办签证、领学生证，告诉他们食堂和图书馆在哪儿；另一方面，晚上我还要回宿舍准备自己的专业课和研究材料。虽然每天都很忙，但是通过和各国同学的交流，我学到了很多新知识，也交了不少好朋友。我觉得这件事非常有意思。",
+                  "source_lessons": [
+                    "B01"
+                  ],
+                  "questions": [
+                    {
+                      "number": 21,
+                      "type": "multi_passage_mcq",
+                      "question": "李明在校园活动里主要做什么？",
+                      "options": [
+                        {
+                          "key": "A",
+                          "text": "教外国学生学习专业课程"
+                        },
+                        {
+                          "key": "B",
+                          "text": "帮助刚入学的外国学生"
+                        },
+                        {
+                          "key": "C",
+                          "text": "带外国学生去食堂卖饭"
+                        },
+                        {
+                          "key": "D",
+                          "text": "给外国学生发入学通知书"
+                        }
+                      ],
+                      "answer": "B",
+                      "source_lessons": [
+                        "B01"
+                      ],
+                      "explanation_vi": "Công việc chính của Lý Minh là 帮助刚入学的外国学生 (giúp sinh viên nước ngoài mới nhập học): đưa họ đi làm visa, nhận thẻ sinh viên, chỉ nhà ăn và thư viện. Đáp án B. Các phương án còn lại đều sai ở chi tiết quyết định so với đoạn văn."
+                    },
+                    {
+                      "number": 22,
+                      "type": "multi_passage_mcq",
+                      "question": "李明觉得参加这个活动怎么样？",
+                      "options": [
+                        {
+                          "key": "A",
+                          "text": "虽然很忙，但没有学到什么新知识"
+                        },
+                        {
+                          "key": "B",
+                          "text": "虽然交了朋友，但以后不想再参加了"
+                        },
+                        {
+                          "key": "C",
+                          "text": "虽然很忙，但学到了新知识、交了朋友"
+                        },
+                        {
+                          "key": "D",
+                          "text": "虽然学到了知识，但影响了自己的签证"
+                        }
+                      ],
+                      "answer": "C",
+                      "source_lessons": [
+                        "B01"
+                      ],
+                      "explanation_vi": "Tuy rất bận nhưng qua 交流 jiāoliú (giao lưu) với bạn bè các nước, anh ấy học được nhiều kiến thức mới và kết được không ít bạn tốt, thấy việc này rất thú vị. Đáp án C. Các phương án còn lại đều sai ở chi tiết quyết định so với đoạn văn."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         },
         {
-         "key": "C",
-         "word": "她决定参加硕士研究生考试"
-        },
-        {
-         "key": "D",
-         "word": "希望拿到研究生的入学通知书"
+          "part_number": "3",
+          "title_zh": "第三部分",
+          "instruction_zh": "第23-25题：选择合适的选项完成短文。",
+          "instruction_vi": "Câu 23 đến 25: Chọn phương án thích hợp hoàn thành đoạn văn (bài tập cuối bài trong giáo trình).",
+          "groups": [
+            {
+              "group_id": "wb1-reading-p3-cloze",
+              "question_range": [
+                23,
+                25
+              ],
+              "instruction_zh": "第23-25题：选择合适的选项完成短文。",
+              "instruction_vi": "Câu 23 đến 25: Chọn phương án thích hợp hoàn thành đoạn văn.",
+              "word_bank": [
+                {
+                  "key": "A",
+                  "word": "也会觉得有一些压力"
+                },
+                {
+                  "key": "B",
+                  "word": "她除了复习大学学过的课程"
+                },
+                {
+                  "key": "C",
+                  "word": "她决定参加硕士研究生考试"
+                },
+                {
+                  "key": "D",
+                  "word": "希望拿到研究生的入学通知书"
+                }
+              ],
+              "questions": [
+                {
+                  "number": 23,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "李雪还有一年就本科毕业（bìyè, graduate）了，她决定参加硕士研究生考试。为了准备考试，（   ），还读了一些新的专业书，希望更多地了解这方面的知识。有时候她学习的时间很长，＿＿，但是她还是坚持每天学习。随着考试的时间越来越近，李雪也更努力地复习，＿＿，在新的学校里继续学习更多知识。",
+                  "answer": "B",
+                  "source_lessons": [
+                    "B01"
+                  ],
+                  "explanation_vi": "Chỗ trống sau 为了准备考试 cần mệnh đề chỉ việc ôn lại môn cũ rồi mới đọc sách chuyên ngành mới: 她除了复习大学学过的课程 (ngoài ôn các môn đã học ở đại học). Đáp án B."
+                },
+                {
+                  "number": 24,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "李雪还有一年就本科毕业（bìyè, graduate）了，她决定参加硕士研究生考试。为了准备考试，＿＿，还读了一些新的专业书，希望更多地了解这方面的知识。有时候她学习的时间很长，（   ），但是她还是坚持每天学习。随着考试的时间越来越近，李雪也更努力地复习，＿＿，在新的学校里继续学习更多知识。",
+                  "answer": "A",
+                  "source_lessons": [
+                    "B01"
+                  ],
+                  "explanation_vi": "Có lúc học rất lâu, 也会觉得有一些压力 yě huì juéde yǒu yìxiē yālì (cũng sẽ cảm thấy có chút áp lực), nhưng vẫn kiên trì học mỗi ngày. Đáp án A."
+                },
+                {
+                  "number": 25,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "李雪还有一年就本科毕业（bìyè, graduate）了，她决定参加硕士研究生考试。为了准备考试，＿＿，还读了一些新的专业书，希望更多地了解这方面的知识。有时候她学习的时间很长，＿＿，但是她还是坚持每天学习。随着考试的时间越来越近，李雪也更努力地复习，（   ），在新的学校里继续学习更多知识。",
+                  "answer": "D",
+                  "source_lessons": [
+                    "B01"
+                  ],
+                  "explanation_vi": "Cuối đoạn là mong muốn sau ôn tập: 希望拿到研究生的入学通知书 (hy vọng nhận giấy báo nhập học thạc sĩ) để tiếp tục học ở trường mới. Đáp án D."
+                }
+              ],
+              "example": {
+                "answer": "C"
+              }
+            }
+          ]
         }
-       ],
-       "questions": [
-        {
-         "number": 23,
-         "type": "fill_in_blank_sentence",
-         "prompt": "李雪还有一年就本科毕业（bìyè, graduate）了，她决定参加硕士研究生考试。为了准备考试，（   ），还读了一些新的专业书，希望更多地了解这方面的知识。有时候她学习的时间很长，＿＿，但是她还是坚持每天学习。随着考试的时间越来越近，李雪也更努力地复习，＿＿，在新的学校里继续学习更多知识。",
-         "answer": "B",
-         "source_lessons": [
-          "B01"
-         ],
-         "explanation_vi": "Chỗ trống sau 为了准备考试 cần mệnh đề chỉ việc ôn lại môn cũ rồi mới đọc sách chuyên ngành mới: 她除了复习大学学过的课程 (ngoài ôn các môn đã học ở đại học). Đáp án B."
-        },
-        {
-         "number": 24,
-         "type": "fill_in_blank_sentence",
-         "prompt": "李雪还有一年就本科毕业（bìyè, graduate）了，她决定参加硕士研究生考试。为了准备考试，＿＿，还读了一些新的专业书，希望更多地了解这方面的知识。有时候她学习的时间很长，（   ），但是她还是坚持每天学习。随着考试的时间越来越近，李雪也更努力地复习，＿＿，在新的学校里继续学习更多知识。",
-         "answer": "A",
-         "source_lessons": [
-          "B01"
-         ],
-         "explanation_vi": "Có lúc học rất lâu, 也会觉得有一些压力 yě huì juéde yǒu yìxiē yālì (cũng sẽ cảm thấy có chút áp lực), nhưng vẫn kiên trì học mỗi ngày. Đáp án A."
-        },
-        {
-         "number": 25,
-         "type": "fill_in_blank_sentence",
-         "prompt": "李雪还有一年就本科毕业（bìyè, graduate）了，她决定参加硕士研究生考试。为了准备考试，＿＿，还读了一些新的专业书，希望更多地了解这方面的知识。有时候她学习的时间很长，＿＿，但是她还是坚持每天学习。随着考试的时间越来越近，李雪也更努力地复习，（   ），在新的学校里继续学习更多知识。",
-         "answer": "D",
-         "source_lessons": [
-          "B01"
-         ],
-         "explanation_vi": "Cuối đoạn là mong muốn sau ôn tập: 希望拿到研究生的入学通知书 (hy vọng nhận giấy báo nhập học thạc sĩ) để tiếp tục học ở trường mới. Đáp án D."
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  "writing": {
-   "id": "writing",
-   "title_zh": "三、写作",
-   "title_vi": "Phần III: Viết (3 câu · 12 phút)",
-   "question_range": [
-    26,
-    28
-   ],
-   "duration_minutes": 12,
-   "parts": [
-    {
-     "part_number": "1",
-     "title_zh": "第一部分",
-     "instruction_zh": "第26-27题：看图，用词造句。",
-     "instruction_vi": "Câu 26 đến 27: Nhìn tranh, đặt câu với từ cho sẵn.",
-     "questions": [
-      {
-       "number": 26,
-       "type": "picture_sentence",
-       "word": "材料",
-       "pinyin": "cáiliào",
-       "meaning_vi": "tài liệu, hồ sơ",
-       "image_path": "/images/hsk4-workbook-bai-01/q26_cailiao.jpg",
-       "image_description": "Một sinh viên đang nộp hồ sơ nhập học cho cô giáo trong văn phòng trường.",
-       "source_lessons": [
-        "B01"
-       ],
-       "sample_answers": [
-        "他正在把入学材料交给老师。",
-        "办学生证需要带好需要的材料。"
-       ]
-      },
-      {
-       "number": 27,
-       "type": "picture_sentence",
-       "word": "交流",
-       "pinyin": "jiāoliú",
-       "meaning_vi": "giao lưu, trao đổi",
-       "image_path": "/images/hsk4-workbook-bai-01/q27_jiaoliu.jpg",
-       "image_description": "Hai bạn sinh viên vừa đi trong khuôn viên trường vừa vui vẻ trò chuyện bằng tiếng Trung.",
-       "source_lessons": [
-        "B01"
-       ],
-       "sample_answers": [
-        "两个同学正在校园里开心地用汉语交流。",
-        "他们经常一起交流学习汉语的方法。"
-       ]
-      }
-     ]
+      ]
     },
-    {
-     "part_number": "2",
-     "title_zh": "第二部分",
-     "instruction_zh": "第28题：请写一篇不少于60字的短文。",
-     "instruction_vi": "Câu 28: Viết một đoạn văn ngắn tối thiểu 60 chữ Hán.",
-     "questions": [
-      {
-       "number": 28,
-       "type": "short_essay",
-       "min_characters": 60,
-       "prompt_zh": "请结合下面的问题和词语，写一篇短文，谈谈你学习汉语（或来中国学习）的打算，不少于60字。\n1. 你为什么想学习汉语（或来中国学习）？\n2. 学习中要是遇到问题，你一般怎么解决？\n3. 你将来想做什么工作？\n建议使用的词语：要是、交流、将来",
-       "prompt_vi": "Hãy viết một đoạn văn ngắn ít nhất 60 chữ Hán về dự định học tiếng Trung (hoặc sang Trung Quốc học) của bạn, trả lời ba câu hỏi gợi ý và nên dùng các từ 要是 (yàoshi, nếu), 交流 (jiāoliú, giao lưu), 将来 (jiānglái, tương lai).",
-       "source_lessons": [
-        "B01"
-       ],
-       "outline_vi": [
-        "Mở bài: Lý do muốn học tiếng Trung hoặc sang Trung Quốc học.",
-        "Thân bài: Cách giải quyết khi gặp vấn đề trong học tập, dùng 要是 và 交流.",
-        "Kết bài: Công việc muốn làm trong tương lai, dùng 将来."
-       ],
-       "sample_essay_title": "我学习汉语的打算",
-       "sample_essay": "我非常喜欢汉语和中国文化，所以很想来中国读本科。随着中国经济的发展，学好汉语对找工作很有帮助。在学习中，要是有任何不明白的地方，我都会马上去问老师，也喜欢多和中国朋友交流。我希望将来能成为一名汉语教师，或者做国际贸易方面的工作。加油！",
-       "sample_essay_vi": "Tôi rất thích tiếng Trung và văn hóa Trung Quốc nên rất muốn sang Trung Quốc học đại học. Cùng với sự phát triển kinh tế của Trung Quốc, học tốt tiếng Trung rất có ích cho việc tìm việc. Trong học tập, nếu có chỗ nào không hiểu, tôi đều lập tức hỏi thầy cô, cũng thích giao lưu nhiều với bạn bè Trung Quốc. Tôi hy vọng tương lai có thể trở thành giáo viên tiếng Trung, hoặc làm công việc về thương mại quốc tế. Cố lên!"
-      }
-     ]
+    "writing": {
+      "id": "writing",
+      "title_zh": "三、写作",
+      "title_vi": "Phần III: Viết (3 câu · 12 phút)",
+      "question_range": [
+        26,
+        28
+      ],
+      "duration_minutes": 12,
+      "parts": [
+        {
+          "part_number": "1",
+          "title_zh": "第一部分",
+          "instruction_zh": "第26-27题：看图，用词造句。",
+          "instruction_vi": "Câu 26 đến 27: Nhìn tranh, đặt câu với từ cho sẵn.",
+          "questions": [
+            {
+              "number": 26,
+              "type": "picture_sentence",
+              "word": "材料",
+              "pinyin": "cáiliào",
+              "meaning_vi": "tài liệu, hồ sơ",
+              "image_path": "/images/hsk4-workbook-bai-01/q26_cailiao.jpg",
+              "image_description": "Một sinh viên đang nộp hồ sơ nhập học cho cô giáo trong văn phòng trường.",
+              "source_lessons": [
+                "B01"
+              ],
+              "sample_answers": [
+                "他正在把入学材料交给老师。",
+                "办学生证需要带好需要的材料。"
+              ]
+            },
+            {
+              "number": 27,
+              "type": "picture_sentence",
+              "word": "交流",
+              "pinyin": "jiāoliú",
+              "meaning_vi": "giao lưu, trao đổi",
+              "image_path": "/images/hsk4-workbook-bai-01/q27_jiaoliu.jpg",
+              "image_description": "Hai bạn sinh viên vừa đi trong khuôn viên trường vừa vui vẻ trò chuyện bằng tiếng Trung.",
+              "source_lessons": [
+                "B01"
+              ],
+              "sample_answers": [
+                "两个同学正在校园里开心地用汉语交流。",
+                "他们经常一起交流学习汉语的方法。"
+              ]
+            }
+          ]
+        },
+        {
+          "part_number": "2",
+          "title_zh": "第二部分",
+          "instruction_zh": "第28题：请写一篇不少于60字的短文。",
+          "instruction_vi": "Câu 28: Viết một đoạn văn ngắn tối thiểu 60 chữ Hán.",
+          "questions": [
+            {
+              "number": 28,
+              "type": "short_essay",
+              "min_characters": 60,
+              "prompt_zh": "请结合下面的问题和词语，写一篇短文，谈谈你学习汉语（或来中国学习）的打算，不少于60字。\n1. 你为什么想学习汉语（或来中国学习）？\n2. 学习中要是遇到问题，你一般怎么解决？\n3. 你将来想做什么工作？\n建议使用的词语：要是、交流、将来",
+              "prompt_vi": "Hãy viết một đoạn văn ngắn ít nhất 60 chữ Hán về dự định học tiếng Trung (hoặc sang Trung Quốc học) của bạn, trả lời ba câu hỏi gợi ý và nên dùng các từ 要是 (yàoshi, nếu), 交流 (jiāoliú, giao lưu), 将来 (jiānglái, tương lai).",
+              "source_lessons": [
+                "B01"
+              ],
+              "outline_vi": [
+                "Mở bài: Lý do muốn học tiếng Trung hoặc sang Trung Quốc học.",
+                "Thân bài: Cách giải quyết khi gặp vấn đề trong học tập, dùng 要是 và 交流.",
+                "Kết bài: Công việc muốn làm trong tương lai, dùng 将来."
+              ],
+              "sample_essay_title": "我学习汉语的打算",
+              "sample_essay": "我非常喜欢汉语和中国文化，所以很想来中国读本科。随着中国经济的发展，学好汉语对找工作很有帮助。在学习中，要是有任何不明白的地方，我都会马上去问老师，也喜欢多和中国朋友交流。我希望将来能成为一名汉语教师，或者做国际贸易方面的工作。加油！",
+              "sample_essay_vi": "Tôi rất thích tiếng Trung và văn hóa Trung Quốc nên rất muốn sang Trung Quốc học đại học. Cùng với sự phát triển kinh tế của Trung Quốc, học tốt tiếng Trung rất có ích cho việc tìm việc. Trong học tập, nếu có chỗ nào không hiểu, tôi đều lập tức hỏi thầy cô, cũng thích giao lưu nhiều với bạn bè Trung Quốc. Tôi hy vọng tương lai có thể trở thành giáo viên tiếng Trung, hoặc làm công việc về thương mại quốc tế. Cố lên!"
+            }
+          ]
+        }
+      ]
     }
-   ]
   }
- }
 }

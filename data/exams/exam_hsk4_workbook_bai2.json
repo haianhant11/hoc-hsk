@@ -1,758 +1,761 @@
 {
- "exam_meta": {
-  "id": "hsk4-workbook-bai-02",
-  "title": "HSK（四级）3.0 课后综合练习 · 第二课《租到了合适的房子》",
-  "title_vi": "Sách bài tập HSK4 Thượng · Bài 2《租到了合适的房子》",
-  "hsk_version": "3.0",
-  "level": 4,
-  "scope": "HSK 1–3 + HSK 4 Thượng Bài 1–2 (trọng tâm 37 từ mới & 4 điểm ngữ pháp Bài 2)",
-  "scope_zh": "第二课",
-  "level_zh": "四级",
-  "total_questions": 28,
-  "active_questions": 28,
-  "pending_questions": 0,
-  "total_duration_minutes": 35,
-  "active_duration_minutes": 34.8,
-  "section_order": "as_listed",
-  "section_order_note": "Thứ tự làm bài theo đề: Nghe, Đọc, Viết. Phần Nghe phát một lần, mỗi câu có khoảng lặng đọc đề sẵn trong băng.",
-  "section_order_note_zh": "考试顺序：听力、阅读、写作。听力录音只播放一次，不能倒回。",
-  "lb": {
-   "type": "workbook",
-   "activity_id": "workbook:hsk4-thuong:2"
-  },
-  "sections_overview": [
-   {
-    "id": "listening",
-    "order": 1,
-    "name_zh": "一、听力",
-    "name_vi": "Phần I: Nghe hiểu",
-    "question_range": [
-     1,
-     12
-    ],
-    "question_count": 12,
-    "duration_minutes": 9.8,
-    "status": "active"
-   },
-   {
-    "id": "reading",
-    "order": 2,
-    "name_zh": "二、阅读",
-    "name_vi": "Phần II: Đọc hiểu",
-    "question_range": [
-     13,
-     25
-    ],
-    "question_count": 13,
-    "duration_minutes": 13,
-    "status": "active"
-   },
-   {
-    "id": "writing",
-    "order": 3,
-    "name_zh": "三、写作",
-    "name_vi": "Phần III: Viết",
-    "question_range": [
-     26,
-     28
-    ],
-    "question_count": 3,
-    "duration_minutes": 12,
-    "status": "active"
-   }
-  ]
- },
- "sections": {
-  "listening": {
-   "id": "listening",
-   "title_zh": "一、听力",
-   "title_vi": "Phần I: Nghe hiểu (12 câu)",
-   "question_range": [
-    1,
-    12
-   ],
-   "duration_minutes": 9.8,
-   "status": "active",
-   "audio_url": "/audio/hsk4-workbook-bai-02/hsk4_thuong_bai2_listening.mp3",
-   "audio_duration_seconds": 589.38,
-   "parts": [
-    {
-     "part_number": "1",
-     "title_zh": "第一部分",
-     "question_range": [
-      1,
-      6
-     ],
-     "instruction_zh": "第1-6题：请听对话，选出与对话内容一致的答案。",
-     "instruction_vi": "Câu 1 đến 6: Nghe hội thoại, chọn đáp án đúng với nội dung hội thoại.",
-     "questions": [
-      {
-       "number": 1,
-       "audio_start_sec": 24.92,
-       "audio_end_sec": 62.99,
-       "transcript": "女: 请问，您这儿有出租的房间吗？我想自己住。\n男: 有，二楼那个大房间刚收拾好，又大又亮，房租每月两千五百元。\n问：关于二楼那个房间，可以知道什么？",
-       "question_zh": "关于二楼那个房间，可以知道什么？",
-       "options": {
-        "A": "还没收拾好",
-        "B": "又大又亮",
-        "C": "房租每月五千元",
-        "D": "不能自己住"
-       },
-       "answer": "B",
-       "explanation_vi": "Người nam (chủ nhà) nói phòng lớn ở tầng 2 vừa dọn xong (刚收拾好), vừa rộng vừa sáng (又大又亮), tiền thuê 2500 tệ/tháng.",
-       "source_lessons": [
-        "B02"
-       ]
-      },
-      {
-       "number": 2,
-       "audio_start_sec": 62.99,
-       "audio_end_sec": 98.16,
-       "transcript": "男: 小王，我下个月想在学校附近租房子，可是不知道怎么找。\n女: 嗯，你先在手机上查找租房信息，看到合适的再找房东就是了。\n问：女的给男的什么建议？",
-       "question_zh": "女的给男的什么建议？",
-       "options": {
-        "A": "先在手机上查找信息",
-        "B": "去学校宿舍住",
-        "C": "买一套新房子",
-        "D": "下个月再回国"
-       },
-       "answer": "A",
-       "explanation_vi": "Dùng mẫu câu ……就是了 (cứ... là được). Người nữ khuyên tìm thông tin thuê nhà trên điện thoại trước (先在手机上查找租房信息).",
-       "source_lessons": [
-        "B02"
-       ]
-      },
-      {
-       "number": 3,
-       "audio_start_sec": 98.16,
-       "audio_end_sec": 135.19,
-       "transcript": "女: 明天下午三点我陪你去看房子吧？\n男: 恐怕不行，明天下午我们班有专业课，要五点才下课，我们改到星期六上午吧。\n问：男的明天下午为什么不能去看房子？",
-       "question_zh": "男的明天下午为什么不能去看房子？",
-       "options": {
-        "A": "要去机场接朋友",
-        "B": "要在家收拾房间",
-        "C": "下午有专业课",
-        "D": "要回公司上班"
-       },
-       "answer": "C",
-       "explanation_vi": "Người nam dùng 恐怕不行 (e rằng không được) vì chiều mai lớp có tiết chuyên ngành (有专业课) đến 5 giờ mới tan.",
-       "source_lessons": [
-        "B02"
-       ]
-      },
-      {
-       "number": 4,
-       "audio_start_sec": 135.19,
-       "audio_end_sec": 178.3,
-       "transcript": "男: 你刚看的那套房子怎么样？满意吗？\n女: 位置很好，离地铁站只有五分钟，周围种了很多树，环境很安静。\n男: 那你怎么还没决定租呢？\n女: 房租的价格有点儿高，不过房东说可以再便宜两百块，我回去再想想。\n问：女的对那套房子有什么不满意的地方？",
-       "question_zh": "女的对那套房子有什么不满意的地方？",
-       "options": {
-        "A": "离地铁站太远",
-        "B": "周围太吵了",
-        "C": "房间里没有树",
-        "D": "房租价格有点儿高"
-       },
-       "answer": "D",
-       "explanation_vi": "Dùng liên từ 不过 (tuy nhiên). Vị trí và môi trường xung quanh (周围) đều tốt, nhưng giá tiền thuê hơi cao (房租的价格有点儿高).",
-       "source_lessons": [
-        "B02"
-       ]
-      },
-      {
-       "number": 5,
-       "audio_start_sec": 178.3,
-       "audio_end_sec": 226.49,
-       "transcript": "女: 大明，听说你昨天顺利入住新家了？房子里东西多吗？\n男: 嗯，客厅里有一台新电视，厨房里也有冰箱，生活用的东西基本上都有。\n女: 那你以后就可以自己在家做饭了！\n男: 我平常工作太忙，基本上都在公司食堂吃，很少自己做饭。\n问：关于男的新家，下面哪个是对的？",
-       "question_zh": "关于男的新家，下面哪个是对的？",
-       "options": {
-        "A": "客厅里没有电视",
-        "B": "男的每天都在家做饭",
-        "C": "客厅有电视，厨房有冰箱",
-        "D": "男的还没搬进去住"
-       },
-       "answer": "C",
-       "explanation_vi": "Phòng khách có một chiếc TV mới (一台新电视), bếp có tủ lạnh (厨房里也有冰箱), ngày thường anh ấy cơ bản ăn ở nhà ăn công ty.",
-       "source_lessons": [
-        "B02"
-       ]
-      },
-      {
-       "number": 6,
-       "audio_start_sec": 226.49,
-       "audio_end_sec": 273.97,
-       "transcript": "男: 安娜，你不是今年六月就大学毕业了吗？打算在哪儿工作？\n女: 我已经找到一家国际贸易公司的工作了，不过刚毕业，工资还不算高。\n男: 那你现在住在哪儿？\n女: 我和两个好朋友一起租了一套房子，一方面能减轻房租压力，另一方面大家住在一起也很热闹。\n问：女的为什么和朋友一起租房子？",
-       "question_zh": "女的为什么和朋友一起租房子？",
-       "options": {
-        "A": "既能减轻压力，又很热闹",
-        "B": "公司要求她们住在一起",
-        "C": "她自己不敢住新家",
-        "D": "朋友的房子不要房租"
-       },
-       "answer": "A",
-       "explanation_vi": "Cô ấy mới tốt nghiệp (刚毕业), lương chưa cao (工资还不算高), thuê chung nhà vừa giảm áp lực tiền thuê vừa náo nhiệt (热闹).",
-       "source_lessons": [
-        "B02"
-       ]
-      }
-     ]
+  "exam_meta": {
+    "id": "hsk4-workbook-bai-02",
+    "title": "HSK（四级）3.0 课后综合练习 · 第二课《租到了合适的房子》",
+    "title_vi": "Sách bài tập HSK4 Thượng · Bài 2《租到了合适的房子》",
+    "hsk_version": "3.0",
+    "level": 4,
+    "scope": "HSK 1–3 + HSK 4 Thượng Bài 1–2 (trọng tâm 37 từ mới & 4 điểm ngữ pháp Bài 2)",
+    "scope_zh": "第二课",
+    "level_zh": "四级",
+    "total_questions": 28,
+    "active_questions": 28,
+    "pending_questions": 0,
+    "total_duration_minutes": 35,
+    "active_duration_minutes": 34.8,
+    "section_order": "as_listed",
+    "section_order_note": "Thứ tự làm bài theo đề: Nghe, Đọc, Viết. Phần Nghe phát một lần, mỗi câu có khoảng lặng đọc đề sẵn trong băng.",
+    "section_order_note_zh": "考试顺序：听力、阅读、写作。听力录音只播放一次，不能倒回。",
+    "lb": {
+      "type": "workbook",
+      "activity_id": "workbook:hsk4-thuong:2"
     },
-    {
-     "part_number": "2",
-     "title_zh": "第二部分",
-     "question_range": [
-      7,
-      12
-     ],
-     "instruction_zh": "第7-12题：请听短文，选出与短文内容一致的答案。",
-     "instruction_vi": "Câu 7 đến 12: Nghe đoạn văn ngắn, chọn đáp án đúng.",
-     "questions": [
+    "sections_overview": [
       {
-       "number": 7,
-       "audio_start_sec": 285.76,
-       "audio_end_sec": 332.86,
-       "transcript": "今天上午我把整个房间都收拾干净了，接着又去楼下的超市买了两条新毛巾和一些水果。晚上，我坐在书桌前写了一篇日记，把今天搬家后高兴的事都记了下来。\n问：说话人去楼下超市买了什么？",
-       "question_zh": "说话人去楼下超市买了什么？",
-       "options": {
-        "A": "一台新电视",
-        "B": "新毛巾和水果",
-        "C": "日记本和铅笔",
-        "D": "桌子和椅子"
-       },
-       "answer": "B",
-       "explanation_vi": "Dọn sạch cả căn phòng (整个房间), sau đó (接着) xuống siêu thị mua 2 chiếc khăn mặt mới (毛巾) và hoa quả, tối viết nhật ký (日记).",
-       "source_lessons": [
-        "B02"
-       ]
+        "id": "listening",
+        "order": 1,
+        "name_zh": "一、听力",
+        "name_vi": "Phần I: Nghe hiểu",
+        "question_range": [
+          1,
+          12
+        ],
+        "question_count": 12,
+        "duration_minutes": 9.8,
+        "status": "active"
       },
       {
-       "number": 8,
-       "audio_start_sec": 332.86,
-       "audio_end_sec": 389.04,
-       "transcript": "由于很多刚毕业的年轻人工资还不高，所以他们刚开始工作时，并不急着买房，而是先在公司附近租一套小房子。他们觉得，先努力工作几年，等工作几年以后再买自己的房子，这样生活会更有安全感。\n问：为什么很多刚毕业的年轻人一开始选择租房？",
-       "question_zh": "为什么很多刚毕业的年轻人一开始选择租房？",
-       "options": {
-        "A": "因为他们不喜欢买房",
-        "B": "因为房东不让他们买房",
-        "C": "因为刚工作时工资还不高",
-        "D": "因为他们不想住在公司附近"
-       },
-       "answer": "C",
-       "explanation_vi": "Dùng cấu trúc 由于……，所以…… và 并不. Do lương của người trẻ mới tốt nghiệp chưa cao (工资还不高), nên ban đầu chọn thuê nhà.",
-       "source_lessons": [
-        "B02"
-       ]
+        "id": "reading",
+        "order": 2,
+        "name_zh": "二、阅读",
+        "name_vi": "Phần II: Đọc hiểu",
+        "question_range": [
+          13,
+          25
+        ],
+        "question_count": 13,
+        "duration_minutes": 13,
+        "status": "active"
       },
       {
-       "number": 9,
-       "audio_start_sec": 389.04,
-       "audio_end_sec": 469,
-       "transcript": "请听下面一段话，回答第九到十题。  上个月，为了离学校更近一点儿，小李打算在外面租一套房子。刚开始找房子并不容易，他看了好几套，都不是太理想。后来，朋友给了他一个建议：先在网上查看租房信息，看看房子的位置和价格，接着再去现场看房，同时了解小区周围的环境。听了朋友的建议以后，小李只用了三天，就顺利租到了一套又亮又安静的房子。房东非常热情，还帮他把房间收拾干净，并告诉他空调和洗衣机怎么用。\n问：小李一开始找房子怎么样？  第十题，小李最后怎么顺利租到了理想的房子？",
-       "question_zh": "小李一开始找房子怎么样？",
-       "options": {
-        "A": "一天就找到了",
-        "B": "并不容易，看了好几套都不太理想",
-        "C": "房东不要他交房租",
-        "D": "他决定不住在学校附近"
-       },
-       "answer": "B",
-       "explanation_vi": "Ban đầu tìm nhà hoàn toàn không dễ (并不容易), xem mấy căn đều không được lý tưởng (不太理想).",
-       "source_lessons": [
-        "B02"
-       ]
-      },
-      {
-       "number": 10,
-       "audio_start_sec": 469,
-       "audio_end_sec": 481,
-       "transcript": "（同一段材料）问：小李最后怎么顺利租到了理想的房子？",
-       "question_zh": "小李最后怎么顺利租到了理想的房子？",
-       "options": {
-        "A": "听了朋友的建议，先查信息再去看房",
-        "B": "花了很多钱买了一套新房",
-        "C": "让学校老师帮他租的",
-        "D": "搬到了很远的地方"
-       },
-       "answer": "A",
-       "explanation_vi": "Nghe lời khuyên của bạn (朋友的建议): lên mạng xem thông tin (查看信息), tiếp theo đi xem tận nơi, đồng thời (同时) tìm hiểu xung quanh.",
-       "source_lessons": [
-        "B02"
-       ]
-      },
-      {
-       "number": 11,
-       "audio_start_sec": 481,
-       "audio_end_sec": 567.21,
-       "transcript": "请听下面一段话，回答第十一到十二题。  今天是九月十日，我终于入住新家了！这套房子在二楼，有两个房间、一个大客厅和一个干净的厨房。客厅里有一台空调和一台大电视，窗外就是小区的小花园，里面种着很多花和树，早上起来觉得整个房间都很亮。不过，小区周围有好几家饭馆，晚上七八点钟挺热闹的，好在十点以后就安静下来了，并不会影响我睡觉。因为离我上班的地方很近，房租价格也很合适，我每天下班回来都觉得特别开心，很有安全感。\n问：关于这套新房子，下面哪个是对的？",
-       "question_zh": "关于这套新房子，下面哪个是对的？",
-       "options": {
-        "A": "在十楼，没有厨房",
-        "B": "房间里没有空调",
-        "C": "离上班的地方很远",
-        "D": "早上很亮，窗外有小花园"
-       },
-       "answer": "D",
-       "explanation_vi": "Căn hộ ở tầng 2, ngoài cửa sổ có vườn hoa nhỏ trồng nhiều hoa cây, buổi sáng cả phòng rất sáng sủa (整个房间都很亮).",
-       "source_lessons": [
-        "B02"
-       ]
-      },
-      {
-       "number": 12,
-       "audio_start_sec": 567.21,
-       "audio_end_sec": 579.21,
-       "transcript": "（同一段材料）问：关于小区周围的环境，说话人觉得怎么样？",
-       "question_zh": "关于小区周围的环境，说话人觉得怎么样？",
-       "options": {
-        "A": "晚上一直吵到半夜两点",
-        "B": "周围一家饭馆也没有",
-        "C": "他觉得很不满意，想马上搬家",
-        "D": "晚上七八点挺热闹，十点后就安静了"
-       },
-       "answer": "D",
-       "explanation_vi": "Tối 7–8 giờ xung quanh hơi náo nhiệt (挺热闹), nhưng sau 10 giờ đã yên tĩnh, hoàn toàn không ảnh hưởng giấc ngủ (并不会影响睡觉).",
-       "source_lessons": [
-        "B02"
-       ]
+        "id": "writing",
+        "order": 3,
+        "name_zh": "三、写作",
+        "name_vi": "Phần III: Viết",
+        "question_range": [
+          26,
+          28
+        ],
+        "question_count": 3,
+        "duration_minutes": 12,
+        "status": "active"
       }
-     ]
-    }
-   ]
+    ]
   },
-  "reading": {
-   "id": "reading",
-   "title_zh": "二、阅读",
-   "title_vi": "Phần II: Đọc hiểu (13 câu · 13 phút)",
-   "question_range": [
-    13,
-    25
-   ],
-   "duration_minutes": 13,
-   "parts": [
-    {
-     "part_number": "1",
-     "title_zh": "第一部分",
-     "instruction_zh": "第13-17题：选词填空。",
-     "instruction_vi": "Câu 13 đến 17: Chọn từ thích hợp điền vào chỗ trống.",
-     "groups": [
-      {
-       "group_id": "wb2-reading-p1",
-       "question_range": [
+  "sections": {
+    "listening": {
+      "id": "listening",
+      "title_zh": "一、听力",
+      "title_vi": "Phần I: Nghe hiểu (12 câu)",
+      "question_range": [
+        1,
+        12
+      ],
+      "duration_minutes": 9.8,
+      "status": "active",
+      "audio_url": "/audio/hsk4-workbook-bai-02/hsk4_thuong_bai2_listening.mp3",
+      "audio_duration_seconds": 589.38,
+      "parts": [
+        {
+          "part_number": "1",
+          "title_zh": "第一部分",
+          "question_range": [
+            1,
+            6
+          ],
+          "instruction_zh": "第1-6题：请听对话，选出与对话内容一致的答案。",
+          "instruction_vi": "Câu 1 đến 6: Nghe hội thoại, chọn đáp án đúng với nội dung hội thoại.",
+          "questions": [
+            {
+              "number": 1,
+              "audio_start_sec": 24.92,
+              "audio_end_sec": 62.99,
+              "transcript": "女: 请问，您这儿有出租的房间吗？我想自己住。\n男: 有，二楼那个大房间刚收拾好，又大又亮，房租每月两千五百元。\n问：关于二楼那个房间，可以知道什么？",
+              "question_zh": "关于二楼那个房间，可以知道什么？",
+              "options": {
+                "A": "还没收拾好",
+                "B": "又大又亮",
+                "C": "房租每月五千元",
+                "D": "不能自己住"
+              },
+              "answer": "B",
+              "explanation_vi": "Người nam (chủ nhà) nói phòng lớn ở tầng 2 vừa dọn xong (刚收拾好), vừa rộng vừa sáng (又大又亮), tiền thuê 2500 tệ/tháng.",
+              "source_lessons": [
+                "B02"
+              ]
+            },
+            {
+              "number": 2,
+              "audio_start_sec": 62.99,
+              "audio_end_sec": 98.16,
+              "transcript": "男: 小王，我下个月想在学校附近租房子，可是不知道怎么找。\n女: 嗯，你先在手机上查找租房信息，看到合适的再找房东就是了。\n问：女的给男的什么建议？",
+              "question_zh": "女的给男的什么建议？",
+              "options": {
+                "A": "先在手机上查找信息",
+                "B": "去学校宿舍住",
+                "C": "买一套新房子",
+                "D": "下个月再回国"
+              },
+              "answer": "A",
+              "explanation_vi": "Dùng mẫu câu ……就是了 (cứ... là được). Người nữ khuyên tìm thông tin thuê nhà trên điện thoại trước (先在手机上查找租房信息).",
+              "source_lessons": [
+                "B02"
+              ]
+            },
+            {
+              "number": 3,
+              "audio_start_sec": 98.16,
+              "audio_end_sec": 135.19,
+              "transcript": "女: 明天下午三点我陪你去看房子吧？\n男: 恐怕不行，明天下午我们班有专业课，要五点才下课，我们改到星期六上午吧。\n问：男的明天下午为什么不能去看房子？",
+              "question_zh": "男的明天下午为什么不能去看房子？",
+              "options": {
+                "A": "要去机场接朋友",
+                "B": "要在家收拾房间",
+                "C": "下午有专业课",
+                "D": "要回公司上班"
+              },
+              "answer": "C",
+              "explanation_vi": "Người nam dùng 恐怕不行 (e rằng không được) vì chiều mai lớp có tiết chuyên ngành (有专业课) đến 5 giờ mới tan.",
+              "source_lessons": [
+                "B02"
+              ]
+            },
+            {
+              "number": 4,
+              "audio_start_sec": 135.19,
+              "audio_end_sec": 178.3,
+              "transcript": "男: 你刚看的那套房子怎么样？满意吗？\n女: 位置很好，离地铁站只有五分钟，周围种了很多树，环境很安静。\n男: 那你怎么还没决定租呢？\n女: 房租的价格有点儿高，不过房东说可以再便宜两百块，我回去再想想。\n问：女的对那套房子有什么不满意的地方？",
+              "question_zh": "女的对那套房子有什么不满意的地方？",
+              "options": {
+                "A": "离地铁站太远",
+                "B": "周围太吵了",
+                "C": "房间里没有树",
+                "D": "房租价格有点儿高"
+              },
+              "answer": "D",
+              "explanation_vi": "Dùng liên từ 不过 (tuy nhiên). Vị trí và môi trường xung quanh (周围) đều tốt, nhưng giá tiền thuê hơi cao (房租的价格有点儿高).",
+              "source_lessons": [
+                "B02"
+              ]
+            },
+            {
+              "number": 5,
+              "audio_start_sec": 178.3,
+              "audio_end_sec": 226.49,
+              "transcript": "女: 大明，听说你昨天顺利入住新家了？房子里东西多吗？\n男: 嗯，客厅里有一台新电视，厨房里也有冰箱，生活用的东西基本上都有。\n女: 那你以后就可以自己在家做饭了！\n男: 我平常工作太忙，基本上都在公司食堂吃，很少自己做饭。\n问：关于男的新家，下面哪个是对的？",
+              "question_zh": "关于男的新家，下面哪个是对的？",
+              "options": {
+                "A": "客厅里没有电视",
+                "B": "男的每天都在家做饭",
+                "C": "客厅有电视，厨房有冰箱",
+                "D": "男的还没搬进去住"
+              },
+              "answer": "C",
+              "explanation_vi": "Phòng khách có một chiếc TV mới (一台新电视), bếp có tủ lạnh (厨房里也有冰箱), ngày thường anh ấy cơ bản ăn ở nhà ăn công ty.",
+              "source_lessons": [
+                "B02"
+              ]
+            },
+            {
+              "number": 6,
+              "audio_start_sec": 226.49,
+              "audio_end_sec": 273.97,
+              "transcript": "男: 安娜，你不是今年六月就大学毕业了吗？打算在哪儿工作？\n女: 我已经找到一家国际贸易公司的工作了，不过刚毕业，工资还不算高。\n男: 那你现在住在哪儿？\n女: 我和两个好朋友一起租了一套房子，一方面能减轻房租压力，另一方面大家住在一起也很热闹。\n问：女的为什么和朋友一起租房子？",
+              "question_zh": "女的为什么和朋友一起租房子？",
+              "options": {
+                "A": "既能减轻压力，又很热闹",
+                "B": "公司要求她们住在一起",
+                "C": "她自己不敢住新家",
+                "D": "朋友的房子不要房租"
+              },
+              "answer": "A",
+              "explanation_vi": "Cô ấy mới tốt nghiệp (刚毕业), lương chưa cao (工资还不算高), thuê chung nhà vừa giảm áp lực tiền thuê vừa náo nhiệt (热闹).",
+              "source_lessons": [
+                "B02"
+              ]
+            }
+          ]
+        },
+        {
+          "part_number": "2",
+          "title_zh": "第二部分",
+          "question_range": [
+            7,
+            12
+          ],
+          "instruction_zh": "第7-12题：请听短文，选出与短文内容一致的答案。",
+          "instruction_vi": "Câu 7 đến 12: Nghe đoạn văn ngắn, chọn đáp án đúng.",
+          "questions": [
+            {
+              "number": 7,
+              "audio_start_sec": 285.76,
+              "audio_end_sec": 332.86,
+              "transcript": "今天上午我把整个房间都收拾干净了，接着又去楼下的超市买了两条新毛巾和一些水果。晚上，我坐在书桌前写了一篇日记，把今天搬家后高兴的事都记了下来。\n问：说话人去楼下超市买了什么？",
+              "question_zh": "说话人去楼下超市买了什么？",
+              "options": {
+                "A": "一台新电视",
+                "B": "新毛巾和水果",
+                "C": "日记本和铅笔",
+                "D": "桌子和椅子"
+              },
+              "answer": "B",
+              "explanation_vi": "Dọn sạch cả căn phòng (整个房间), sau đó (接着) xuống siêu thị mua 2 chiếc khăn mặt mới (毛巾) và hoa quả, tối viết nhật ký (日记).",
+              "source_lessons": [
+                "B02"
+              ]
+            },
+            {
+              "number": 8,
+              "audio_start_sec": 332.86,
+              "audio_end_sec": 389.04,
+              "transcript": "由于很多刚毕业的年轻人工资还不高，所以他们刚开始工作时，并不急着买房，而是先在公司附近租一套小房子。他们觉得，先努力工作几年，等工作几年以后再买自己的房子，这样生活会更有安全感。\n问：为什么很多刚毕业的年轻人一开始选择租房？",
+              "question_zh": "为什么很多刚毕业的年轻人一开始选择租房？",
+              "options": {
+                "A": "因为他们不喜欢买房",
+                "B": "因为房东不让他们买房",
+                "C": "因为刚工作时工资还不高",
+                "D": "因为他们不想住在公司附近"
+              },
+              "answer": "C",
+              "explanation_vi": "Dùng cấu trúc 由于……，所以…… và 并不. Do lương của người trẻ mới tốt nghiệp chưa cao (工资还不高), nên ban đầu chọn thuê nhà.",
+              "source_lessons": [
+                "B02"
+              ]
+            },
+            {
+              "number": 9,
+              "audio_start_sec": 389.04,
+              "audio_end_sec": 469,
+              "transcript": "请听下面一段话，回答第九到十题。  上个月，为了离学校更近一点儿，小李打算在外面租一套房子。刚开始找房子并不容易，他看了好几套，都不是太理想。后来，朋友给了他一个建议：先在网上查看租房信息，看看房子的位置和价格，接着再去现场看房，同时了解小区周围的环境。听了朋友的建议以后，小李只用了三天，就顺利租到了一套又亮又安静的房子。房东非常热情，还帮他把房间收拾干净，并告诉他空调和洗衣机怎么用。\n问：小李一开始找房子怎么样？  第十题，小李最后怎么顺利租到了理想的房子？",
+              "question_zh": "小李一开始找房子怎么样？",
+              "options": {
+                "A": "一天就找到了",
+                "B": "并不容易，看了好几套都不太理想",
+                "C": "房东不要他交房租",
+                "D": "他决定不住在学校附近"
+              },
+              "answer": "B",
+              "explanation_vi": "Ban đầu tìm nhà hoàn toàn không dễ (并不容易), xem mấy căn đều không được lý tưởng (不太理想).",
+              "source_lessons": [
+                "B02"
+              ]
+            },
+            {
+              "number": 10,
+              "audio_start_sec": 469,
+              "audio_end_sec": 481,
+              "transcript": "（同一段材料）问：小李最后怎么顺利租到了理想的房子？",
+              "question_zh": "小李最后怎么顺利租到了理想的房子？",
+              "options": {
+                "A": "听了朋友的建议，先查信息再去看房",
+                "B": "花了很多钱买了一套新房",
+                "C": "让学校老师帮他租的",
+                "D": "搬到了很远的地方"
+              },
+              "answer": "A",
+              "explanation_vi": "Nghe lời khuyên của bạn (朋友的建议): lên mạng xem thông tin (查看信息), tiếp theo đi xem tận nơi, đồng thời (同时) tìm hiểu xung quanh.",
+              "source_lessons": [
+                "B02"
+              ]
+            },
+            {
+              "number": 11,
+              "audio_start_sec": 481,
+              "audio_end_sec": 567.21,
+              "transcript": "请听下面一段话，回答第十一到十二题。  今天是九月十日，我终于入住新家了！这套房子在二楼，有两个房间、一个大客厅和一个干净的厨房。客厅里有一台空调和一台大电视，窗外就是小区的小花园，里面种着很多花和树，早上起来觉得整个房间都很亮。不过，小区周围有好几家饭馆，晚上七八点钟挺热闹的，好在十点以后就安静下来了，并不会影响我睡觉。因为离我上班的地方很近，房租价格也很合适，我每天下班回来都觉得特别开心，很有安全感。\n问：关于这套新房子，下面哪个是对的？",
+              "question_zh": "关于这套新房子，下面哪个是对的？",
+              "options": {
+                "A": "在十楼，没有厨房",
+                "B": "房间里没有空调",
+                "C": "离上班的地方很远",
+                "D": "早上很亮，窗外有小花园"
+              },
+              "answer": "D",
+              "explanation_vi": "Căn hộ ở tầng 2, ngoài cửa sổ có vườn hoa nhỏ trồng nhiều hoa cây, buổi sáng cả phòng rất sáng sủa (整个房间都很亮).",
+              "source_lessons": [
+                "B02"
+              ]
+            },
+            {
+              "number": 12,
+              "audio_start_sec": 567.21,
+              "audio_end_sec": 579.21,
+              "transcript": "（同一段材料）问：关于小区周围的环境，说话人觉得怎么样？",
+              "question_zh": "关于小区周围的环境，说话人觉得怎么样？",
+              "options": {
+                "A": "晚上一直吵到半夜两点",
+                "B": "周围一家饭馆也没有",
+                "C": "他觉得很不满意，想马上搬家",
+                "D": "晚上七八点挺热闹，十点后就安静了"
+              },
+              "answer": "D",
+              "explanation_vi": "Tối 7–8 giờ xung quanh hơi náo nhiệt (挺热闹), nhưng sau 10 giờ đã yên tĩnh, hoàn toàn không ảnh hưởng giấc ngủ (并不会影响睡觉).",
+              "source_lessons": [
+                "B02"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "reading": {
+      "id": "reading",
+      "title_zh": "二、阅读",
+      "title_vi": "Phần II: Đọc hiểu (13 câu · 13 phút)",
+      "question_range": [
         13,
-        17
-       ],
-       "instruction_zh": "第13-17题：选词填空。",
-       "word_bank": [
-        {
-         "key": "A",
-         "word": "收拾"
-        },
-        {
-         "key": "B",
-         "word": "顺利"
-        },
-        {
-         "key": "C",
-         "word": "建议"
-        },
-        {
-         "key": "D",
-         "word": "台"
-        },
-        {
-         "key": "E",
-         "word": "价格"
-        },
-        {
-         "key": "F",
-         "word": "恐怕"
-        }
-       ],
-       "example": {
-        "prompt": "例如：房间太乱了，我花了半个小时才把东西（ A ）干净。",
-        "answer": "A"
-       },
-       "questions": [
-        {
-         "number": 13,
-         "type": "fill_in_blank_sentence",
-         "prompt": "明天上午我有两节专业课，（   ）不能陪你一起去看房子了。",
-         "answer": "F",
-         "source_lessons": [
-          "B02"
-         ],
-         "explanation_vi": "恐怕不能…… = e rằng không thể... (恐怕)."
-        },
-        {
-         "number": 14,
-         "type": "fill_in_blank_sentence",
-         "prompt": "在朋友的帮助下，我昨天非常（   ）地租到了合适的房子。",
-         "answer": "B",
-         "source_lessons": [
-          "B02"
-         ],
-         "explanation_vi": "非常顺利地租到了…… = thuê được một cách vô cùng thuận lợi (顺利)."
-        },
-        {
-         "number": 15,
-         "type": "fill_in_blank_sentence",
-         "prompt": "我刚搬进新家，打算去商场买一（   ）新空调和一台电视。",
-         "answer": "D",
-         "source_lessons": [
-          "B02"
-         ],
-         "explanation_vi": "Lượng từ cho thiết bị điện máy (điều hòa, TV) là 台 (一台新空调)."
-        },
-        {
-         "number": 16,
-         "type": "fill_in_blank_sentence",
-         "prompt": "这套房子的位置和环境都不错，就是房租的（   ）稍微贵了一点儿。",
-         "answer": "E",
-         "source_lessons": [
-          "B02"
-         ],
-         "explanation_vi": "房租的价格 = giá tiền thuê nhà (价格)."
-        },
-        {
-         "number": 17,
-         "type": "fill_in_blank_sentence",
-         "prompt": "谢谢你的（   ），我决定先在网上看看租房信息，再去现场看房。",
-         "answer": "C",
-         "source_lessons": [
-          "B02"
-         ],
-         "explanation_vi": "谢谢你的建议 = cảm ơn lời khuyên / đề xuất của bạn (建议)."
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "part_number": "2",
-     "title_zh": "第二部分",
-     "instruction_zh": "第18-22题：请选出正确答案。",
-     "instruction_vi": "Câu 18 đến 22: Đọc đoạn văn và chọn đáp án đúng.",
-     "groups": [
-      {
-       "group_id": "wb2-reading-p2-single",
-       "question_range": [
-        18,
-        20
-       ],
-       "instruction_zh": "第18-20题：请选出正确答案。",
-       "questions": [
-        {
-         "number": 18,
-         "type": "single_passage_mcq",
-         "passage": "我和朋友昨天看了一套出租的房子。房间很大也很亮，窗外还有个小花园，种着不少树。不过，楼下就是一条很热闹的街，晚上人很多，我恐怕会影响平时学习，所以决定再看看别的房子。",
-         "question": "说话人为什么想再看看别的房子？",
-         "options": [
-          {
-           "key": "A",
-           "text": "房间太小，窗外也没有花园"
-          },
-          {
-           "key": "B",
-           "text": "楼下太热闹，怕影响学习"
-          },
-          {
-           "key": "C",
-           "text": "房东不同意把房子租给学生"
-          },
-          {
-           "key": "D",
-           "text": "楼下太安静，晚上没有人说话"
-          }
-         ],
-         "answer": "B",
-         "source_lessons": [
-          "B02"
-         ],
-         "explanation_vi": "Dưới lầu là con phố rất náo nhiệt (很热闹的街), người nói e rằng sẽ ảnh hưởng việc học (恐怕会影响平时学习). Các phương án còn lại đều sai ở chi tiết quyết định so với đoạn văn."
-        },
-        {
-         "number": 19,
-         "type": "single_passage_mcq",
-         "passage": "由于刚毕业的时候工资不太高，很多年轻人一开始并没有买房，而是选择和同学一起租房。大家平常一起买菜、在厨房做饭，不但减轻了经济压力，而且下班后有人聊天，也不会觉得孤单。",
-         "question": "根据这段话，年轻人刚毕业时为什么选择和同学合租？",
-         "options": [
-          {
-           "key": "A",
-           "text": "能减轻经济压力，也不会孤单"
-          },
-          {
-           "key": "B",
-           "text": "学校要求年轻人必须和同学合租"
-          },
-          {
-           "key": "C",
-           "text": "和同学合租以后就不用自己做饭"
-          },
-          {
-           "key": "D",
-           "text": "年轻人刚毕业时工资已经很高了"
-          }
-         ],
-         "answer": "A",
-         "source_lessons": [
-          "B02"
-         ],
-         "explanation_vi": "Do lương mới tốt nghiệp chưa cao (由于……工资不太高), thuê chung vừa giảm áp lực kinh tế vừa có bạn trò chuyện đỡ cô đơn. Các phương án còn lại đều sai ở chi tiết quyết định so với đoạn văn."
-        },
-        {
-         "number": 20,
-         "type": "single_passage_mcq",
-         "passage": "房东热情地向我介绍了整个房子，并告诉我电费、水费怎么交。客厅里沙发、椅子都有，厨房也很干净，不过我平常主要在学校食堂吃饭，基本上不用厨房。房东说，入住以后要是有任何问题，给他打电话就是了。",
-         "question": "关于说话人，下面哪个是对的？",
-         "options": [
-          {
-           "key": "A",
-           "text": "每天都在厨房里做三顿饭"
-          },
-          {
-           "key": "B",
-           "text": "入住以后还没有见到过房东"
-          },
-          {
-           "key": "C",
-           "text": "平常主要在学校食堂吃饭"
-          },
-          {
-           "key": "D",
-           "text": "对客厅里的沙发和椅子不满意"
-          }
-         ],
-         "answer": "C",
-         "source_lessons": [
-          "B02"
-         ],
-         "explanation_vi": "Đoạn văn nêu rõ: bình thường người nói chủ yếu ăn ở nhà ăn trường, cơ bản không dùng bếp (平常主要在学校食堂吃饭，基本上不用厨房). Các phương án còn lại đều sai ở chi tiết quyết định so với đoạn văn."
-        }
-       ]
-      },
-      {
-       "group_id": "wb2-reading-p2-multi",
-       "question_range": [
-        21,
-        22
-       ],
-       "instruction_zh": "第21-22题：根据下面一段话回答问题。",
-       "passages": [
-        {
-         "passage_id": "wb2-p2-21-22",
-         "question_range": [
-          21,
-          22
-         ],
-         "passage": "对刚来中国的外国学生来说，在学校外面租一套理想的房子并不容易。如果你想顺利找到好房子，可以先在租房网站上查找有关信息，比一比不同房子的位置和价格；接着，最好约上中国朋友一起去看房，同时好好看看小区周围的环境是否安全、离地铁站远不远。租好房子以后，别忘了买好毛巾等生活用品，把房间收拾干净，这样入住新家后才会更有安全感。",
-         "source_lessons": [
-          "B02"
-         ],
-         "questions": [
-          {
-           "number": 21,
-           "type": "multi_passage_mcq",
-           "question": "看房子的时候，这段话建议同时了解什么？",
-           "options": [
-            {
-             "key": "A",
-             "text": "房东每个月的工资和工作情况"
-            },
-            {
-             "key": "B",
-             "text": "小区周围的环境和离地铁站远不远"
-            },
-            {
-             "key": "C",
-             "text": "超市里的毛巾和生活用品价格"
-            },
-            {
-             "key": "D",
-             "text": "房东平时是不是喜欢写日记"
-            }
-           ],
-           "answer": "B",
-           "source_lessons": [
-            "B02"
-           ],
-           "explanation_vi": "Bài đọc khuyên khi đi xem nhà cần đồng thời (同时) xem môi trường xung quanh khu nhà (小区周围的环境) có an toàn và gần ga tàu điện ngầm không. Các phương án còn lại đều sai ở chi tiết quyết định so với đoạn văn."
-          },
-          {
-           "number": 22,
-           "type": "multi_passage_mcq",
-           "question": "这段话主要介绍的是什么？",
-           "options": [
-            {
-             "key": "A",
-             "text": "外国学生怎么在学校食堂吃饭"
-            },
-            {
-             "key": "B",
-             "text": "年轻人为什么喜欢和同学写日记"
-            },
-            {
-             "key": "C",
-             "text": "中国年轻人为什么都想买房子"
-            },
-            {
-             "key": "D",
-             "text": "外国学生怎么顺利租到理想的房子"
-            }
-           ],
-           "answer": "D",
-           "source_lessons": [
-            "B02"
-           ],
-           "explanation_vi": "Toàn đoạn hướng dẫn các bước giúp du học sinh thuê được căn nhà lý tưởng một cách thuận lợi (顺利找到好房子). Các phương án còn lại đều sai ở chi tiết quyết định so với đoạn văn."
-          }
-         ]
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "part_number": "3",
-     "title_zh": "第三部分",
-     "instruction_zh": "第23-25题：选择合适的选项完成短文。",
-     "instruction_vi": "Câu 23 đến 25: Chọn phương án thích hợp hoàn thành đoạn văn (bài tập cuối bài trong giáo trình).",
-     "groups": [
-      {
-       "group_id": "wb2-reading-p3-cloze",
-       "question_range": [
-        23,
         25
-       ],
-       "instruction_zh": "第23-25题：选择合适的选项完成短文。",
-       "instruction_vi": "Câu 23 đến 25: Chọn phương án thích hợp hoàn thành đoạn văn.",
-       "word_bank": [
+      ],
+      "duration_minutes": 13,
+      "parts": [
         {
-         "key": "A",
-         "word": "就给房东打了电话"
+          "part_number": "1",
+          "title_zh": "第一部分",
+          "instruction_zh": "第13-17题：选词填空。",
+          "instruction_vi": "Câu 13 đến 17: Chọn từ thích hợp điền vào chỗ trống.",
+          "groups": [
+            {
+              "group_id": "wb2-reading-p1",
+              "question_range": [
+                13,
+                17
+              ],
+              "instruction_zh": "第13-17题：选词填空。",
+              "word_bank": [
+                {
+                  "key": "A",
+                  "word": "收拾"
+                },
+                {
+                  "key": "B",
+                  "word": "顺利"
+                },
+                {
+                  "key": "C",
+                  "word": "建议"
+                },
+                {
+                  "key": "D",
+                  "word": "台"
+                },
+                {
+                  "key": "E",
+                  "word": "价格"
+                },
+                {
+                  "key": "F",
+                  "word": "恐怕"
+                }
+              ],
+              "example": {
+                "prompt": "例如：房间太乱了，我花了半个小时才把东西（ A ）干净。",
+                "answer": "A"
+              },
+              "questions": [
+                {
+                  "number": 13,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "明天上午我有两节专业课，（   ）不能陪你一起去看房子了。",
+                  "answer": "F",
+                  "source_lessons": [
+                    "B02"
+                  ],
+                  "explanation_vi": "恐怕不能…… = e rằng không thể... (恐怕)."
+                },
+                {
+                  "number": 14,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "在朋友的帮助下，我昨天非常（   ）地租到了合适的房子。",
+                  "answer": "B",
+                  "source_lessons": [
+                    "B02"
+                  ],
+                  "explanation_vi": "非常顺利地租到了…… = thuê được một cách vô cùng thuận lợi (顺利)."
+                },
+                {
+                  "number": 15,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "我刚搬进新家，打算去商场买一（   ）新空调和一台电视。",
+                  "answer": "D",
+                  "source_lessons": [
+                    "B02"
+                  ],
+                  "explanation_vi": "Lượng từ cho thiết bị điện máy (điều hòa, TV) là 台 (一台新空调)."
+                },
+                {
+                  "number": 16,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "这套房子的位置和环境都不错，就是房租的（   ）稍微贵了一点儿。",
+                  "answer": "E",
+                  "source_lessons": [
+                    "B02"
+                  ],
+                  "explanation_vi": "房租的价格 = giá tiền thuê nhà (价格)."
+                },
+                {
+                  "number": 17,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "谢谢你的（   ），我决定先在网上看看租房信息，再去现场看房。",
+                  "answer": "C",
+                  "source_lessons": [
+                    "B02"
+                  ],
+                  "explanation_vi": "谢谢你的建议 = cảm ơn lời khuyên / đề xuất của bạn (建议)."
+                }
+              ]
+            }
+          ]
         },
         {
-         "key": "B",
-         "word": "觉得房子很不错"
+          "part_number": "2",
+          "title_zh": "第二部分",
+          "instruction_zh": "第18-22题：请选出正确答案。",
+          "instruction_vi": "Câu 18 đến 22: Đọc đoạn văn và chọn đáp án đúng.",
+          "groups": [
+            {
+              "group_id": "wb2-reading-p2-single",
+              "question_range": [
+                18,
+                20
+              ],
+              "instruction_zh": "第18-20题：请选出正确答案。",
+              "questions": [
+                {
+                  "number": 18,
+                  "type": "single_passage_mcq",
+                  "passage": "我和朋友昨天看了一套出租的房子。房间很大也很亮，窗外还有个小花园，种着不少树。不过，楼下就是一条很热闹的街，晚上人很多，我恐怕会影响平时学习，所以决定再看看别的房子。",
+                  "question": "说话人为什么想再看看别的房子？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "房间太小，窗外也没有花园"
+                    },
+                    {
+                      "key": "B",
+                      "text": "楼下太热闹，怕影响学习"
+                    },
+                    {
+                      "key": "C",
+                      "text": "房东不同意把房子租给学生"
+                    },
+                    {
+                      "key": "D",
+                      "text": "楼下太安静，晚上没有人说话"
+                    }
+                  ],
+                  "answer": "B",
+                  "source_lessons": [
+                    "B02"
+                  ],
+                  "explanation_vi": "Dưới lầu là con phố rất náo nhiệt (很热闹的街), người nói e rằng sẽ ảnh hưởng việc học (恐怕会影响平时学习). Các phương án còn lại đều sai ở chi tiết quyết định so với đoạn văn."
+                },
+                {
+                  "number": 19,
+                  "type": "single_passage_mcq",
+                  "passage": "由于刚毕业的时候工资不太高，很多年轻人一开始并没有买房，而是选择和同学一起租房。大家平常一起买菜、在厨房做饭，不但减轻了经济压力，而且下班后有人聊天，也不会觉得孤单。",
+                  "question": "根据这段话，年轻人刚毕业时为什么选择和同学合租？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "能减轻经济压力，也不会孤单"
+                    },
+                    {
+                      "key": "B",
+                      "text": "学校要求年轻人必须和同学合租"
+                    },
+                    {
+                      "key": "C",
+                      "text": "和同学合租以后就不用自己做饭"
+                    },
+                    {
+                      "key": "D",
+                      "text": "年轻人刚毕业时工资已经很高了"
+                    }
+                  ],
+                  "answer": "A",
+                  "source_lessons": [
+                    "B02"
+                  ],
+                  "explanation_vi": "Do lương mới tốt nghiệp chưa cao (由于……工资不太高), thuê chung vừa giảm áp lực kinh tế vừa có bạn trò chuyện đỡ cô đơn. Các phương án còn lại đều sai ở chi tiết quyết định so với đoạn văn."
+                },
+                {
+                  "number": 20,
+                  "type": "single_passage_mcq",
+                  "passage": "房东热情地向我介绍了整个房子，并告诉我电费、水费怎么交。客厅里沙发、椅子都有，厨房也很干净，不过我平常主要在学校食堂吃饭，基本上不用厨房。房东说，入住以后要是有任何问题，给他打电话就是了。",
+                  "question": "关于说话人，下面哪个是对的？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "每天都在厨房里做三顿饭"
+                    },
+                    {
+                      "key": "B",
+                      "text": "入住以后还没有见到过房东"
+                    },
+                    {
+                      "key": "C",
+                      "text": "平常主要在学校食堂吃饭"
+                    },
+                    {
+                      "key": "D",
+                      "text": "对客厅里的沙发和椅子不满意"
+                    }
+                  ],
+                  "answer": "C",
+                  "source_lessons": [
+                    "B02"
+                  ],
+                  "explanation_vi": "Đoạn văn nêu rõ: bình thường người nói chủ yếu ăn ở nhà ăn trường, cơ bản không dùng bếp (平常主要在学校食堂吃饭，基本上不用厨房). Các phương án còn lại đều sai ở chi tiết quyết định so với đoạn văn."
+                }
+              ]
+            },
+            {
+              "group_id": "wb2-reading-p2-multi",
+              "question_range": [
+                21,
+                22
+              ],
+              "instruction_zh": "第21-22题：根据下面一段话回答问题。",
+              "passages": [
+                {
+                  "passage_id": "wb2-p2-21-22",
+                  "question_range": [
+                    21,
+                    22
+                  ],
+                  "passage": "对刚来中国的外国学生来说，在学校外面租一套理想的房子并不容易。如果你想顺利找到好房子，可以先在租房网站上查找有关信息，比一比不同房子的位置和价格；接着，最好约上中国朋友一起去看房，同时好好看看小区周围的环境是否安全、离地铁站远不远。租好房子以后，别忘了买好毛巾等生活用品，把房间收拾干净，这样入住新家后才会更有安全感。",
+                  "source_lessons": [
+                    "B02"
+                  ],
+                  "questions": [
+                    {
+                      "number": 21,
+                      "type": "multi_passage_mcq",
+                      "question": "看房子的时候，这段话建议同时了解什么？",
+                      "options": [
+                        {
+                          "key": "A",
+                          "text": "房东每个月的工资和工作情况"
+                        },
+                        {
+                          "key": "B",
+                          "text": "小区周围的环境和离地铁站远不远"
+                        },
+                        {
+                          "key": "C",
+                          "text": "超市里的毛巾和生活用品价格"
+                        },
+                        {
+                          "key": "D",
+                          "text": "房东平时是不是喜欢写日记"
+                        }
+                      ],
+                      "answer": "B",
+                      "source_lessons": [
+                        "B02"
+                      ],
+                      "explanation_vi": "Bài đọc khuyên khi đi xem nhà cần đồng thời (同时) xem môi trường xung quanh khu nhà (小区周围的环境) có an toàn và gần ga tàu điện ngầm không. Các phương án còn lại đều sai ở chi tiết quyết định so với đoạn văn."
+                    },
+                    {
+                      "number": 22,
+                      "type": "multi_passage_mcq",
+                      "question": "这段话主要介绍的是什么？",
+                      "options": [
+                        {
+                          "key": "A",
+                          "text": "外国学生怎么在学校食堂吃饭"
+                        },
+                        {
+                          "key": "B",
+                          "text": "年轻人为什么喜欢和同学写日记"
+                        },
+                        {
+                          "key": "C",
+                          "text": "中国年轻人为什么都想买房子"
+                        },
+                        {
+                          "key": "D",
+                          "text": "外国学生怎么顺利租到理想的房子"
+                        }
+                      ],
+                      "answer": "D",
+                      "source_lessons": [
+                        "B02"
+                      ],
+                      "explanation_vi": "Toàn đoạn hướng dẫn các bước giúp du học sinh thuê được căn nhà lý tưởng một cách thuận lợi (顺利找到好房子). Các phương án còn lại đều sai ở chi tiết quyết định so với đoạn văn."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         },
         {
-         "key": "C",
-         "word": "她决定在公司附近租个房子"
-        },
-        {
-         "key": "D",
-         "word": "但是很干净"
+          "part_number": "3",
+          "title_zh": "第三部分",
+          "instruction_zh": "第23-25题：选择合适的选项完成短文。",
+          "instruction_vi": "Câu 23 đến 25: Chọn phương án thích hợp hoàn thành đoạn văn (bài tập cuối bài trong giáo trình).",
+          "groups": [
+            {
+              "group_id": "wb2-reading-p3-cloze",
+              "question_range": [
+                23,
+                25
+              ],
+              "instruction_zh": "第23-25题：选择合适的选项完成短文。",
+              "instruction_vi": "Câu 23 đến 25: Chọn phương án thích hợp hoàn thành đoạn văn.",
+              "word_bank": [
+                {
+                  "key": "A",
+                  "word": "就给房东打了电话"
+                },
+                {
+                  "key": "B",
+                  "word": "觉得房子很不错"
+                },
+                {
+                  "key": "C",
+                  "word": "她决定在公司附近租个房子"
+                },
+                {
+                  "key": "D",
+                  "word": "但是很干净"
+                }
+              ],
+              "questions": [
+                {
+                  "number": 23,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "小张最近换了一个比较理想的工作。由于新公司离她现在住的地方比较远，她决定在公司附近租个房子。她在网上查找到一条出租信息，（   ）。房东说，小张要租的房子不太大，＿＿，房租不高，位置也比较好。接着，房东又建议小张过去看看。小张看了以后，＿＿，就租了下来。",
+                  "answer": "A",
+                  "source_lessons": [
+                    "B02"
+                  ],
+                  "explanation_vi": "Sau khi tra thấy thông tin cho thuê, hành động tiếp theo là 就给房东打了电话 (liền gọi điện cho chủ nhà). Đáp án A."
+                },
+                {
+                  "number": 24,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "小张最近换了一个比较理想的工作。由于新公司离她现在住的地方比较远，她决定在公司附近租个房子。她在网上查找到一条出租信息，＿＿。房东说，小张要租的房子不太大，（   ），房租不高，位置也比较好。接着，房东又建议小张过去看看。小张看了以后，＿＿，就租了下来。",
+                  "answer": "D",
+                  "source_lessons": [
+                    "B02"
+                  ],
+                  "explanation_vi": "Chủ nhà nói phòng không lớn, 但是很干净 (nhưng rất sạch), tiền thuê không cao, vị trí tốt. Đáp án D."
+                },
+                {
+                  "number": 25,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "小张最近换了一个比较理想的工作。由于新公司离她现在住的地方比较远，她决定在公司附近租个房子。她在网上查找到一条出租信息，＿＿。房东说，小张要租的房子不太大，＿＿，房租不高，位置也比较好。接着，房东又建议小张过去看看。小张看了以后，（   ），就租了下来。",
+                  "answer": "B",
+                  "source_lessons": [
+                    "B02"
+                  ],
+                  "explanation_vi": "Xem xong thấy 觉得房子很不错 (cảm thấy căn nhà rất ổn) nên thuê luôn. Đáp án B."
+                }
+              ],
+              "example": {
+                "answer": "C"
+              }
+            }
+          ]
         }
-       ],
-       "questions": [
-        {
-         "number": 23,
-         "type": "fill_in_blank_sentence",
-         "prompt": "小张最近换了一个比较理想的工作。由于新公司离她现在住的地方比较远，她决定在公司附近租个房子。她在网上查找到一条出租信息，（   ）。房东说，小张要租的房子不太大，＿＿，房租不高，位置也比较好。接着，房东又建议小张过去看看。小张看了以后，＿＿，就租了下来。",
-         "answer": "A",
-         "source_lessons": [
-          "B02"
-         ],
-         "explanation_vi": "Sau khi tra thấy thông tin cho thuê, hành động tiếp theo là 就给房东打了电话 (liền gọi điện cho chủ nhà). Đáp án A."
-        },
-        {
-         "number": 24,
-         "type": "fill_in_blank_sentence",
-         "prompt": "小张最近换了一个比较理想的工作。由于新公司离她现在住的地方比较远，她决定在公司附近租个房子。她在网上查找到一条出租信息，＿＿。房东说，小张要租的房子不太大，（   ），房租不高，位置也比较好。接着，房东又建议小张过去看看。小张看了以后，＿＿，就租了下来。",
-         "answer": "D",
-         "source_lessons": [
-          "B02"
-         ],
-         "explanation_vi": "Chủ nhà nói phòng không lớn, 但是很干净 (nhưng rất sạch), tiền thuê không cao, vị trí tốt. Đáp án D."
-        },
-        {
-         "number": 25,
-         "type": "fill_in_blank_sentence",
-         "prompt": "小张最近换了一个比较理想的工作。由于新公司离她现在住的地方比较远，她决定在公司附近租个房子。她在网上查找到一条出租信息，＿＿。房东说，小张要租的房子不太大，＿＿，房租不高，位置也比较好。接着，房东又建议小张过去看看。小张看了以后，（   ），就租了下来。",
-         "answer": "B",
-         "source_lessons": [
-          "B02"
-         ],
-         "explanation_vi": "Xem xong thấy 觉得房子很不错 (cảm thấy căn nhà rất ổn) nên thuê luôn. Đáp án B."
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  "writing": {
-   "id": "writing",
-   "title_zh": "三、写作",
-   "title_vi": "Phần III: Viết (3 câu · 12 phút)",
-   "question_range": [
-    26,
-    28
-   ],
-   "duration_minutes": 12,
-   "parts": [
-    {
-     "part_number": "1",
-     "title_zh": "第一部分",
-     "instruction_zh": "第26-27题：看图，用词造句。",
-     "instruction_vi": "Câu 26 đến 27: Nhìn tranh, đặt câu với từ cho sẵn.",
-     "questions": [
-      {
-       "number": 26,
-       "type": "picture_sentence",
-       "word": "收拾",
-       "pinyin": "shōushi",
-       "meaning_vi": "收拾 (dọn dẹp, thu xếp): dùng với tân ngữ 房间/客厅/东西, hay đi với bổ ngữ kết quả 收拾好 / 收拾干净.",
-       "image_path": "/images/hsk4-workbook-bai-02/q26_shoushi.png",
-       "source_lessons": [
-        "B02"
-       ],
-       "sample_answers": [
-        "她正在把客厅收拾得干干净净。",
-        "周末她喜欢在家收拾房间。"
-       ]
-      },
-      {
-       "number": 27,
-       "type": "picture_sentence",
-       "word": "厨房",
-       "pinyin": "chúfáng",
-       "meaning_vi": "厨房 (nhà bếp): dùng trong cấu trúc 在厨房里做饭 / 厨房很干净.",
-       "image_path": "/images/hsk4-workbook-bai-02/q27_chufang.png",
-       "source_lessons": [
-        "B02"
-       ],
-       "sample_answers": [
-        "他正在干净的厨房里开心地做饭。",
-        "这套新房子的厨房又大又亮。"
-       ]
-      }
-     ]
+      ]
     },
-    {
-     "part_number": "2",
-     "title_zh": "第二部分",
-     "instruction_zh": "第28题：请写一篇不少于60字的短文。",
-     "instruction_vi": "Câu 28: Viết một đoạn văn ngắn tối thiểu 60 chữ Hán.",
-     "questions": [
-      {
-       "number": 28,
-       "type": "short_essay",
-       "min_characters": 60,
-       "prompt_zh": "请结合下面的问题和词语，写一篇短文，谈谈你心目中理想的房子（或一次租房搬家的故事），不少于60字。\n1. 你想租（或住）什么样的房子？位置和周围环境怎么样？\n2. 房子里需要有什么房间或东西？（如客厅、厨房、空调等）\n3. 你觉得房租价格和环境哪个更重要？为什么？\n建议使用的词语：周围、不过、理想",
-       "prompt_vi": "Bài viết mẫu đạt >60 chữ, trả lời đủ 3 câu hỏi gợi ý, dùng trọn 3 từ gợi ý (周围, 不过, 理想) cùng các từ/ngữ pháp Bài 2 (由于……所以……, 亮, 客厅, 台, 厨房, 房租, 价格, 幸福感).",
-       "source_lessons": [
-        "B02"
-       ],
-       "outline_vi": [
-        "1. 你想租（或住）什么样的房子？位置和周围环境怎么样？",
-        "2. 房子里需要有什么房间或东西？（如客厅、厨房、空调等）",
-        "3. 你觉得房租价格和环境哪个更重要？为什么？"
-       ],
-       "sample_essay_title": "理想的房子",
-       "sample_essay": "对我来说，理想的房子不需要太大，不过一定要又亮又干净。我希望房子离学校或地铁站近一点儿，周围有公园和超市，生活很方便。客厅里有一台空调和沙发，还有一个小厨房，周末我可以自己做饭。由于我现在还是学生，所以房租价格也很重要，合适的房子才会让我有安全感。"
-      }
-     ]
+    "writing": {
+      "id": "writing",
+      "title_zh": "三、写作",
+      "title_vi": "Phần III: Viết (3 câu · 12 phút)",
+      "question_range": [
+        26,
+        28
+      ],
+      "duration_minutes": 12,
+      "parts": [
+        {
+          "part_number": "1",
+          "title_zh": "第一部分",
+          "instruction_zh": "第26-27题：看图，用词造句。",
+          "instruction_vi": "Câu 26 đến 27: Nhìn tranh, đặt câu với từ cho sẵn.",
+          "questions": [
+            {
+              "number": 26,
+              "type": "picture_sentence",
+              "word": "收拾",
+              "pinyin": "shōushi",
+              "meaning_vi": "收拾 (dọn dẹp, thu xếp): dùng với tân ngữ 房间/客厅/东西, hay đi với bổ ngữ kết quả 收拾好 / 收拾干净.",
+              "image_path": "/images/hsk4-workbook-bai-02/q26_shoushi.png",
+              "source_lessons": [
+                "B02"
+              ],
+              "sample_answers": [
+                "她正在把客厅收拾得干干净净。",
+                "周末她喜欢在家收拾房间。"
+              ]
+            },
+            {
+              "number": 27,
+              "type": "picture_sentence",
+              "word": "厨房",
+              "pinyin": "chúfáng",
+              "meaning_vi": "厨房 (nhà bếp): dùng trong cấu trúc 在厨房里做饭 / 厨房很干净.",
+              "image_path": "/images/hsk4-workbook-bai-02/q27_chufang.png",
+              "source_lessons": [
+                "B02"
+              ],
+              "sample_answers": [
+                "他正在干净的厨房里开心地做饭。",
+                "这套新房子的厨房又大又亮。"
+              ]
+            }
+          ]
+        },
+        {
+          "part_number": "2",
+          "title_zh": "第二部分",
+          "instruction_zh": "第28题：请写一篇不少于60字的短文。",
+          "instruction_vi": "Câu 28: Viết một đoạn văn ngắn tối thiểu 60 chữ Hán.",
+          "questions": [
+            {
+              "number": 28,
+              "type": "short_essay",
+              "min_characters": 60,
+              "prompt_zh": "请结合下面的问题和词语，写一篇短文，谈谈你心目中理想的房子（或一次租房搬家的故事），不少于60字。\n1. 你想租（或住）什么样的房子？位置和周围环境怎么样？\n2. 房子里需要有什么房间或东西？（如客厅、厨房、空调等）\n3. 你觉得房租价格和环境哪个更重要？为什么？\n建议使用的词语：周围、不过、理想",
+              "prompt_vi": "Bài viết mẫu đạt >60 chữ, trả lời đủ 3 câu hỏi gợi ý, dùng trọn 3 từ gợi ý (周围, 不过, 理想) cùng các từ/ngữ pháp Bài 2 (由于……所以……, 亮, 客厅, 台, 厨房, 房租, 价格, 幸福感).",
+              "source_lessons": [
+                "B02"
+              ],
+              "outline_vi": [
+                "1. 你想租（或住）什么样的房子？位置和周围环境怎么样？",
+                "2. 房子里需要有什么房间或东西？（如客厅、厨房、空调等）",
+                "3. 你觉得房租价格和环境哪个更重要？为什么？"
+              ],
+              "sample_essay_title": "理想的房子",
+              "sample_essay": "对我来说，理想的房子不需要太大，不过一定要又亮又干净。我希望房子离学校或地铁站近一点儿，周围有公园和超市，生活很方便。客厅里有一台空调和沙发，还有一个小厨房，周末我可以自己做饭。由于我现在还是学生，所以房租价格也很重要，合适的房子才会让我有安全感。"
+            }
+          ]
+        }
+      ]
     }
-   ]
   }
- }
 }

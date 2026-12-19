@@ -494,7 +494,7 @@
         rootEl.hidden = false;
         rootEl.innerHTML = '<div class="ibt-loading">正在加载试卷…</div>';
       }
-      fetch(found.file + '?v=20261219wb10')
+      fetch(found.file + '?v=20261219wb12')
         .then(function (r) {
           if (!r.ok) throw new Error('HTTP ' + r.status);
           return r.json();
@@ -515,7 +515,7 @@
 
   function ensureManifest(cb) {
     if (manifest) { cb(manifest); return; }
-    fetch(MANIFEST_URL + '?v=20261219wb10')
+    fetch(MANIFEST_URL + '?v=20261219wb12')
       .then(function (r) { return r.json(); })
       .then(function (j) { manifest = j; cb(manifest); })
       .catch(function () { cb(null); });
@@ -1211,12 +1211,18 @@
         // Part 1: Word bank groups (1–5 sentence, 6–10 dialogue)
         (part.groups || []).forEach(function (g) {
           var usedKeys = {};
+          var usedByQ = {};
           (g.questions || []).forEach(function (q) {
-            if (state.answers[q.number]) usedKeys[state.answers[q.number]] = true;
+            if (state.answers[q.number]) {
+              usedKeys[state.answers[q.number]] = true;
+              if (!usedByQ[state.answers[q.number]]) usedByQ[state.answers[q.number]] = q.number;
+            }
           });
           var wordMap = {};
           (g.word_bank || []).forEach(function (w) { wordMap[w.key] = w; });
           var isImgBank = (g.word_bank || []).some(function (w) { return w.image_path; });
+          var isClozePassage = !isImgBank && (g.questions || []).some(function (q) { return q.prompt && q.prompt.indexOf('＿＿') >= 0; });
+          var groupQNums = (g.questions || []).map(function (q) { return q.number; });
           var exKey = exampleKeyOf(g.example, g.questions || [], (g.word_bank || []).map(function (w) { return w.key; }));
           if (exKey) (g.questions || []).forEach(function (q) { if (state.answers[q.number] === exKey) delete state.answers[q.number]; });
 
@@ -1224,9 +1230,13 @@
             if (!shouldShowReviewItem(q.number, q.answer)) return '';
             visibleCount++;
             var picked = state.answers[q.number] || '';
-            var fillTag = picked
-              ? '<span class="ibt-blank-filled' + (isReview ? (picked === q.answer ? ' is-ok' : ' is-bad') : '') + '">（ ' + esc(picked) + (wordMap[picked] ? ' · ' + esc(wordMap[picked].word) : '') + ' ）</span>'
-              : '<span class="ibt-blank-slot">（　　）</span>';
+            var fillTag = isClozePassage
+              ? (picked
+                ? '<span class="ibt-cloze-cur is-filled' + (isReview ? (picked === q.answer ? ' is-ok' : ' is-bad') : '') + '">' + q.number + ' · ' + esc(picked) + '</span>'
+                : '<span class="ibt-cloze-cur">第' + q.number + '题</span>')
+              : (picked
+                ? '<span class="ibt-blank-filled' + (isReview ? (picked === q.answer ? ' is-ok' : ' is-bad') : '') + '">（ ' + esc(picked) + (wordMap[picked] ? ' · ' + esc(wordMap[picked].word) : '') + ' ）</span>'
+                : '<span class="ibt-blank-slot">（　　）</span>');
 
             var stemHtml = '';
             if (q.dialogue && q.dialogue.length) {
@@ -1234,6 +1244,21 @@
                 var txt = esc(ln.text).replace(/（\s+）/g, fillTag);
                 return '<div class="ibt-dlg-line"><span class="ibt-dlg-spk">' + esc(ln.speaker) + '：</span><span>' + txt + '</span></div>';
               }).join('') + '</div>';
+            } else if (isClozePassage) {
+              var pHtml = rubyZh(q.prompt, q.prompt_py);
+              if (exKey && wordMap[exKey] && wordMap[exKey].word) {
+                var exEsc = esc(wordMap[exKey].word);
+                pHtml = pHtml.replace(exEsc, '<span class="ibt-cloze-ex"><span class="ibt-cloze-ex-tag">例如 ' + esc(exKey) + '</span>' + exEsc + '</span>');
+              }
+              var blankIdx = 0;
+              pHtml = pHtml.replace(/(（\s+）|＿＿)/g, function (tok) {
+                var slotNum = groupQNums[blankIdx++];
+                if (tok.charAt(0) === '（') return fillTag;
+                if (!slotNum) return '<span class="ibt-cloze-other">＿＿</span>';
+                var oPicked = state.answers[slotNum] || '';
+                return '<button type="button" class="ibt-cloze-other' + (oPicked ? ' is-filled' : '') + '" data-ibt-jump="' + slotNum + '" data-ibt-jump-sec="reading">' + slotNum + (oPicked ? (' · ' + esc(oPicked)) : '') + '</button>';
+              });
+              stemHtml = '<p class="ibt-q-zh ibt-cloze-passage">' + pHtml + '</p>';
             } else {
               stemHtml = '<p class="ibt-q-zh' + (isImgBank ? ' is-pic-stem' : '') + '">' + rubyZh(q.prompt, q.prompt_py).replace(/（\s+）/g, fillTag) + '</p>';
             }
@@ -1287,6 +1312,7 @@
             return '<div class="ibt-wb-chip' + (isUsed ? ' is-used' : '') + (w.key === exKey ? ' is-example' : '') + '">' +
               '<span class="ibt-wb-key">' + esc(w.key) + '</span>' +
               '<span class="ibt-wb-word">' + rubyZh(w.word, w.pinyin, state.showWordBankPy) + '</span>' +
+              (w.key === exKey ? '<span class="ibt-ex-tag">例如</span>' : (isClozePassage && isUsed && usedByQ[w.key] ? '<span class="ibt-wb-used-tag">第' + usedByQ[w.key] + '题</span>' : '')) +
             '</div>';
           }).join('');
 
@@ -1312,7 +1338,7 @@
                 '<strong>' + rubyZh(g.instruction_zh, g.instruction_py) + '</strong>' +
                 (isReview ? '<button type="button" class="ibt-mini-toggle" data-ibt-wb-py>' + (state.showWordBankPy ? 'Ẩn Pinyin gợi ý' : 'Hiện Pinyin gợi ý') + '</button>' : '') +
               '</div>' +
-              '<div class="ibt-wb-grid">' + wbItems + '</div>' +
+              '<div class="ibt-wb-grid' + (isClozePassage && (g.word_bank || []).length === 4 ? ' is-cloze-4' : '') + '">' + wbItems + '</div>' +
               exHtml +
             '</div>' +
             '<div class="ibt-qlist">' + qsHtml + '</div>' +
