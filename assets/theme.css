@@ -11,7 +11,7 @@
   --font-ui:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',sans-serif;
   --font-han:'Noto Serif SC','Noto Sans SC',serif;
   --font-han-sans:'Noto Sans SC','PingFang SC','Microsoft YaHei',system-ui,sans-serif;
-  --font-hand:'STXingkai','华文行楷','HYXiXingKaiW','汉仪细行楷W','汉仪细行楷简','FZXingKai-S04S','方正行楷简体','Ma Shan Zheng','Kaiti SC','KaiTi',var(--font-han-sans);
+  --font-hand:'FZYingBiXingShu-S15S','方正硬笔行书简体','HYi2gf','汉仪硬笔行书','HYXiXingKaiW','汉仪细行楷W','STXingkai','华文行楷','Ma Shan Zheng','Kaiti SC','KaiTi',var(--font-han-sans);
   --font-kai:'Kaiti SC','KaiTi','STKaiti','Kai-Shi','TW-Kai',var(--font-han);
   --font-display:'Playfair Display','Noto Serif SC',serif;
   color-scheme:light;}
