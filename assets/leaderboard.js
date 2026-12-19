@@ -1099,7 +1099,6 @@
         return '<li class="lb-row lb-top' + p.rank + (mine ? ' is-me' : '') + '">' +
           badge +
           '<span class="lb-name">' + esc(p.name) + titleTag + (mine ? ' <span class="lb-you">Bạn</span>' : '') + '</span>' +
-          (p.streak ? '<span class="lb-streak" title="Chuỗi ngày học">Chuỗi ' + p.streak + ' ngày</span>' : '') +
           '<span class="lb-points">' + p.points + ' <small>điểm</small></span></li>';
       }).join('');
     }
