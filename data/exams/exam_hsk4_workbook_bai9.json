@@ -448,7 +448,7 @@
                   "options": [
                     {
                       "key": "A",
-                      "text": "经常笑话朋友的缺点"
+                      "text": "经常拿朋友的缺点开玩笑逗大家开心"
                     },
                     {
                       "key": "B",
@@ -460,7 +460,7 @@
                     },
                     {
                       "key": "D",
-                      "text": "从来不在别人面前说笑话"
+                      "text": "从来不在别人面前讲笑话或者开玩笑"
                     }
                   ],
                   "answer": "C",
@@ -613,91 +613,65 @@
         {
           "part_number": "3",
           "title_zh": "第三部分",
-          "instruction_zh": "第23-25题：请把给出的句子放到文章中合适的位置。",
-          "instruction_vi": "Câu 23 đến 25: Chọn vị trí A, B hoặc C phù hợp cho câu cho sẵn.",
+          "instruction_zh": "第23-25题：选择合适的选项完成短文。",
+          "instruction_vi": "Câu 23 đến 25: Chọn phương án thích hợp hoàn thành đoạn văn (bài tập cuối bài trong giáo trình).",
           "groups": [
             {
-              "group_id": "wb9-reading-p3",
+              "group_id": "wb9-reading-p3-cloze",
               "question_range": [
                 23,
                 25
               ],
-              "instruction_zh": "第23-25题：请选出正确答案。",
+              "instruction_zh": "第23-25题：选择合适的选项完成短文。",
+              "instruction_vi": "Câu 23 đến 25: Chọn phương án thích hợp hoàn thành đoạn văn.",
+              "word_bank": [
+                {
+                  "key": "A",
+                  "word": "于是她们相互加了微信"
+                },
+                {
+                  "key": "B",
+                  "word": "后来去了不同城市上大学"
+                },
+                {
+                  "key": "C",
+                  "word": "尽管这么多年过去了"
+                },
+                {
+                  "key": "D",
+                  "word": "她看了好一会儿"
+                }
+              ],
               "questions": [
                 {
                   "number": 23,
-                  "type": "single_passage_mcq",
-                  "passage": "今天是爸爸妈妈结婚二十五周年的纪念日，我和弟弟偷偷为他们准备了一场小惊喜。  。晚上爸爸妈妈下班推开门，看到满屋子的鲜花和桌上摆好的巧克力蛋糕，一下子愣住了。  。爸爸笑着举起杯子说，二十五年来尽管日子有甜也有苦，但因为两人一直相互理解、相互支持，才走得这么幸福。  。那一刻，我深深感受到，有爱和温暖的家就是人生最美好的地方。",
-                  "question": "下面这句话应该放在哪个位置？\n妈妈感动得眼眶都红了，说这是她收过最浪漫的礼物。",
-                  "options": [
-                    {
-                      "key": "A",
-                      "text": "A 处"
-                    },
-                    {
-                      "key": "B",
-                      "text": "B 处"
-                    },
-                    {
-                      "key": "C",
-                      "text": "C 处"
-                    }
-                  ],
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "去年，我刷短视频（shìpín, video clip）时看到有个人发了很多老照片，照片里有个女孩儿特别像我妈妈。我给妈妈看了这个视频，她看了好一会儿，说那就是她。原来那些照片是她和她以前的好朋友小江一起拍的。她们从小一起长大，（   ），从此就慢慢失去了联系。\n我跟发视频的人联系了一下，对方马上向我要了妈妈的微信号，＿＿。从此，她们常在网上聊天儿，好像回到了年轻时。妈妈说，＿＿，但是她们还能联系上，而且美好的友情还在，她觉得很幸运。",
                   "answer": "B",
                   "source_lessons": [
                     "B09"
                   ],
-                  "explanation_vi": "Vị trí B nối tiếp ngay sau khi bố mẹ mở cửa bất ngờ nhìn thấy hoa và bánh sô-cô-la ('一下子愣住了'), trước lời phát biểu của bố → B."
+                  "explanation_vi": "Họ lớn lên cùng nhau, 后来去了不同城市上大学 hòulái qù le bùtóng chéngshì shàng dàxué (sau này đi các thành phố khác nhau học đại học), từ đó dần mất liên lạc. Đáp án B."
                 },
                 {
                   "number": 24,
-                  "type": "single_passage_mcq",
-                  "passage": "今天是爸爸妈妈结婚二十五周年的纪念日，我和弟弟偷偷为他们准备了一场小惊喜。  。晚上爸爸妈妈下班推开门，看到满屋子的鲜花和桌上摆好的巧克力蛋糕，一下子愣住了。  。爸爸笑着举起杯子说，二十五年来尽管日子有甜也有苦，但因为两人一直相互理解、相互支持，才走得这么幸福。  。那一刻，我深深感受到，有爱和温暖的家就是人生最美好的地方。",
-                  "question": "下面这句话应该放在哪个位置？\n接着我们一家人一起切蛋糕、拍合影，祝爸爸妈妈今后永远健康快乐。",
-                  "options": [
-                    {
-                      "key": "A",
-                      "text": "A 处"
-                    },
-                    {
-                      "key": "B",
-                      "text": "B 处"
-                    },
-                    {
-                      "key": "C",
-                      "text": "C 处"
-                    }
-                  ],
-                  "answer": "C",
-                  "source_lessons": [
-                    "B09"
-                  ],
-                  "explanation_vi": "Vị trí C nối tiếp sau khi bố nâng ly phát biểu, dẫn đến cảm nhận sâu sắc ở câu kết ('那一刻，我深深感受到…') → C."
-                },
-                {
-                  "number": 25,
-                  "type": "single_passage_mcq",
-                  "passage": "今天是爸爸妈妈结婚二十五周年的纪念日，我和弟弟偷偷为他们准备了一场小惊喜。  。晚上爸爸妈妈下班推开门，看到满屋子的鲜花和桌上摆好的巧克力蛋糕，一下子愣住了。  。爸爸笑着举起杯子说，二十五年来尽管日子有甜也有苦，但因为两人一直相互理解、相互支持，才走得这么幸福。  。那一刻，我深深感受到，有爱和温暖的家就是人生最美好的地方。",
-                  "question": "下面这句话应该放在哪个位置？\n下午我们专门去花店买了花，还订了妈妈最爱吃的巧克力蛋糕，早早把客厅布置好了。",
-                  "options": [
-                    {
-                      "key": "A",
-                      "text": "A 处"
-                    },
-                    {
-                      "key": "B",
-                      "text": "B 处"
-                    },
-                    {
-                      "key": "C",
-                      "text": "C 处"
-                    }
-                  ],
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "去年，我刷短视频（shìpín, video clip）时看到有个人发了很多老照片，照片里有个女孩儿特别像我妈妈。我给妈妈看了这个视频，她看了好一会儿，说那就是她。原来那些照片是她和她以前的好朋友小江一起拍的。她们从小一起长大，＿＿，从此就慢慢失去了联系。\n我跟发视频的人联系了一下，对方马上向我要了妈妈的微信号，（   ）。从此，她们常在网上聊天儿，好像回到了年轻时。妈妈说，＿＿，但是她们还能联系上，而且美好的友情还在，她觉得很幸运。",
                   "answer": "A",
                   "source_lessons": [
                     "B09"
                   ],
-                  "explanation_vi": "Vị trí A mô tả cụ thể quá trình chuẩn bị bất ngờ buổi chiều trước khi bố mẹ tan làm về nhà buổi tối → A."
+                  "explanation_vi": "Đối phương xin số WeChat của mẹ, 于是她们相互加了微信 yúshì tāmen xiānghù jiā le Wēixìn (thế là họ kết bạn WeChat với nhau). Đáp án A."
+                },
+                {
+                  "number": 25,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "去年，我刷短视频（shìpín, video clip）时看到有个人发了很多老照片，照片里有个女孩儿特别像我妈妈。我给妈妈看了这个视频，她看了好一会儿，说那就是她。原来那些照片是她和她以前的好朋友小江一起拍的。她们从小一起长大，＿＿，从此就慢慢失去了联系。\n我跟发视频的人联系了一下，对方马上向我要了妈妈的微信号，＿＿。从此，她们常在网上聊天儿，好像回到了年轻时。妈妈说，（   ），但是她们还能联系上，而且美好的友情还在，她觉得很幸运。",
+                  "answer": "C",
+                  "source_lessons": [
+                    "B09"
+                  ],
+                  "explanation_vi": "Mẹ nói 尽管这么多年过去了 jǐnguǎn zhème duō nián guòqù le (dù nhiều năm đã trôi qua như vậy), nhưng họ vẫn liên lạc được và tình bạn đẹp vẫn còn. Đáp án C."
                 }
               ]
             }

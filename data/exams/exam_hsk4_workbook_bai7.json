@@ -555,7 +555,7 @@
                       "options": [
                         {
                           "key": "A",
-                          "text": "她没有听杨经理的话去写笔记"
+                          "text": "她没有听杨经理的话把经验写成笔记"
                         },
                         {
                           "key": "B",
@@ -567,7 +567,7 @@
                         },
                         {
                           "key": "D",
-                          "text": "她准备的采访问题太长、太难懂了"
+                          "text": "她准备的采访问题又长又难，客户听不懂"
                         }
                       ],
                       "answer": "B",
@@ -613,91 +613,65 @@
         {
           "part_number": "3",
           "title_zh": "第三部分",
-          "instruction_zh": "第23-25题：请把给出的句子放到文章中合适的位置。",
-          "instruction_vi": "Câu 23 đến 25: Chọn vị trí A, B hoặc C phù hợp cho câu cho sẵn.",
+          "instruction_zh": "第23-25题：选择合适的选项完成短文。",
+          "instruction_vi": "Câu 23 đến 25: Chọn phương án thích hợp hoàn thành đoạn văn (bài tập cuối bài trong giáo trình).",
           "groups": [
             {
-              "group_id": "wb7-reading-p3",
+              "group_id": "wb7-reading-p3-cloze",
               "question_range": [
                 23,
                 25
               ],
-              "instruction_zh": "第23-25题：请选出正确答案。",
+              "instruction_zh": "第23-25题：选择合适的选项完成短文。",
+              "instruction_vi": "Câu 23 đến 25: Chọn phương án thích hợp hoàn thành đoạn văn.",
+              "word_bank": [
+                {
+                  "key": "A",
+                  "word": "按时完成了任务"
+                },
+                {
+                  "key": "B",
+                  "word": "也积累了不少经验"
+                },
+                {
+                  "key": "C",
+                  "word": "去几家公司做市场调查了"
+                },
+                {
+                  "key": "D",
+                  "word": "了解他们对新产品的看法"
+                }
+              ],
               "questions": [
                 {
                   "number": 23,
-                  "type": "single_passage_mcq",
-                  "passage": "上个月，我们几个同事接到了一个新任务：在两周内完成一份关于年轻人喝茶习惯的市场调查。  。为了按时完成，组长先带着大家定好了清楚的计划，把每个人的工作分得很明白。  。我们一共采访了一百多位不同工作的年轻人，记下了他们对茶饮料的看法和建议。  。通过这次合作，我不仅学会了怎么做调查，还明白了团队管理有多重要。",
-                  "question": "下面这句话应该放在哪个位置？\n接下来，大家按照计划分头行动，有的去网上查信息，有的去商店和学校门口做采访。",
-                  "options": [
-                    {
-                      "key": "A",
-                      "text": "A 处"
-                    },
-                    {
-                      "key": "B",
-                      "text": "B 处"
-                    },
-                    {
-                      "key": "C",
-                      "text": "C 处"
-                    }
-                  ],
-                  "answer": "B",
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "上周，小张接到经理的任务，去几家公司做市场调查了。她和一些客户交流了一下，（   ）。有的客户觉得价格有点儿高，有的客户更关心产品好用不好用。\n昨天，小张按照客户的年龄和性别，写好了调查结果，并交给了经理，＿＿。通过这次调查，她对客户的想法有了更多了解，＿＿。",
+                  "answer": "D",
                   "source_lessons": [
                     "B07"
                   ],
-                  "explanation_vi": "Vị trí B nối tiếp ngay sau khi nhóm trưởng lập kế hoạch và phân công rõ ràng ('接下来，大家按照计划分头行动…') → B."
+                  "explanation_vi": "Tiểu Trương trao đổi với khách hàng để 了解他们对新产品的看法 liǎojiě tāmen duì xīn chǎnpǐn de kànfǎ (tìm hiểu quan điểm của họ về sản phẩm mới). Đáp án D."
                 },
                 {
                   "number": 24,
-                  "type": "single_passage_mcq",
-                  "passage": "上个月，我们几个同事接到了一个新任务：在两周内完成一份关于年轻人喝茶习惯的市场调查。  。为了按时完成，组长先带着大家定好了清楚的计划，把每个人的工作分得很明白。  。我们一共采访了一百多位不同工作的年轻人，记下了他们对茶饮料的看法和建议。  。通过这次合作，我不仅学会了怎么做调查，还明白了团队管理有多重要。",
-                  "question": "下面这句话应该放在哪个位置？\n刚开始，我们都觉得时间很紧，担心这么短的时间里完不成。",
-                  "options": [
-                    {
-                      "key": "A",
-                      "text": "A 处"
-                    },
-                    {
-                      "key": "B",
-                      "text": "B 处"
-                    },
-                    {
-                      "key": "C",
-                      "text": "C 处"
-                    }
-                  ],
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "上周，小张接到经理的任务，去几家公司做市场调查了。她和一些客户交流了一下，＿＿。有的客户觉得价格有点儿高，有的客户更关心产品好用不好用。\n昨天，小张按照客户的年龄和性别，写好了调查结果，并交给了经理，（   ）。通过这次调查，她对客户的想法有了更多了解，＿＿。",
                   "answer": "A",
                   "source_lessons": [
                     "B07"
                   ],
-                  "explanation_vi": "Vị trí A nêu cảm giác ban đầu khi mới nhận nhiệm vụ 2 tuần ('刚开始，我们都觉得时间很紧…'), làm tiền đề cho câu sau ('为了按时完成…') → A."
+                  "explanation_vi": "Viết xong kết quả khảo sát, giao cho giám đốc, 按时完成了任务 ànshí wánchéng le rènwu (hoàn thành nhiệm vụ đúng hạn). Đáp án A."
                 },
                 {
                   "number": 25,
-                  "type": "single_passage_mcq",
-                  "passage": "上个月，我们几个同事接到了一个新任务：在两周内完成一份关于年轻人喝茶习惯的市场调查。  。为了按时完成，组长先带着大家定好了清楚的计划，把每个人的工作分得很明白。  。我们一共采访了一百多位不同工作的年轻人，记下了他们对茶饮料的看法和建议。  。通过这次合作，我不仅学会了怎么做调查，还明白了团队管理有多重要。",
-                  "question": "下面这句话应该放在哪个位置？\n最后，我们把这些信息细心写出来，做成了一份内容清楚的调查报告，按时交给了经理。",
-                  "options": [
-                    {
-                      "key": "A",
-                      "text": "A 处"
-                    },
-                    {
-                      "key": "B",
-                      "text": "B 处"
-                    },
-                    {
-                      "key": "C",
-                      "text": "C 处"
-                    }
-                  ],
-                  "answer": "C",
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "上周，小张接到经理的任务，去几家公司做市场调查了。她和一些客户交流了一下，＿＿。有的客户觉得价格有点儿高，有的客户更关心产品好用不好用。\n昨天，小张按照客户的年龄和性别，写好了调查结果，并交给了经理，＿＿。通过这次调查，她对客户的想法有了更多了解，（   ）。",
+                  "answer": "B",
                   "source_lessons": [
                     "B07"
                   ],
-                  "explanation_vi": "Vị trí C kết thúc quá trình khảo sát ('最后，我们把这些信息细心写出来…') trước câu tổng kết bài học → C."
+                  "explanation_vi": "Qua lần khảo sát, cô ấy hiểu khách hàng hơn, 也积累了不少经验 yě jīlěi le bùshǎo jīngyàn (cũng tích lũy được không ít kinh nghiệm). Đáp án B."
                 }
               ]
             }

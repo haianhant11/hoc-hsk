@@ -583,7 +583,7 @@
                       "options": [
                         {
                           "key": "A",
-                          "text": "因为北京每个景点都在市区里"
+                          "text": "因为北京的景点全都集中在市区里面"
                         },
                         {
                           "key": "B",
@@ -591,11 +591,11 @@
                         },
                         {
                           "key": "C",
-                          "text": "因为北京的郊区比市区人多热闹"
+                          "text": "因为北京郊区的人比市区还要多、更热闹"
                         },
                         {
                           "key": "D",
-                          "text": "因为去北京游玩一直不用做计划"
+                          "text": "因为去北京游玩从来不用提前做任何计划"
                         }
                       ],
                       "answer": "B",
@@ -613,91 +613,65 @@
         {
           "part_number": "3",
           "title_zh": "第三部分",
-          "instruction_zh": "第23-25题：请把给出的句子放到文章中合适的位置。",
-          "instruction_vi": "Câu 23 đến 25: Chọn vị trí A, B hoặc C phù hợp cho câu cho sẵn.",
+          "instruction_zh": "第23-25题：选择合适的选项完成短文。",
+          "instruction_vi": "Câu 23 đến 25: Chọn phương án thích hợp hoàn thành đoạn văn (bài tập cuối bài trong giáo trình).",
           "groups": [
             {
-              "group_id": "wb8-reading-p3",
+              "group_id": "wb8-reading-p3-cloze",
               "question_range": [
                 23,
                 25
               ],
-              "instruction_zh": "第23-25题：请选出正确答案。",
+              "instruction_zh": "第23-25题：选择合适的选项完成短文。",
+              "instruction_vi": "Câu 23 đến 25: Chọn phương án thích hợp hoàn thành đoạn văn.",
+              "word_bank": [
+                {
+                  "key": "A",
+                  "word": "累了就休息"
+                },
+                {
+                  "key": "B",
+                  "word": "这样效率才能更高"
+                },
+                {
+                  "key": "C",
+                  "word": "还经常感冒"
+                },
+                {
+                  "key": "D",
+                  "word": "中午也不按时吃饭"
+                }
+              ],
               "questions": [
                 {
                   "number": 23,
-                  "type": "single_passage_mcq",
-                  "passage": "这个月我们几个同事一直忙着做一个新项目，每天工作都很紧张，大家已经连续加了两周班了。  。经理笑着说，既然大家这么辛苦，这周六就暂停一下工作，全组一起去郊区游玩放松。  。周六早上，我们乘坐公交车离开市区，一个多小时后，有山有水的美丽景色就就在眼前。  。星期一回来上班时，每个人都精神满满，工作效率一下子提高了不少。",
-                  "question": "下面这句话应该放在哪个位置？\n大家在大自然里爬山、拍照、吃农家菜，聊得十分开心，把工作的压力全都忘了。",
-                  "options": [
-                    {
-                      "key": "A",
-                      "text": "A 处"
-                    },
-                    {
-                      "key": "B",
-                      "text": "B 处"
-                    },
-                    {
-                      "key": "C",
-                      "text": "C 处"
-                    }
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "工作或学习时间长了就要休息一会儿，这样效率才能更高。我以前在学校读书时，很长一段时间里，除了上课，就是在图书馆学习，（   ）。结果是不仅学习效果不好，＿＿。后来，我开始注意锻炼身体，＿＿，学习效率也提高了。",
+                  "answer": "D",
+                  "source_lessons": [
+                    "B08"
                   ],
+                  "explanation_vi": "Trước đây ngoài lên lớp là học ở thư viện, 中午也不按时吃饭 zhōngwǔ yě bù ànshí chīfàn (buổi trưa cũng không ăn cơm đúng giờ), dẫn tới kết quả xấu ở câu sau. Đáp án D."
+                },
+                {
+                  "number": 24,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "工作或学习时间长了就要休息一会儿，这样效率才能更高。我以前在学校读书时，很长一段时间里，除了上课，就是在图书馆学习，＿＿。结果是不仅学习效果不好，（   ）。后来，我开始注意锻炼身体，＿＿，学习效率也提高了。",
                   "answer": "C",
                   "source_lessons": [
                     "B08"
                   ],
-                  "explanation_vi": "Vị trí C miêu tả các hoạt động vui chơi thư giãn sau khi cảnh núi non xuất hiện trước mắt ('美丽景色就就在眼前'), dẫn sang kết quả thứ Hai đi làm đầy năng lượng → C."
+                  "explanation_vi": "Kết quả là không những hiệu quả học tập không tốt, 还经常感冒 hái jīngcháng gǎnmào (mà còn thường bị cảm). Cấu trúc 不仅……还…… bùjǐn... hái... (không những... mà còn...). Đáp án C."
                 },
                 {
-                  "number": 24,
-                  "type": "single_passage_mcq",
-                  "passage": "这个月我们几个同事一直忙着做一个新项目，每天工作都很紧张，大家已经连续加了两周班了。  。经理笑着说，既然大家这么辛苦，这周六就暂停一下工作，全组一起去郊区游玩放松。  。周六早上，我们乘坐公交车离开市区，一个多小时后，有山有水的美丽景色就就在眼前。  。星期一回来上班时，每个人都精神满满，工作效率一下子提高了不少。",
-                  "question": "下面这句话应该放在哪个位置？\n昨天项目终于顺利完成了，可每个人都累得不想说话。",
-                  "options": [
-                    {
-                      "key": "A",
-                      "text": "A 处"
-                    },
-                    {
-                      "key": "B",
-                      "text": "B 处"
-                    },
-                    {
-                      "key": "C",
-                      "text": "C 处"
-                    }
-                  ],
+                  "number": 25,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "工作或学习时间长了就要休息一会儿，这样效率才能更高。我以前在学校读书时，很长一段时间里，除了上课，就是在图书馆学习，＿＿。结果是不仅学习效果不好，＿＿。后来，我开始注意锻炼身体，（   ），学习效率也提高了。",
                   "answer": "A",
                   "source_lessons": [
                     "B08"
                   ],
-                  "explanation_vi": "Vị trí A nối tiếp sau việc tăng ca 2 tuần ('连续加了两周班了'), giải thích vì sao quản lý nói '既然大家这么辛苦，这周六就暂停一下工作' → A."
-                },
-                {
-                  "number": 25,
-                  "type": "single_passage_mcq",
-                  "passage": "这个月我们几个同事一直忙着做一个新项目，每天工作都很紧张，大家已经连续加了两周班了。  。经理笑着说，既然大家这么辛苦，这周六就暂停一下工作，全组一起去郊区游玩放松。  。周六早上，我们乘坐公交车离开市区，一个多小时后，有山有水的美丽景色就就在眼前。  。星期一回来上班时，每个人都精神满满，工作效率一下子提高了不少。",
-                  "question": "下面这句话应该放在哪个位置？\n听到经理的话，大家高兴极了，马上开始计划周六要带帽子、水和吃的。",
-                  "options": [
-                    {
-                      "key": "A",
-                      "text": "A 处"
-                    },
-                    {
-                      "key": "B",
-                      "text": "B 处"
-                    },
-                    {
-                      "key": "C",
-                      "text": "C 处"
-                    }
-                  ],
-                  "answer": "B",
-                  "source_lessons": [
-                    "B08"
-                  ],
-                  "explanation_vi": "Vị trí B thể hiện phản ứng vui mừng ngay sau lời thông báo của quản lý và bước chuẩn bị cho sáng thứ Bảy → B."
+                  "explanation_vi": "Sau đó chú ý tập thể dục, 累了就休息 lèi le jiù xiūxi (mệt rồi thì nghỉ ngơi), hiệu suất học tập cũng nâng cao. Đáp án A."
                 }
               ]
             }

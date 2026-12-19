@@ -587,15 +587,15 @@
                         },
                         {
                           "key": "B",
-                          "text": "自己在家喝热水，不用去医院检查"
+                          "text": "自己在家多喝热水休息，不用去医院检查了"
                         },
                         {
                           "key": "C",
-                          "text": "去国际部看病，因为那里收费低得多"
+                          "text": "去国际部看病，因为那里的收费低得多"
                         },
                         {
                           "key": "D",
-                          "text": "先学好医学中文，再去医院挂号"
+                          "text": "先学好医学方面的中文，再去医院挂号"
                         }
                       ],
                       "answer": "A",
@@ -613,91 +613,65 @@
         {
           "part_number": "3",
           "title_zh": "第三部分",
-          "instruction_zh": "第23-25题：请把给出的句子放到文章中合适的位置。",
-          "instruction_vi": "Câu 23 đến 25: Chọn vị trí A, B hoặc C phù hợp cho câu cho sẵn.",
+          "instruction_zh": "第23-25题：选择合适的选项完成短文。",
+          "instruction_vi": "Câu 23 đến 25: Chọn phương án thích hợp hoàn thành đoạn văn (bài tập cuối bài trong giáo trình).",
           "groups": [
             {
-              "group_id": "wb6-reading-p3",
+              "group_id": "wb6-reading-p3-cloze",
               "question_range": [
                 23,
                 25
               ],
-              "instruction_zh": "第23-25题：请选出正确答案。",
+              "instruction_zh": "第23-25题：选择合适的选项完成短文。",
+              "instruction_vi": "Câu 23 đến 25: Chọn phương án thích hợp hoàn thành đoạn văn.",
+              "word_bank": [
+                {
+                  "key": "A",
+                  "word": "按时吃药"
+                },
+                {
+                  "key": "B",
+                  "word": "帮你翻译"
+                },
+                {
+                  "key": "C",
+                  "word": "如果感觉身体不舒服"
+                },
+                {
+                  "key": "D",
+                  "word": "检查结果出来以后"
+                }
+              ],
               "questions": [
                 {
                   "number": 23,
-                  "type": "single_passage_mcq",
-                  "passage": "前天晚上睡前我忘了关空调，半夜有点儿冷，结果昨天早上醒来就发烧了。  。我赶快让室友陪我去医院看病，护士先帮我量了体温，已经有三十八度八了。  。医生检查完以后，给我开了退烧药和治咳嗽的药，让我回家按时吃药、多喝热水。  。今天早上醒来时，我的体温已经降下来了，感觉舒服多了！",
-                  "question": "下面这句话应该放在哪个位置？\n接着我们去大厅排队挂号，等了大概十五分钟就见到医生了。",
-                  "options": [
-                    {
-                      "key": "A",
-                      "text": "A 处"
-                    },
-                    {
-                      "key": "B",
-                      "text": "B 处"
-                    },
-                    {
-                      "key": "C",
-                      "text": "C 处"
-                    }
-                  ],
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "如果感觉身体不舒服，最好赶快去医院看看。第一次在中国的医院看病，可以先问护士应该怎么做。一般来说，顺序是先挂号，然后去找医生看病。要是怕听不懂医生说的话，可以找个中国朋友陪你一起去医院，（   ）。\n看病时，医生会先问你哪儿不舒服，然后给你做一些检查。＿＿，医生会给出治疗的方法。按照医生说的做，＿＿，多休息，病就会好得更快。",
                   "answer": "B",
                   "source_lessons": [
                     "B06"
                   ],
-                  "explanation_vi": "Vị trí B nối giữa bước y tá đo thân nhiệt và bước bác sĩ khám bệnh."
+                  "explanation_vi": "Sợ nghe không hiểu lời bác sĩ nên nhờ bạn Trung Quốc đi cùng, 帮你翻译 bāng nǐ fānyì (giúp bạn phiên dịch). Đáp án B."
                 },
                 {
                   "number": 24,
-                  "type": "single_passage_mcq",
-                  "passage": "前天晚上睡前我忘了关空调，半夜有点儿冷，结果昨天早上醒来就发烧了。  。我赶快让室友陪我去医院看病，护士先帮我量了体温，已经有三十八度八了。  。医生检查完以后，给我开了退烧药和治咳嗽的药，让我回家按时吃药、多喝热水。  。今天早上醒来时，我的体温已经降下来了，感觉舒服多了！",
-                  "question": "下面这句话应该放在哪个位置？\n我不仅头疼得厉害，而且一直咳嗽，身上一点儿力气都没有。",
-                  "options": [
-                    {
-                      "key": "A",
-                      "text": "A 处"
-                    },
-                    {
-                      "key": "B",
-                      "text": "B 处"
-                    },
-                    {
-                      "key": "C",
-                      "text": "C 处"
-                    }
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "如果感觉身体不舒服，最好赶快去医院看看。第一次在中国的医院看病，可以先问护士应该怎么做。一般来说，顺序是先挂号，然后去找医生看病。要是怕听不懂医生说的话，可以找个中国朋友陪你一起去医院，＿＿。\n看病时，医生会先问你哪儿不舒服，然后给你做一些检查。（   ），医生会给出治疗的方法。按照医生说的做，＿＿，多休息，病就会好得更快。",
+                  "answer": "D",
+                  "source_lessons": [
+                    "B06"
                   ],
+                  "explanation_vi": "Bác sĩ hỏi triệu chứng rồi kiểm tra, 检查结果出来以后 jiǎnchá jiéguǒ chūlái yǐhòu (sau khi kết quả kiểm tra có) mới đưa ra cách điều trị. Đáp án D."
+                },
+                {
+                  "number": 25,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "如果感觉身体不舒服，最好赶快去医院看看。第一次在中国的医院看病，可以先问护士应该怎么做。一般来说，顺序是先挂号，然后去找医生看病。要是怕听不懂医生说的话，可以找个中国朋友陪你一起去医院，＿＿。\n看病时，医生会先问你哪儿不舒服，然后给你做一些检查。＿＿，医生会给出治疗的方法。按照医生说的做，（   ），多休息，病就会好得更快。",
                   "answer": "A",
                   "source_lessons": [
                     "B06"
                   ],
-                  "explanation_vi": "Vị trí A mô tả rõ các triệu chứng sau khi sốt (发烧了), giải thích lý do phải '赶快让室友陪我去医院看病'."
-                },
-                {
-                  "number": 25,
-                  "type": "single_passage_mcq",
-                  "passage": "前天晚上睡前我忘了关空调，半夜有点儿冷，结果昨天早上醒来就发烧了。  。我赶快让室友陪我去医院看病，护士先帮我量了体温，已经有三十八度八了。  。医生检查完以后，给我开了退烧药和治咳嗽的药，让我回家按时吃药、多喝热水。  。今天早上醒来时，我的体温已经降下来了，感觉舒服多了！",
-                  "question": "下面这句话应该放在哪个位置？\n回到宿舍后，我吃了药盖好被子睡了一觉，晚上出了一身汗。",
-                  "options": [
-                    {
-                      "key": "A",
-                      "text": "A 处"
-                    },
-                    {
-                      "key": "B",
-                      "text": "B 处"
-                    },
-                    {
-                      "key": "C",
-                      "text": "C 处"
-                    }
-                  ],
-                  "answer": "C",
-                  "source_lessons": [
-                    "B06"
-                  ],
-                  "explanation_vi": "Vị trí C nối giữa lời dặn của bác sĩ và kết quả sáng hôm sau hạ sốt."
+                  "explanation_vi": "Làm theo lời bác sĩ, 按时吃药 ànshí chī yào (uống thuốc đúng giờ), nghỉ ngơi nhiều thì bệnh khỏi nhanh hơn. Đáp án A."
                 }
               ]
             }

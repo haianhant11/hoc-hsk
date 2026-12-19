@@ -583,7 +583,7 @@
                       "options": [
                         {
                           "key": "A",
-                          "text": "中国饭馆里的座位安排太复杂，不实用"
+                          "text": "中国饭馆正式聚餐的座位安排太复杂了"
                         },
                         {
                           "key": "B",
@@ -591,11 +591,11 @@
                         },
                         {
                           "key": "C",
-                          "text": "和好朋友普通聚餐时也必须按年龄坐"
+                          "text": "和好朋友普通聚餐时也必须按照年龄大小坐"
                         },
                         {
                           "key": "D",
-                          "text": "只有主人才可以给同桌的客人倒茶"
+                          "text": "只有主人才可以给同桌的客人倒茶、安排座位"
                         }
                       ],
                       "answer": "B",
@@ -613,91 +613,65 @@
         {
           "part_number": "3",
           "title_zh": "第三部分",
-          "instruction_zh": "第23-25题：请把给出的句子放到文章中合适的位置。",
-          "instruction_vi": "Câu 23 đến 25: Chọn vị trí A, B hoặc C phù hợp cho câu cho sẵn.",
+          "instruction_zh": "第23-25题：选择合适的选项完成短文。",
+          "instruction_vi": "Câu 23 đến 25: Chọn phương án thích hợp hoàn thành đoạn văn (bài tập cuối bài trong giáo trình).",
           "groups": [
             {
-              "group_id": "wb5-reading-p3",
+              "group_id": "wb5-reading-p3-cloze",
               "question_range": [
                 23,
                 25
               ],
-              "instruction_zh": "第23-25题：请选出正确答案。",
+              "instruction_zh": "第23-25题：选择合适的选项完成短文。",
+              "instruction_vi": "Câu 23 đến 25: Chọn phương án thích hợp hoàn thành đoạn văn.",
+              "word_bank": [
+                {
+                  "key": "A",
+                  "word": "不够再加"
+                },
+                {
+                  "key": "B",
+                  "word": "刘明和两个孩子也各点了一道菜"
+                },
+                {
+                  "key": "C",
+                  "word": "大家聚在一起"
+                },
+                {
+                  "key": "D",
+                  "word": "感谢他们这段时间对自己的照顾"
+                }
+              ],
               "questions": [
                 {
                   "number": 23,
-                  "type": "single_passage_mcq",
-                  "passage": "上星期六中午，我们四个留学生聚在一起，去了一家很有名的中餐馆吃午餐。  。安妮爱吃酸的，点了贵州酸汤米线；大卫喜欢甜的，要了松鼠鳜鱼；小明选了红烧羊肉，我点了辣子鸡。  。大家都说这几道菜吃起来好极了，咸淡合适，一点儿也不油。  。最后我们把钱转给了先付钱的小明，还约好下个月再一起聚餐。",
-                  "question": "下面这句话应该放在哪个位置？\n结账的时候，大家觉得都是学生，还是各付各的更合适。",
-                  "options": [
-                    {
-                      "key": "A",
-                      "text": "A 处"
-                    },
-                    {
-                      "key": "B",
-                      "text": "B 处"
-                    },
-                    {
-                      "key": "C",
-                      "text": "C 处"
-                    }
-                  ],
-                  "answer": "C",
-                  "source_lessons": [
-                    "B05"
-                  ],
-                  "explanation_vi": "Vị trí C ngay trước câu '最后我们把钱转给了先付钱的小明', khớp hoàn hảo với 各付各的."
-                },
-                {
-                  "number": 24,
-                  "type": "single_passage_mcq",
-                  "passage": "上星期六中午，我们四个留学生聚在一起，去了一家很有名的中餐馆吃午餐。  。安妮爱吃酸的，点了贵州酸汤米线；大卫喜欢甜的，要了松鼠鳜鱼；小明选了红烧羊肉，我点了辣子鸡。  。大家都说这几道菜吃起来好极了，咸淡合适，一点儿也不油。  。最后我们把钱转给了先付钱的小明，还约好下个月再一起聚餐。",
-                  "question": "下面这句话应该放在哪个位置？\n因为大家的口味各不相同，所以我们决定每人点一道自己最想吃的菜。",
-                  "options": [
-                    {
-                      "key": "A",
-                      "text": "A 处"
-                    },
-                    {
-                      "key": "B",
-                      "text": "B 处"
-                    },
-                    {
-                      "key": "C",
-                      "text": "C 处"
-                    }
-                  ],
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "周末，白家月请大家一起吃饭，感谢他们这段时间对自己的照顾。点菜时，白家月让大家想吃什么就点什么，并说自己很喜欢这家饭店的菜，味道特别好。王一雪建议每个人先点一个自己喜欢的菜，（   ）。王一雪要了一个汤，李文选了一道凉菜，＿＿，白家月最后点了一道肉菜。＿＿，边吃边聊，非常开心。",
                   "answer": "A",
                   "source_lessons": [
                     "B05"
                   ],
-                  "explanation_vi": "Vị trí A ngay trước đoạn liệt kê từng người gọi món khác nhau (安妮…大卫…小明…我…)."
+                  "explanation_vi": "Sau đề nghị mỗi người gọi trước một món mình thích là 不够再加 bùgòu zài jiā (không đủ thì gọi thêm), rồi mới liệt kê từng người gọi món. Đáp án A."
                 },
                 {
-                  "number": 25,
-                  "type": "single_passage_mcq",
-                  "passage": "上星期六中午，我们四个留学生聚在一起，去了一家很有名的中餐馆吃午餐。  。安妮爱吃酸的，点了贵州酸汤米线；大卫喜欢甜的，要了松鼠鳜鱼；小明选了红烧羊肉，我点了辣子鸡。  。大家都说这几道菜吃起来好极了，咸淡合适，一点儿也不油。  。最后我们把钱转给了先付钱的小明，还约好下个月再一起聚餐。",
-                  "question": "下面这句话应该放在哪个位置？\n等四道菜都上齐以后，我们一边品尝中餐，一边开心地聊天。",
-                  "options": [
-                    {
-                      "key": "A",
-                      "text": "A 处"
-                    },
-                    {
-                      "key": "B",
-                      "text": "B 处"
-                    },
-                    {
-                      "key": "C",
-                      "text": "C 处"
-                    }
-                  ],
+                  "number": 24,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "周末，白家月请大家一起吃饭，感谢他们这段时间对自己的照顾。点菜时，白家月让大家想吃什么就点什么，并说自己很喜欢这家饭店的菜，味道特别好。王一雪建议每个人先点一个自己喜欢的菜，＿＿。王一雪要了一个汤，李文选了一道凉菜，（   ），白家月最后点了一道肉菜。＿＿，边吃边聊，非常开心。",
                   "answer": "B",
                   "source_lessons": [
                     "B05"
                   ],
-                  "explanation_vi": "Vị trí B dùng 等……以后 nối giữa phần gọi món và phần khen các món ăn ngon tuyệt."
+                  "explanation_vi": "Sau canh của Vương Nhất Tuyết và món nguội của Lý Văn, 刘明和两个孩子也各点了一道菜 (Lưu Minh và hai đứa trẻ cũng mỗi người gọi một món), rồi Bạch Gia Nguyệt gọi món thịt cuối cùng. Đáp án B."
+                },
+                {
+                  "number": 25,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "周末，白家月请大家一起吃饭，感谢他们这段时间对自己的照顾。点菜时，白家月让大家想吃什么就点什么，并说自己很喜欢这家饭店的菜，味道特别好。王一雪建议每个人先点一个自己喜欢的菜，＿＿。王一雪要了一个汤，李文选了一道凉菜，＿＿，白家月最后点了一道肉菜。（   ），边吃边聊，非常开心。",
+                  "answer": "C",
+                  "source_lessons": [
+                    "B05"
+                  ],
+                  "explanation_vi": "Cuối đoạn tổng kết không khí bữa ăn: 大家聚在一起 dàjiā jù zài yìqǐ (mọi người tụ họp bên nhau), vừa ăn vừa trò chuyện rất vui. Đáp án C."
                 }
               ]
             }

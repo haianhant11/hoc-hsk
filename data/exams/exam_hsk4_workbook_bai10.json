@@ -555,11 +555,11 @@
                       "options": [
                         {
                           "key": "A",
-                          "text": "出门不到两公里就习惯骑自行车"
+                          "text": "出门不到两公里也习惯骑自行车去上班"
                         },
                         {
                           "key": "B",
-                          "text": "每次在外面吃饭都能把菜吃光"
+                          "text": "每次在外面吃饭都坚持把菜全部吃光"
                         },
                         {
                           "key": "C",
@@ -567,7 +567,7 @@
                         },
                         {
                           "key": "D",
-                          "text": "已经把家里的垃圾分得非常清楚了"
+                          "text": "家里早就准备好了分类垃圾箱并认真分类"
                         }
                       ],
                       "answer": "C",
@@ -613,91 +613,65 @@
         {
           "part_number": "3",
           "title_zh": "第三部分",
-          "instruction_zh": "第23-25题：请把给出的句子放到文章中合适的位置。",
-          "instruction_vi": "Câu 23 đến 25: Chọn vị trí A, B hoặc C phù hợp cho câu cho sẵn.",
+          "instruction_zh": "第23-25题：选择合适的选项完成短文。",
+          "instruction_vi": "Câu 23 đến 25: Chọn phương án thích hợp hoàn thành đoạn văn (bài tập cuối bài trong giáo trình).",
           "groups": [
             {
-              "group_id": "wb10-reading-p3",
+              "group_id": "wb10-reading-p3-cloze",
               "question_range": [
                 23,
                 25
               ],
-              "instruction_zh": "第23-25题：请选出正确答案。",
+              "instruction_zh": "第23-25题：选择合适的选项完成短文。",
+              "instruction_vi": "Câu 23 đến 25: Chọn phương án thích hợp hoàn thành đoạn văn.",
+              "word_bank": [
+                {
+                  "key": "A",
+                  "word": "温度能达到二十几度"
+                },
+                {
+                  "key": "B",
+                  "word": "而南方的气候比较好"
+                },
+                {
+                  "key": "C",
+                  "word": "一到冬天"
+                },
+                {
+                  "key": "D",
+                  "word": "还可以去超市买新鲜的水果和菜等"
+                }
+              ],
               "questions": [
                 {
                   "number": 23,
-                  "type": "single_passage_mcq",
-                  "passage": "今年寒假，我终于实现了一直以来的愿望，坐飞机从广州去哈尔滨看雪。  。可刚走出哈尔滨机场，零下二十摄氏度的冷风一吹，我还是忍不住打了个冷战。  。后来在当地朋友的带领下，我参观了热闹的冰雪活动，还在雪地里拍了好多照片。  。这次旅游让我真正体会到，南北方的气候虽然差别很大，但各有各的美丽。",
-                  "question": "下面这句话应该放在哪个位置？\n幸好提前穿上了最厚的衣服和帽子，走了一会儿身体慢慢就暖和起来了。",
-                  "options": [
-                    {
-                      "key": "A",
-                      "text": "A 处"
-                    },
-                    {
-                      "key": "B",
-                      "text": "B 处"
-                    },
-                    {
-                      "key": "C",
-                      "text": "C 处"
-                    }
-                  ],
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "现在，一到冬天，越来越多生活在北方，特别是东北的老年人就会到南方生活一段时间。这是因为冬天的北方比较冷，（   ），很暖和，特别是云南、海南的一些城市，＿＿，很适合老年人。除了气候，在南方城市的生活和北方没有很大差别，老人平时可以去家附近的公园活动活动，＿＿。冬天结束后，老人们才回到自己北方的家。",
                   "answer": "B",
                   "source_lessons": [
                     "B10"
                   ],
-                  "explanation_vi": "Vị trí B nối tiếp ngay sau khi vừa bước ra khỏi sân bay bị gió lạnh -20°C thổi rùng mình ('打了个冷战'), chuyển sang việc may mắn đã mặc áo dày nên ấm dần lên → B."
+                  "explanation_vi": "Mùa đông miền Bắc khá lạnh, 而南方的气候比较好 ér nánfāng de qìhòu bǐjiào hǎo (mà khí hậu miền Nam khá tốt), rất ấm áp. Đáp án B."
                 },
                 {
                   "number": 24,
-                  "type": "single_passage_mcq",
-                  "passage": "今年寒假，我终于实现了一直以来的愿望，坐飞机从广州去哈尔滨看雪。  。可刚走出哈尔滨机场，零下二十摄氏度的冷风一吹，我还是忍不住打了个冷战。  。后来在当地朋友的带领下，我参观了热闹的冰雪活动，还在雪地里拍了好多照片。  。这次旅游让我真正体会到，南北方的气候虽然差别很大，但各有各的美丽。",
-                  "question": "下面这句话应该放在哪个位置？\n出发前我特地查了天气预报，还在行李箱里装满了厚衣服和手套。",
-                  "options": [
-                    {
-                      "key": "A",
-                      "text": "A 处"
-                    },
-                    {
-                      "key": "B",
-                      "text": "B 处"
-                    },
-                    {
-                      "key": "C",
-                      "text": "C 处"
-                    }
-                  ],
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "现在，一到冬天，越来越多生活在北方，特别是东北的老年人就会到南方生活一段时间。这是因为冬天的北方比较冷，＿＿，很暖和，特别是云南、海南的一些城市，（   ），很适合老年人。除了气候，在南方城市的生活和北方没有很大差别，老人平时可以去家附近的公园活动活动，＿＿。冬天结束后，老人们才回到自己北方的家。",
                   "answer": "A",
                   "source_lessons": [
                     "B10"
                   ],
-                  "explanation_vi": "Vị trí A kể bước chuẩn bị trước khi khởi hành ('出发前'), đặt trước cảnh vừa bước ra khỏi sân bay Cáp Nhĩ Tân ('可刚走出哈尔滨机场') → A."
+                  "explanation_vi": "Một số thành phố ở Vân Nam, Hải Nam 温度能达到二十几度 wēndù néng dádào èrshí jǐ dù (nhiệt độ có thể đạt hơn hai mươi độ), rất thích hợp với người già. Đáp án A."
                 },
                 {
                   "number": 25,
-                  "type": "single_passage_mcq",
-                  "passage": "今年寒假，我终于实现了一直以来的愿望，坐飞机从广州去哈尔滨看雪。  。可刚走出哈尔滨机场，零下二十摄氏度的冷风一吹，我还是忍不住打了个冷战。  。后来在当地朋友的带领下，我参观了热闹的冰雪活动，还在雪地里拍了好多照片。  。这次旅游让我真正体会到，南北方的气候虽然差别很大，但各有各的美丽。",
-                  "question": "下面这句话应该放在哪个位置？\n临走的时候，朋友热情地欢迎我明年冬天再次来哈尔滨玩儿。",
-                  "options": [
-                    {
-                      "key": "A",
-                      "text": "A 处"
-                    },
-                    {
-                      "key": "B",
-                      "text": "B 处"
-                    },
-                    {
-                      "key": "C",
-                      "text": "C 处"
-                    }
-                  ],
-                  "answer": "C",
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "现在，一到冬天，越来越多生活在北方，特别是东北的老年人就会到南方生活一段时间。这是因为冬天的北方比较冷，＿＿，很暖和，特别是云南、海南的一些城市，＿＿，很适合老年人。除了气候，在南方城市的生活和北方没有很大差别，老人平时可以去家附近的公园活动活动，（   ）。冬天结束后，老人们才回到自己北方的家。",
+                  "answer": "D",
                   "source_lessons": [
                     "B10"
                   ],
-                  "explanation_vi": "Vị trí C là lúc sắp rời đi ('临走的时候') sau khi đã tham quan và chụp ảnh, dẫn tự nhiên tới câu kết tổng kết chuyến đi → C."
+                  "explanation_vi": "Người già có thể đến công viên gần nhà hoạt động, 还可以去超市买新鲜的水果和菜等 hái kěyǐ qù chāoshì mǎi xīnxiān de shuǐguǒ hé cài děng (còn có thể đến siêu thị mua trái cây và rau tươi). Đáp án D."
                 }
               ]
             }
