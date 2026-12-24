@@ -4717,12 +4717,12 @@ var workbook1 = {
           "options": [
             "手拿着闹钟",
             "蓝边挂钟",
-            "黑色闹钟"
+            "晚上八点"
           ],
           "answer": "C",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "A: một bàn tay đang cầm đồng hồ báo thức; B: đồng hồ treo tường viền xanh; C: đồng hồ báo thức màu đen trên nền trắng",
+          "pictureDesc": "A: một bàn tay đang cầm đồng hồ báo thức chỉ 7 giờ; B: đồng hồ treo tường viền xanh; C: đồng hồ báo thức màu đen chỉ 8 giờ",
           "optPy": [
             [
               "shǒu",
@@ -4738,10 +4738,10 @@ var workbook1 = {
               "zhōng"
             ],
             [
-              "hēi",
-              "sè",
-              "nào",
-              "zhōng"
+              "wǎn",
+              "shang",
+              "bā",
+              "diǎn"
             ]
           ],
           "pictures": [
