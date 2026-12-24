@@ -11,6 +11,7 @@
   --font-ui:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',sans-serif;
   --font-han:'Noto Serif SC','Noto Sans SC',serif;
   --font-han-sans:'Noto Sans SC','PingFang SC','Microsoft YaHei',system-ui,sans-serif;
+  --font-pinyin:'Microsoft YaHei','Noto Sans SC','PingFang SC',system-ui,sans-serif;
   --font-hand:'FZYingBiXingShu-S15S','方正硬笔行书简体','HYi2gf','汉仪硬笔行书','HYXiXingKaiW','汉仪细行楷W','STXingkai','华文行楷','Zhi Mang Xing','Kaiti SC','KaiTi',var(--font-han-sans);
   --font-kai:'Kaiti SC','KaiTi','STKaiti','Kai-Shi','TW-Kai',var(--font-han);
   --font-display:'Playfair Display','Noto Serif SC',serif;
@@ -29,7 +30,7 @@ button{cursor:pointer}
 .panel[hidden]{display:none}
 .empty{text-align:center;padding:48px 20px;color:var(--muted)}
 .count{color:var(--muted);font-size:.9rem}
-.pinyin,.scene-py,.example-pinyin,.chip-py,.lesson-pinyin{color:var(--muted);font-weight:400}
+.pinyin,.scene-py,.example-pinyin,.chip-py,.lesson-pinyin,.fulltext-py,.pic-word-py{color:var(--muted);font-weight:400;font-family:var(--font-pinyin)}
 body.hide-pinyin .pinyin,body.hide-pinyin .scene-py,body.hide-pinyin .example-pinyin,body.hide-pinyin .chip-py,body.hide-pinyin .lesson-pinyin{display:none}
 .han{font-family:var(--font-han);color:var(--ink)}
 .vi{color:var(--muted)}
@@ -192,7 +193,7 @@ footer a{color:var(--ink);font-weight:700}
 .example p{margin:8px 0 0}
 .example .han{font-family:var(--font-kai);font-size:1.7rem}
 .example .han.ex-ruby{line-height:1.55}
-.example ruby rt{font-family:var(--font-ui);font-size:.6rem;font-weight:600;color:var(--muted)}
+.example ruby rt{font-family:var(--font-pinyin);font-size:.6rem;font-weight:600;color:var(--muted)}
 .example .ex-item{margin-top:14px}
 .example .ex-item:first-of-type{margin-top:4px}
 .ex-num{color:var(--verm);font-weight:700;font-size:.95rem;margin-right:4px}
@@ -201,7 +202,7 @@ footer a{color:var(--ink);font-weight:700}
 .flash-back .han{font-family:var(--font-kai);font-size:1.7rem}
 .flash-back .han.ex-ruby{line-height:1.55}
 .flash-back .vi{margin-top:0}
-.flash-back ruby rt{font-family:var(--font-ui);font-size:.6rem;font-weight:600;color:var(--muted)}
+.flash-back ruby rt{font-family:var(--font-pinyin);font-size:.6rem;font-weight:600;color:var(--muted)}
 body.hide-pinyin .example rt,body.hide-pinyin .flash-back rt{opacity:0}
 body.hide-pinyin .example .vi,body.hide-pinyin .flash-back .vi,body.hide-pinyin .scene-vi,body.hide-pinyin .gr-ex .vi{display:none}
 body.hsk34.hide-pinyin .blank-vi,body.hsk34.hide-pinyin .pic-word-py,body.hsk34.hide-pinyin .pic-word-vi{display:none}
@@ -276,12 +277,12 @@ body.hsk34.hide-pinyin .blank-vi,body.hsk34.hide-pinyin .pic-word-py,body.hsk34.
 .fulltext-has-ruby .fulltext-scene-head+.fulltext-line,.fulltext-has-ruby .fulltext-scene-head+.fulltext-para{padding-top:8px}
 .fulltext-ruby{line-height:1.95}
 .fulltext-ruby ruby{margin:0 1.5px}
-.fulltext-ruby rt{font-family:var(--font-ui);font-size:.46em;font-weight:600;color:var(--muted);letter-spacing:.01em}
+.fulltext-ruby rt{font-family:var(--font-pinyin);font-size:.46em;font-weight:600;color:var(--muted);letter-spacing:.01em}
 body.hide-pinyin .fulltext-ruby rt,body.hide-pinyin .fulltext-ruby .rt-syl{display:none!important;visibility:hidden;opacity:0}
 body.hide-pinyin .fulltext-ruby{line-height:1.7}
 body.hide-pinyin .fulltext-has-ruby .fulltext-line{padding-top:8px;padding-bottom:0}
 body.hide-pinyin .fulltext-py{display:none!important}
-.fulltext-py{display:block;font-family:var(--font-ui);font-size:.92rem;line-height:1.45;color:var(--muted);margin-top:2px}
+.fulltext-py{display:block;font-family:var(--font-pinyin);font-size:.92rem;line-height:1.45;color:var(--muted);margin-top:2px}
 @media(max-width:720px){
   .fulltext-ruby{line-height:2.0}
   .fulltext-ruby rt{font-size:.52em}
@@ -295,7 +296,7 @@ body.hide-pinyin .fulltext-py{display:none!important}
 .scene-zh-ruby{line-height:1.85}
 .scene-zh-ruby ruby{margin:0 1px}
 ruby{ruby-align:center}
-ruby rt{font-family:var(--font-han-sans);text-align:center}
+ruby rt{font-family:var(--font-pinyin);text-align:center}
 .rt-syl{display:inline-block}
 .scene-zh-ruby rt{font-size:.34em;font-weight:600;color:var(--muted)}
 body.hide-pinyin .scene-zh-ruby rt,body.hide-pinyin .scene-zh-ruby .rt-syl{opacity:0}
@@ -852,7 +853,7 @@ html[data-font-size="large"] .study-bar .study-crumb,html[data-font-size="xlarge
   .lb-banner-top{grid-template-columns:1fr}
 }
 .answer-line{line-height:1.95}
-.answer-line rt{font-family:var(--font-ui);font-size:.42em;font-weight:600;color:var(--muted);letter-spacing:.01em}
+.answer-line rt{font-family:var(--font-pinyin);font-size:.42em;font-weight:600;color:var(--muted);letter-spacing:.01em}
 .seal-stamp{display:inline-flex;align-items:center;justify-content:center;padding:2px 7px;border-radius:6px;background:linear-gradient(145deg,#C84B31,#9E3520);color:#FFFDF7;font-family:var(--font-han);font-weight:900;font-size:.78rem;letter-spacing:.08em;box-shadow:0 2px 5px rgba(165,68,50,.25);border:1px solid #E7CB6E}
 .seal-mini{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:6px;background:linear-gradient(145deg,#C84B31,#9E3520);color:#FFFDF7;font-family:var(--font-han);font-weight:900;font-size:.76rem;border:1px solid #E7CB6E;box-shadow:0 2px 4px rgba(165,68,50,.2);margin-right:4px;vertical-align:1px}
 .hy-tip-inline{margin-top:10px;padding:8px 12px;border-radius:10px;background:linear-gradient(90deg,rgba(185,138,47,.12),rgba(185,138,47,.03));border-left:3px solid var(--gold);color:var(--body);font-size:.88rem;line-height:1.5}
