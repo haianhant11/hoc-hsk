@@ -81,7 +81,7 @@
           var ch = charArr[ci];
           var m = memoChars[ch];
           if (m) {
-            chars.push({ ch: ch, hv: m.hv || '', story: m.s || '', parts: m.p || [] });
+            chars.push({ ch: ch, hv: m.hv || '', story: m.s || '', type: m.t || '', etym: m.e || '', parts: m.p || [] });
             if (m.hv) hvParts.push(m.hv);
           }
         }
@@ -616,10 +616,13 @@
         (e.memoChars.length ? (
           '<div class="dict-memo-list">' +
             e.memoChars.map(function (mc) {
+              var tCls = mc.type === 'Hình thanh' ? 'is-ht' : mc.type === 'Hội ý' ? 'is-hy' : mc.type === 'Tượng hình' ? 'is-th' : mc.type === 'Chỉ sự' ? 'is-cs' : 'is-gt';
+              var desc = mc.etym || (mc.story && mc.story !== wordMemoText ? mc.story : '');
               return '<div class="dict-memo-item">' +
                 '<div class="dict-memo-head"><span class="dict-memo-ch">' + esc(mc.ch) + '</span>' +
-                (mc.hv ? '<span class="dict-memo-hv">' + esc(mc.hv) + '</span>' : '') + '</div>' +
-                (mc.story && mc.story !== wordMemoText ? '<p class="dict-memo-story">' + esc(mc.story) + '</p>' : '') +
+                (mc.hv ? '<span class="dict-memo-hv">' + esc(mc.hv) + '</span>' : '') +
+                (mc.type ? '<span class="dict-memo-type ' + tCls + '">' + esc(mc.type) + '</span>' : '') + '</div>' +
+                (desc ? '<p class="dict-memo-story">' + esc(desc) + '</p>' : '') +
               '</div>';
             }).join('') +
           '</div>'

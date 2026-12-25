@@ -1099,7 +1099,12 @@ html[data-font-size="large"] .study-bar .study-crumb,html[data-font-size="xlarge
 .v-memo-comp{font-family:var(--font-kai);font-size:1.15rem;color:var(--ink);line-height:1}
 .v-memo-cdesc{color:var(--body);font-weight:600;font-size:.82rem}
 .v-memo-plus{color:var(--muted);font-weight:800;font-size:.88rem}
-.v-memo-cstory{margin:7px 0 0;font-size:.88rem;line-height:1.55;color:var(--body)}
+.v-memo-cstory{margin:7px 0 0;font-size:.88rem;line-height:1.6;color:var(--body)}
+.v-memo-type{display:inline-block;vertical-align:1px;margin-right:7px;padding:1px 8px;border-radius:999px;font-size:.72rem;font-weight:800;letter-spacing:.02em;border:1px solid var(--line);background:var(--selected);color:var(--muted)}
+.v-memo-type.is-ht{background:rgba(21,51,77,.08);border-color:rgba(21,51,77,.2);color:var(--ink)}
+.v-memo-type.is-hy{background:rgba(29,111,93,.09);border-color:rgba(29,111,93,.22);color:#1d6f5d}
+.v-memo-type.is-th{background:rgba(154,91,19,.09);border-color:rgba(154,91,19,.24);color:#8a5010}
+.v-memo-type.is-cs{background:rgba(168,56,43,.09);border-color:rgba(168,56,43,.22);color:var(--verm)}
 @media(max-width:560px){
   .v-memo-row{grid-template-columns:52px minmax(0,1fr);gap:10px;padding:9px 10px}
   .v-memo-big{font-size:1.85rem}

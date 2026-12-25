@@ -302,9 +302,14 @@
 .dict-memo-item{
   background:var(--surface);border:1px solid var(--line);border-radius:11px;padding:10px 12px;
 }
-.dict-memo-head{display:flex;align-items:baseline;gap:8px;margin-bottom:2px}
+.dict-memo-head{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:3px}
 .dict-memo-ch{font-family:var(--font-kai);font-size:1.35rem;font-weight:400;color:var(--ink)}
 .dict-memo-hv{font-size:.76rem;font-weight:800;color:var(--verm);letter-spacing:.03em}
+.dict-memo-type{padding:1px 8px;border-radius:999px;font-size:.7rem;font-weight:800;border:1px solid var(--line);background:var(--selected);color:var(--muted)}
+.dict-memo-type.is-ht{background:rgba(21,51,77,.08);border-color:rgba(21,51,77,.2);color:var(--ink)}
+.dict-memo-type.is-hy{background:rgba(29,111,93,.09);border-color:rgba(29,111,93,.22);color:#1d6f5d}
+.dict-memo-type.is-th{background:rgba(154,91,19,.09);border-color:rgba(154,91,19,.24);color:#8a5010}
+.dict-memo-type.is-cs{background:rgba(168,56,43,.09);border-color:rgba(168,56,43,.22);color:var(--verm)}
 .dict-memo-story{font-size:.86rem;color:var(--body);line-height:1.5;margin:0}
 
 .dict-also-list{display:flex;flex-wrap:wrap;gap:7px;margin-top:6px}

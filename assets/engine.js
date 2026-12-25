@@ -189,6 +189,13 @@ function srsCtaHTML(){if(typeof SRS==="undefined")return "";const n=SRS.dueCount
 function highlightMemoText(t){
   return esc(t).replace(/([\u2E80-\u2EFF\u2F00-\u2FDF\u3400-\u4DBF\u4E00-\u9FFF]+)/g,'<span class="v-memo-han">$1</span>');
 }
+function lucThuCls(t){
+  if(t==='Hình thanh')return 'is-ht';
+  if(t==='Hội ý')return 'is-hy';
+  if(t==='Tượng hình')return 'is-th';
+  if(t==='Chỉ sự')return 'is-cs';
+  return 'is-gt';
+}
 function vocabMemoHTML(v){
   if((currentLevel!==3&&currentLevel!==4&&currentLevel!=='4x')||typeof HSK34_MEMO==='undefined'||!HSK34_MEMO||!v||!v.word)return '';
   const hanChars=[];
@@ -200,8 +207,11 @@ function vocabMemoHTML(v){
   const mainStory=(wm&&wm.s)||(!wm&&cList.length===1?cList[0].d.s:'');
   const rowsHTML=cList.map(({ch,d})=>{
     const partsHTML=(d.p||[]).map(([comp,desc])=>`<span class="v-memo-part"><span class="v-memo-comp">${esc(comp)}</span><span class="v-memo-cdesc">${esc(desc)}</span></span>`).join('<span class="v-memo-plus">+</span>');
-    const cStoryHTML=(wm||cList.length>1)&&d.s?`<p class="v-memo-cstory">${highlightMemoText(d.s)}</p>`:'';
-    return `<div class="v-memo-row"><div class="v-memo-glyph"><span class="v-memo-big">${esc(ch)}</span>${d.hv?`<span class="v-memo-chv">${esc(d.hv)}</span>`:''}</div><div class="v-memo-detail"><div class="v-memo-parts">${partsHTML}</div>${cStoryHTML}</div></div>`;
+    const typeTag=d.t?`<span class="v-memo-type ${lucThuCls(d.t)}">${esc(d.t)}</span>`:'';
+    const cDescHTML=d.e
+      ?`<p class="v-memo-cstory">${typeTag}${highlightMemoText(d.e)}</p>`
+      :((wm||cList.length>1)&&d.s?`<p class="v-memo-cstory">${typeTag}${highlightMemoText(d.s)}</p>`:(typeTag?`<p class="v-memo-cstory">${typeTag}</p>`:''));
+    return `<div class="v-memo-row"><div class="v-memo-glyph"><span class="v-memo-big">${esc(ch)}</span>${d.hv?`<span class="v-memo-chv">${esc(d.hv)}</span>`:''}</div><div class="v-memo-detail"><div class="v-memo-parts">${partsHTML}</div>${cDescHTML}</div></div>`;
   }).join('');
   return `<section class="v-memo" aria-label="Phân tích và mẹo nhớ chữ Hán"><div class="v-memo-head"><div class="v-memo-title"><span class="v-memo-ico" aria-hidden="true">拆</span><span>Phân tích &amp; Mẹo nhớ</span></div>${hvBadge?`<span class="v-memo-hv">Hán-Việt: <strong>${esc(hvBadge)}</strong></span>`:''}</div>${mainStory?`<div class="v-memo-story"><span class="v-memo-lbl">Mẹo nhớ nhanh</span><p>${highlightMemoText(mainStory)}</p></div>`:''}<div class="v-memo-chars">${rowsHTML}</div></section>`;
 }
