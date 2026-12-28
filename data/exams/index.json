@@ -110,8 +110,8 @@
     },
     "hsk4-workbook": {
       "id": "hsk4-workbook",
-      "title_vi": "Sách bài tập HSK4 Thượng",
-      "subtitle_vi": "Bài tập tổng hợp sau mỗi bài học HSK4 Thượng: Nghe, Đọc, Viết theo chuẩn HSK 3.0, chấm điểm và chữa bài kèm giải thích tiếng Việt.",
+      "title_vi": "Sách bài tập HSK4",
+      "subtitle_vi": "Bài tập tổng hợp sau mỗi bài học HSK4 Thượng và Hạ: Nghe, Đọc, Viết theo chuẩn HSK 3.0, chấm điểm và chữa bài kèm giải thích tiếng Việt.",
       "hsk_version": "3.0",
       "level_zh": "四级",
       "exams": [
@@ -244,6 +244,19 @@
           "active_duration_minutes": 35.9,
           "status": "active",
           "file": "data/exams/exam_hsk4_workbook_bai10.json"
+        },
+        {
+          "id": "hsk4-workbook-bai-11",
+          "order": 11,
+          "label": "Bài 11 · Hạ",
+          "title_zh": "HSK（四级）3.0 课后综合练习 · 第十一课《活到老学到老》",
+          "title_vi": "Bài 11 · 活到老学到老",
+          "scope": "HSK4 Hạ Bài 11",
+          "total_questions": 28,
+          "active_questions": 28,
+          "active_duration_minutes": 35.2,
+          "status": "active",
+          "file": "data/exams/exam_hsk4_workbook_bai11.json"
         }
       ],
       "unit_vi": "bài"

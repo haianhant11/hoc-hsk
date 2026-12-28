@@ -1,0 +1,760 @@
+{
+  "exam_meta": {
+    "id": "hsk4-workbook-bai-11",
+    "title": "HSK（四级）3.0 课后综合练习 · 第十一课《活到老学到老》",
+    "title_vi": "Sách bài tập HSK4 Hạ · Bài 11《活到老学到老》",
+    "hsk_version": "3.0",
+    "level": 4,
+    "scope": "HSK 1–3 + HSK 4 Thượng Bài 1–10 + HSK 4 Hạ Bài 11 (trọng tâm từ mới & 4 điểm ngữ pháp Bài 11)",
+    "scope_zh": "第十一课",
+    "level_zh": "四级",
+    "total_questions": 28,
+    "active_questions": 28,
+    "pending_questions": 0,
+    "total_duration_minutes": 35,
+    "active_duration_minutes": 35.2,
+    "section_order": "as_listed",
+    "section_order_note": "Thứ tự làm bài theo đề: Nghe, Đọc, Viết. Phần Nghe phát một lần, mỗi câu có khoảng lặng đọc đề sẵn trong băng.",
+    "section_order_note_zh": "考试顺序：听力、阅读、写作。听力录音只播放一次，不能倒回。",
+    "lb": {
+      "type": "workbook",
+      "activity_id": "workbook:hsk4-ha:11"
+    },
+    "sections_overview": [
+      {
+        "id": "listening",
+        "order": 1,
+        "name_zh": "一、听力",
+        "name_vi": "Phần I: Nghe hiểu",
+        "question_range": [
+          1,
+          12
+        ],
+        "question_count": 12,
+        "duration_minutes": 10.2,
+        "status": "active"
+      },
+      {
+        "id": "reading",
+        "order": 2,
+        "name_zh": "二、阅读",
+        "name_vi": "Phần II: Đọc hiểu",
+        "question_range": [
+          13,
+          25
+        ],
+        "question_count": 13,
+        "duration_minutes": 13,
+        "status": "active"
+      },
+      {
+        "id": "writing",
+        "order": 3,
+        "name_zh": "三、写作",
+        "name_vi": "Phần III: Viết",
+        "question_range": [
+          26,
+          28
+        ],
+        "question_count": 3,
+        "duration_minutes": 12,
+        "status": "active"
+      }
+    ]
+  },
+  "sections": {
+    "listening": {
+      "id": "listening",
+      "title_zh": "一、听力",
+      "title_vi": "Phần I: Nghe hiểu (12 câu)",
+      "question_range": [
+        1,
+        12
+      ],
+      "duration_minutes": 10.2,
+      "status": "active",
+      "audio_url": "/audio/hsk4-workbook-bai-11/hsk4_ha_bai11_listening.mp3",
+      "audio_duration_seconds": 614.31,
+      "parts": [
+        {
+          "part_number": "1",
+          "title_zh": "第一部分",
+          "question_range": [
+            1,
+            6
+          ],
+          "instruction_zh": "第1-6题：请听对话，选出与对话内容一致的答案。",
+          "instruction_vi": "Câu 1 đến 6: Nghe hội thoại, chọn đáp án đúng với nội dung hội thoại.",
+          "questions": [
+            {
+              "number": 1,
+              "audio_start_sec": 23.63,
+              "audio_end_sec": 61.31,
+              "transcript": "男：听说今天王教授要带我们在数字教室上课，还能拍照点名，真方便。\n女：之前是那样安排的，不过教授刚发微信说他今天不在学校，改成线上看视频上课了。\n问：今天的课怎么上？",
+              "question_zh": "今天的课怎么上？",
+              "options": {
+                "A": "在线上看视频上课",
+                "B": "在普通教室线下上课",
+                "C": "在数字教室拍照点名",
+                "D": "王教授今天不讲课了"
+              },
+              "answer": "A",
+              "explanation_vi": "Nữ phủ định kế hoạch cũ (之前是那样安排的) và chốt lại: 改成线上看视频上课了.",
+              "source_lessons": [
+                "B11"
+              ]
+            },
+            {
+              "number": 2,
+              "audio_start_sec": 61.31,
+              "audio_end_sec": 98.18,
+              "transcript": "女：周末一个人在家太无聊了，我想练练口语，可是找不到同学一起练习。\n男：现在网上的学习资料这么丰富，你可以找中国网友聊天儿，即使不出门，口语也能提高得很快。\n问：男的是什么意思？",
+              "question_zh": "男的是什么意思？",
+              "options": {
+                "A": "女的周末应该多出去散步",
+                "B": "女的可以在网上找人练口语",
+                "C": "网上找不到好的学习资料",
+                "D": "没有同学一起练就没法提高"
+              },
+              "answer": "B",
+              "explanation_vi": "Nam gợi ý dùng tài liệu mạng và trò chuyện với 中国网友 để luyện khẩu ngữ ngay tại nhà.",
+              "source_lessons": [
+                "B11"
+              ]
+            },
+            {
+              "number": 3,
+              "audio_start_sec": 98.18,
+              "audio_end_sec": 134.59,
+              "transcript": "女：快点儿吧，老年大学的钢琴课九点开始，咱们可别迟到了。\n男：别急，现在才八点二十五，教授要求大家提前十五分钟到教室准备，咱们还有二十分钟呢。\n问：他们应该几点到教室？",
+              "question_zh": "他们应该几点到教室？",
+              "options": {
+                "A": "8:25",
+                "B": "9:00",
+                "C": "9:15",
+                "D": "8:45"
+              },
+              "answer": "D",
+              "explanation_vi": "Lớp bắt đầu lúc 9:00, giáo sư yêu cầu đến sớm 15 phút (提前十五分钟) → 8:45.",
+              "source_lessons": [
+                "B11"
+              ]
+            },
+            {
+              "number": 4,
+              "audio_start_sec": 134.59,
+              "audio_end_sec": 182.94,
+              "transcript": "男：昨天去王姐姐家做客，我觉得她家的两个孩子真不错。\n女：是啊，女儿特别有礼貌，客人一进门就笑着打招呼；儿子虽然不太爱说话，但是成绩非常优秀。\n男：听说儿子平时考试分数总是班里最高的，真让人羡慕。\n女：不过姐姐说，现在她更希望儿子每天能多出去运动，少点儿压力。\n问：关于王姐姐的儿子，可以知道什么？",
+              "question_zh": "关于王姐姐的儿子，可以知道什么？",
+              "options": {
+                "A": "看见客人就马上打招呼",
+                "B": "最近考试分数下降了不少",
+                "C": "学习很优秀，但不太爱说话",
+                "D": "每天都花很多时间出去运动"
+              },
+              "answer": "C",
+              "explanation_vi": "A là đặc điểm của con gái; D là mong muốn của mẹ, chưa phải hiện thực; C khớp chính xác.",
+              "source_lessons": [
+                "B11"
+              ]
+            },
+            {
+              "number": 5,
+              "audio_start_sec": 182.94,
+              "audio_end_sec": 234.02,
+              "transcript": "女：小李，下课都半个小时了，你怎么还在学校网站上看今天的视频记录？是不是课上没听明白？\n男：不是没听明白，而是我觉得教授今天讲得特别棒，我想重新记一下笔记，发给没来上课的同学。\n女：原来是这样，你这种做法真热心！\n男：互相帮助嘛，而且再看一遍视频，我自己也能记得更清楚。\n问：男的为什么在看视频记录？",
+              "question_zh": "男的为什么在看视频记录？",
+              "options": {
+                "A": "课上没听懂教授讲的内容",
+                "B": "今天生病没有去教室上课",
+                "C": "教授要求大家课后再看一遍",
+                "D": "想重新记笔记并帮同学复习"
+              },
+              "answer": "D",
+              "explanation_vi": "Bẫy hiểu lầm: Nữ tưởng không nghe kịp (A), nhưng Nam đính chính bằng 不是……而是…….",
+              "source_lessons": [
+                "B11"
+              ]
+            },
+            {
+              "number": 6,
+              "audio_start_sec": 234.02,
+              "audio_end_sec": 281.69,
+              "transcript": "女：张哥，你都已经工作这么多年了，怎么每天晚上仍在看专业书？\n男：没办法，现在社会变化太快速了，新的法律每年都有，我不继续学习就不行。\n女：你这么努力，难怪大家都说你是公司里最优秀的。\n男：其实这不仅是工作的要求，也是为了能更好地帮助需要法律帮助的人。\n问：男的最可能是做什么工作的？",
+              "question_zh": "男的最可能是做什么工作的？",
+              "options": {
+                "A": "大学教授",
+                "B": "律师",
+                "C": "电脑老师",
+                "D": "中学老师"
+              },
+              "answer": "B",
+              "explanation_vi": "Từ khóa suy luận: 新的法律、帮助需要法律帮助的人 → 律师.",
+              "source_lessons": [
+                "B11"
+              ]
+            }
+          ]
+        },
+        {
+          "part_number": "2",
+          "title_zh": "第二部分",
+          "question_range": [
+            7,
+            12
+          ],
+          "instruction_zh": "第7-12题：请听短文，选出与短文内容一致的答案。",
+          "instruction_vi": "Câu 7 đến 12: Nghe đoạn văn ngắn, chọn đáp án đúng.",
+          "questions": [
+            {
+              "number": 7,
+              "audio_start_sec": 292.13,
+              "audio_end_sec": 349.09,
+              "transcript": "我爷爷今年七十六岁了，但他一点儿也不觉得退休后的生活无聊。每天早饭后，他都会先去公园散步半个小时，然后准时去老年大学上课。这学期他在学做网页和弹钢琴，周末还在网上和网友们聊天儿、分享照片。爷爷常说：“活到老，学到老，只要继续学习，人就不会变老。”第7题，根据这段话，爷爷平时不做什么？",
+              "question_zh": "根据这段话，爷爷平时不做什么？",
+              "options": {
+                "A": "去公园散步",
+                "B": "学习做网页",
+                "C": "在大学教钢琴",
+                "D": "在网上和网友聊天儿"
+              },
+              "answer": "C",
+              "explanation_vi": "Ông nội HỌC đàn piano (学做网页和弹钢琴), không phải DẠY đàn piano (教钢琴).",
+              "source_lessons": [
+                "B11"
+              ]
+            },
+            {
+              "number": 8,
+              "audio_start_sec": 349.09,
+              "audio_end_sec": 405.18,
+              "transcript": "很多家长觉得，孩子只有考高分、上好大学，人生才是成功的。其实，教育的真正目的不是让孩子每天只想着分数，而是帮助他们养成好的生活和学习习惯。就是说，家长应该给孩子留出一些时间，让他们做自己感兴趣的事，这样孩子才能快乐地成长。第8题，这段话主要想告诉家长什么？",
+              "question_zh": "这段话主要想告诉家长什么？",
+              "options": {
+                "A": "培养好习惯比只看分数更重要",
+                "B": "孩子考高分就能得到成功的人生",
+                "C": "家长不应该让孩子参加任何考试",
+                "D": "孩子不应该花时间做感兴趣的事"
+              },
+              "answer": "A",
+              "explanation_vi": "B là quan điểm cũ bị phản bác; C tuyệt đối hóa sai; A paraphrase chính xác câu 不是……而是…….",
+              "source_lessons": [
+                "B11"
+              ]
+            },
+            {
+              "number": 9,
+              "audio_start_sec": 405.18,
+              "audio_end_sec": 488.94,
+              "transcript": "请听下面一段话，回答第9到10题。这几年，科技发展得非常快速，我们获取知识的方式也发生了很大变化。以前上课只能在教室里，老师要花好几分钟一个个点名；现在有了数字教室，拍照就能完成点名，特别节约时间。课后，学生还能在线上查看视频记录，就是没带笔记本，也能方便地复习。不过，一位大学教授提醒大家：科技虽然让自学变得更方便，但电脑和手机里也有很多让人分心的东西。如果学生没有养成好的自学习惯，即使学习资料再丰富，也很难真正提高水平。第9题，数字教室拍照点名主要有什么用？第10题，那位教授认为，自学时最重要的是什么？",
+              "question_zh": "数字教室拍照点名主要有什么用？",
+              "options": {
+                "A": "能节约上课时间",
+                "B": "学生可以不用去教室",
+                "C": "老师不用再准备资料",
+                "D": "能自动记下笔记内容"
+              },
+              "answer": "A",
+              "explanation_vi": "Bài nói rõ: 拍照就能完成点名，特别节约时间.",
+              "source_lessons": [
+                "B11"
+              ]
+            },
+            {
+              "number": 10,
+              "audio_start_sec": 488.94,
+              "audio_end_sec": 505.7,
+              "transcript": "（同一段材料）问：那位教授认为，自学时最重要的是什么？",
+              "question_zh": "那位教授认为，自学时最重要的是什么？",
+              "options": {
+                "A": "买最好的电脑和手机",
+                "B": "多找一些线上的视频",
+                "C": "养成好的学习习惯",
+                "D": "每天都请教授来辅导"
+              },
+              "answer": "C",
+              "explanation_vi": "Nếu không 养成好的自学习惯 thì dù tài liệu phong phú cũng khó tiến bộ.",
+              "source_lessons": [
+                "B11"
+              ]
+            },
+            {
+              "number": 11,
+              "audio_start_sec": 505.7,
+              "audio_end_sec": 592.85,
+              "transcript": "请听下面一段话，回答第11到12题。林阿姨以前是一所大学的中文教授，教了三十多年书。五年前，她不再工作了，周围的朋友都担心她一个人在家会觉得无聊。没想到，林阿姨很快给自己安排了丰富的生活：周一和周三去老年班学弹钢琴，周五在家自学做网页，每天傍晚还和丈夫一起去公园散步。邻居们看她每天都那么开心，都非常羡慕，说她的做法真棒。林阿姨笑着说：“人的一生很长，重新当一回学生，感觉自己又变年轻了。”第11题，林阿姨以前是做什么的？第12题，关于林阿姨现在的生活，下面哪项是正确的？",
+              "question_zh": "林阿姨以前是做什么的？",
+              "options": {
+                "A": "钢琴老师",
+                "B": "大学教授",
+                "C": "网页老师",
+                "D": "专业律师"
+              },
+              "answer": "B",
+              "explanation_vi": "Bẫy trộn nghề cũ (中文教授) với môn hiện đang học (钢琴, 网页).",
+              "source_lessons": [
+                "B11"
+              ]
+            },
+            {
+              "number": 12,
+              "audio_start_sec": 592.85,
+              "audio_end_sec": 609.73,
+              "transcript": "（同一段材料）问：关于林阿姨现在的生活，下面哪项是正确的？",
+              "question_zh": "关于林阿姨现在的生活，下面哪项是正确的？",
+              "options": {
+                "A": "她一个人在家常常觉得无聊",
+                "B": "她每周五去老年班学做网页",
+                "C": "邻居们不太理解她的做法",
+                "D": "她觉得重新学习让自己更年轻"
+              },
+              "answer": "D",
+              "explanation_vi": "B sai vì thứ Sáu bà TỰ HỌC ở nhà (在家自学做网页), không phải đi lớp người cao tuổi.",
+              "source_lessons": [
+                "B11"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "reading": {
+      "id": "reading",
+      "title_zh": "二、阅读",
+      "title_vi": "Phần II: Đọc hiểu (13 câu · 13 phút)",
+      "question_range": [
+        13,
+        25
+      ],
+      "duration_minutes": 13,
+      "parts": [
+        {
+          "part_number": "1",
+          "title_zh": "第一部分",
+          "instruction_zh": "第13-17题：选词填空。",
+          "instruction_vi": "Câu 13 đến 17: Chọn từ thích hợp điền vào chỗ trống.",
+          "groups": [
+            {
+              "group_id": "wb11-reading-p1",
+              "question_range": [
+                13,
+                17
+              ],
+              "instruction_zh": "第13-17题：选词填空。",
+              "word_bank": [
+                {
+                  "key": "A",
+                  "word": "羡慕"
+                },
+                {
+                  "key": "B",
+                  "word": "养成"
+                },
+                {
+                  "key": "C",
+                  "word": "重新"
+                },
+                {
+                  "key": "D",
+                  "word": "仍"
+                },
+                {
+                  "key": "E",
+                  "word": "获取"
+                },
+                {
+                  "key": "F",
+                  "word": "做法"
+                }
+              ],
+              "example": {
+                "prompt": "例如：只要有手机和网络，我们随时都能（ E ）有用的知识。",
+                "answer": "E"
+              },
+              "questions": [
+                {
+                  "number": 13,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "爷爷虽然已经七十多岁了，但每天早上（  ）坚持去公园散步。",
+                  "answer": "D",
+                  "source_lessons": [
+                    "B11"
+                  ],
+                  "explanation_vi": "Phó từ 仍 (vẫn) kết hợp với 坚持, tránh nhầm với phó từ 重新."
+                },
+                {
+                  "number": 14,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "很多家长都觉得，这种不过分看重分数的教育（  ）非常棒。",
+                  "answer": "F",
+                  "source_lessons": [
+                    "B11"
+                  ],
+                  "explanation_vi": "Cần danh từ làm chủ ngữ: 教育做法 (cách làm giáo dục)."
+                },
+                {
+                  "number": 15,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "这篇日记写得不太清楚，我决定晚上回家（  ）写一遍。",
+                  "answer": "C",
+                  "source_lessons": [
+                    "B11"
+                  ],
+                  "explanation_vi": "重新 + động từ + 一遍 (viết lại từ đầu một lần nữa)."
+                },
+                {
+                  "number": 16,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "好习惯不是一天就能（  ）的，需要每天坚持去做。",
+                  "answer": "B",
+                  "source_lessons": [
+                    "B11"
+                  ],
+                  "explanation_vi": "Cụm kết hợp cố định: 养成……习惯 (hình thành thói quen)."
+                },
+                {
+                  "number": 17,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "看到老年班的同学们又唱歌又弹钢琴，生活这么丰富，我真（  ）他们。",
+                  "answer": "A",
+                  "source_lessons": [
+                    "B11"
+                  ],
+                  "explanation_vi": "Động từ tâm lý 羡慕 (ngưỡng mộ) + tân ngữ 他们."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "part_number": "2",
+          "title_zh": "第二部分",
+          "instruction_zh": "第18-22题：请选出正确答案。",
+          "instruction_vi": "Câu 18 đến 22: Đọc đoạn văn và chọn đáp án đúng.",
+          "groups": [
+            {
+              "group_id": "wb11-reading-p2-single",
+              "question_range": [
+                18,
+                20
+              ],
+              "instruction_zh": "第18-20题：请选出正确答案。",
+              "questions": [
+                {
+                  "number": 18,
+                  "type": "single_passage_mcq",
+                  "passage": "以前，张女士和很多家长一样，只关心儿子的考试分数，每天都让儿子做很多练习题，结果儿子压力很大，变得很不开心。后来，在一位教授的建议下，她改变了做法，每天给儿子留出一个小时，让他去公园散步或者弹弹钢琴。让人意外的是，儿子不仅开心多了，这个学期的分数反而比以前更高了。",
+                  "question": "关于张女士和她儿子，下面哪项是正确的？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "张女士现在一点儿也不关心儿子的分数了"
+                    },
+                    {
+                      "key": "B",
+                      "text": "儿子每天去散步，所以考试分数降低了"
+                    },
+                    {
+                      "key": "C",
+                      "text": "改变做法后，儿子的心情和成绩都变好了"
+                    },
+                    {
+                      "key": "D",
+                      "text": "张女士请教授每天教儿子弹钢琴"
+                    }
+                  ],
+                  "answer": "C",
+                  "source_lessons": [
+                    "B11"
+                  ],
+                  "explanation_vi": "A bẫy tuyệt đối hóa (一点儿也不); B ngược kết quả; D ghép sai từ khóa 教授 + 弹钢琴; C paraphrase 开心多了 + 分数更高了."
+                },
+                {
+                  "number": 19,
+                  "type": "single_passage_mcq",
+                  "passage": "随着科技快速发展，数字教室和线上课程越来越常见。不少人认为，以后学生在家看视频就能自学，不再需要去线下教室上课了。其实，科技的目的不是代替老师和线下教室，而是让获取学习资料、查看视频记录变得更简单。真正好的学习，需要线上和线下互相配合。",
+                  "question": "这段话对科技和线上学习有什么看法？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "以后学生在家看视频就不再需要线下教室了"
+                    },
+                    {
+                      "key": "B",
+                      "text": "线下教室比线上课程更方便查看记录"
+                    },
+                    {
+                      "key": "C",
+                      "text": "学生有了科技以后就不需要老师了"
+                    },
+                    {
+                      "key": "D",
+                      "text": "线上和线下结合起来，学习效果才更好"
+                    }
+                  ],
+                  "answer": "D",
+                  "source_lessons": [
+                    "B11"
+                  ],
+                  "explanation_vi": "A là quan điểm của 不少人 bị phản bác bởi 其实; B đảo ngược 线上/线下; D paraphrase 线上和线下互相配合."
+                },
+                {
+                  "number": 20,
+                  "type": "single_passage_mcq",
+                  "passage": "公园里常能见到王爷爷和陈爷爷。王爷爷今年七十岁，他喜欢每天散步、上网跟网友聊天儿，但他觉得自己年龄大了，没必要再继续学习。陈爷爷比他大五岁，虽然年纪更大，但仍每天准时去老年大学，认真学做网页和弹钢琴。陈爷爷常说，学习是一生的事，活到老学到老，日子才不会无聊。",
+                  "question": "根据这段话，下面哪项是正确的？",
+                  "options": [
+                    {
+                      "key": "A",
+                      "text": "陈爷爷比王爷爷年龄大，但更爱学习"
+                    },
+                    {
+                      "key": "B",
+                      "text": "王爷爷每天准时去老年大学学做网页"
+                    },
+                    {
+                      "key": "C",
+                      "text": "陈爷爷觉得年龄大了没必要继续学习"
+                    },
+                    {
+                      "key": "D",
+                      "text": "王爷爷认为不学习的话生活会很无聊"
+                    }
+                  ],
+                  "answer": "A",
+                  "source_lessons": [
+                    "B11"
+                  ],
+                  "explanation_vi": "Ông Trần 75 tuổi > ông Vương 70 tuổi và chăm học hơn. B, C, D đều ghép chéo hành động/quan điểm giữa hai ông."
+                }
+              ]
+            },
+            {
+              "group_id": "wb11-reading-p2-multi",
+              "question_range": [
+                21,
+                22
+              ],
+              "instruction_zh": "第21-22题：根据下面一段话回答问题。",
+              "passages": [
+                {
+                  "passage_id": "wb11-p2-21-22",
+                  "question_range": [
+                    21,
+                    22
+                  ],
+                  "passage": "小林是一名非常优秀的年轻律师。在办公室里，他不仅工作快速，准备的资料也很丰富，而且对谁都很有礼貌，每天早上都会笑着跟同事打招呼。很多新来的同事都很羡慕他，以为他特别聪明，不用花太多时间学习就能成功。其实，大家不知道的是，小林养成了一个很好的习惯：就是平时工作再忙，他每天晚上也会给自己留出一个小时自学新的法律知识，还会在线上看教授的讲座视频。遇到没弄明白的地方，他一定会重新查资料，直到真正弄明白。小林常对新同事说：“世界变化这么快，学习不是为了考高分，而是为了提高自己。就是说，一个人想要一直优秀，就要坚持活到老、学到老。”",
+                  "source_lessons": [
+                    "B11"
+                  ],
+                  "questions": [
+                    {
+                      "number": 21,
+                      "type": "multi_passage_mcq",
+                      "question": "关于小林，下面哪项不符合短文内容？",
+                      "options": [
+                        {
+                          "key": "A",
+                          "text": "他对同事很有礼貌，工作很快"
+                        },
+                        {
+                          "key": "B",
+                          "text": "他因为很聪明，所以平时很少学习"
+                        },
+                        {
+                          "key": "C",
+                          "text": "他每晚都会留出时间继续自学"
+                        },
+                        {
+                          "key": "D",
+                          "text": "遇到不懂的地方他会重新查资料"
+                        }
+                      ],
+                      "answer": "B",
+                      "source_lessons": [
+                        "B11"
+                      ],
+                      "explanation_vi": "B là điều đồng nghiệp TƯỞNG NHẦM (以为), trái với sự thật là tối nào anh cũng tự học 1 tiếng."
+                    },
+                    {
+                      "number": 22,
+                      "type": "multi_passage_mcq",
+                      "question": "小林最后那句话主要想表达什么？",
+                      "options": [
+                        {
+                          "key": "A",
+                          "text": "律师的工作比别的工作更忙"
+                        },
+                        {
+                          "key": "B",
+                          "text": "只要看教授的视频就能成功"
+                        },
+                        {
+                          "key": "C",
+                          "text": "考高分是学习最重要的目的"
+                        },
+                        {
+                          "key": "D",
+                          "text": "要一直保持优秀，必须坚持继续学习"
+                        }
+                      ],
+                      "answer": "D",
+                      "source_lessons": [
+                        "B11"
+                      ],
+                      "explanation_vi": "C bị phủ định trực tiếp (不是为了考高分); D tóm gọn chính xác vế 就是说……."
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "part_number": "3",
+          "title_zh": "第三部分",
+          "instruction_zh": "第23-25题：选择合适的选项完成短文。",
+          "instruction_vi": "Câu 23 đến 25: Chọn phương án thích hợp hoàn thành đoạn văn (bài tập cuối bài trong giáo trình).",
+          "groups": [
+            {
+              "group_id": "wb11-reading-p3-cloze",
+              "question_range": [
+                23,
+                25
+              ],
+              "instruction_zh": "第23-25题：选择合适的选项完成短文。",
+              "instruction_vi": "Câu 23 đến 25: Chọn phương án thích hợp hoàn thành đoạn văn.",
+              "word_bank": [
+                {
+                  "key": "A",
+                  "word": "还可以直接给大家放视频"
+                },
+                {
+                  "key": "B",
+                  "word": "第一个进教室的人"
+                },
+                {
+                  "key": "C",
+                  "word": "老师和学生都觉得方便"
+                },
+                {
+                  "key": "D",
+                  "word": "上课时"
+                }
+              ],
+              "questions": [
+                {
+                  "number": 23,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "现在有了数字教室，上课方式和以前大不相同了。第一个进教室的人，只要按（àn, press）下门口的“上课”，灯和空调就会自己打开，不用一个一个去开。（   ），用到的“黑板”是一块能上网的电子屏幕（píngmù, screen），老师不仅可以在上面写字，＿＿。数字教室里的桌椅也分成几个小组（xiǎozǔ, group），小组里的人聚在一起，都能互相看到对方，这样方便大家交流。这些变化让上课方式丰富了不少，＿＿，所以数字教室很受欢迎。",
+                  "answer": "D",
+                  "source_lessons": [
+                    "B11"
+                  ],
+                  "explanation_vi": "Chỗ trống đầu đã điền sẵn B 第一个进教室的人 dì yī gè jìn jiàoshì de rén (người đầu tiên vào lớp). Câu này: 上课时 shàngkè shí (khi lên lớp), bảng đen dùng là màn hình điện tử lên mạng được. Đáp án D."
+                },
+                {
+                  "number": 24,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "现在有了数字教室，上课方式和以前大不相同了。第一个进教室的人，只要按（àn, press）下门口的“上课”，灯和空调就会自己打开，不用一个一个去开。＿＿，用到的“黑板”是一块能上网的电子屏幕（píngmù, screen），老师不仅可以在上面写字，（   ）。数字教室里的桌椅也分成几个小组（xiǎozǔ, group），小组里的人聚在一起，都能互相看到对方，这样方便大家交流。这些变化让上课方式丰富了不少，＿＿，所以数字教室很受欢迎。",
+                  "answer": "A",
+                  "source_lessons": [
+                    "B11"
+                  ],
+                  "explanation_vi": "Giáo viên không chỉ viết được trên màn hình, 还可以直接给大家放视频 hái kěyǐ zhíjiē gěi dàjiā fàng shìpín (còn có thể trực tiếp chiếu video cho mọi người). Đáp án A."
+                },
+                {
+                  "number": 25,
+                  "type": "fill_in_blank_sentence",
+                  "prompt": "现在有了数字教室，上课方式和以前大不相同了。第一个进教室的人，只要按（àn, press）下门口的“上课”，灯和空调就会自己打开，不用一个一个去开。＿＿，用到的“黑板”是一块能上网的电子屏幕（píngmù, screen），老师不仅可以在上面写字，＿＿。数字教室里的桌椅也分成几个小组（xiǎozǔ, group），小组里的人聚在一起，都能互相看到对方，这样方便大家交流。这些变化让上课方式丰富了不少，（   ），所以数字教室很受欢迎。",
+                  "answer": "C",
+                  "source_lessons": [
+                    "B11"
+                  ],
+                  "explanation_vi": "Những thay đổi này làm cách học phong phú hơn nhiều, 老师和学生都觉得方便 lǎoshī hé xuésheng dōu juéde fāngbiàn (giáo viên và học sinh đều thấy tiện), vì vậy lớp học số rất được hoan nghênh. Đáp án C."
+                }
+              ],
+              "example": {
+                "answer": "B"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "writing": {
+      "id": "writing",
+      "title_zh": "三、写作",
+      "title_vi": "Phần III: Viết (3 câu · 12 phút)",
+      "question_range": [
+        26,
+        28
+      ],
+      "duration_minutes": 12,
+      "parts": [
+        {
+          "part_number": "1",
+          "title_zh": "第一部分",
+          "instruction_zh": "第26-27题：看图，用词造句。",
+          "instruction_vi": "Câu 26 đến 27: Nhìn tranh, đặt câu với từ cho sẵn.",
+          "questions": [
+            {
+              "number": 26,
+              "type": "picture_sentence",
+              "word": "散步",
+              "pinyin": "sànbù",
+              "meaning_vi": "散步 sànbù (đi dạo): kết hợp tự nhiên với 去公园散步 / 一起散步, bám sát bức ảnh hai ông bà nắm tay đi dạo trong công viên.",
+              "image_path": "/images/hsk4-workbook-bai-11/q26_sanbu.jpg",
+              "source_lessons": [
+                "B11"
+              ],
+              "sample_answers": [
+                "每天早上，爷爷和奶奶都会一起去公园散步。",
+                "晚饭以后，他们喜欢在公园里散步聊天儿。"
+              ]
+            },
+            {
+              "number": 27,
+              "type": "picture_sentence",
+              "word": "钢琴",
+              "pinyin": "gāngqín",
+              "meaning_vi": "钢琴 gāngqín (đàn piano): kết hợp với 弹钢琴 / 学习弹钢琴, bám sát hình ảnh ông cụ ngồi chơi đàn piano.",
+              "image_path": "/images/hsk4-workbook-bai-11/q27_gangqin.jpg",
+              "source_lessons": [
+                "B11"
+              ],
+              "sample_answers": [
+                "爷爷即使七十多岁了，也坚持在老年大学学习弹钢琴。",
+                "他每天都留出时间练习弹钢琴。"
+              ]
+            }
+          ]
+        },
+        {
+          "part_number": "2",
+          "title_zh": "第二部分",
+          "instruction_zh": "第28题：请写一篇不少于60字的短文。",
+          "instruction_vi": "Câu 28: Viết một đoạn văn ngắn tối thiểu 60 chữ Hán.",
+          "questions": [
+            {
+              "number": 28,
+              "type": "short_essay",
+              "min_characters": 60,
+              "prompt_zh": "请结合下面提供的词语，写一篇不少于60字的短文，谈谈你对“活到老，学到老”或者“科技与自学”的看法。\n建议使用的词语：科技、自学、养成、即使……也……、不是……而是……",
+              "prompt_vi": "Đoạn văn mẫu trên 60 chữ, dùng trọn các từ khóa (科技, 自学, 养成, 即使……也……, 不是……而是……) và kết hợp tự nhiên từ vựng Bài 11.",
+              "source_lessons": [
+                "B11"
+              ],
+              "outline_vi": [
+                "谈谈你对“活到老，学到老”的看法",
+                "或者谈谈你对“科技与自学”的看法"
+              ],
+              "sample_essay_title": "活到老学到老",
+              "sample_essay": "随着科技快速发展，现在获取知识变得越来越方便。即使不在教室里，我们也能通过手机和电脑在线上自学，查看视频记录和丰富的学习资料。我觉得，学习的目的不是为了考高分，而是为了养成好习惯、一直提高自己。就是工作再忙，每天也要留出一点儿时间读书学习。只要坚持活到老、学到老，我们的一生就会更有意思。"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
