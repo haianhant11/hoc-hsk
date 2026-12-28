@@ -1682,6 +1682,47 @@
     if (modal) { modal.hidden = true; modal.innerHTML = ''; }
   }
 
+  /* Gửi phần Viết của mục Kiểm tra sang sheet riêng để giáo viên chấm.
+     Gửi ngầm, lỗi mạng không chặn nộp bài và không đổi giao diện phòng thi. */
+  var EXAM_WRITE_SUBMIT_URL = 'https://script.google.com/macros/s/AKfycbxzlnGx2Vn8FSw4YMF9zt9kick_-pLQzY2JxXUYz5hyzoxtedXkhpp7fUPINXpb6GDn/exec';
+  function sendWritingToSheet(writeQs) {
+    try {
+      var rows = [];
+      writeQs.forEach(function (item) {
+        var q = item.data || {};
+        var answer = String(state.answers[item.number] || '').trim();
+        if (!answer) return;
+        var isPic = q.type === 'picture_sentence';
+        rows.push({
+          question: item.number,
+          type: isPic ? 'Đặt câu nhìn tranh' : 'Viết đoạn văn',
+          prompt: isPic
+            ? (String(q.word || '') + (q.pinyin ? ' ' + q.pinyin : '') + (q.meaning_vi ? ' · ' + q.meaning_vi : ''))
+            : (String(q.prompt_zh || '') + (q.min_characters ? ' (tối thiểu ' + q.min_characters + ' chữ Hán)' : '')),
+          image: q.image_path ? ('https://hoc-hsk.vercel.app/' + resolveImgPath(q.image_path)) : '',
+          answer: answer,
+          hanziCount: countCJK(answer)
+        });
+      });
+      if (!rows.length) return;
+      var course = (manifest && manifest.courses && activeCourseId) ? manifest.courses[activeCourseId] : null;
+      var examLabel = ((course && course.title_vi) || 'Kiểm tra') +
+        (activeExamMeta && activeExamMeta.label ? ' · ' + activeExamMeta.label : '') +
+        (activeExamMeta && activeExamMeta.scope ? ' (' + activeExamMeta.scope + ')' : '');
+      var name = candidateName();
+      fetch(EXAM_WRITE_SUBMIT_URL, {
+        method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain' },
+        body: JSON.stringify({
+          kind: 'exam-writing',
+          submissionId: activeExam.exam_meta.id + ':' + state.submittedAt + ':' + name,
+          name: name,
+          exam: examLabel,
+          rows: rows
+        })
+      }).catch(function () {});
+    } catch (e) {}
+  }
+
   function submitExam(isAuto) {
     if (!activeExam || !state || state.phase === 'review') return;
     stopTimer();
@@ -1730,6 +1771,7 @@
       lbPoints: lbPoints
     };
     saveCurrent();
+    sendWritingToSheet(writeQs);
     if (window.Streak && typeof window.Streak.qualify === 'function') {
       try { window.Streak.qualify(); } catch (e) {}
     }
