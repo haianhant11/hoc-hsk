@@ -102,6 +102,138 @@
     }
   }
 
+
+  /* Lịch sử cộng điểm: chỉ trong panel cài đặt, mục dưới cùng.
+     Ấn tên trong panel hoặc nút ở mục dưới cùng đều mở cùng danh sách. */
+  function courseLabel(c) {
+    if (c === 'hsk1') return 'HSK1';
+    if (c === 'hsk2') return 'HSK2';
+    if (c === 'hsk3') return 'HSK3';
+    if (c === 'hsk4-thuong') return 'HSK4 Thượng';
+    if (c === 'hsk4-ha') return 'HSK4 Hạ';
+    return c;
+  }
+  function activityLabel(type, id) {
+    var s = String(id || '');
+    var m;
+    if (s === 'welcome' || type === 'welcome') return 'Điểm chào mừng';
+    m = s.match(/^workbook:(hsk1|hsk4-thuong|hsk4-ha):(\d+)$/);
+    if (m) return 'Sách bài tập ' + courseLabel(m[1]) + ' Bài ' + m[2];
+    m = s.match(/^exam:hsk4-v3-thuong-mock-0(\d)$/);
+    if (m) return 'Đề kiểm tra HSK4 Thượng Đề ' + m[1];
+    m = s.match(/^exam:hsk1-v3-mock-0(\d)$/);
+    if (m) return 'Đề kiểm tra HSK1 Đề ' + m[1];
+    m = s.match(/^(dictation|fill|cloze):(hsk1|hsk2|hsk3|hsk4-thuong|hsk4-ha):(\d+)$/);
+    if (m) {
+      var kind = m[1] === 'dictation' ? 'Nghe chép' : (m[1] === 'fill' ? 'Điền từ' : 'Hoàn thành đoạn văn');
+      return kind + ' ' + courseLabel(m[2]) + ' Bài ' + m[3];
+    }
+    m = s.match(/^write:(hsk1|hsk2|hsk3|hsk4-thuong|hsk4-ha):(\d+):\d+$/);
+    if (m) return 'Tập viết chữ Hán ' + courseLabel(m[1]) + ' Bài ' + m[2];
+    m = s.match(/^quiz:(hsk1|hsk2|hsk3|hsk4-thuong|hsk4-ha):(\d+)$/);
+    if (m) return 'Trắc nghiệm ' + courseLabel(m[1]) + ' Bài ' + m[2];
+    m = s.match(/^grammar:(hsk1|hsk2|hsk3|hsk4-thuong|hsk4-ha):(\d+):\d+:\d$/);
+    if (m) return 'Ngữ pháp ' + courseLabel(m[1]) + ' Bài ' + m[2];
+    m = s.match(/^srs:(\d{4}-\d{2}-\d{2})$/);
+    if (m) return 'Ôn tập SRS ngày ' + m[1].split('-').reverse().join('/');
+    m = s.match(/^custom-review:(\d{4}-\d{2}-\d{2})$/);
+    if (m) return 'Ôn tập tự chọn ngày ' + m[1].split('-').reverse().join('/');
+    var games = {
+      'game-fall': 'Trò chơi Từ rơi',
+      'game-tower': 'Trò chơi Pháo đài pinyin',
+      'game-cannon': 'Trò chơi Cá chép hóa rồng',
+      'game-tone': 'Trò chơi thanh điệu',
+      'game-karaoke': 'Trò chơi Karaoke đọc đuổi'
+    };
+    if (games[s]) return games[s];
+    return s || String(type || 'Hoạt động');
+  }
+  function historyTime(iso) {
+    try {
+      return new Intl.DateTimeFormat('vi-VN', {
+        timeZone: 'Asia/Ho_Chi_Minh',
+        day: '2-digit', month: '2-digit', year: 'numeric',
+        hour: '2-digit', minute: '2-digit', hour12: false
+      }).format(new Date(iso));
+    } catch (e) { return String(iso || ''); }
+  }
+  function renderScoreHistoryHtml() {
+    return (
+      '<div class="user-history">' +
+        '<div class="user-settings-head">Lịch sử cộng điểm</div>' +
+        '<button type="button" class="user-history-toggle" data-score-history-toggle aria-expanded="false">Xem lịch sử cộng điểm</button>' +
+        '<div class="user-history-panel" data-score-history-panel hidden></div>' +
+      '</div>'
+    );
+  }
+  function bindScoreHistory(slot) {
+    var toggle = slot.querySelector('[data-score-history-toggle]');
+    var panel = slot.querySelector('[data-score-history-panel]');
+    var nameBtn = slot.querySelector('[data-score-history-name]');
+    if (!toggle || !panel) return;
+    var loadedAt = 0;
+    function setOpen(open) {
+      panel.hidden = !open;
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.textContent = open ? 'Thu gọn lịch sử cộng điểm' : 'Xem lịch sử cộng điểm';
+      if (nameBtn) nameBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if (open) {
+        load();
+        setTimeout(function () {
+          try { panel.scrollIntoView({ block: 'nearest', behavior: 'smooth' }); } catch (e) {}
+        }, 60);
+      }
+    }
+    function load() {
+      if (Date.now() - loadedAt < 30000 && panel.innerHTML) return;
+      var p = profile();
+      if (!p) {
+        panel.innerHTML = '<p class="user-history-state">Bạn chưa ghi danh nên chưa có lịch sử cộng điểm.</p>';
+        return;
+      }
+      panel.innerHTML = '<p class="user-history-state">Đang tải lịch sử cộng điểm…</p>';
+      fetch('/api/score-history', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ playerId: p.id, token: p.token, limit: 100 })
+      }).then(function (r) {
+        if (!r.ok) throw new Error('http ' + r.status);
+        return r.json();
+      }).then(function (data) {
+        loadedAt = Date.now();
+        var events = (data && data.events) || [];
+        if (!events.length) {
+          panel.innerHTML = '<p class="user-history-state">Chưa có lượt cộng điểm nào. Làm bài luyện tập là điểm sẽ hiện ở đây.</p>';
+          return;
+        }
+        var html = '<p class="user-history-sum">Tổng điểm hiện tại: <strong>' + esc(data.totalPoints) + ' điểm</strong>';
+        if (typeof data.historySum === 'number' && data.historySum !== data.totalPoints) {
+          html += '<br>Tổng các lượt trong lịch sử: ' + esc(data.historySum) + ' điểm';
+        }
+        html += '</p><ul class="user-history-list">';
+        events.forEach(function (ev) {
+          var pts = Number(ev.points) || 0;
+          html += '<li class="user-history-row">' +
+            '<div class="user-history-main">' +
+              '<span class="user-history-act">' + esc(activityLabel(ev.activityType, ev.activityId)) + '</span>' +
+              '<span class="user-history-time">' + esc(historyTime(ev.createdAt)) + '</span>' +
+              (pts === 0 ? '<span class="user-history-zero">Không cộng thêm vì chưa vượt kỷ lục của bài này</span>' : '') +
+            '</div>' +
+            '<strong class="user-history-pts' + (pts === 0 ? ' is-zero' : '') + '">' + (pts > 0 ? '+' : '') + pts + 'đ</strong>' +
+          '</li>';
+        });
+        html += '</ul>';
+        if (data.hasMore) html += '<p class="user-history-state">Đang hiện 100 lượt gần nhất.</p>';
+        panel.innerHTML = html;
+      }).catch(function () {
+        loadedAt = 0;
+        panel.innerHTML = '<p class="user-history-state">Chưa tải được lịch sử cộng điểm. Bạn đóng panel rồi mở lại giúp mình nhé.</p>';
+      });
+    }
+    toggle.addEventListener('click', function () { setOpen(panel.hidden); });
+    if (nameBtn) nameBtn.addEventListener('click', function () { setOpen(panel.hidden); });
+  }
+
   applyFontSize(getFontSize());
   applyWriteOutline(getWriteOutline());
   window.HYSettings = {
@@ -684,7 +816,7 @@
             '<div class="user-pop-card">' +
               '<div class="user-prof-head">' +
                 '<div class="user-prof-info">' +
-                  '<h4 class="user-prof-name">' + esc(p.name) + '</h4>' +
+                  '<h4 class="user-prof-name"><button type="button" class="user-prof-name-btn" data-score-history-name aria-expanded="false" title="Xem lịch sử cộng điểm">' + esc(p.name) + '</button></h4>' +
                   '<p class="user-prof-rank">' + rankText + '</p>' +
                 '</div>' +
               '</div>' +
@@ -711,11 +843,11 @@
                 '</div>' +
                 '<p class="user-pop-err" hidden></p>' +
               '</div>' +
-              renderFontSettingHtml() +
+              renderFontSettingHtml() + renderScoreHistoryHtml() +
             '</div>' +
           '</div>';
 
-        bindFontSetting(slot);
+        bindFontSetting(slot); bindScoreHistory(slot);
 
         var jBtn = slot.querySelector('[data-user-btn]');
         var jPop = slot.querySelector('.user-pop');
