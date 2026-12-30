@@ -1520,7 +1520,23 @@
       var body = '';
       (part.questions || []).forEach(function (q) {
         var val = state.answers[q.number] || '';
-        if (q.type === 'picture_sentence') {
+        if (q.type === 'translation_sentence') {
+          var transSample = isReview
+            ? '<div class="ibt-sample-box">' +
+                '<div class="ibt-sample-head"><span>Đáp án tham khảo</span>' + renderLessonsBadges(q.source_lessons) + '</div>' +
+                '<ul class="ibt-sample-list"><li>' + esc(q.reference || '') + '</li></ul>' +
+                '<p class="ibt-essay-pvi">Câu dịch có nhiều cách diễn đạt đúng. Ant chấm trong sheet theo nghĩa, cấu trúc trọng tâm, ngữ pháp và độ tự nhiên, không bắt khớp đáp án mẫu.</p>' +
+              '</div>'
+            : '';
+          body += '<div class="ibt-qcard ibt-write-trans" id="ibt-q-' + q.number + '">' +
+            '<div class="ibt-qcard-head"><span class="ibt-qnum">' + (isReview ? ('Câu ' + q.number + ' · Dịch Việt sang Trung') : ('第' + q.number + '题')) + '</span>' + renderFlagBtn(q.number) + '</div>' +
+            '<p class="ibt-qstem">' + esc(q.prompt_vi || '') + '</p>' +
+            (isReview && q.focus ? '<div class="ibt-wp-hint">Trọng tâm: ' + esc(q.focus) + '</div>' : '') +
+            '<textarea class="ibt-textarea" data-ibt-write="' + q.number + '" rows="3" placeholder="请把上面的句子翻译成中文。"' + (isReview ? ' readonly' : '') + '>' + esc(val) + '</textarea>' +
+            '<div class="ibt-char-row"><span>' + (isReview ? 'Số chữ Hán' : '汉字数') + '：<strong data-ibt-cnt="' + q.number + '">' + countCJK(val) + '</strong></span></div>' +
+            transSample +
+          '</div>';
+        } else if (q.type === 'picture_sentence') {
           var showPy = isReview;
           var samplesHtml = isReview
             ? '<div class="ibt-sample-box">' +
@@ -1693,12 +1709,15 @@
         var answer = String(state.answers[item.number] || '').trim();
         if (!answer) return;
         var isPic = q.type === 'picture_sentence';
+        var isTrans = q.type === 'translation_sentence';
         rows.push({
           question: item.number,
-          type: isPic ? 'Đặt câu nhìn tranh' : 'Viết đoạn văn',
-          prompt: isPic
+          type: isTrans ? 'Dịch Việt sang Trung' : (isPic ? 'Đặt câu nhìn tranh' : 'Viết đoạn văn'),
+          prompt: isTrans
+            ? ('Đề dịch: ' + String(q.prompt_vi || '') + (q.focus ? ' | Trọng tâm: ' + q.focus : '') + (q.reference ? ' | Đáp án tham khảo: ' + q.reference : ''))
+            : (isPic
             ? (String(q.word || '') + (q.pinyin ? ' ' + q.pinyin : '') + (q.meaning_vi ? ' · ' + q.meaning_vi : ''))
-            : (String(q.prompt_zh || '') + (q.min_characters ? ' (tối thiểu ' + q.min_characters + ' chữ Hán)' : '')),
+            : (String(q.prompt_zh || '') + (q.min_characters ? ' (tối thiểu ' + q.min_characters + ' chữ Hán)' : ''))),
           image: q.image_path ? ('https://hoc-hsk.vercel.app/' + resolveImgPath(q.image_path)) : '',
           answer: answer,
           hanziCount: countCJK(answer)

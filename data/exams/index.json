@@ -268,6 +268,19 @@
           "active_duration_minutes": 35.2,
           "status": "active",
           "file": "data/exams/exam_hsk4_workbook_bai11.json"
+        },
+        {
+          "id": "hsk4-workbook-bai-12",
+          "order": 12,
+          "label": "Bài 12",
+          "title_zh": "HSK（四级）3.0 课后综合练习 · 第十二课《幸福的家庭》",
+          "title_vi": "Bài 12 · 幸福的家庭",
+          "scope": "HSK4 Hạ Bài 12",
+          "total_questions": 33,
+          "active_questions": 33,
+          "active_duration_minutes": 39.7,
+          "status": "active",
+          "file": "data/exams/exam_hsk4_workbook_bai12.json"
         }
       ]
     }

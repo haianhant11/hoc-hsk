@@ -1,0 +1,829 @@
+{
+ "exam_meta": {
+  "id": "hsk4-workbook-bai-12",
+  "title": "HSK（四级）3.0 课后综合练习 · 第十二课《幸福的家庭》",
+  "title_vi": "Sách bài tập HSK4 Hạ · Bài 12《幸福的家庭》",
+  "hsk_version": "3.0",
+  "level": 4,
+  "scope": "HSK 1-3 + HSK 4 Thượng Bài 1-10 + HSK 4 Hạ Bài 11-12 (trọng tâm từ mới & 4 điểm ngữ pháp Bài 12)",
+  "scope_zh": "第十二课",
+  "level_zh": "四级",
+  "total_questions": 33,
+  "active_questions": 33,
+  "pending_questions": 0,
+  "total_duration_minutes": 40,
+  "active_duration_minutes": 39.7,
+  "section_order": "as_listed",
+  "section_order_note": "Thứ tự làm bài theo đề: Nghe, Đọc, Viết. Phần Nghe phát một lần, mỗi câu có khoảng lặng đọc đề sẵn trong băng. Phần Viết mở đầu bằng 5 câu dịch Việt sang Trung.",
+  "section_order_note_zh": "考试顺序：听力、阅读、写作。听力录音只播放一次，不能倒回。",
+  "lb": {
+   "type": "workbook",
+   "activity_id": "workbook:hsk4-ha:12"
+  },
+  "sections_overview": [
+   {
+    "id": "listening",
+    "order": 1,
+    "name_zh": "一、听力",
+    "name_vi": "Phần I: Nghe hiểu",
+    "question_range": [
+     1,
+     12
+    ],
+    "question_count": 12,
+    "duration_minutes": 9.7,
+    "status": "active"
+   },
+   {
+    "id": "reading",
+    "order": 2,
+    "name_zh": "二、阅读",
+    "name_vi": "Phần II: Đọc hiểu",
+    "question_range": [
+     13,
+     25
+    ],
+    "question_count": 13,
+    "duration_minutes": 13,
+    "status": "active"
+   },
+   {
+    "id": "writing",
+    "order": 3,
+    "name_zh": "三、写作",
+    "name_vi": "Phần III: Viết",
+    "question_range": [
+     26,
+     33
+    ],
+    "question_count": 8,
+    "duration_minutes": 17,
+    "status": "active"
+   }
+  ]
+ },
+ "sections": {
+  "listening": {
+   "id": "listening",
+   "title_zh": "一、听力",
+   "title_vi": "Phần I: Nghe hiểu (12 câu)",
+   "question_range": [
+    1,
+    12
+   ],
+   "duration_minutes": 9.7,
+   "status": "active",
+   "audio_url": "/audio/hsk4-workbook-bai-12/hsk4_ha_bai12_listening.mp3",
+   "audio_duration_seconds": 582.18,
+   "parts": [
+    {
+     "part_number": "1",
+     "title_zh": "第一部分",
+     "question_range": [
+      1,
+      6
+     ],
+     "instruction_zh": "第1-6题：请听对话，选出与对话内容一致的答案。",
+     "instruction_vi": "Câu 1 đến 6: Nghe hội thoại, chọn đáp án đúng với nội dung hội thoại.",
+     "questions": [
+      {
+       "number": 1,
+       "audio_start_sec": 22.73,
+       "audio_end_sec": 59.95,
+       "transcript": "女：这件毛衣样子不错，就是颜色好像不怎么适合妈妈。\n男：售货员说老年人穿这种颜色正合适，质量也特别好，而且年底全场打七折，挺值的。咱们就买这件吧。\n问：关于这件毛衣，男的怎么看？",
+       "question_zh": "关于这件毛衣，男的怎么看？",
+       "options": {
+        "A": "样子不好看，颜色也深",
+        "B": "颜色太深，不适合妈妈",
+        "C": "质量好又打折，值得买",
+        "D": "价格太贵，不值得买"
+       },
+       "answer": "C",
+       "explanation_vi": "Nữ phân vân màu sắc (不怎么适合), nhưng Nam khen chất lượng tốt, giảm giá cuối năm, rất đáng mua (挺值的).",
+       "source_lessons": [
+        "B12"
+       ]
+      },
+      {
+       "number": 2,
+       "audio_start_sec": 59.95,
+       "audio_end_sec": 96.02,
+       "transcript": "男：奶奶下午是不是又去公园散步了？都五点了怎么还没回来？\n女：不是去散步，她去老年班参加一期听力保护活动了，我估计再过二十分钟就到家了。\n问：关于奶奶，下面哪项是对的？",
+       "question_zh": "关于奶奶，下面哪项是对的？",
+       "options": {
+        "A": "去参加老年班的活动了",
+        "B": "正在公园里散步",
+        "C": "已经回到家里了",
+        "D": "明天下午才回来"
+       },
+       "answer": "A",
+       "explanation_vi": "Nữ bác bỏ phỏng đoán của Nam (不是去散步) và cho biết bà đi tham gia hoạt động bảo vệ thính lực.",
+       "source_lessons": [
+        "B12"
+       ]
+      },
+      {
+       "number": 3,
+       "audio_start_sec": 96.02,
+       "audio_end_sec": 132.65,
+       "transcript": "女：这件毛衣原来三百块，今天年底全场打七折，真便宜！\n男：是挺值的，不过我刚才算了一下，买两件的话一共要四百二十块，你确定买两件吗？\n问：今天买一件这种毛衣要多少钱？",
+       "question_zh": "今天买一件这种毛衣要多少钱？",
+       "options": {
+        "A": "120块",
+        "B": "210块",
+        "C": "300块",
+        "D": "420块"
+       },
+       "answer": "B",
+       "explanation_vi": "Giá gốc 300 tệ giảm còn 70% (打七折) = 210 tệ (420 tệ là giá 2 chiếc).",
+       "source_lessons": [
+        "B12"
+       ]
+      },
+      {
+       "number": 4,
+       "audio_start_sec": 132.65,
+       "audio_end_sec": 176.64,
+       "transcript": "男：小明昨天怎么又对奶奶发脾气了？他这样做，老人该伤心了。\n女：他最近要考试，心里有点儿烦，昨天因为脱衣服、挂衣服这点儿小事就生气了。\n男：那你批评他了吗？\n女：批评了。其实他也不是不知道自己错了，刚才放学一回来，就马上向奶奶道歉了。\n问：关于小明，可以知道什么？",
+       "question_zh": "关于小明，可以知道什么？",
+       "options": {
+        "A": "他到现在还觉得自己没错",
+        "B": "奶奶因为这件事批评了他",
+        "C": "他考得不好所以很伤心",
+        "D": "他已经向奶奶道歉了"
+       },
+       "answer": "D",
+       "explanation_vi": "A sai vì phủ định kép 不是不知道 = biết rõ; B sai vì mẹ phê bình; C ghép sai cảm xúc 伤心 của bà.",
+       "source_lessons": [
+        "B12"
+       ]
+      },
+      {
+       "number": 5,
+       "audio_start_sec": 176.64,
+       "audio_end_sec": 225.65,
+       "transcript": "女：小杨，你自毕业后就一直在北京工作，平时常回老家上海吗？\n男：条件允许时我就回去。虽然没和父母住在一起，但我们父子、母子关系特别好。\n女：你平时怎么联系他们？\n男：无论工作有多忙，我每个周末都会打电话。我父亲平时话少，但特别关心我的工作；母亲总爱问我吃得好不好。\n问：关于小杨的父母，下面哪项是对的？",
+       "question_zh": "关于小杨的父母，下面哪项是对的？",
+       "options": {
+        "A": "他们和小杨一起住在北京",
+        "B": "父亲平时说话非常多",
+        "C": "母亲很关心小杨吃得好不好",
+        "D": "小杨只有年底才给父母打电话"
+       },
+       "answer": "C",
+       "explanation_vi": "A ngược (không sống cùng); B ngược (bố ít nói); D sai tần suất (cuối tuần nào cũng gọi).",
+       "source_lessons": [
+        "B12"
+       ]
+      },
+      {
+       "number": 6,
+       "audio_start_sec": 225.65,
+       "audio_end_sec": 269.62,
+       "transcript": "女：这件事太难决定了，我有点儿害怕，不知道该怎么办。\n男：别着急，遇到困难先冷静下来。你先想想自己的条件，晚上再和父母商量商量。\n女：你说得对，我应该勇敢面对，不能遇到一点儿事就发脾气。\n男：这就对了，全家一起想办法，比一个人强多了。\n问：男的建议女的怎么做？",
+       "question_zh": "男的建议女的怎么做？",
+       "options": {
+        "A": "先冷静下来再和父母商量",
+        "B": "先一个人做决定，不用商量",
+        "C": "不要告诉父母这件事，自己决定",
+        "D": "先生气，再想办法解决它"
+       },
+       "answer": "A",
+       "explanation_vi": "Nam khuyên: 先冷静下来……晚上再和父母商量商量.",
+       "source_lessons": [
+        "B12"
+       ]
+      }
+     ]
+    },
+    {
+     "part_number": "2",
+     "title_zh": "第二部分",
+     "question_range": [
+      7,
+      12
+     ],
+     "instruction_zh": "第7-12题：请听短文，选出与短文内容一致的答案。",
+     "instruction_vi": "Câu 7 đến 12: Nghe đoạn văn ngắn, chọn đáp án đúng.",
+     "questions": [
+      {
+       "number": 7,
+       "audio_start_sec": 283.69,
+       "audio_end_sec": 332.85,
+       "transcript": "刘明和妻子结婚后，一直没有和父母住在一起，平时他们会另外找时间去看父母，帮父母做饭、打扫卫生。这两年，刘明的母亲身体不太好，他们非常担心，就把父母接到了自己家里照顾。现在父母待在身边，他们终于能放心地去工作了。\n问：刘明为什么把父母接到自己家里？",
+       "question_zh": "刘明为什么把父母接到自己家里？",
+       "options": {
+        "A": "父母家里的卫生条件不好",
+        "B": "母亲这两年身体不太好",
+        "C": "他们刚结婚，需要父母帮着做饭",
+        "D": "父母不想一个人留在老家"
+       },
+       "answer": "B",
+       "explanation_vi": "A dùng từ thật trong bài (卫生) nhưng sai nguyên nhân; C đảo ngược ai chăm ai; B đúng trực tiếp.",
+       "source_lessons": [
+        "B12"
+       ]
+      },
+      {
+       "number": 8,
+       "audio_start_sec": 332.85,
+       "audio_end_sec": 385.86,
+       "transcript": "静静一个人在城里工作三年了，父母总是担心她为了节约时间而不好好吃饭。今天下班回家，静静将母亲从老家寄来的鸡汤热了热。当闻到从小就熟悉的味道时，平时很冷静的她，鼻子还是酸了。鸡汤很鲜，静静心里更暖，她觉得父母好像就在身边。\n问：静静为什么觉得鼻子酸了？",
+       "question_zh": "静静为什么觉得鼻子酸了？",
+       "options": {
+        "A": "鸡汤太热了，味道也太重了",
+        "B": "她在城里感冒了，鼻子不舒服",
+        "C": "父母批评她没有好好吃饭，她很伤心",
+        "D": "闻到熟悉的家乡鸡汤味道，很感动"
+       },
+       "answer": "D",
+       "explanation_vi": "Bẫy nghĩa đen (B: cảm cúm đau mũi). Trong ngữ cảnh, 鼻子酸了 biểu thị xúc động vì nhớ và cảm nhận tình cảm của cha mẹ.",
+       "source_lessons": [
+        "B12"
+       ]
+      },
+      {
+       "number": 9,
+       "audio_start_sec": 385.86,
+       "audio_end_sec": 453.01,
+       "transcript": "很多年轻人离开老家，一个人去大城市工作，平时压力很大。其实，无论工作有多忙，我们都不能不关心父母。有的年轻人觉得，只要年底多给父母寄钱，或者买几件贵的毛衣就行了。但对父母来说，钱和礼物虽然重要，他们最希望的，还是孩子经常打个电话，条件允许时回家待几天，一家人吃顿暖暖的饭。父母开心，比什么都强。\n问：有些年轻人以为怎样做就是关心父母？",
+       "question_zh": "有些年轻人以为怎样做就是关心父母？",
+       "options": {
+        "A": "年底多寄钱或买贵的毛衣",
+        "B": "每个周末都回老家看父母",
+        "C": "每天帮父母打扫家里卫生",
+        "D": "把父母接到大城市一起住"
+       },
+       "answer": "A",
+       "explanation_vi": "Đoạn văn nêu rõ quan điểm của 有的年轻人: 只要年底多给父母寄钱，或者买几件贵的毛衣就行了.",
+       "source_lessons": [
+        "B12"
+       ]
+      },
+      {
+       "number": 10,
+       "audio_start_sec": 385.86,
+       "audio_end_sec": 469.37,
+       "transcript": "很多年轻人离开老家，一个人去大城市工作，平时压力很大。其实，无论工作有多忙，我们都不能不关心父母。有的年轻人觉得，只要年底多给父母寄钱，或者买几件贵的毛衣就行了。但对父母来说，钱和礼物虽然重要，他们最希望的，还是孩子经常打个电话，条件允许时回家待几天，一家人吃顿暖暖的饭。父母开心，比什么都强。\n问：这段话认为，父母最希望孩子做什么？",
+       "question_zh": "这段话认为，父母最希望孩子做什么？",
+       "options": {
+        "A": "买质量最好的毛衣送给父母",
+        "B": "赚更多的钱寄回老家给父母",
+        "C": "常打电话，有空常回家陪他们",
+        "D": "每天都跟父母商量工作上的事"
+       },
+       "answer": "C",
+       "explanation_vi": "Paraphrase vế 他们最希望的，还是孩子经常打个电话，条件允许时回家待几天.",
+       "source_lessons": [
+        "B12"
+       ]
+      },
+      {
+       "number": 11,
+       "audio_start_sec": 469.37,
+       "audio_end_sec": 559.11,
+       "transcript": "幸福的家庭并不是从来不吵架，而是遇到问题时知道怎么解决。小王和父亲脾气都比较急，以前父子俩常常因为一点儿小事就大声说话，让母亲在旁边很伤心。后来，小王和父亲商量了一个办法：以后谁心里烦、想发脾气时，先不要说话，先回自己的房间冷静十分钟，然后再坐下来慢慢谈。如果发现自己错了，一定要勇敢地向对方道歉。用了一年多，他们家里的生活越来越暖，母子、父子关系也比以前好多了。\n问：以前小王家里为什么常常不太愉快？",
+       "question_zh": "以前小王家里为什么常常不太愉快？",
+       "options": {
+        "A": "母亲的脾气非常急，常常生气",
+        "B": "小王和父亲脾气都急，常为小事生气",
+        "C": "小王不愿意和父母商量家里的问题",
+        "D": "父亲经常批评母亲，让她伤心"
+       },
+       "answer": "B",
+       "explanation_vi": "A, D ghép sai sang Mẹ; B khớp chính xác câu 小王和父亲脾气都比较急.",
+       "source_lessons": [
+        "B12"
+       ]
+      },
+      {
+       "number": 12,
+       "audio_start_sec": 469.37,
+       "audio_end_sec": 574.43,
+       "transcript": "幸福的家庭并不是从来不吵架，而是遇到问题时知道怎么解决。小王和父亲脾气都比较急，以前父子俩常常因为一点儿小事就大声说话，让母亲在旁边很伤心。后来，小王和父亲商量了一个办法：以后谁心里烦、想发脾气时，先不要说话，先回自己的房间冷静十分钟，然后再坐下来慢慢谈。如果发现自己错了，一定要勇敢地向对方道歉。用了一年多，他们家里的生活越来越暖，母子、父子关系也比以前好多了。\n问：他们后来商量出了什么办法？",
+       "question_zh": "他们后来商量出了什么办法？",
+       "options": {
+        "A": "遇到问题就请母亲来决定",
+        "B": "以后再也不在家里说话了",
+        "C": "谁生气谁就出去散步一小时",
+        "D": "先冷静十分钟再谈，错了就道歉"
+       },
+       "answer": "D",
+       "explanation_vi": "Tóm tắt chính xác 2 bước: 回房间冷静十分钟再慢慢谈 + 发现自己错了勇敢道歉.",
+       "source_lessons": [
+        "B12"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "reading": {
+   "id": "reading",
+   "title_zh": "二、阅读",
+   "title_vi": "Phần II: Đọc hiểu (13 câu · 13 phút)",
+   "question_range": [
+    13,
+    25
+   ],
+   "duration_minutes": 13,
+   "status": "active",
+   "parts": [
+    {
+     "part_number": "1",
+     "title_zh": "第一部分",
+     "instruction_zh": "第13-17题：选词填空。",
+     "instruction_vi": "Câu 13 đến 17: Chọn từ thích hợp điền vào chỗ trống.",
+     "groups": [
+      {
+       "group_id": "wb12-reading-p1",
+       "question_range": [
+        13,
+        17
+       ],
+       "instruction_zh": "第13-17题：选词填空。",
+       "word_bank": [
+        {
+         "key": "A",
+         "word": "估计"
+        },
+        {
+         "key": "B",
+         "word": "冷静"
+        },
+        {
+         "key": "C",
+         "word": "味道"
+        },
+        {
+         "key": "D",
+         "word": "商量"
+        },
+        {
+         "key": "E",
+         "word": "道歉"
+        },
+        {
+         "key": "F",
+         "word": "适合"
+        }
+       ],
+       "example": {
+        "prompt": "例如：男：你觉得妈妈穿这件毛衣怎么样？ 女：样子挺好，就是颜色不怎么（ F ）她。",
+        "answer": "F"
+       },
+       "questions": [
+        {
+         "number": 13,
+         "type": "fill_in_blank_sentence",
+         "prompt": "男：这碗鸡汤闻着真香，你快尝尝！ 女：嗯，（  ）真鲜，跟老家母亲做的一样！",
+         "answer": "C",
+         "source_lessons": [
+          "B12"
+         ],
+         "explanation_vi": "Danh từ 味道 (hương vị) khớp với 闻着真香 và 鲜."
+        },
+        {
+         "number": 14,
+         "type": "fill_in_blank_sentence",
+         "prompt": "女：都六点半了，爸爸怎么还没回来？ 男：今天下班路上车多，我（  ）他快到楼下了。",
+         "answer": "A",
+         "source_lessons": [
+          "B12"
+         ],
+         "explanation_vi": "Động từ 估计 (đoán chừng) dùng để phỏng đoán thời gian."
+        },
+        {
+         "number": 15,
+         "type": "fill_in_blank_sentence",
+         "prompt": "男：昨天我因为小事对奶奶发脾气了，现在特别后悔。 女：知道错了就要勇敢去向她（  ），老人一定会理解的。",
+         "answer": "E",
+         "source_lessons": [
+          "B12"
+         ],
+         "explanation_vi": "Cụm cố định 向 + người + 道歉 (xin lỗi ai)."
+        },
+        {
+         "number": 16,
+         "type": "fill_in_blank_sentence",
+         "prompt": "女：听说你们打算把父母接到城里来住？ 男：还没最后决定，周末我们全家再一起（  ）一下。",
+         "answer": "D",
+         "source_lessons": [
+          "B12"
+         ],
+         "explanation_vi": "Động từ 商量 (bàn bạc) đi với 一下 trước khi quyết định."
+        },
+        {
+         "number": 17,
+         "type": "fill_in_blank_sentence",
+         "prompt": "男：明天就要考试了，我紧张得不行，心里特别烦。 女：别着急，你先（  ）下来，把重点再看一遍。",
+         "answer": "B",
+         "source_lessons": [
+          "B12"
+         ],
+         "explanation_vi": "Cụm kết hợp cố định 冷静下来 (bình tĩnh lại)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "part_number": "2",
+     "title_zh": "第二部分",
+     "instruction_zh": "第18-22题：请选出正确答案。",
+     "instruction_vi": "Câu 18 đến 22: Đọc đoạn văn và chọn đáp án đúng.",
+     "groups": [
+      {
+       "group_id": "wb12-reading-p2-single",
+       "question_range": [
+        18,
+        20
+       ],
+       "instruction_zh": "第18-20题：请选出正确答案。",
+       "questions": [
+        {
+         "number": 18,
+         "type": "single_passage_mcq",
+         "passage": "周末姐姐带弟弟去商场给母亲买毛衣。弟弟觉得那件红色毛衣样子不错，但颜色好像不怎么适合老年人。售货员笑着说，老年人穿这种颜色看起来很年轻，而且质量特别好，正好年底全场打七折，非常值。姐姐也记得母亲以前常穿这种颜色，于是弟弟同意了，说：“只要母亲高兴，比什么都强。”",
+         "question": "最后他们买那件红色毛衣了吗？为什么？",
+         "options": [
+          {
+           "key": "A",
+           "text": "没买，因为弟弟觉得这个颜色不适合母亲"
+          },
+          {
+           "key": "B",
+           "text": "没买，因为年底商场没有打折，价格太贵了"
+          },
+          {
+           "key": "C",
+           "text": "买了，因为质量好、打折，而且母亲可能喜欢"
+          },
+          {
+           "key": "D",
+           "text": "买了，因为弟弟自己特别喜欢这件红色毛衣"
+          }
+         ],
+         "answer": "C",
+         "source_lessons": [
+          "B12"
+         ],
+         "explanation_vi": "A bám vào ý ban đầu của em trai (bẫy đổi ý); B ngược sự thật; C tổng hợp đúng lý do cuối cùng."
+        },
+        {
+         "number": 19,
+         "type": "single_passage_mcq",
+         "passage": "小林的父亲平时话不多，很少说关心的话，小林一直以为父亲不怎么爱自己。直到今年年底，母亲才告诉他，父亲其实不是不关心他，只是不太会说出来。去年小林为了准备考试而每天学习到很晚，父亲每晚都会将热牛奶放到桌上，还提醒家里人别去烦他。",
+         "question": "关于小林的父亲，下面哪项是正确的？",
+         "options": [
+          {
+           "key": "A",
+           "text": "他一点儿也不关心小林的学习"
+          },
+          {
+           "key": "B",
+           "text": "他经常批评小林学习到很晚"
+          },
+          {
+           "key": "C",
+           "text": "他每天晚上都陪小林一起复习"
+          },
+          {
+           "key": "D",
+           "text": "他很关心儿子，只是不太会用话表达"
+          }
+         ],
+         "answer": "D",
+         "source_lessons": [
+          "B12"
+         ],
+         "explanation_vi": "A bẫy hiểu sai phủ định kép (不是不关心 = rất quan tâm); C phóng đại chi tiết; D khớp chính xác."
+        },
+        {
+         "number": 20,
+         "type": "single_passage_mcq",
+         "passage": "自毕业后，小张一直留在北京工作，离老家很远。无论平时多忙，他每周都会给父母打电话，只要工作条件允许，就会买票回老家待几天。他的好朋友小刘和父母住在同一个城市，虽然没有住在一起，但小刘平时会另外找时间去帮父母打扫卫生、做饭。两人的方式不同，但都很关心父母。",
+         "question": "根据这段话，下面哪项是正确的？",
+         "options": [
+          {
+           "key": "A",
+           "text": "小张和小刘用不同方式照顾父母"
+          },
+          {
+           "key": "B",
+           "text": "小张每周都会回老家看父母"
+          },
+          {
+           "key": "C",
+           "text": "小刘和父母每天住在一起"
+          },
+          {
+           "key": "D",
+           "text": "小张常常去帮父母打扫卫生"
+          }
+         ],
+         "answer": "A",
+         "source_lessons": [
+          "B12"
+         ],
+         "explanation_vi": "B ghép nhầm tần suất gọi điện sang về quê; C ngược ý (没有住在一起); D ghép chéo việc của Tiểu Lưu sang Tiểu Trương."
+        }
+       ]
+      },
+      {
+       "group_id": "wb12-reading-p2-multi",
+       "question_range": [
+        21,
+        22
+       ],
+       "instruction_zh": "第21-22题：根据下面一段话回答问题。",
+       "passages": [
+        {
+         "passage_id": "wb12-p2-21-22",
+         "question_range": [
+          21,
+          22
+         ],
+         "passage": "奶奶今年七十多岁了，听力不太好，平时家人跟她说话声音都要大一点儿。前几天，小明因为快考试了，心里有点儿烦，回家后脱了毛衣没有挂起来，随便放在沙发上。奶奶提醒了他两遍，小明一下子就对奶奶发了脾气。奶奶虽然没说什么，但心里很伤心。妈妈知道后，没有马上大声批评小明，而是先让他冷静下来，问他：“你是不是觉得奶奶很烦？”小明低着头说：“我不是不知道自己错了，只是最近压力太大了。”妈妈笑着说：“压力大不能对家人发脾气，勇敢地说自己错了才是好孩子。”当天晚上，小明不仅帮奶奶把衣服挂好，还认真向奶奶道了歉。奶奶高兴地说：“一家人互相理解，心里就暖了。”",
+         "source_lessons": [
+          "B12"
+         ],
+         "questions": [
+          {
+           "number": 21,
+           "type": "multi_passage_mcq",
+           "question": "关于妈妈的做法，下面哪项是正确的？",
+           "options": [
+            {
+             "key": "A",
+             "text": "妈妈一知道这件事就大声批评了小明"
+            },
+            {
+             "key": "B",
+             "text": "妈妈先让小明冷静，再让他明白自己错了"
+            },
+            {
+             "key": "C",
+             "text": "妈妈觉得小明压力大，发脾气没关系"
+            },
+            {
+             "key": "D",
+             "text": "妈妈当天晚上替小明向奶奶道了歉"
+            }
+           ],
+           "answer": "B",
+           "source_lessons": [
+            "B12"
+           ],
+           "explanation_vi": "A ngược ý (没有马上大声批评); C ngược lời khuyên của mẹ; D sai người xin lỗi (Tiểu Minh tự xin lỗi)."
+          },
+          {
+           "number": 22,
+           "type": "multi_passage_mcq",
+           "question": "小明那天为什么对奶奶发脾气？",
+           "options": [
+            {
+             "key": "A",
+             "text": "因为奶奶的听力不好，听不见他说话"
+            },
+            {
+             "key": "B",
+             "text": "因为奶奶把他的毛衣挂错了地方"
+            },
+            {
+             "key": "C",
+             "text": "因为快考试了心里烦，又为小事发了脾气"
+            },
+            {
+             "key": "D",
+             "text": "因为他到现在还不知道自己做错了"
+            }
+           ],
+           "answer": "C",
+           "source_lessons": [
+            "B12"
+           ],
+           "explanation_vi": "A là chi tiết thật trong bài nhưng không phải nguyên nhân; D hiểu sai phủ định kép 不是不知道; C đúng chính xác."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "part_number": "3",
+     "title_zh": "第三部分",
+     "instruction_zh": "第23-25题：选择合适的选项完成短文。",
+     "instruction_vi": "Câu 23 đến 25: Chọn phương án thích hợp hoàn thành đoạn văn (bài tập cuối bài trong giáo trình).",
+     "groups": [
+      {
+       "group_id": "wb12-reading-p3-cloze",
+       "question_range": [
+        23,
+        25
+       ],
+       "instruction_zh": "第23-25题：选择合适的选项完成短文。",
+       "instruction_vi": "Câu 23 đến 25: Chọn phương án thích hợp hoàn thành đoạn văn.",
+       "word_bank": [
+        {
+         "key": "A",
+         "word": "忘记了今天是自己的生日"
+        },
+        {
+         "key": "B",
+         "word": "没想到送餐地址是自己家"
+        },
+        {
+         "key": "C",
+         "word": "外卖员的眼睛红了"
+        },
+        {
+         "key": "D",
+         "word": "要注意身体"
+        }
+       ],
+       "questions": [
+        {
+         "number": 23,
+         "type": "fill_in_blank_sentence",
+         "prompt": "中午，一个外卖员到奶茶店取（qǔ， fetch）餐，拿到后一看，没想到送餐地址是自己家，上面还写着：“爸爸，生日快乐！天气很热，（   ）。”原来（yuánlái， as a matter of fact），外卖员忙着工作，＿＿，但他的女儿没有忘。看着这份生日礼物，＿＿。他喝了奶茶，又继续努力工作。",
+         "answer": "D",
+         "source_lessons": [
+          "B12"
+         ],
+         "explanation_vi": "Trên đó còn viết trời nóng lắm, 要注意身体 yào zhùyì shēntǐ (phải giữ gìn sức khỏe). Đáp án D."
+        },
+        {
+         "number": 24,
+         "type": "fill_in_blank_sentence",
+         "prompt": "中午，一个外卖员到奶茶店取（qǔ， fetch）餐，拿到后一看，没想到送餐地址是自己家，上面还写着：“爸爸，生日快乐！天气很热，＿＿。”原来（yuánlái， as a matter of fact），外卖员忙着工作，（   ），但他的女儿没有忘。看着这份生日礼物，＿＿。他喝了奶茶，又继续努力工作。",
+         "answer": "A",
+         "source_lessons": [
+          "B12"
+         ],
+         "explanation_vi": "Nhân viên giao hàng bận công việc, 忘记了今天是自己的生日 wàngjì le jīntiān shì zìjǐ de shēngrì (quên mất hôm nay là sinh nhật của mình), nhưng con gái không quên. Đáp án A."
+        },
+        {
+         "number": 25,
+         "type": "fill_in_blank_sentence",
+         "prompt": "中午，一个外卖员到奶茶店取（qǔ， fetch）餐，拿到后一看，没想到送餐地址是自己家，上面还写着：“爸爸，生日快乐！天气很热，＿＿。”原来（yuánlái， as a matter of fact），外卖员忙着工作，＿＿，但他的女儿没有忘。看着这份生日礼物，（   ）。他喝了奶茶，又继续努力工作。",
+         "answer": "C",
+         "source_lessons": [
+          "B12"
+         ],
+         "explanation_vi": "Nhìn món quà sinh nhật này, 外卖员的眼睛红了 wàimàiyuán de yǎnjing hóng le (mắt nhân viên giao hàng đỏ lên). Đáp án C."
+        }
+       ],
+       "example": {
+        "answer": "B"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "writing": {
+   "id": "writing",
+   "title_zh": "三、写作",
+   "title_vi": "Phần III: Viết (8 câu · 17 phút)",
+   "question_range": [
+    26,
+    33
+   ],
+   "duration_minutes": 17,
+   "status": "active",
+   "parts": [
+    {
+     "part_number": "1",
+     "title_zh": "第一部分",
+     "instruction_zh": "第26-30题：请把下面的越南语句子翻译成中文。",
+     "instruction_vi": "Câu 26 đến 30: Dịch câu tiếng Việt sang tiếng Trung. Nhiều cách diễn đạt đúng đều được chấp nhận, Ant chấm trong sheet.",
+     "questions": [
+      {
+       "number": 26,
+       "prompt_vi": "Chiếc áo khoác này kiểu dáng không tệ, chỉ là màu sắc hình như không hợp với bố lắm.",
+       "focus": "不怎么 bù zěnme (không ... lắm)",
+       "reference": "这件外套样子不错，就是颜色好像不怎么适合爸爸。",
+       "source": "Paraphrase ví dụ ngữ pháp 不怎么 Bài 12: 样子不错，就是颜色好像不怎么适合她, đổi 毛衣 thành 外套, 她 thành 爸爸.",
+       "type": "translation_sentence",
+       "source_lessons": [
+        "B12"
+       ],
+       "explanation_vi": "Câu dịch có nhiều cách diễn đạt đúng, đáp án tham khảo chỉ là một cách. Ant chấm trong sheet theo nghĩa, cấu trúc trọng tâm, ngữ pháp và độ tự nhiên, không bắt khớp đáp án mẫu."
+      },
+      {
+       "number": 27,
+       "prompt_vi": "Anh ấy không phải không biết mình sai, chỉ là chưa dám xin lỗi mẹ.",
+       "focus": "不是不…… bú shì bù (không phải là không)",
+       "reference": "他不是不知道自己错了，只是不敢向母亲道歉。",
+       "source": "Paraphrase ví dụ phủ định kép Bài 12: 他也不是不知道自己错了 và 向奶奶道歉, đổi người xin lỗi thành 母亲.",
+       "type": "translation_sentence",
+       "source_lessons": [
+        "B12"
+       ],
+       "explanation_vi": "Câu dịch có nhiều cách diễn đạt đúng, đáp án tham khảo chỉ là một cách. Ant chấm trong sheet theo nghĩa, cấu trúc trọng tâm, ngữ pháp và độ tự nhiên, không bắt khớp đáp án mẫu."
+      },
+      {
+       "number": 28,
+       "prompt_vi": "Dù cuối tuần bận đến đâu, cô ấy cũng gọi điện cho cha mẹ.",
+       "focus": "无论……，都…… wúlùn, dōu (dù ... cũng)",
+       "reference": "无论周末有多忙，她都会给父母打电话。",
+       "source": "Paraphrase ví dụ 无论 Bài 12: 无论平时工作有多忙，他每个周末都会给父母打电话, đổi tình huống sang cuối tuần và chủ ngữ 她.",
+       "type": "translation_sentence",
+       "source_lessons": [
+        "B12"
+       ],
+       "explanation_vi": "Câu dịch có nhiều cách diễn đạt đúng, đáp án tham khảo chỉ là một cách. Ant chấm trong sheet theo nghĩa, cấu trúc trọng tâm, ngữ pháp và độ tự nhiên, không bắt khớp đáp án mẫu."
+      },
+      {
+       "number": 29,
+       "prompt_vi": "Họ vì bảo vệ môi trường mà không dùng túi nhựa.",
+       "focus": "为了……而…… wèile, ér (vì ... mà)",
+       "reference": "他们为了保护环境而不用塑料袋。",
+       "source": "Paraphrase ví dụ 为了……而…… Bài 12: 他们为了保护环境而拒绝使用纸杯, đổi 纸杯 thành 塑料袋.",
+       "type": "translation_sentence",
+       "source_lessons": [
+        "B12"
+       ],
+       "explanation_vi": "Câu dịch có nhiều cách diễn đạt đúng, đáp án tham khảo chỉ là một cách. Ant chấm trong sheet theo nghĩa, cấu trúc trọng tâm, ngữ pháp và độ tự nhiên, không bắt khớp đáp án mẫu."
+      },
+      {
+       "number": 30,
+       "prompt_vi": "Gặp vấn đề, trước tiên hãy bình tĩnh lại, rồi bàn bạc với cha mẹ.",
+       "focus": "冷静下来 lěngjìng xiàlái, 商量 shāngliang (bàn bạc)",
+       "reference": "遇到问题时，先冷静下来，再和父母商量。",
+       "source": "Paraphrase ví dụ từ vựng 冷静 Bài 12: 遇到问题的时候，你要冷静下来 và 商量 trong bài khóa, gộp thành một tình huống mới.",
+       "type": "translation_sentence",
+       "source_lessons": [
+        "B12"
+       ],
+       "explanation_vi": "Câu dịch có nhiều cách diễn đạt đúng, đáp án tham khảo chỉ là một cách. Ant chấm trong sheet theo nghĩa, cấu trúc trọng tâm, ngữ pháp và độ tự nhiên, không bắt khớp đáp án mẫu."
+      }
+     ]
+    },
+    {
+     "part_number": "2",
+     "title_zh": "第二部分",
+     "instruction_zh": "第31-32题：看图，用词造句。",
+     "instruction_vi": "Câu 31 đến 32: Nhìn tranh, đặt câu với từ cho sẵn.",
+     "questions": [
+      {
+       "number": 31,
+       "type": "picture_sentence",
+       "word": "毛衣",
+       "pinyin": "máoyī",
+       "meaning_vi": "毛衣 máoyī (áo len): kết hợp tự nhiên với 一件毛衣 / 买毛衣, bám sát tranh con gái giơ áo len cho mẹ xem trong cửa hàng.",
+       "image_path": "/images/hsk4-workbook-bai-12/q31_maoyi.jpg",
+       "source_lessons": [
+        "B12"
+       ],
+       "sample_answers": [
+        "周末，姐姐和妈妈一起去商场买了一件暖暖的毛衣。",
+        "这件毛衣颜色很好看，妈妈穿上一定很暖。"
+       ]
+      },
+      {
+       "number": 32,
+       "type": "picture_sentence",
+       "word": "卫生",
+       "pinyin": "wèishēng",
+       "meaning_vi": "卫生 wèishēng (vệ sinh): kết hợp với 打扫卫生, bám sát tranh hai vợ chồng cùng lau bàn và quét nhà.",
+       "image_path": "/images/hsk4-workbook-bai-12/q32_weisheng.jpg",
+       "source_lessons": [
+        "B12"
+       ],
+       "sample_answers": [
+        "周末他们常回父母家，帮父母做饭、打扫卫生。",
+        "两个人一起打扫卫生，家里很快就干净了。"
+       ]
+      }
+     ]
+    },
+    {
+     "part_number": "3",
+     "title_zh": "第三部分",
+     "instruction_zh": "第33题：请写一篇不少于60字的短文。",
+     "instruction_vi": "Câu 33: Viết một đoạn văn ngắn tối thiểu 60 chữ Hán.",
+     "questions": [
+      {
+       "number": 33,
+       "type": "short_essay",
+       "min_characters": 60,
+       "prompt_zh": "请结合下面提供的词语，写一篇不少于60字的短文，谈谈你心目中“幸福的家庭”是什么样的。\n建议使用的词语：父母、无论……都……、商量、冷静、暖",
+       "prompt_vi": "Đoạn văn mẫu trên 60 chữ, dùng trọn các từ khóa (父母, 无论……都……, 商量, 冷静, 暖) và kết hợp tự nhiên từ vựng Bài 12.",
+       "source_lessons": [
+        "B12"
+       ],
+       "outline_vi": [
+        "谈谈你心目中“幸福的家庭”是什么样的"
+       ],
+       "sample_essay_title": "幸福的家庭",
+       "sample_essay": "我觉得，幸福的家庭不是从来没有问题，而是家人之间互相理解、互相关心。无论平时工作和学习有多忙，我们都应该多陪陪父母，常给他们打电话，条件允许时回家待几天，帮他们做做饭、打扫卫生。家人之间遇到不同想法时，要先冷静下来，坐在一起好好商量，错了就勇敢道歉。只要大家心里都想着对方，家就会一直很暖。"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}
