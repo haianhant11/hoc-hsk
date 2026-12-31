@@ -258,7 +258,7 @@ var workbook1 = {
         "cols": 5,
         "instructionRange": [
           193.37,
-          199.0
+          199
         ],
         "items": [
           {
@@ -8175,7 +8175,7 @@ var workbook1 = {
           "question": "听短语，选择正确图片。",
           "options": [
             "白菜",
-            "水果摊",
+            "水果便宜",
             "面包"
           ],
           "answer": "B",
@@ -8190,7 +8190,8 @@ var workbook1 = {
             [
               "shuǐ",
               "guǒ",
-              "tān"
+              "pián",
+              "yi"
             ],
             [
               "miàn",
@@ -8215,12 +8216,12 @@ var workbook1 = {
           "options": [
             "鞋",
             "书",
-            "衣服"
+            "三件衣服"
           ],
           "answer": "C",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "A: đôi giày thể thao màu trắng; B: chồng sách buộc nơ; C: quần áo phơi trên dây",
+          "pictureDesc": "A: đôi giày thể thao màu trắng; B: chồng sách buộc nơ; C: ba chiếc áo phơi trên dây",
           "optPy": [
             [
               "xié"
@@ -8229,8 +8230,10 @@ var workbook1 = {
               "shū"
             ],
             [
+              "sān",
+              "jiàn",
               "yī",
-              "fú"
+              "fu"
             ]
           ],
           "pictures": [
@@ -8241,7 +8244,7 @@ var workbook1 = {
           "picAlts": [
             "A: đôi giày thể thao màu trắng",
             "B: chồng sách buộc nơ",
-            "C: quần áo phơi trên dây"
+            "C: ba chiếc áo phơi trên dây"
           ]
         },
         {
@@ -8250,13 +8253,13 @@ var workbook1 = {
           "question": "听短语，选择正确图片。",
           "options": [
             "沙拉",
-            "买东西",
+            "买杯子",
             "被子"
           ],
           "answer": "B",
           "confidence": "medium",
           "hasPicture": true,
-          "pictureDesc": "A: bát sa-lát rau; B: phụ nữ mua hàng trong cửa hàng; C: chăn gấp màu trắng",
+          "pictureDesc": "A: bát sa-lát rau; B: phụ nữ mua cốc trong cửa hàng cốc; C: chăn gấp màu trắng",
           "optPy": [
             [
               "shā",
@@ -8264,8 +8267,8 @@ var workbook1 = {
             ],
             [
               "mǎi",
-              "dōng",
-              "xi"
+              "bēi",
+              "zi"
             ],
             [
               "bèi",
@@ -8279,7 +8282,7 @@ var workbook1 = {
           ],
           "picAlts": [
             "A: bát sa-lát rau",
-            "B: phụ nữ mua hàng trong cửa hàng",
+            "B: phụ nữ mua cốc trong cửa hàng cốc",
             "C: chăn gấp màu trắng"
           ]
         },
@@ -9311,7 +9314,7 @@ var workbook1 = {
           "options": [
             "看书",
             "看外边",
-            "开车"
+            "在开车"
           ],
           "answer": "C",
           "confidence": "high",
@@ -9328,6 +9331,7 @@ var workbook1 = {
               "biān"
             ],
             [
+              "zài",
               "kāi",
               "chē"
             ]
@@ -9349,7 +9353,7 @@ var workbook1 = {
           "question": "听短语，选择正确图片。",
           "options": [
             "难过",
-            "高兴",
+            "真高兴",
             "生气"
           ],
           "answer": "B",
@@ -9362,6 +9366,7 @@ var workbook1 = {
               "guò"
             ],
             [
+              "zhēn",
               "gāo",
               "xìng"
             ],
@@ -9388,7 +9393,7 @@ var workbook1 = {
           "options": [
             "画画",
             "用电脑学习",
-            "在图书馆学习"
+            "读大学"
           ],
           "answer": "C",
           "confidence": "high",
@@ -9407,12 +9412,9 @@ var workbook1 = {
               "xí"
             ],
             [
-              "zài",
-              "tú",
-              "shū",
-              "guǎn",
-              "xué",
-              "xí"
+              "dú",
+              "dà",
+              "xué"
             ]
           ],
           "pictures": [
@@ -10483,7 +10485,7 @@ var workbook1 = {
           "partNo": 1,
           "question": "听短语，选择正确图片。",
           "options": [
-            "海边",
+            "好天气",
             "阴天",
             "房间"
           ],
@@ -10493,8 +10495,9 @@ var workbook1 = {
           "pictureDesc": "A: bãi biển nắng đẹp, trời xanh; B: thành phố bên sông trời nhiều mây u ám; C: phòng khách với ghế sofa đỏ",
           "optPy": [
             [
-              "hǎi",
-              "biān"
+              "hǎo",
+              "tiān",
+              "qì"
             ],
             [
               "yīn",
@@ -10523,7 +10526,7 @@ var workbook1 = {
           "options": [
             "山",
             "花",
-            "雪"
+            "下大雪"
           ],
           "answer": "C",
           "confidence": "high",
@@ -10537,6 +10540,8 @@ var workbook1 = {
               "huā"
             ],
             [
+              "xià",
+              "dà",
               "xuě"
             ]
           ],
@@ -10557,7 +10562,7 @@ var workbook1 = {
           "question": "听短语，选择正确图片。",
           "options": [
             "热",
-            "冷",
+            "太冷了",
             "休息"
           ],
           "answer": "B",
@@ -10569,7 +10574,9 @@ var workbook1 = {
               "rè"
             ],
             [
-              "lěng"
+              "tài",
+              "lěng",
+              "le"
             ],
             [
               "xiū",
@@ -11602,7 +11609,7 @@ var workbook1 = {
           "options": [
             "面条",
             "米饭",
-            "饺子"
+            "一些饺子"
           ],
           "answer": "C",
           "confidence": "high",
@@ -11618,6 +11625,8 @@ var workbook1 = {
               "fàn"
             ],
             [
+              "yì",
+              "xiē",
               "jiǎo",
               "zi"
             ]
@@ -11638,19 +11647,19 @@ var workbook1 = {
           "partNo": 1,
           "question": "听短语，选择正确图片。",
           "options": [
-            "给东西",
+            "给你书",
             "倒茶",
             "握手"
           ],
           "answer": "A",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "A: đàn ông đưa đồ cho bé trai; B: rót trà vào chén; C: ba doanh nhân bắt tay",
+          "pictureDesc": "A: đàn ông đưa quyển sách cho bé trai; B: rót trà vào chén; C: ba doanh nhân bắt tay",
           "optPy": [
             [
               "gěi",
-              "dōng",
-              "xi"
+              "nǐ",
+              "shū"
             ],
             [
               "dào",
@@ -11667,7 +11676,7 @@ var workbook1 = {
             "assets/workbook-photos/moni-ai/moni-l13-q2-c.jpg"
           ],
           "picAlts": [
-            "A: đàn ông đưa đồ cho bé trai",
+            "A: đàn ông đưa quyển sách cho bé trai",
             "B: rót trà vào chén",
             "C: ba doanh nhân bắt tay"
           ]
@@ -12741,7 +12750,7 @@ var workbook1 = {
           "options": [
             "写字",
             "说话",
-            "别说话"
+            "不要说话"
           ],
           "answer": "C",
           "confidence": "high",
@@ -12757,7 +12766,8 @@ var workbook1 = {
               "huà"
             ],
             [
-              "bié",
+              "bú",
+              "yào",
               "shuō",
               "huà"
             ]
@@ -12780,7 +12790,7 @@ var workbook1 = {
           "options": [
             "唱歌",
             "看手机",
-            "写字"
+            "写汉字"
           ],
           "answer": "C",
           "confidence": "medium",
@@ -12798,6 +12808,7 @@ var workbook1 = {
             ],
             [
               "xiě",
+              "Hàn",
               "zì"
             ]
           ],
@@ -12818,22 +12829,23 @@ var workbook1 = {
           "question": "听短语，选择正确图片。",
           "options": [
             "骑车",
-            "打电话",
+            "在火车上",
             "听音乐"
           ],
           "answer": "B",
           "confidence": "medium",
           "hasPicture": true,
-          "pictureDesc": "A: hai người đạp xe trên đường; B: đàn ông ngồi trên tàu gọi điện thoại; C: phụ nữ đeo tai nghe xem điện thoại trên tàu",
+          "pictureDesc": "A: hai người đạp xe trên đường; B: đàn ông ngồi trên tàu gọi điện thoại; C: phụ nữ đeo tai nghe nghe nhạc trên ghế sofa ở nhà",
           "optPy": [
             [
               "qí",
               "chē"
             ],
             [
-              "dǎ",
-              "diàn",
-              "huà"
+              "zài",
+              "huǒ",
+              "chē",
+              "shang"
             ],
             [
               "tīng",
@@ -12849,7 +12861,7 @@ var workbook1 = {
           "picAlts": [
             "A: hai người đạp xe trên đường",
             "B: đàn ông ngồi trên tàu gọi điện thoại",
-            "C: phụ nữ đeo tai nghe xem điện thoại trên tàu"
+            "C: phụ nữ đeo tai nghe nghe nhạc trên ghế sofa ở nhà"
           ]
         },
         {
@@ -12919,13 +12931,13 @@ var workbook1 = {
           "options": [
             "握手",
             "学习",
-            "高兴",
+            "休息",
             "坐车"
           ],
           "answer": "D",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: đàn ông học ở bàn với máy tính; C: đàn ông đeo tai nghe giơ tay vui vẻ; D: phụ nữ đeo tai nghe ngồi trên tàu xem điện thoại",
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: đàn ông học ở bàn với máy tính; C: đàn ông nằm võng nghỉ ngơi ngoài vườn; D: phụ nữ đeo tai nghe ngồi trên tàu xem điện thoại",
           "optPy": [
             [
               "wò",
@@ -12936,8 +12948,8 @@ var workbook1 = {
               "xí"
             ],
             [
-              "gāo",
-              "xìng"
+              "xiū",
+              "xi"
             ],
             [
               "zuò",
@@ -12953,7 +12965,7 @@ var workbook1 = {
           "picAlts": [
             "A: hai doanh nhân bắt tay",
             "B: đàn ông học ở bàn với máy tính",
-            "C: đàn ông đeo tai nghe giơ tay vui vẻ",
+            "C: đàn ông nằm võng nghỉ ngơi ngoài vườn",
             "D: phụ nữ đeo tai nghe ngồi trên tàu xem điện thoại"
           ]
         },
@@ -12964,13 +12976,13 @@ var workbook1 = {
           "options": [
             "握手",
             "学习",
-            "高兴",
+            "休息",
             "坐车"
           ],
           "answer": "B",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: đàn ông học ở bàn với máy tính; C: đàn ông đeo tai nghe giơ tay vui vẻ; D: phụ nữ đeo tai nghe ngồi trên tàu xem điện thoại",
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: đàn ông học ở bàn với máy tính; C: đàn ông nằm võng nghỉ ngơi ngoài vườn; D: phụ nữ đeo tai nghe ngồi trên tàu xem điện thoại",
           "optPy": [
             [
               "wò",
@@ -12981,8 +12993,8 @@ var workbook1 = {
               "xí"
             ],
             [
-              "gāo",
-              "xìng"
+              "xiū",
+              "xi"
             ],
             [
               "zuò",
@@ -12998,7 +13010,7 @@ var workbook1 = {
           "picAlts": [
             "A: hai doanh nhân bắt tay",
             "B: đàn ông học ở bàn với máy tính",
-            "C: đàn ông đeo tai nghe giơ tay vui vẻ",
+            "C: đàn ông nằm võng nghỉ ngơi ngoài vườn",
             "D: phụ nữ đeo tai nghe ngồi trên tàu xem điện thoại"
           ]
         },
@@ -13009,13 +13021,13 @@ var workbook1 = {
           "options": [
             "握手",
             "学习",
-            "高兴",
+            "休息",
             "坐车"
           ],
           "answer": "C",
           "confidence": "medium",
           "hasPicture": true,
-          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: đàn ông học ở bàn với máy tính; C: đàn ông đeo tai nghe giơ tay vui vẻ; D: phụ nữ đeo tai nghe ngồi trên tàu xem điện thoại",
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: đàn ông học ở bàn với máy tính; C: đàn ông nằm võng nghỉ ngơi ngoài vườn; D: phụ nữ đeo tai nghe ngồi trên tàu xem điện thoại",
           "optPy": [
             [
               "wò",
@@ -13026,8 +13038,8 @@ var workbook1 = {
               "xí"
             ],
             [
-              "gāo",
-              "xìng"
+              "xiū",
+              "xi"
             ],
             [
               "zuò",
@@ -13043,7 +13055,7 @@ var workbook1 = {
           "picAlts": [
             "A: hai doanh nhân bắt tay",
             "B: đàn ông học ở bàn với máy tính",
-            "C: đàn ông đeo tai nghe giơ tay vui vẻ",
+            "C: đàn ông nằm võng nghỉ ngơi ngoài vườn",
             "D: phụ nữ đeo tai nghe ngồi trên tàu xem điện thoại"
           ]
         },
@@ -13934,7 +13946,7 @@ var workbook1 = {
           "partNo": 1,
           "question": "听短语，选择正确图片。",
           "options": [
-            "茶",
+            "喝茶",
             "苹果",
             "咖啡"
           ],
@@ -13944,6 +13956,7 @@ var workbook1 = {
           "pictureDesc": "A: ấm trà với hai chén trà; B: hai trẻ em ăn táo ngoài trời; C: cốc cà phê latte",
           "optPy": [
             [
+              "hē",
               "chá"
             ],
             [
@@ -13972,7 +13985,7 @@ var workbook1 = {
           "question": "听短语，选择正确图片。",
           "options": [
             "坐车",
-            "坐飞机",
+            "上飞机",
             "坐公共汽车"
           ],
           "answer": "B",
@@ -13985,7 +13998,7 @@ var workbook1 = {
               "chē"
             ],
             [
-              "zuò",
+              "shàng",
               "fēi",
               "jī"
             ],
@@ -14015,7 +14028,7 @@ var workbook1 = {
           "options": [
             "读书",
             "开会",
-            "吃饭"
+            "吃晚饭"
           ],
           "answer": "C",
           "confidence": "high",
@@ -14032,6 +14045,7 @@ var workbook1 = {
             ],
             [
               "chī",
+              "wǎn",
               "fàn"
             ]
           ],
