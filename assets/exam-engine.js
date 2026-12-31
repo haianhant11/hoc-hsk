@@ -46,6 +46,11 @@
     if (m <= 0) return s + ' giây';
     return m + ' phút ' + (s < 10 ? '0' : '') + s + ' giây';
   }
+  function fmtMinutes(v) {
+    var n = Number(v);
+    if (!isFinite(n)) return String(v == null ? '' : v);
+    return String(Math.round(n * 10) / 10).replace('.', ',');
+  }
   function candidateName() {
     try {
       var p = JSON.parse(localStorage.getItem((window.LB && window.LB.KEY) || 'hoc-hsk-lb-v1') || 'null');
@@ -557,7 +562,7 @@
         '<div class="ibt-exam-meta">' +
           '<span>' + (isReady ? (ex.active_questions + '/' + ex.total_questions + ' câu sẵn sàng') : (ex.total_questions + ' câu · Chuẩn HSK 3.0')) + '</span>' +
           '<span>·</span>' +
-          '<span>' + (isReady ? (ex.active_duration_minutes + ' phút') : 'Đang biên soạn') + '</span>' +
+          '<span>' + (isReady ? (fmtMinutes(ex.active_duration_minutes) + ' phút') : 'Đang biên soạn') + '</span>' +
         '</div>' +
         progressNote +
         (isReady
@@ -729,7 +734,7 @@
         '<td><strong>' + esc(s.name_zh) + '</strong></td>' +
         '<td>第' + s.question_range[0] + '-' + s.question_range[1] + '题</td>' +
         '<td>' + s.question_count + '题</td>' +
-        '<td>' + s.duration_minutes + '分钟</td>' +
+        '<td>' + fmtMinutes(s.duration_minutes) + '分钟</td>' +
         '<td>' + (active ? '<span class="ibt-pill is-ready">准备就绪</span>' : '<span class="ibt-pill is-pending">等待音频</span>') + '</td>' +
       '</tr>';
     }).join('');
@@ -760,7 +765,7 @@
           '<h1 class="ibt-intro-zh">' + esc(meta.title) + '</h1>' +
           '<div class="ibt-intro-stats">' +
             '<div class="ibt-istat"><strong>' + meta.active_questions + '/' + meta.total_questions + '</strong><span>题目总数</span></div>' +
-            '<div class="ibt-istat"><strong>' + meta.active_duration_minutes + '分钟</strong><span>考试时间</span></div>' +
+            '<div class="ibt-istat"><strong>' + fmtMinutes(meta.active_duration_minutes) + '分钟</strong><span>考试时间</span></div>' +
             '<div class="ibt-istat"><strong>' + esc(meta.scope_zh || '第1-10课') + '</strong><span>考试范围</span></div>' +
           '</div>' +
           '<div class="ibt-tbl-wrap">' +

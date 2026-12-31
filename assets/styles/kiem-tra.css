@@ -752,6 +752,9 @@ body.gd-open .hy3d-widget{display:none !important}
 .ibt-pic-opt.is-example:hover,.ibt-opt.is-example:hover,.ibt-key-btn.is-example:hover{border-color:#CBD5E1;background:#F1F5F9}
 .ibt-ex-tag{font-family:var(--ibt-zh);font-size:.78rem;font-weight:700;color:#1B4F9C;background:#DBEAFE;border-radius:4px;padding:1px 6px;align-self:flex-start}
 .ibt-key-btn.is-example .ibt-ex-tag{margin-left:5px}
+.ibt-pic-opt .ibt-ex-tag{position:absolute;top:13px;left:46px;z-index:2;box-shadow:0 1px 4px rgba(15,23,42,.18)}
+.ibt-opt.is-img{position:relative}
+.ibt-opt.is-img .ibt-ex-tag{position:absolute;top:14px;left:52px;z-index:2;box-shadow:0 1px 4px rgba(15,23,42,.18)}
 .ibt-wb-chip.is-example{opacity:.55;border-style:dashed;cursor:default}
 
 /* Phân cấp cỡ chữ chuẩn phòng thi: hướng dẫn & ví dụ gọn nhỏ, câu hỏi & đáp án A-D to rõ và vừa trọn 1 màn hình */
