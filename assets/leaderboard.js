@@ -251,7 +251,7 @@
     srs: { max: 30, mode: 'best' },
     grammar: { max: 20, mode: 'best', dbType: 'practice' },
     workbook: { mode: 'once', dbType: 'practice' },
-    exam: { mode: 'once', dbType: 'practice' },
+    exam: { mode: 'best', raw: true, dbType: 'practice' },
     game: { max: 20, mode: 'capped', dailyCap: 200 }
   };
 
@@ -394,8 +394,8 @@
     if (!p) return;
     var rule = POLICY[activityType];
     if (!rule || total < 1 || correct < 0 || correct > total) return;
-    /* workbook: điểm thô bằng đúng số câu đúng (44/45 → 44), không quy đổi. */
-    var pts = rule.mode === 'once' ? correct : Math.round(rule.max * correct / total);
+    /* workbook và exam: điểm thô bằng đúng số câu đúng (44/45 → 44), không quy đổi. */
+    var pts = (rule.mode === 'once' || rule.raw) ? correct : Math.round(rule.max * correct / total);
     if (pts <= 0) return;
 
     var db = loadLocalDB();
@@ -498,6 +498,14 @@
     if (!p) return false;
     var db = loadLocalDB();
     return !!db.best[p.id + ':' + activityId];
+  }
+
+  /* Kỷ lục điểm của một hoạt động trong kho local (0 nếu chưa có). */
+  function bestPoints(activityId) {
+    var p = profile();
+    if (!p) return 0;
+    var db = loadLocalDB();
+    return db.best[p.id + ':' + activityId] || 0;
   }
 
   /* Gửi một lượt hoàn thành lên server + cập nhật kho local dự phòng */
@@ -938,6 +946,7 @@
     profile: profile,
     award: award,
     onceAwarded: onceAwarded,
+    bestPoints: bestPoints,
     todayKey: todayKey,
     localTop: function () { return localSortedPlayers().slice(0, 10); },
     localMe: function () { var p = profile(); return p ? localRankInfo(p.id) : null; },

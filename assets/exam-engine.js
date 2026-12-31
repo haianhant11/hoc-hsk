@@ -1097,11 +1097,9 @@
           ? (sum.lbPoints === -1
             ? '<div class="ibt-rstat"><strong>' + sum.correct + ' điểm</strong><span>Đăng nhập để nhận điểm bảng xếp hạng</span></div>'
             : '<div class="ibt-rstat is-highlight"><strong>+' + sum.lbPoints + ' điểm</strong><span>Bảng xếp hạng theo số câu đúng, chỉ cộng phần vượt kỷ lục của bài này</span></div>')
-          : (sum.lbPoints === 100
-            ? '<div class="ibt-rstat is-highlight"><strong>+100 điểm</strong><span>Bảng xếp hạng, lần đầu nộp đề này</span></div>'
-            : sum.lbPoints === -1
-              ? '<div class="ibt-rstat"><strong>100 điểm</strong><span>Đăng nhập để nhận điểm bảng xếp hạng</span></div>'
-              : '<div class="ibt-rstat"><strong>Đã nhận</strong><span>Điểm bảng xếp hạng của đề này</span></div>')) +
+          : (sum.lbPoints === -1
+            ? '<div class="ibt-rstat"><strong>' + sum.correct + ' điểm</strong><span>Đăng nhập để nhận điểm bảng xếp hạng</span></div>'
+            : '<div class="ibt-rstat is-highlight"><strong>+' + sum.lbPoints + ' điểm</strong><span>Bảng xếp hạng theo số câu đúng, kỷ lục đề này ' + (sum.lbBest || sum.correct) + ' điểm, chỉ cộng phần vượt kỷ lục</span></div>')) +
       '</div>' +
       filterBar +
     '</section>';
@@ -1761,9 +1759,11 @@
     state.submittedAt = Date.now();
     state.reviewFilter = 'all';
     state.activeSection = (getOverview(activeExam)[0] || {}).id || 'reading';
-    /* Điểm bảng xếp hạng: đề thi mô phỏng nộp lần đầu mỗi đề cộng cố định
-       100 điểm. Sách bài tập (meta.lb) cộng theo số câu trắc nghiệm đúng,
-       kỷ lục cao nhất của bài đó, như sách bài tập HSK1. */
+    /* Điểm bảng xếp hạng: mọi đề Kiểm tra cộng điểm bằng số câu trắc
+       nghiệm đúng, chỉ cộng phần vượt kỷ lục của chính đề đó (luật
+       31/12/2026, bỏ cộng cố định 100 điểm lần nộp đầu). Phần Viết không
+       tính vào điểm này vì chấm tay riêng. Sách bài tập (meta.lb) giữ
+       nguyên cơ chế cũ. */
     var lbCfg = activeExam.exam_meta.lb || null;
     var lbActivityId = lbCfg ? lbCfg.activity_id : ('exam:' + activeExam.exam_meta.id);
     var lbPoints = 0;
@@ -1772,11 +1772,7 @@
         window.LB.award(lbCfg.type || 'workbook', lbActivityId, correct, autoQs.length);
         lbPoints = correct;
       } else {
-        var lbAlready = typeof window.LB.onceAwarded === 'function' && window.LB.onceAwarded(lbActivityId);
-        if (!lbAlready) {
-          window.LB.award('exam', lbActivityId, 100, 100);
-          lbPoints = 100;
-        }
+        lbPoints = window.LB.award('exam', lbActivityId, correct, autoQs.length) || 0;
       }
     } else {
       lbPoints = -1;
@@ -1787,7 +1783,8 @@
       pct: autoQs.length ? Math.round((correct / autoQs.length) * 100) : 0,
       writeDone: writeDone,
       writeTotal: writeQs.length,
-      lbPoints: lbPoints
+      lbPoints: lbPoints,
+      lbBest: (window.LB && typeof window.LB.bestPoints === 'function') ? window.LB.bestPoints(lbActivityId) : correct
     };
     saveCurrent();
     sendWritingToSheet(writeQs);

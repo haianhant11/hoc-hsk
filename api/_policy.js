@@ -17,8 +17,11 @@ const POLICY = {
      phần vượt kỷ lục của chính bài đó). Thiếu rule này thì score.js trả 400
      invalid_type và không ai được cộng điểm sách bài tập (lỗi phát hiện 05/12/2026). */
   workbook: { mode: 'best', dbType: 'practice' },
-  /* exam (Kiểm tra): nộp lần đầu mỗi đề cộng cố định 100 điểm, server award_best
-     chặn cộng trùng theo activityId exam:<mã đề>. */
+  /* exam (Kiểm tra): điểm bằng đúng số câu trắc nghiệm đúng (như workbook),
+     server award_best chỉ thưởng phần vượt kỷ lục của chính đề đó.
+     Luật cũ cộng cố định 100 điểm lần nộp đầu đã bỏ 31/12/2026; kỷ lục 100
+     đã cộng trong quá khứ giữ nguyên nên người đã nhận 100 không cộng thêm
+     cho cùng đề nữa (điểm mới tối đa bằng số câu, thấp hơn 100). */
   exam: { mode: 'best', dbType: 'practice' },
   practice: { max: 30, mode: 'best' },
   quiz: { max: 30, mode: 'best' },
@@ -34,7 +37,7 @@ function computePoints(activityType, correct, total) {
   if (!Number.isFinite(correct) || !Number.isFinite(total)) return null;
   if (total < 1 || total > 500 || correct < 0 || correct > total) return null;
   if (activityType === 'workbook') return correct;
-  if (activityType === 'exam') return 100;
+  if (activityType === 'exam') return correct;
   return Math.round(rule.max * correct / total);
 }
 
@@ -71,7 +74,7 @@ const ACTIVITY_PATTERNS = {
     new RegExp('^workbook:hsk4-ha:' + NUM_RE + '$')
   ],
   exam: [
-    new RegExp('^exam:(?:hsk4-v3-thuong-mock-0[1-5]|hsk1-v3-mock-0[123])$')
+    new RegExp('^exam:(?:hsk4-v3-thuong-mock-0[1-5]|hsk1-v3-(?:mock-0[123]|final-0[12]))$')
   ],
   practice: [
     new RegExp('^(?:dictation|fill|cloze):' + COURSE_RE + ':' + NUM_RE + '$'),
