@@ -131,6 +131,19 @@
           "active_duration_minutes": 32.6,
           "status": "active",
           "file": "data/exams/exam_hsk1_final1.json"
+        },
+        {
+          "id": "hsk1-v3-final-02",
+          "order": 5,
+          "label": "Đề 2 (Cuối Kì)",
+          "title_zh": "HSK 3.0（一级）全真模拟试卷（二）",
+          "title_vi": "Đề 2 (Cuối Kì)",
+          "scope": "HSK 1 (Bài 1-15)",
+          "total_questions": 40,
+          "active_questions": 40,
+          "active_duration_minutes": 30.3,
+          "status": "active",
+          "file": "data/exams/exam_hsk1_final2.json"
         }
       ]
     },
