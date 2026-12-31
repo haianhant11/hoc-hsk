@@ -105,6 +105,19 @@
           "active_duration_minutes": 34,
           "status": "active",
           "file": "data/exams/exam_hsk1_mock2.json"
+        },
+        {
+          "id": "hsk1-v3-mock-03",
+          "order": 3,
+          "label": "Đề 3 (Giữa Kỳ)",
+          "title_zh": "HSK 3.0（一级·第1-8课）期中模拟试卷（三）",
+          "title_vi": "Đề 3 (Giữa Kỳ)",
+          "scope": "HSK 1 (Bài 1–8)",
+          "total_questions": 40,
+          "active_questions": 40,
+          "active_duration_minutes": 32.9,
+          "status": "active",
+          "file": "data/exams/exam_hsk1_mock3.json"
         }
       ]
     },

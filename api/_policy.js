@@ -71,7 +71,7 @@ const ACTIVITY_PATTERNS = {
     new RegExp('^workbook:hsk4-ha:' + NUM_RE + '$')
   ],
   exam: [
-    new RegExp('^exam:(?:hsk4-v3-thuong-mock-0[1-5]|hsk1-v3-mock-0[12])$')
+    new RegExp('^exam:(?:hsk4-v3-thuong-mock-0[1-5]|hsk1-v3-mock-0[123])$')
   ],
   practice: [
     new RegExp('^(?:dictation|fill|cloze):' + COURSE_RE + ':' + NUM_RE + '$'),
