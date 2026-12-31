@@ -8349,12 +8349,12 @@ var workbook1 = {
             "握手",
             "苹果",
             "杯子",
-            "买东西"
+            "买手机"
           ],
           "answer": "C",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: bốn quả táo trong khay giấy; C: ba chiếc cốc màu đỏ, vàng, xanh; D: phụ nữ mua sắm trong cửa hàng",
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: bốn quả táo trong khay giấy; C: ba chiếc cốc màu đỏ, vàng, xanh; D: phụ nữ xem điện thoại trong cửa hàng điện thoại",
           "optPy": [
             [
               "wò",
@@ -8370,8 +8370,8 @@ var workbook1 = {
             ],
             [
               "mǎi",
-              "dōng",
-              "xi"
+              "shǒu",
+              "jī"
             ]
           ],
           "pictures": [
@@ -8384,7 +8384,7 @@ var workbook1 = {
             "A: hai doanh nhân bắt tay",
             "B: bốn quả táo trong khay giấy",
             "C: ba chiếc cốc màu đỏ, vàng, xanh",
-            "D: phụ nữ mua sắm trong cửa hàng"
+            "D: phụ nữ xem điện thoại trong cửa hàng điện thoại"
           ]
         },
         {
@@ -8395,12 +8395,12 @@ var workbook1 = {
             "握手",
             "苹果",
             "杯子",
-            "买东西"
+            "买手机"
           ],
           "answer": "D",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: bốn quả táo trong khay giấy; C: ba chiếc cốc màu đỏ, vàng, xanh; D: phụ nữ mua sắm trong cửa hàng",
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: bốn quả táo trong khay giấy; C: ba chiếc cốc màu đỏ, vàng, xanh; D: phụ nữ xem điện thoại trong cửa hàng điện thoại",
           "optPy": [
             [
               "wò",
@@ -8416,8 +8416,8 @@ var workbook1 = {
             ],
             [
               "mǎi",
-              "dōng",
-              "xi"
+              "shǒu",
+              "jī"
             ]
           ],
           "pictures": [
@@ -8430,7 +8430,7 @@ var workbook1 = {
             "A: hai doanh nhân bắt tay",
             "B: bốn quả táo trong khay giấy",
             "C: ba chiếc cốc màu đỏ, vàng, xanh",
-            "D: phụ nữ mua sắm trong cửa hàng"
+            "D: phụ nữ xem điện thoại trong cửa hàng điện thoại"
           ]
         },
         {
@@ -8441,12 +8441,12 @@ var workbook1 = {
             "握手",
             "苹果",
             "杯子",
-            "买东西"
+            "买手机"
           ],
           "answer": "B",
           "confidence": "high",
           "hasPicture": true,
-          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: bốn quả táo trong khay giấy; C: ba chiếc cốc màu đỏ, vàng, xanh; D: phụ nữ mua sắm trong cửa hàng",
+          "pictureDesc": "Bốn hình dùng chung cho câu 6-8. A: hai doanh nhân bắt tay; B: bốn quả táo trong khay giấy; C: ba chiếc cốc màu đỏ, vàng, xanh; D: phụ nữ xem điện thoại trong cửa hàng điện thoại",
           "optPy": [
             [
               "wò",
@@ -8462,8 +8462,8 @@ var workbook1 = {
             ],
             [
               "mǎi",
-              "dōng",
-              "xi"
+              "shǒu",
+              "jī"
             ]
           ],
           "pictures": [
@@ -8476,7 +8476,7 @@ var workbook1 = {
             "A: hai doanh nhân bắt tay",
             "B: bốn quả táo trong khay giấy",
             "C: ba chiếc cốc màu đỏ, vàng, xanh",
-            "D: phụ nữ mua sắm trong cửa hàng"
+            "D: phụ nữ xem điện thoại trong cửa hàng điện thoại"
           ]
         },
         {
