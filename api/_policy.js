@@ -85,7 +85,8 @@ const ACTIVITY_PATTERNS = {
   ],
   srs: [
     new RegExp('^srs:' + DATE_RE + '$'),
-    new RegExp('^custom-review:' + DATE_RE + '$')
+    new RegExp('^custom-review:' + DATE_RE + '$'),
+    new RegExp('^custom-review:(?:' + COURSE_RE.slice(3,-1) + '|mixed):(?:jiandan|zhongdeng|kunnan):' + DATE_RE + '$')
   ],
   grammar: [
     new RegExp('^grammar:' + COURSE_RE + ':' + NUM_RE + ':\\d{1,2}:\\d$')

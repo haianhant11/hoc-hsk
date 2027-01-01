@@ -136,6 +136,12 @@
     if (m) return 'Ngữ pháp ' + courseLabel(m[1]) + ' Bài ' + m[2];
     m = s.match(/^srs:(\d{4}-\d{2}-\d{2})$/);
     if (m) return 'Ôn tập SRS ngày ' + m[1].split('-').reverse().join('/');
+    m = s.match(/^custom-review:(hsk1|hsk2|hsk3|hsk4-thuong|hsk4-ha|mixed):(jiandan|zhongdeng|kunnan):(\d{4}-\d{2}-\d{2})$/);
+    if (m) {
+      var lvName = m[2] === 'jiandan' ? '简单' : (m[2] === 'zhongdeng' ? '中等' : '困难');
+      var courseName = m[1] === 'mixed' ? 'nhiều khóa' : courseLabel(m[1]);
+      return 'Ôn tập tự chọn ' + courseName + ' ' + lvName + ' ngày ' + m[3].split('-').reverse().join('/');
+    }
     m = s.match(/^custom-review:(\d{4}-\d{2}-\d{2})$/);
     if (m) return 'Ôn tập tự chọn ngày ' + m[1].split('-').reverse().join('/');
     var games = {

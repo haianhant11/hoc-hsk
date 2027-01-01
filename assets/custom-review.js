@@ -4,9 +4,10 @@
      1) Ôn tập Tự chọn (Luyện đề chuẩn random từ khóa học hoặc nhóm >= 2 bài)
      2) Ôn tập SRS (Lặp lại ngắt quãng hiện có)
    - 3 cấp độ (chọn ở màn hình thiết lập, cùng logic sinh đề, chỉ tăng số câu):
-     + 简单 (20 câu · 100 điểm): I 9 câu (3/3/3), II 8 câu (5 bank + 3 grammar), III 3 câu
-     + 中等 (30 câu · 150 điểm): I 14 câu (5/5/4), II 12 câu (7 bank + 5 grammar), III 4 câu
-     + 困难 (45 câu · 225 điểm): I 20 câu (7/7/6), II 18 câu (11 bank + 7 grammar), III 7 câu
+     + HSK 3, HSK 4: 简单 20 câu · 100 điểm, 中等 30 câu · 150 điểm, 困难 45 câu · 225 điểm
+     + Riêng HSK 1, HSK 2 (chỉ chọn bài của hai khóa này): 简单 15 câu · 75 điểm,
+       中等 20 câu · 100 điểm, 困难 30 câu · 150 điểm, vừa sức người mới,
+       không ép đủ số câu như khóa trên.
    - Mỗi câu 5 điểm; xếp hạng theo tỉ lệ đúng (90% / 75% / 55%).
    ========================================================================== */
 (function () {
@@ -137,8 +138,26 @@
     return html;
   }
 
-  /* ---------- Gom toàn bộ kho dữ liệu 3 khóa học (38 bài) ---------- */
+  /* ---------- Gom toàn bộ kho dữ liệu 5 khóa học (68 bài) ---------- */
   var COURSE_META = [
+    {
+      id: 'hsk1',
+      title: 'HSK 1 · Trọn khóa',
+      shortTitle: 'HSK 1',
+      badge: 'Bài 1 – Bài 15',
+      desc: 'Trọn bộ 15 bài HSK 1: chào hỏi, gia đình, thời gian, mua sắm, thời tiết và sinh hoạt hằng ngày.',
+      lessonRange: '15 bài (Bài 1–15)',
+      courseSlug: 'hsk1'
+    },
+    {
+      id: 'hsk2',
+      title: 'HSK 2 · Trọn khóa',
+      shortTitle: 'HSK 2',
+      badge: 'Bài 1 – Bài 15',
+      desc: 'Trọn bộ 15 bài HSK 2: ăn uống, đi lại, du lịch, so sánh, sở thích và kế hoạch.',
+      lessonRange: '15 bài (Bài 1–15)',
+      courseSlug: 'hsk2'
+    },
     {
       id: 'hsk3',
       title: 'HSK 3 · Trọn khóa',
@@ -170,7 +189,7 @@
 
   function buildCatalog() {
     var byKey = {};
-    var byCourse = { 'hsk3': [], 'hsk4-thuong': [], 'hsk4-ha': [] };
+    var byCourse = { 'hsk1': [], 'hsk2': [], 'hsk3': [], 'hsk4-thuong': [], 'hsk4-ha': [] };
     var allLessons = [];
 
     function registerLesson(courseId, courseShort, rawLesson, fillObj, dictArr, dictPyArr) {
@@ -215,6 +234,24 @@
       byCourse[courseId].push(entry);
       allLessons.push(entry);
     }
+
+    var h1 = window.lessonsHSK1 || [];
+    var f1 = window.fillData1 || {};
+    var d1 = window.dictations1 || {};
+    var dp1 = (typeof dictPy1 !== 'undefined' && dictPy1) ? dictPy1 : (window.dictPy1 || {});
+    h1.forEach(function (l) {
+      var n = String(l.num);
+      registerLesson('hsk1', 'HSK 1', l, f1[n], d1[n], dp1[n]);
+    });
+
+    var h2 = window.lessonsHSK2 || [];
+    var f2 = window.fillData2 || {};
+    var d2 = window.dictations2 || {};
+    var dp2 = (typeof dictPy2 !== 'undefined' && dictPy2) ? dictPy2 : (window.dictPy2 || {});
+    h2.forEach(function (l) {
+      var n = String(l.num);
+      registerLesson('hsk2', 'HSK 2', l, f2[n], d2[n], dp2[n]);
+    });
 
     var h3 = window.lessonsHSK3 || [];
     var f3 = window.fillData3 || {};
@@ -420,7 +457,8 @@
 
   /* ---------- Thuật toán lấy mẫu phân tầng (Stratified Sampling) ----------
      Đảm bảo mỗi bài học trong nhóm được chọn đều có số câu hỏi phân bổ đều nhau. */
-  function pickStratified(lessonsList, count, extractorFn) {
+  function pickStratified(lessonsList, count, extractorFn, dedupeFn) {
+    var seenKeys = {};
     var buckets = lessonsList.map(function (lesson) {
       var rawItems = extractorFn(lesson) || [];
       return {
@@ -441,13 +479,17 @@
       var addedInPass = false;
       for (var b = 0; b < buckets.length && picked.length < count; b++) {
         var bucket = buckets[b];
-        if (ptrs[b] < bucket.items.length) {
-          picked.push({
-            lesson: bucket.lesson,
-            data: bucket.items[ptrs[b]]
-          });
+        while (ptrs[b] < bucket.items.length) {
+          var cand = bucket.items[ptrs[b]];
           ptrs[b]++;
+          if (dedupeFn) {
+            var dk = dedupeFn(cand);
+            if (dk && seenKeys[dk]) continue;
+            if (dk) seenKeys[dk] = true;
+          }
+          picked.push({ lesson: bucket.lesson, data: cand });
           addedInPass = true;
+          break;
         }
       }
       if (!addedInPass) break;
@@ -477,8 +519,32 @@
     return { ok: true, msg: 'Hợp lệ! Bạn đã vận dụng đúng cấu trúc “' + (item.grammarPoint || '') + '”.' };
   }
 
+  /* ---------- Chọn phương án nhiễu cùng loại, cân độ dài, không trùng nghĩa ---------- */
+  function pickDistractors(pool, correct, keyFn, scoreFn) {
+    var seen = {};
+    seen[String(correct)] = true;
+    var cands = [];
+    shuffle(pool || []).forEach(function (item) {
+      var k = keyFn(item);
+      if (!k || seen[k]) return;
+      seen[k] = true;
+      cands.push({ item: item, key: k, score: scoreFn ? scoreFn(item) : 0 });
+    });
+    cands.sort(function (a, b) { return a.score - b.score; });
+    return cands.slice(0, 3).map(function (c) { return c.key; });
+  }
+
+  /* Xếp đáp án đúng vào vị trí xoay vòng để phân bố A, B, C, D đều nhau. */
+  function placeOptions(wrongOpts, correct, seedIdx) {
+    var opts = (wrongOpts || []).slice(0, 3);
+    var pos = ((seedIdx % 4) + 4) % 4;
+    if (pos > opts.length) pos = opts.length;
+    opts.splice(pos, 0, correct);
+    return { options: opts, answer: opts.indexOf(correct) };
+  }
+
   /* ---------- Tạo 4 phương án cho câu Ngữ pháp (để vừa chọn trắc nghiệm vừa gõ được) ---------- */
-  function buildGrammarOptions(item, lesson, allSelectedLessons) {
+  function buildGrammarOptions(item, lesson, allSelectedLessons, seedIdx) {
     var correct = String(item.model || '').trim();
     var distractors = [];
     var seen = {};
@@ -494,13 +560,22 @@
     }
 
     // Tạo phương án nhiễu ngữ pháp hợp lý (đảo trật tự hoặc thay từ khóa sai thường gặp)
-    var req = (item.required && item.required[0]) ? item.required[0] : '';
+    var reqRaw = (item.required && item.required[0]) ? item.required[0] : '';
+    var req = Array.isArray(reqRaw) ? String(reqRaw[0] || '') : String(reqRaw || '');
     if (correct.length <= 5) {
-      // Câu điền từ ngữ pháp ngắn (như 任何, 要是, 随着, 就是说, 即使, 无论...)
-      var shortPool = ['任何', '要是', '随着', '由于', '不过', '不仅', '即使', '无论', '究竟', '对于', '加上', '却', '说不定', '难道', '就是说', '看来', '只能', '或者', '还是'];
-      shuffle(shortPool).forEach(function (w) {
-        if (distractors.length < 3) addCand(w);
+      // Câu điền từ ngữ pháp ngắn: nhiễu lấy từ chính các bài đã chọn (đúng trình độ,
+      // không mượn từ khóa trên), ưu tiên cùng độ dài với đáp án để không lộ đáp án.
+      var shortPool = [];
+      allSelectedLessons.forEach(function (l) {
+        (l.fillBank || []).forEach(function (b) { if (b.w) shortPool.push(b.w); });
+        (l.vocab || []).forEach(function (v) { if (v.word) shortPool.push(v.word); });
+        (l.fillItems || []).forEach(function (fi) {
+          if (fi.type === 'grammar' && fi.model && String(fi.model).length <= 5) shortPool.push(String(fi.model));
+        });
       });
+      pickDistractors(shortPool, correct, function (w) { return w; }, function (w) {
+        return Math.abs(String(w).length - correct.length) * 10 + Math.random();
+      }).forEach(addCand);
     } else {
       // Câu hoàn chỉnh vế ngữ pháp: lấy model của các câu ngữ pháp khác cùng bài / nhóm bài và tạo biến thể sai ngữ pháp
       if (req && correct.indexOf(req) >= 0) {
@@ -525,16 +600,14 @@
           }
         });
       });
-      shuffle(otherGrammarModels).forEach(function (m) {
+      pickDistractors(otherGrammarModels, correct, function (m) { return m; }, function (m) {
+        return Math.abs(String(m).length - correct.length) + Math.random();
+      }).forEach(function (m) {
         if (distractors.length < 3) addCand(m);
       });
     }
 
-    var opts = shuffle(distractors.slice(0, 3).concat([correct]));
-    return {
-      options: opts,
-      answer: opts.indexOf(correct)
-    };
+    return placeOptions(distractors.slice(0, 3), correct, seedIdx || 0);
   }
 
   /* ---------- Tách câu chữ Hán thành các mảnh ghép từ (Word Bank) cho Phần III Nghe chép ---------- */
@@ -592,15 +665,27 @@
     zhongdeng:{ id: 'zhongdeng',label: '中等', py: 'zhōngděng', total: 30, hanToVi: 5, viToHan: 5, hanToPy: 4, bank: 7,  grammar: 5, dict: 4 },
     kunnan:   { id: 'kunnan',   label: '困难', py: 'kùnnán',   total: 45, hanToVi: 7, viToHan: 7, hanToPy: 6, bank: 11, grammar: 7, dict: 7 }
   };
-  function levelConfig(id) {
-    return LEVELS[id] || LEVELS.jiandan;
+  /* Riêng HSK 1, HSK 2: đề ngắn hơn, vừa sức người mới, vẫn đủ 3 phần. */
+  var LEVELS_BEGINNER = {
+    jiandan:  { id: 'jiandan',  label: '简单', py: 'jiǎndān',  total: 15, hanToVi: 2, viToHan: 2, hanToPy: 2, bank: 4, grammar: 2, dict: 3 },
+    zhongdeng:{ id: 'zhongdeng',label: '中等', py: 'zhōngděng', total: 20, hanToVi: 3, viToHan: 3, hanToPy: 3, bank: 5, grammar: 3, dict: 3 },
+    kunnan:   { id: 'kunnan',   label: '困难', py: 'kùnnán',   total: 30, hanToVi: 4, viToHan: 4, hanToPy: 4, bank: 7, grammar: 5, dict: 6 }
+  };
+  function isBeginnerOnly(lessons) {
+    return !!lessons && lessons.length > 0 && lessons.every(function (l) {
+      return l.courseId === 'hsk1' || l.courseId === 'hsk2';
+    });
+  }
+  function levelConfig(id, lessons) {
+    var table = isBeginnerOnly(lessons) ? LEVELS_BEGINNER : LEVELS;
+    return table[id] || table.jiandan;
   }
 
   /* ==========================================================================
      SINH ĐỀ ÔN TẬP TỔNG HỢP THEO CẤP ĐỘ (5 điểm/câu)
      ========================================================================== */
   function generateExam(selectedLessons, levelId) {
-    var cfg = levelConfig(levelId);
+    var cfg = levelConfig(levelId, selectedLessons);
     var allVocab = [];
     selectedLessons.forEach(function (l) {
       (l.vocab || []).forEach(function (v) {
@@ -616,7 +701,8 @@
     var qNumber = 1;
 
     /* ----- PHẦN I: TỪ VỰNG & PHIÊN ÂM ----- */
-    var vocabPicks = pickStratified(selectedLessons, cfg.hanToVi + cfg.viToHan + cfg.hanToPy, function (l) { return l.vocab || []; });
+    var vocabPicks = pickStratified(selectedLessons, cfg.hanToVi + cfg.viToHan + cfg.hanToPy, function (l) { return l.vocab || []; },
+      function (v) { return v.word; });
 
     vocabPicks.forEach(function (pick, idx) {
       var l = pick.lesson;
@@ -624,8 +710,14 @@
       var subType = idx < cfg.hanToVi ? 'han_to_vi' : (idx < cfg.hanToVi + cfg.viToHan ? 'vi_to_han' : 'han_to_py');
 
       if (subType === 'han_to_vi') {
-        var wrongVi = shuffle(allMeanings.filter(function (m) { return m !== v.meaning; })).slice(0, 3);
-        var optsVi = shuffle(wrongVi.concat([v.meaning]));
+        var wrongVi = pickDistractors(allVocab, v.meaning,
+          function (x) { return x.vocab.meaning; },
+          function (x) {
+            return (x.vocab.pos === v.pos ? 0 : 100) +
+              Math.abs(String(x.vocab.meaning).length - String(v.meaning).length) + Math.random();
+          });
+        var packVi = placeOptions(wrongVi, v.meaning, qNumber);
+        var optsVi = packVi.options;
         questions.push({
           num: qNumber++,
           sectionId: 'part1',
@@ -647,7 +739,7 @@
           contextVi: v.exampleVi || '',
           audioText: v.word,
           options: optsVi,
-          answer: optsVi.indexOf(v.meaning),
+          answer: packVi.answer,
           userChoice: null,
           checked: false,
           isCorrect: false,
@@ -655,8 +747,16 @@
                    (v.example ? ' Ví dụ: ' + v.example + ' (' + v.exampleVi + ')' : '')
         });
       } else if (subType === 'vi_to_han') {
-        var wrongHan = shuffle(allWords.filter(function (w) { return w !== v.word; })).slice(0, 3);
-        var optsHan = shuffle(wrongHan.concat([v.word]));
+        var wrongHanItems = pickDistractors(allVocab, v.word,
+          function (x) { return x.vocab.word; },
+          function (x) {
+            return (x.vocab.pos === v.pos ? 0 : 100) +
+              Math.abs(String(x.vocab.word).length - String(v.word).length) * 10 + Math.random();
+          });
+        var packHan = placeOptions(wrongHanItems, v.word, qNumber);
+        var optsHan = packHan.options;
+        var pyByWord = {};
+        allVocab.forEach(function (x) { if (!pyByWord[x.vocab.word]) pyByWord[x.vocab.word] = x.vocab.pinyin || ''; });
         var maskedEx = v.example && v.example.indexOf(v.word) >= 0
           ? v.example.replace(v.word, '＿＿')
           : '';
@@ -679,8 +779,9 @@
           contextVi: v.exampleVi || '',
           audioText: v.word,
           options: optsHan,
+          optionPinyins: optsHan.map(function (w) { return pyByWord[w] || ''; }),
           isHanOptions: true,
-          answer: optsHan.indexOf(v.word),
+          answer: packHan.answer,
           userChoice: null,
           checked: false,
           isCorrect: false,
@@ -689,6 +790,8 @@
         });
       } else {
         var pyPack = makePinyinOptions(v.pinyin, allPinyins);
+        var pyWrong = pyPack.options.filter(function (o) { return o !== v.pinyin; });
+        pyPack = placeOptions(pyWrong, v.pinyin, qNumber);
         questions.push({
           num: qNumber++,
           sectionId: 'part1',
@@ -720,20 +823,23 @@
     // Câu Điền từ vào chỗ trống (type === 'bank')
     var bankPicks = pickStratified(selectedLessons, cfg.bank, function (l) {
       return (l.fillItems || []).filter(function (it) { return it.type === 'bank'; });
-    });
+    }, function (it) { return it.sentence; });
 
     bankPicks.forEach(function (pick) {
       var l = pick.lesson;
       var item = pick.data;
       var bankWords = (l.fillBank || []).map(function (b) { return b.w; }).filter(Boolean);
-      var wrongWords = shuffle(bankWords.filter(function (w) { return w !== item.answer; }));
-      if (wrongWords.length < 3) {
-        var extra = shuffle(allWords.filter(function (w) { return w !== item.answer && wrongWords.indexOf(w) < 0; }));
-        wrongWords = wrongWords.concat(extra);
-      }
-      var opts = shuffle(wrongWords.slice(0, 3).concat([item.answer]));
+      var wrongWords = pickDistractors(bankWords.concat(allWords), item.answer,
+        function (w) { return w; },
+        function (w) {
+          return (bankWords.indexOf(w) >= 0 ? 0 : 100) +
+            Math.abs(String(w).length - String(item.answer).length) * 10 + Math.random();
+        });
+      var packBank = placeOptions(wrongWords, item.answer, qNumber);
+      var opts = packBank.options;
       var pyLookup = {};
       (l.fillBank || []).forEach(function (b) { pyLookup[b.w] = b.py; });
+      allVocab.forEach(function (x) { if (!pyLookup[x.vocab.word]) pyLookup[x.vocab.word] = x.vocab.pinyin || ''; });
 
       var matchedVocab = (l.vocab || []).find(function (v) { return v.word === item.answer; }) || null;
 
@@ -757,7 +863,7 @@
         options: opts,
         optionPinyins: opts.map(function (w) { return pyLookup[w] || ''; }),
         isHanOptions: true,
-        answer: opts.indexOf(item.answer),
+        answer: packBank.answer,
         correctWord: item.answer,
         userChoice: null,
         checked: false,
@@ -769,12 +875,12 @@
     // Câu Hoàn thành câu Ngữ pháp (type === 'grammar')
     var grammarPicks = pickStratified(selectedLessons, cfg.grammar, function (l) {
       return (l.fillItems || []).filter(function (it) { return it.type === 'grammar'; });
-    });
+    }, function (it) { return it.sentence; });
 
     grammarPicks.forEach(function (pick) {
       var l = pick.lesson;
       var item = pick.data;
-      var gPack = buildGrammarOptions(item, l, selectedLessons);
+      var gPack = buildGrammarOptions(item, l, selectedLessons, qNumber);
       var fullSample = String(item.sentence || '').replace('＿＿', item.model || '');
 
       questions.push({
@@ -798,6 +904,12 @@
         fullSentence: fullSample,
         audioText: fullSample,
         options: gPack.options,
+        optionPinyins: gPack.options.map(function (w) {
+          if (w === item.model) return item.modelPinyin || '';
+          var hit = null;
+          allVocab.forEach(function (x) { if (!hit && x.vocab.word === w) hit = x.vocab; });
+          return hit ? (hit.pinyin || '') : '';
+        }),
         isHanOptions: true,
         answer: gPack.answer,
         inputMode: 'choice', // 'choice' | 'type'
@@ -811,7 +923,8 @@
     });
 
     /* ----- PHẦN III: NGHE CHÉP CÂU HÁN TỰ ----- */
-    var dictPicks = pickStratified(selectedLessons, cfg.dict, function (l) { return l.dictations || []; });
+    var dictPicks = pickStratified(selectedLessons, cfg.dict, function (l) { return l.dictations || []; },
+      function (d) { return d.zh; });
 
     dictPicks.forEach(function (pick) {
       var l = pick.lesson;
@@ -875,6 +988,7 @@
     timerId: null,
     submitted: false,
     awardedExam: false,
+    showPinyin: true,
     pendingResume: null           // snapshot bài thi dở (FIX 2), null khi không có
   };
 
@@ -941,7 +1055,7 @@
 
       if (sub) {
         sub.textContent = isCustom
-          ? 'Chọn ôn trọn khóa học (HSK 3, HSK 4 Thượng, HSK 4 Hạ) hoặc tự gom nhóm ít nhất 2 bài bất kỳ, rồi chọn cấp độ — hệ thống sẽ random một đề tổng hợp theo ngân hàng đề.'
+          ? 'Chọn ôn trọn khóa học (HSK 1, HSK 2, HSK 3, HSK 4 Thượng, HSK 4 Hạ) hoặc tự gom nhóm ít nhất 2 bài bất kỳ, rồi chọn cấp độ, hệ thống sẽ random một đề tổng hợp theo ngân hàng đề.'
           : 'Ôn lại đúng những từ và kỹ năng bạn còn yếu. Lịch ôn đơn giản: nhớ đúng thì giãn dần 1 → 3 → 7 → 14 → 30 ngày, chưa nhớ thì gặp lại sau khoảng 10 phút.';
       }
       if (!skipHash && window.history && window.history.replaceState) {
@@ -982,6 +1096,7 @@
     state.pendingResume = null;
     persistSelected();
     state.activeScopeTitle = customScopeTitle || computeScopeSummary(selected);
+    state.showPinyin = isBeginnerOnly(selected);
     state.questions = generateExam(selected, state.level);
     state.currentIndex = 0;
     state.submitted = false;
@@ -1001,6 +1116,7 @@
     state.selectedKeys = snap.selectedKeys.slice();
     state.activeScopeTitle = snap.scopeTitle || computeScopeSummary(getSelectedLessons());
     state.examLayout = (snap.examLayout === 'sheet') ? 'sheet' : 'single';
+    state.showPinyin = isBeginnerOnly(getSelectedLessons());
     state.questions = snap.questions.map(deserializeQuestion);
     state.currentIndex = Math.min(Math.max(0, Math.floor(snap.currentIndex) || 0), state.questions.length - 1);
     state.submitted = false;
@@ -1112,7 +1228,11 @@
       if (window.LB && typeof window.LB.award === 'function') {
         var totalQ = state.questions.length || 1;
         var dayKey = typeof window.LB.todayKey === 'function' ? window.LB.todayKey() : 'today';
-        try { window.LB.award('srs', 'custom-review:' + dayKey, correctCount, totalQ); } catch (e) {}
+        var courseIds = {};
+        state.questions.forEach(function (q) { if (q.courseId) courseIds[q.courseId] = true; });
+        var courseList = Object.keys(courseIds);
+        var courseKey = courseList.length === 1 ? courseList[0] : 'mixed';
+        try { window.LB.award('srs', 'custom-review:' + courseKey + ':' + state.level + ':' + dayKey, correctCount, totalQ); } catch (e) {}
       }
     }
 
@@ -1135,7 +1255,12 @@
 
     // Presets thông minh theo khóa học đang xem
     var presetsHtml = '';
-    if (curFilter === 'hsk3') {
+    if (curFilter === 'hsk1' || curFilter === 'hsk2') {
+      presetsHtml =
+        '<button type="button" class="cr-preset-btn" data-preset="' + curFilter + ':1,' + curFilter + ':2,' + curFilter + ':3,' + curFilter + ':4,' + curFilter + ':5">Bài 1–5</button>' +
+        '<button type="button" class="cr-preset-btn" data-preset="' + curFilter + ':6,' + curFilter + ':7,' + curFilter + ':8,' + curFilter + ':9,' + curFilter + ':10">Bài 6–10</button>' +
+        '<button type="button" class="cr-preset-btn" data-preset="' + curFilter + ':11,' + curFilter + ':12,' + curFilter + ':13,' + curFilter + ':14,' + curFilter + ':15">Bài 11–15</button>';
+    } else if (curFilter === 'hsk3') {
       presetsHtml =
         '<button type="button" class="cr-preset-btn" data-preset="hsk3:1,hsk3:2,hsk3:3,hsk3:4,hsk3:5">Bài 1–5</button>' +
         '<button type="button" class="cr-preset-btn" data-preset="hsk3:6,hsk3:7,hsk3:8,hsk3:9,hsk3:10">Bài 6–10</button>' +
@@ -1176,9 +1301,10 @@
       : '<span class="cr-sel-empty">Chưa chọn bài nào. Bấm chọn ít nhất 2 bài bên trên để tạo đề.</span>';
 
     var canStart = selectedLessons.length >= 2;
-    var curLevel = levelConfig(state.level);
-    var levelSelectHtml = Object.keys(LEVELS).map(function (lid) {
-      var lv = LEVELS[lid];
+    var curLevel = levelConfig(state.level, selectedLessons);
+    var levelTable = isBeginnerOnly(selectedLessons) ? LEVELS_BEGINNER : LEVELS;
+    var levelSelectHtml = Object.keys(levelTable).map(function (lid) {
+      var lv = levelTable[lid];
       return '<option value="' + lid + '"' + (state.level === lid ? ' selected' : '') + '>' + esc(lv.label) + ' · ' + lv.total + ' câu · ' + (lv.total * 5) + ' điểm</option>';
     }).join('');
 
@@ -1218,10 +1344,12 @@
 
           '<div class="cr-filter-bar">' +
             '<div class="cr-course-tabs" role="tablist" aria-label="Lọc bài học theo khóa">' +
+              '<button type="button" class="cr-filter-tab' + (curFilter === 'hsk1' ? ' active' : '') + '" data-course-filter="hsk1">HSK 1 (15 bài)</button>' +
+              '<button type="button" class="cr-filter-tab' + (curFilter === 'hsk2' ? ' active' : '') + '" data-course-filter="hsk2">HSK 2 (15 bài)</button>' +
               '<button type="button" class="cr-filter-tab' + (curFilter === 'hsk3' ? ' active' : '') + '" data-course-filter="hsk3">HSK 3 (18 bài)</button>' +
               '<button type="button" class="cr-filter-tab' + (curFilter === 'hsk4-thuong' ? ' active' : '') + '" data-course-filter="hsk4-thuong">HSK 4 Thượng (10 bài)</button>' +
               '<button type="button" class="cr-filter-tab' + (curFilter === 'hsk4-ha' ? ' active' : '') + '" data-course-filter="hsk4-ha">HSK 4 Hạ (10 bài)</button>' +
-              '<button type="button" class="cr-filter-tab' + (curFilter === 'all' ? ' active' : '') + '" data-course-filter="all">Tất cả (38 bài)</button>' +
+              '<button type="button" class="cr-filter-tab' + (curFilter === 'all' ? ' active' : '') + '" data-course-filter="all">Tất cả (68 bài)</button>' +
             '</div>' +
             '<div class="cr-toolbar-sub">' +
               '<div class="cr-quick-actions">' +
@@ -1275,11 +1403,13 @@
           '<div class="cr-q-focus">' +
             '<div class="cr-q-han-row">' +
               '<span class="cr-q-big-han han">' + esc(q.hanPrompt) + '</span>' +
+              (state.showPinyin && q.pyPrompt ? '<span class="cr-q-py">' + esc(q.pyPrompt) + '</span>' : '') +
               (q.posPrompt ? '<span class="cr-q-pos">' + esc(q.posPrompt) + '</span>' : '') +
               '<button type="button" class="cr-audio-btn" data-speak="' + esc(q.audioText) + '" title="Nghe phát âm">🔊 Nghe</button>' +
             '</div>' +
             (q.contextZh
-              ? '<div class="cr-q-context"><span>Ngữ cảnh trong bài:</span> <strong class="han">' + esc(q.contextZh) + '</strong></div>'
+              ? '<div class="cr-q-context"><span>Ngữ cảnh trong bài:</span> <strong class="han">' + esc(q.contextZh) + '</strong>' +
+                (state.showPinyin && q.contextPy ? ' <span class="cr-q-py">' + esc(q.contextPy) + '</span>' : '') + '</div>'
               : '') +
           '</div>';
       } else if (q.subKind === 'vi_to_han') {
@@ -1312,10 +1442,14 @@
           if (oIdx === q.answer) cls += ' is-right';
           else if (q.userChoice === oIdx) cls += ' is-wrong';
         }
+        var optPy = (q.optionPinyins && q.optionPinyins[oIdx]) ? q.optionPinyins[oIdx] : '';
         return (
           '<button type="button" class="' + cls + '" data-q-idx="' + idx + '" data-opt-idx="' + oIdx + '"' + (q.checked ? ' disabled' : '') + '>' +
             '<span class="cr-opt-letter">' + letterLabels[oIdx] + '</span>' +
-            '<span class="cr-opt-text' + (q.isHanOptions ? ' han' : '') + '">' + esc(opt) + '</span>' +
+            '<span class="cr-opt-stack">' +
+              '<span class="cr-opt-text' + (q.isHanOptions ? ' han' : '') + '">' + esc(opt) + '</span>' +
+              (state.showPinyin && optPy ? '<small class="cr-opt-py">' + esc(optPy) + '</small>' : '') +
+            '</span>' +
           '</button>'
         );
       }).join('');
@@ -1347,7 +1481,7 @@
             '<span class="cr-opt-letter">' + letterLabels[oIdx] + '</span>' +
             '<span class="cr-opt-stack">' +
               '<span class="cr-opt-text han">' + esc(opt) + '</span>' +
-              (py ? '<small class="cr-opt-py">' + esc(py) + '</small>' : '') +
+              (state.showPinyin && py ? '<small class="cr-opt-py">' + esc(py) + '</small>' : '') +
             '</span>' +
           '</button>'
         );
@@ -1397,10 +1531,14 @@
             if (oIdx === q.answer) cls += ' is-right';
             else if (q.userChoice === oIdx) cls += ' is-wrong';
           }
+          var gPy = (q.optionPinyins && q.optionPinyins[oIdx]) ? q.optionPinyins[oIdx] : '';
           return (
             '<button type="button" class="' + cls + '" data-q-idx="' + idx + '" data-opt-idx="' + oIdx + '"' + (q.checked ? ' disabled' : '') + '>' +
               '<span class="cr-opt-letter">' + letterLabels[oIdx] + '</span>' +
-              '<span class="cr-opt-text han">' + esc(opt) + '</span>' +
+              '<span class="cr-opt-stack">' +
+                '<span class="cr-opt-text han">' + esc(opt) + '</span>' +
+                (state.showPinyin && gPy && String(opt).length <= 5 ? '<small class="cr-opt-py">' + esc(gPy) + '</small>' : '') +
+              '</span>' +
             '</button>'
           );
         }).join('');
@@ -1487,7 +1625,7 @@
     /* --- Thanh nút kiểm tra câu (ở chế độ từng câu hoặc chưa chấm) --- */
     var actionRowHtml = '';
     if (!q.checked) {
-      var needManualCheckBtn = (q.kind === 'dictation' || (q.kind === 'fill_grammar' && q.inputMode === 'type'));
+      var needManualCheckBtn = true;
       if (needManualCheckBtn) {
         actionRowHtml =
           '<div class="cr-q-card-actions">' +
@@ -1518,7 +1656,7 @@
     var qs = state.questions;
     var totalQ = qs.length || 20;
     var maxScore = totalQ * 5;
-    var curLevel = levelConfig(state.level);
+    var curLevel = levelConfig(state.level, getSelectedLessons());
     var answeredCount = qs.filter(function (q) { return q.checked; }).length;
     var correctCount = qs.filter(function (q) { return q.checked && q.isCorrect; }).length;
 
@@ -1611,6 +1749,7 @@
               '<button type="button" class="cr-layout-btn' + (state.examLayout === 'single' ? ' active' : '') + '" data-exam-layout="single">Từng câu</button>' +
               '<button type="button" class="cr-layout-btn' + (state.examLayout === 'sheet' ? ' active' : '') + '" data-exam-layout="sheet">Toàn bộ đề</button>' +
             '</div>' +
+            '<button type="button" class="cr-btn-ghost" data-toggle-pinyin title="Ấn P để ẩn hoặc hiện pinyin">Pinyin · ' + (state.showPinyin ? 'Ẩn' : 'Hiện') + '</button>' +
             '<button type="button" class="cr-btn-ghost" id="crRerollBtn" title="Random một đề ' + totalQ + ' câu mới từ cùng các bài đã chọn">🎲 Đổi đề mới</button>' +
             '<button type="button" class="cr-btn-ghost" id="crBackSetupBtn">Đổi bài ôn</button>' +
             '<button type="button" class="cr-btn-submit" id="crSubmitExamBtn">Nộp bài</button>' +
@@ -1927,15 +2066,22 @@
         return;
       }
 
-      // [EXAM] Chọn đáp án trắc nghiệm (Phần I, II, III)
+      if (target.closest('[data-toggle-pinyin]')) {
+        state.showPinyin = !state.showPinyin;
+        render();
+        return;
+      }
+
+      // [EXAM] Chọn đáp án trắc nghiệm (Phần I, II, III): đổi lại được,
+      // bấm lại đáp án đang chọn thì bỏ chọn, chỉ chấm khi bấm Kiểm tra câu này.
       var optBtn = target.closest('[data-opt-idx]');
       if (optBtn) {
         var qi = parseInt(optBtn.getAttribute('data-q-idx'), 10);
         var oi = parseInt(optBtn.getAttribute('data-opt-idx'), 10);
         var qObj = state.questions[qi];
         if (qObj && !qObj.checked) {
-          qObj.userChoice = oi;
-          evaluateQuestion(qObj);
+          qObj.userChoice = (qObj.userChoice === oi) ? null : oi;
+          saveExamSnapshot();
           render();
         }
         return;
@@ -2101,6 +2247,16 @@
       }
     });
   }
+
+  document.addEventListener('keydown', function (e) {
+    if (state.screen !== 'exam' && state.screen !== 'result') return;
+    var t = e.target;
+    if (t && (t.tagName === 'INPUT' || t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.isContentEditable)) return;
+    if (e.key === 'p' || e.key === 'P') {
+      state.showPinyin = !state.showPinyin;
+      render();
+    }
+  });
 
   /* ---------- Khởi tạo ---------- */
   function init() {
