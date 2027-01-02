@@ -101,6 +101,10 @@
         {
             "source": "/hsk4-ha/:path*",
             "destination": "/hsk4-ha"
+        },
+        {
+            "source": "/bo-tro-hsk4/:path*",
+            "destination": "/bo-tro-hsk4"
         }
     ]
 }
