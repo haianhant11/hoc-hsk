@@ -81,6 +81,33 @@
       '<button class="speak" data-speak="' + i + '" aria-label="Nghe ' + esc(v.word) + '">▶</button></div>' +
       '<p class="meaning">' + esc(v.meaning) + '</p></div>' + exampleHTML(v, true) + '</article>';
   }
+
+  function highlightMemoText(t) {
+    return esc(t).replace(/([\u2E80-\u2EFF\u2F00-\u2FDF\u3400-\u4DBF\u4E00-\u9FFF]+)/g, '<span class="v-memo-han">$1</span>');
+  }
+  function lucThuCls(t) {
+    if (t === 'Hình thanh') return 'is-ht';
+    if (t === 'Hội ý') return 'is-hy';
+    if (t === 'Tượng hình') return 'is-th';
+    if (t === 'Chỉ sự') return 'is-cs';
+    return 'is-gt';
+  }
+  function vocabMemoHTML(v) {
+    if (!v || !v.memo) return '';
+    var wm = v.memo;
+    var hanChars = [];
+    Array.from(v.word).forEach(function (ch) { if (/[\u4e00-\u9fff]/.test(ch) && hanChars.indexOf(ch) < 0) hanChars.push(ch); });
+    var cList = hanChars.map(function (ch) { return { ch: ch, d: wm.chars && wm.chars[ch] }; }).filter(function (x) { return x.d; });
+    if (!wm.s && !cList.length) return '';
+    var rowsHTML = cList.map(function (x) {
+      var d = x.d;
+      var partsHTML = (d.p || []).map(function (pr) { return '<span class="v-memo-part"><span class="v-memo-comp">' + esc(pr[0]) + '</span><span class="v-memo-cdesc">' + esc(pr[1]) + '</span></span>'; }).join('<span class="v-memo-plus">+</span>');
+      var typeTag = d.t ? '<span class="v-memo-type ' + lucThuCls(d.t) + '">' + esc(d.t) + '</span>' : '';
+      var cDescHTML = d.e ? '<p class="v-memo-cstory">' + typeTag + highlightMemoText(d.e) + '</p>' : (typeTag ? '<p class="v-memo-cstory">' + typeTag + '</p>' : '');
+      return '<div class="v-memo-row"><div class="v-memo-glyph"><span class="v-memo-big">' + esc(x.ch) + '</span>' + (d.hv ? '<span class="v-memo-chv">' + esc(d.hv) + '</span>' : '') + '</div><div class="v-memo-detail"><div class="v-memo-parts">' + partsHTML + '</div>' + cDescHTML + '</div></div>';
+    }).join('');
+    return '<section class="v-memo" aria-label="Phân tích và mẹo nhớ chữ Hán"><div class="v-memo-head"><div class="v-memo-title"><span class="v-memo-ico" aria-hidden="true">拆</span><span>Phân tích &amp; Mẹo nhớ</span></div>' + (wm.hv ? '<span class="v-memo-hv">Hán-Việt: <strong>' + esc(wm.hv) + '</strong></span>' : '') + '</div>' + (wm.s ? '<div class="v-memo-story"><span class="v-memo-lbl">Mẹo nhớ nhanh</span><p>' + highlightMemoText(wm.s) + '</p></div>' : '') + '<div class="v-memo-chars">' + rowsHTML + '</div></section>';
+  }
   function renderVocab(l) {
     var panel = $('#vocabPanel');
     if (!hasVocab(l)) { panel.innerHTML = ''; return; }
@@ -105,7 +132,7 @@
       '<div class="v-write-stage" id="vWriteStage">' + chars.map(function (ch) { return '<span class="v-char">' + esc(ch) + '</span>'; }).join('') + '</div>' +
       '<p class="game-note" id="vWriteStatus">Bấm “Thứ tự nét” để xem nét bút mẫu nhé!</p></div>' +
       '<div class="v-nav"><button class="game-other" id="vPrev" ' + (w === 0 ? 'disabled' : '') + '>← Từ trước</button>' +
-      (last ? '<button class="action" id="vAgain">Học lại bài này</button>' : '<button class="action" id="vNext">Từ tiếp theo →</button>') + '</div></div>';
+      (last ? '<button class="action" id="vAgain">Học lại bài này</button>' : '<button class="action" id="vNext">Từ tiếp theo →</button>') + '</div>' + vocabMemoHTML(v) + '</div>';
   }
   function animateStrokes() {
     var stage = $('#vWriteStage'); if (!stage) return;
