@@ -646,7 +646,12 @@ window.boTroHSK4Lessons = [
     "meaning": "dựa vào, ỷ lại",
     "example": "他不想一直依靠父母生活。",
     "examplePinyin": "Tā bù xiǎng yì zhí yī kào fù mǔ shēng huó.",
-    "exampleVi": "Anh ấy không muốn mãi dựa vào bố mẹ để sống."
+    "exampleVi": "Anh ấy không muốn mãi dựa vào bố mẹ để sống.",
+    "example2": "孩子依靠父母生活。",
+    "examplePinyin2": "Hái zi yī kào fù mǔ shēng huó.",
+    "exampleVi2": "Trẻ con dựa vào bố mẹ để sống.",
+    "photo": "https://lh3.googleusercontent.com/d/1baM-128Oxy5Bgl4F0uNsZDDoeJN1rOq1=w640",
+    "memo": {"hv":"Y KHÁO","s":"Người 亻 nép bên áo 衣 của người thân, hai lưng 非 dựa sát thầm thì 告 → dựa vào, ỷ lại.","chars":{"依":{"e":"Hình phù 亻 (Nhân · người) biểu nghĩa nương tựa; thanh phù 衣 (yī) gợi âm đọc.","hv":"Y","p":[["亻","Nhân · người"],["衣","Y · áo, vải vóc"]],"s":"Người 亻 nép sát vào vạt áo 衣 của người bên cạnh để tìm chỗ dựa → dựa vào, theo.","t":"Hình thanh"},"靠":{"hv":"KHÁO","p":[["告","Cáo · thưa nói"],["非","Phi · hai người quay lưng"]],"s":"Hai người đứng dựa lưng sát vào nhau 非 mà thầm thì nói chuyện 告 → dựa vào, sát bên.","t":"Hình thanh","e":"Hình phù 非 (Phi · hai bên quay lưng) biểu nghĩa dựa lưng vào nhau; thanh phù 告 (gào) gợi âm đọc."}}}
    },
    {
     "word": "承担",
@@ -655,7 +660,12 @@ window.boTroHSK4Lessons = [
     "meaning": "gánh vác, đảm nhận (trách nhiệm)",
     "example": "他要承担起照顾家庭的责任。",
     "examplePinyin": "Tā yào chéng dān qǐ zhào gù jiā tíng de zé rèn.",
-    "exampleVi": "Anh ấy phải gánh vác trách nhiệm chăm sóc gia đình."
+    "exampleVi": "Anh ấy phải gánh vác trách nhiệm chăm sóc gia đình.",
+    "example2": "他承担了全部费用。",
+    "examplePinyin2": "Tā chéng dān le quán bù fèi yòng.",
+    "exampleVi2": "Anh ấy đã gánh chịu toàn bộ chi phí.",
+    "photo": "https://lh3.googleusercontent.com/d/1DdfSFVwxTl9sLDUPFgETIjrbUuY0zscd=w640",
+    "memo": {"hv":"THỪA ĐẢM","s":"Đôi tay nâng đỡ vật nặng từ dưới lên, từ bình minh 旦 tay 扌 đã gánh việc → gánh vác, đảm nhận trách nhiệm.","chars":{"承":{"e":"Gốc mô phỏng đôi tay nâng đỡ một người hoặc vật từ bên dưới, biểu thị tiếp nhận và gánh chịu.","hv":"THỪA","p":[["手","Thủ · đôi tay nâng đỡ"],["三","Tam · ba nét ngang như vật được nâng"]],"s":"Đôi tay 手 nâng đỡ ba 三 nét ngang như vật nặng đặt trên tay → tiếp nhận, gánh chịu.","t":"Hội ý"},"担":{"hv":"ĐẢM","p":[["扌","Thủ · bàn tay"],["旦","Đán · bình minh"]],"s":"Từ sáng sớm bình minh 旦 đôi tay 扌 đã gánh vác công việc nặng → gánh vác, lo lắng.","t":"Hình thanh","e":"Hình phù 扌 (bàn tay) biểu nghĩa gánh vác, đảm nhận; thanh phù 旦 (dàn) gợi âm đọc (giản thể hóa)."}}}
    },
    {
     "word": "责任",
@@ -664,7 +674,12 @@ window.boTroHSK4Lessons = [
     "meaning": "trách nhiệm",
     "example": "赡养父母是每个子女的责任。",
     "examplePinyin": "Shàn yǎng fù mǔ shì měi gè zi nǚ de zé rèn.",
-    "exampleVi": "Phụng dưỡng bố mẹ là trách nhiệm của mỗi người con."
+    "exampleVi": "Phụng dưỡng bố mẹ là trách nhiệm của mỗi người con.",
+    "example2": "保护环境是大家的责任。",
+    "examplePinyin2": "Bǎo hù huán jìng shì dà jiā de zé rèn.",
+    "exampleVi2": "Bảo vệ môi trường là trách nhiệm của mọi người.",
+    "photo": "https://lh3.googleusercontent.com/d/14WGCcuHUKFMmKUss0knEg_rVbIoMEixH=w640",
+    "memo": {"hv":"TRÁCH NHIỆM","s":"Sổ nợ 龶 ghi rõ tiền bạc 贝 khiến người 亻 ấy tự giác đứng ra gánh vác trọng trách 壬 đến cùng → trách nhiệm.","chars":{"责":{"hv":"TRÁCH","p":[["龶","Chủ · ba vạch sổ ghi nợ"],["贝","Bối · vỏ sò, tiền bạc"]],"s":"Sổ ghi ba vạch 龶 nhắc nhở phải trả đủ số tiền 贝 đã vay → trách nhiệm.","t":"Hình thanh","e":"Hình phù 贝 (Bối · tiền bạc) biểu nghĩa đòi nợ, trách nhiệm; thanh phù 朿 (cì, biến thể thành 龶) gợi âm đọc."},"任":{"hv":"NHIỆM","p":[["亻","Nhân · người"],["壬","Nhâm · gánh vác trọng trách"]],"s":"Người 亻 đứng thẳng vai gánh chữ Nhâm 壬 đầy trọng trách trên mình → nhiệm vụ, trách nhiệm.","t":"Hình thanh","e":"Hình phù 亻 (Nhân · người) biểu nghĩa con người gánh vác; thanh phù 壬 (rén) gợi âm đọc."}}}
    },
    {
     "word": "承受",
@@ -673,7 +688,12 @@ window.boTroHSK4Lessons = [
     "meaning": "chịu đựng, gánh chịu",
     "example": "他独自承受着巨大的生活压力。",
     "examplePinyin": "Tā dú zì chéng shòu zhe jù dà de shēng huó yā lì.",
-    "exampleVi": "Anh ấy một mình chịu đựng áp lực cuộc sống to lớn."
+    "exampleVi": "Anh ấy một mình chịu đựng áp lực cuộc sống to lớn.",
+    "example2": "他承受了很大的压力。",
+    "examplePinyin2": "Tā chéng shòu le hěn dà de yā lì.",
+    "exampleVi2": "Anh ấy đã chịu đựng áp lực rất lớn.",
+    "photo": "https://lh3.googleusercontent.com/d/1S8rE6iCDGsooOD0rS_BI6l6O0D2_EhRS=w640",
+    "memo": {"hv":"THỪA THỤ","s":"Đôi tay nâng đỡ vật nặng, tay trên 爫 trao xuống tay dưới 又 đón lấy → chịu đựng, gánh chịu.","chars":{"承":{"e":"Gốc mô phỏng đôi tay nâng đỡ một người hoặc vật từ bên dưới, biểu thị tiếp nhận và gánh chịu.","hv":"THỪA","p":[["手","Thủ · đôi tay nâng đỡ"],["三","Tam · ba nét ngang như vật được nâng"]],"s":"Đôi tay 手 nâng đỡ ba 三 nét ngang như vật nặng đặt trên tay → tiếp nhận, gánh chịu.","t":"Hội ý"},"受":{"hv":"THỤ","p":[["爫","Trảo · bàn tay trên đưa xuống"],["冖","Mịch · món quà được bọc"],["又","Hựu · bàn tay dưới đón lấy"]],"s":"Tay trên 爫 trao món quà 冖 xuống cho bàn tay dưới 又 cẩn thận đón lấy → nhận, chịu đựng.","t":"Hội ý","e":"Kết hợp 爫 (bàn tay trên đưa xuống), 冖 (vật trao) và 又 (bàn tay dưới đón lấy) biểu thị hành động tiếp nhận."}}}
    },
    {
     "word": "南京",
@@ -682,7 +702,12 @@ window.boTroHSK4Lessons = [
     "meaning": "Nam Kinh (thành phố)",
     "example": "南京是一座历史悠久的文化名城。",
     "examplePinyin": "Nán jīng shì yī zuò lì shǐ yōu jiǔ de wén huà míng chéng.",
-    "exampleVi": "Nam Kinh là một thành phố văn hóa nổi tiếng có lịch sử lâu đời."
+    "exampleVi": "Nam Kinh là một thành phố văn hóa nổi tiếng có lịch sử lâu đời.",
+    "example2": "我去年去南京旅游了。",
+    "examplePinyin2": "Wǒ qù nián qù Nán jīng lǚ yóu le.",
+    "exampleVi2": "Năm ngoái tôi đã đi du lịch Nam Kinh.",
+    "photo": "https://lh3.googleusercontent.com/d/1CPwBPfPCnqltF_bNbI7agw5grEMAwb3K=w640",
+    "memo": {"hv":"NAM KINH","s":"Tháp 十 mái 冂 trang trí 丷 treo chuông 干, từ nóc lầu 亠 qua cửa thành 口 nhìn chân đồi 小 hiện ra cố đô → Nam Kinh.","chars":{"南":{"hv":"NAM","p":[["十","Thập · đỉnh tháp"],["冂","Quynh · khung mái"],["丷","Bát · hai nét trang trí"],["干","Can · chiếc chuông đồng"]],"s":"Dưới khung mái 冂 có đỉnh tháp 十 treo chiếc chuông 干 gắn hai nét 丷 hướng nắng ấm → phương Nam.","t":"Tượng hình","e":"Vốn mô phỏng hình nhạc khí chuông đồng treo thời cổ, về sau được dùng giả tá để chỉ phương nam."},"京":{"hv":"KINH","p":[["亠","Đầu · nóc lầu cao"],["口","Khẩu · cửa thành"],["小","Tiểu · chân đồi nhỏ"]],"s":"Tòa lầu mái nhọn 亠 có cửa thành 口 uy nghi đặt trên ngọn đồi 小 → kinh đô, thủ đô.","t":"Tượng hình","e":"Mô phỏng tòa lầu thành cao lớn dựng trên gò đất cao, biểu thị kinh đô, kinh thành."}}}
    },
    {
     "word": "80后",
@@ -691,7 +716,12 @@ window.boTroHSK4Lessons = [
     "meaning": "thế hệ 8x (sinh những năm 1980)",
     "example": "80后这一代人面临着很多挑战。",
     "examplePinyin": "80 hòu zhè yí dài rén miàn lín zhe hěn duō tiǎo zhàn.",
-    "exampleVi": "Thế hệ 8x phải đối mặt với nhiều thách thức."
+    "exampleVi": "Thế hệ 8x phải đối mặt với nhiều thách thức.",
+    "example2": "很多80后已经有了自己的孩子。",
+    "examplePinyin2": "Hěn duō bā líng hòu yǐ jīng yǒu le zì jǐ de hái zi.",
+    "exampleVi2": "Nhiều người thế hệ 8x đã có con của riêng mình.",
+    "photo": "https://lh3.googleusercontent.com/d/1jqzofLzHuWJbPjxWmX_w_vBeR1daugTz=w640",
+    "memo": {"hv":"80 HẬU","s":"Sinh trong những năm 1980, thuộc thế hệ sau 后 mốc tám mươi → thế hệ 8x.","chars":{"后":{"hv":"HẬU","p":[["丿","Phiệt · hai nét phẩy che"],["一","Nhất · một"],["口","Khẩu · cái miệng"]],"s":"Núp sau hai nét phẩy che 丿 và một 一 nét ngang, thò miệng 口 ra gọi phía sau → sau, sau này.","t":"Hội ý","e":"Vốn vẽ hình người kèm 口 (miệng ra lệnh) biểu thị vua chúa, hoàng hậu; nay cũng là dạng giản thể của 後 (phía sau)."}}}
    }
   ],
   "text": [
