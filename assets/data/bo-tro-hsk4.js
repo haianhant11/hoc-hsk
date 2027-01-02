@@ -394,7 +394,12 @@ window.boTroHSK4Lessons = [
     "meaning": "cực kỳ, vô cùng",
     "example": "他对现在的生活极不满意。",
     "examplePinyin": "Tā duì xiàn zài de shēng huó jí bù mǎn yì.",
-    "exampleVi": "Anh ấy cực kỳ không hài lòng với cuộc sống hiện tại."
+    "exampleVi": "Anh ấy cực kỳ không hài lòng với cuộc sống hiện tại.",
+    "example2": "今天热极了。",
+    "examplePinyin2": "Jīn tiān rè jí le.",
+    "exampleVi2": "Hôm nay nóng cực kỳ.",
+    "photo": "https://lh3.googleusercontent.com/d/1RbyhOcfl8HjTRWhIAA9X74jjscHx209O=w640",
+    "memo": {"hv":"CỰC","s":"Leo ngọn cây 木 cao nhất với tới 及 đỉnh tận cùng → cực kỳ, vô cùng.","chars":{"极":{"hv":"CỰC","p":[["木","Mộc · cây gỗ"],["及","Cập · với tới, chạm đến"]],"s":"Leo lên ngọn cây 木 cao nhất để với tới 及 đỉnh tận cùng → cực điểm, rất mực.","t":"Hình thanh","e":"Hình phù 木 (gỗ · xà nóc nhà) biểu nghĩa điểm cao nhất, cực độ; thanh phù 及 (jí) gợi âm đọc."}}}
    },
    {
     "word": "前头",
@@ -403,7 +408,12 @@ window.boTroHSK4Lessons = [
     "meaning": "phía trước, đằng trước",
     "example": "他走在人群的前头。",
     "examplePinyin": "Tā zǒu zài rén qún de qián tou.",
-    "exampleVi": "Anh ấy đi ở phía trước đám đông."
+    "exampleVi": "Anh ấy đi ở phía trước đám đông.",
+    "example2": "学校就在前头。",
+    "examplePinyin2": "Xué xiào jiù zài qián tou.",
+    "exampleVi2": "Trường học ở ngay phía trước.",
+    "photo": "https://lh3.googleusercontent.com/d/1FeoDjaRaR8MVt0lO-e5JnS85I6zavOpt=w640",
+    "memo": {"hv":"TIỀN ĐẦU","s":"Con thuyền 月 lướt chèo 刂 tiến lên phía trước 前, cái đầu 头 dẫn đầu đoàn → phía trước, đằng trước.","chars":{"前":{"hv":"TIỀN","p":[["丷","Bát ngửa · hai cái sừng"],["一","Nhất · mũi thuyền, một"],["月","Nguyệt · con thuyền, tháng"],["刂","Đao · mái chèo, dao đứng"]],"s":"Con thuyền 月 gắn hai sừng 丷 trên mũi 一 dùng mái chèo 刂 lướt thẳng tiến lên → phía trước, trước đây.","t":"Hội ý","e":"Vốn kết hợp 止 (bàn chân) và 舟 (con thuyền, nay thành 月) biểu thị tiến tới trước; thêm 刂 khi phân hóa với 剪."},"头":{"hv":"ĐẦU","p":[["⺀","Hai chấm · mái tóc, đôi mắt"],["大","Đại · người dang tay"]],"s":"Trên đỉnh người lớn 大 có hai chấm tròn ⺀ tượng trưng cho cái đầu đang gật gù → cái đầu.","t":"Hình thanh","e":"Phồn thể 頭 gồm hình phù 頁 (cái đầu) và thanh phù 豆 (dòu); chữ 头 là dạng giản thể hóa từ lối viết thảo thư."}}}
    },
    {
     "word": "大哥",
@@ -412,7 +422,12 @@ window.boTroHSK4Lessons = [
     "meaning": "anh cả",
     "example": "大哥一直在老家照顾父母。",
     "examplePinyin": "Dà gē yì zhí zài lǎo jiā zhào gù fù mǔ.",
-    "exampleVi": "Anh cả luôn ở quê chăm sóc bố mẹ."
+    "exampleVi": "Anh cả luôn ở quê chăm sóc bố mẹ.",
+    "example2": "我大哥比我大五岁。",
+    "examplePinyin2": "Wǒ dà gē bǐ wǒ dà wǔ suì.",
+    "exampleVi2": "Anh cả của tôi hơn tôi năm tuổi.",
+    "photo": "https://lh3.googleusercontent.com/d/1xdPK9MXf7Vamo7cGmUs5bLRm8y0UZgKD=w640",
+    "memo": {"hv":"ĐẠI CA","s":"Người lớn 大 dang tay che chở, tiếng gọi 可可 chồng nhau thành 哥 → anh cả.","chars":{"大":{"hv":"ĐẠI","p":[["大","Đại · người dang rộng hai tay hai chân"]],"s":"Hình người dang rộng hai tay hai chân 大 ra hết cỡ để đo kích thước → to lớn, đại.","t":"Tượng hình","e":"Mô phỏng dáng người trưởng thành đứng thẳng dang rộng hai tay hai chân, biểu thị sự to lớn."},"哥":{"e":"Gồm hai chữ 可 chồng lên nhau, vốn gợi tiếng hát, tiếng gọi; sau dùng để gọi anh trai.","hv":"CA","p":[["可","Khả · có thể"],["可","Khả · có thể"]],"s":"Hai chữ 可 chồng lên nhau như tiếng gọi vang hai lần → anh trai.","t":"Hội ý"}}}
    },
    {
     "word": "袋",
@@ -421,7 +436,12 @@ window.boTroHSK4Lessons = [
     "meaning": "túi; (một) túi",
     "example": "他提着一袋水果去看望邻居。",
     "examplePinyin": "Tā tí zhe yī dài shuǐ guǒ qù kàn wàng lín jū.",
-    "exampleVi": "Anh ấy xách một túi hoa quả đi thăm hàng xóm."
+    "exampleVi": "Anh ấy xách một túi hoa quả đi thăm hàng xóm.",
+    "example2": "请给我一个袋子。",
+    "examplePinyin2": "Qǐng gěi wǒ yí ge dài zi.",
+    "exampleVi2": "Cho tôi một cái túi nhé.",
+    "photo": "https://lh3.googleusercontent.com/d/1nxyYq6LS8qhAI1scZRvYZyHqr9wSV3H0=w640",
+    "memo": {"hv":"ĐẠI","s":"Khâu vải áo 衣 thành túi thay thế 代 đôi tay đựng đồ → túi; một túi.","chars":{"袋":{"hv":"ĐẠI","p":[["代","Đại · thay thế"],["衣","Y · vải vóc, áo"]],"s":"Khâu mảnh vải áo 衣 lại để thay thế 代 đôi tay đựng đồ mang theo → cái túi, bao.","t":"Hình thanh","e":"Hình phù 衣 (Y · vải vóc) biểu nghĩa chiếc túi đựng bằng vải; thanh phù 代 (dài) gợi âm đọc."}}}
    },
    {
     "word": "城里",
@@ -430,7 +450,12 @@ window.boTroHSK4Lessons = [
     "meaning": "trong thành phố",
     "example": "城里人和农村人的生活方式不同。",
     "examplePinyin": "Chéng lǐ rén hé nóng cūn rén de shēng huó fāng shì bù tóng.",
-    "exampleVi": "Cách sống của người thành phố và người nông thôn khác nhau."
+    "exampleVi": "Cách sống của người thành phố và người nông thôn khác nhau.",
+    "example2": "城里的人很多。",
+    "examplePinyin2": "Chéng lǐ de rén hěn duō.",
+    "exampleVi2": "Người trong thành phố rất đông.",
+    "photo": "https://lh3.googleusercontent.com/d/11qHztXR845G3ecdGeLd3Eixs39TSctUk=w640",
+    "memo": {"hv":"THÀNH LÝ","s":"Bên trong 里 ruộng 田 đất 土 của tường thành 城 đắp đất → trong thành phố.","chars":{"城":{"hv":"THÀNH","p":[["土","Thổ · đất"],["成","Thành · hoàn thành"]],"s":"Đắp đất 土 đá xây tường thành kiên cố đến khi hoàn thành 成 → thành phố, tường thành.","t":"Hình thanh","e":"Hình phù 土 (Thổ · đất) biểu nghĩa tường thành đắp bằng đất; thanh phù 成 (chéng) gợi âm đọc."},"里":{"hv":"LÝ","p":[["田","Điền · ruộng đồng"],["土","Thổ · đất đai"]],"s":"Khoảnh ruộng 田 gắn liền với mảnh đất 土 tạo nên một xóm làng bình yên bên trong → bên trong, dặm.","t":"Hội ý","e":"Kết hợp 田 (Điền · ruộng đồng) và 土 (Thổ · đất đai) để biểu thị làng xóm sinh sống và đơn vị đo khoảng cách."}}}
    },
    {
     "word": "独生子女",
@@ -439,7 +464,12 @@ window.boTroHSK4Lessons = [
     "meaning": "con một",
     "example": "很多独生子女面临着照顾老人的压力。",
     "examplePinyin": "Hěn duō dú shēng zǐ nǚ miàn lín zhe zhào gù lǎo rén de yā lì.",
-    "exampleVi": "Nhiều người con một phải đối mặt với áp lực chăm sóc người già."
+    "exampleVi": "Nhiều người con một phải đối mặt với áp lực chăm sóc người già.",
+    "example2": "他是独生子女，没有兄弟姐妹。",
+    "examplePinyin2": "Tā shì dú shēng zǐ nǚ, méi yǒu xiōng dì jiě mèi.",
+    "exampleVi2": "Anh ấy là con một, không có anh chị em.",
+    "photo": "https://lh3.googleusercontent.com/d/1xLB6K_9KbvJypGmMwWoR-BfcPeCm06nk=w640",
+    "memo": {"hv":"ĐỘC SINH TỬ NỮ","s":"Một mình 犭 như thú độc hành, sinh 生 ra một con 子 hay con gái 女 duy nhất → con một.","chars":{"独":{"e":"Phồn thể 獨: hình phù 犭 (thú) biểu nghĩa loài thú đi lẻ, thanh phù 蜀 gợi âm; giản thể rút gọn phần phải thành 虫.","hv":"ĐỘC","p":[["犭","Khuyển · con chó, loài thú"],["虫","Trùng · côn trùng"]],"s":"Loài thú 犭 đi một mình lẻ loi như con trùng 虫 đơn độc → một mình, độc nhất.","t":"Hình thanh"},"生":{"hv":"SINH","p":[["生","Sinh · mầm non vươn lên từ đất"]],"s":"Mầm non 生 xanh mơn mởn đội đất vươn mình đâm chồi nảy lộc → sinh ra, cuộc sống.","t":"Tượng hình","e":"Mô phỏng hình mầm cây non vươn lên khỏi mặt đất, biểu thị sự sinh sôi và phát triển."},"子":{"hv":"TỬ","p":[["子","Tử · em bé quấn tã dang tay"]],"s":"Hình ảnh em bé quấn tã dang hai tay nhỏ xíu 子 ra đòi bế → con cái, hạt nhỏ.","t":"Tượng hình","e":"Mô phỏng hình em bé quấn tã có đầu tròn và hai tay dang rộng, biểu thị con cái, trẻ nhỏ."},"女":{"hv":"NỮ","p":[["女","Nữ · người phụ nữ dáng dịu dàng"]],"s":"Dáng người phụ nữ khoanh tay ngồi dịu dàng uyển chuyển 女 → phụ nữ, con gái.","t":"Tượng hình","e":"Mô phỏng dáng người phụ nữ thời cổ quỳ ngồi, hai tay khoanh gọn trước ngực."}}}
    },
    {
     "word": "羡慕",
@@ -448,7 +478,12 @@ window.boTroHSK4Lessons = [
     "meaning": "ghen tị, ngưỡng mộ",
     "example": "农村人羡慕城里的繁华，城里人羡慕农村的宁静。",
     "examplePinyin": "Nóng cūn rén xiàn mù chéng lǐ de fán huá, chéng lǐ rén xiàn mù nóng cūn de níng jìng.",
-    "exampleVi": "Người nông thôn ngưỡng mộ sự phồn hoa của thành phố, người thành phố ngưỡng mộ sự yên bình của nông thôn."
+    "exampleVi": "Người nông thôn ngưỡng mộ sự phồn hoa của thành phố, người thành phố ngưỡng mộ sự yên bình của nông thôn.",
+    "example2": "我很羡慕他的汉语水平。",
+    "examplePinyin2": "Wǒ hěn xiàn mù tā de Hàn yǔ shuǐ píng.",
+    "exampleVi2": "Tôi rất ngưỡng mộ trình độ tiếng Trung của anh ấy.",
+    "photo": "https://lh3.googleusercontent.com/d/1bAMaPXGENQFU0oIy99F0Aw9wsAt-mgsf=w640",
+    "memo": {"hv":"TIỆN MỘ","s":"Nhìn đàn dê 羊 nối lượt 次 gặm cỏ trên đồng cỏ 艹 rộng lớn 大 dưới ánh mặt trời 日 làm trái tim ⺗ ao ước → ngưỡng mộ.","chars":{"羡":{"hv":"TIỆN","p":[["羊","Dương · con dê"],["次","Thứ · hàng lượt, kế tiếp"]],"s":"Thấy đàn dê 羊 béo mượt xếp hàng lần lượt 次 mà thèm thuồng ước ao → ngưỡng mộ.","t":"Hội ý","e":"Kết hợp 羊 (dương · thịt dê ngon) và 次 (biến dạng từ 㳄 · nước dãi) để biểu thị sự thèm muốn, ngưỡng mộ."},"慕":{"hv":"MỘ","p":[["艹","Thảo · đồng cỏ"],["日","Nhật · mặt trời"],["大","Đại · rộng lớn"],["⺗","Tâm · trái tim"]],"s":"Đứng giữa đồng cỏ 艹 ngắm mặt trời 日 rộng lớn 大 bằng cả trái tim ⺗ → ngưỡng mộ.","t":"Hình thanh","e":"Hình phù ⺗ (tình cảm) biểu nghĩa yêu mến, ngưỡng mộ; thanh phù 莫 (mò) gợi âm đọc."}}}
    },
    {
     "word": "生活费",
@@ -457,7 +492,12 @@ window.boTroHSK4Lessons = [
     "meaning": "chi phí sinh hoạt",
     "example": "大城市的生活费比老家高很多。",
     "examplePinyin": "Dà chéng shì de shēng huó fèi bǐ lǎo jiā gāo hěn duō.",
-    "exampleVi": "Chi phí sinh hoạt ở thành phố lớn cao hơn ở quê rất nhiều."
+    "exampleVi": "Chi phí sinh hoạt ở thành phố lớn cao hơn ở quê rất nhiều.",
+    "example2": "他每个月的生活费是两千块。",
+    "examplePinyin2": "Tā měi ge yuè de shēng huó fèi shì liǎng qiān kuài.",
+    "exampleVi2": "Chi phí sinh hoạt mỗi tháng của anh ấy là hai nghìn tệ.",
+    "photo": "https://lh3.googleusercontent.com/d/1L2pvt1YqtWbl7i72Q7xbzLeFtrXu7Z3N=w640",
+    "memo": {"hv":"SINH HOẠT PHÍ","s":"Mầm sống 生 nhờ nước 氵 ướt lưỡi 舌 mà sống 活, tiền bạc 贝 vung tay 弗 chi ra → chi phí sinh hoạt.","chars":{"生":{"hv":"SINH","p":[["生","Sinh · mầm non vươn lên từ đất"]],"s":"Mầm non 生 xanh mơn mởn đội đất vươn mình đâm chồi nảy lộc → sinh ra, cuộc sống.","t":"Tượng hình","e":"Mô phỏng hình mầm cây non vươn lên khỏi mặt đất, biểu thị sự sinh sôi và phát triển."},"活":{"hv":"HOẠT","p":[["氵","Thủy · nước"],["舌","Thiệt · cái lưỡi"]],"s":"Có nước 氵 thấm ướt đầu lưỡi 舌 thì con người mới tồn tại được → sống, sinh hoạt.","t":"Hình thanh","e":"Hình phù 氵 (nước) biểu nghĩa dòng chảy, sự sống; thanh phù 舌 (shé, vốn là 𠯑 guā) gợi âm đọc."},"费":{"hv":"PHÍ","p":[["弗","Phất · vung tay tiêu tán"],["贝","Bối · vỏ sò, tiền bạc"]],"s":"Vung tay 弗 ném tiền bạc 贝 đi liên tục như nước chảy → chi phí, hao tốn.","t":"Hình thanh","e":"Hình phù 贝 (Bối · tiền bạc) biểu nghĩa sự tiêu tốn, chi phí; thanh phù 弗 (fú) gợi âm đọc."}}}
    },
    {
     "word": "疑问",
@@ -466,7 +506,12 @@ window.boTroHSK4Lessons = [
     "meaning": "thắc mắc, nghi vấn",
     "example": "他对未来的发展方向充满了疑问。",
     "examplePinyin": "Tā duì wèi lái de fā zhǎn fāng xiàng chōng mǎn le yí wèn.",
-    "exampleVi": "Anh ấy đầy thắc mắc về hướng phát triển trong tương lai."
+    "exampleVi": "Anh ấy đầy thắc mắc về hướng phát triển trong tương lai.",
+    "example2": "你有什么疑问吗？",
+    "examplePinyin2": "Nǐ yǒu shén me yí wèn ma?",
+    "exampleVi2": "Bạn có thắc mắc gì không?",
+    "photo": "https://lh3.googleusercontent.com/d/1XaAqj-Je1hr2YPAotU1LnPoQmrn6uggq=w640",
+    "memo": {"hv":"NGHI VẤN","s":"Đứng ngơ ngác bước chân 疋 chẳng biết đi đâu nên mở miệng 口 trước cửa 门 hỏi → thắc mắc, nghi vấn.","chars":{"疑":{"e":"Gốc mô phỏng dáng người cầm gậy đứng ngơ ngác, do dự không biết đi hướng nào, biểu thị sự nghi ngờ.","hv":"NGHI","p":[["匕","Chủy · vật cong như thìa"],["矢","Thỉ · mũi tên"],["疋","Sơ · bước chân"]],"s":"Bước chân 疋 ngập ngừng, tay cầm vật cong 匕 và mũi tên 矢 mà ngơ ngác không biết đi hướng nào → nghi ngờ, thắc mắc.","t":"Hội ý"},"问":{"e":"Kết hợp 门 (cửa) và 口 (miệng): mở miệng hỏi trước cửa, biểu thị hành động hỏi.","hv":"VẤN","p":[["门","Môn · cánh cửa"],["口","Khẩu · cái miệng"]],"s":"Đứng trước cửa 门 mở miệng 口 lên tiếng hỏi thăm → hỏi, vấn đề.","t":"Hội ý"}}}
    },
    {
     "word": "高考",
