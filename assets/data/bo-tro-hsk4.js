@@ -268,7 +268,12 @@ window.boTroHSK4Lessons = [
     "meaning": "sự vật, mọi thứ",
     "example": "新事物总是会让人感到好奇。",
     "examplePinyin": "Xīn shì wù zǒng shì huì ràng rén gǎn dào hào qí.",
-    "exampleVi": "Những điều mới mẻ luôn khiến người ta tò mò."
+    "exampleVi": "Những điều mới mẻ luôn khiến người ta tò mò.",
+    "example2": "我们要用新的眼光看事物。",
+    "examplePinyin2": "Wǒ men yào yòng xīn de yǎn guāng kàn shì wù.",
+    "exampleVi2": "Chúng ta cần nhìn sự vật bằng con mắt mới.",
+    "photo": "https://lh3.googleusercontent.com/d/18P8wz2B4A3QlW0kKH7QYHxYwKyfBVLdT=w640",
+    "memo": {"hv":"SỰ VẬT","s":"Bàn tay 彐 ghi chép mọi việc 事, con bò 牛 là của cải vật 物 quý chớ 勿 phí → sự vật, mọi thứ.","chars":{"事":{"hv":"SỰ","p":[["一","Nhất · một việc"],["口","Khẩu · lời nói"],["彐","Kệ · bàn tay cầm"],["亅","Quyết · cán bút thẳng"]],"s":"Một 一 miệng 口 bàn bạc rồi tay 彐 cầm cán bút 亅 ghi chép giải quyết → sự việc, công việc.","t":"Hội ý","e":"Gốc mô phỏng bàn tay cầm cán bút hoặc thẻ ghi chép công vụ, biểu thị công việc và sự việc."},"物":{"hv":"VẬT","p":[["牛","Ngưu · con bò"],["勿","Vật · đừng, chớ"]],"s":"Con bò 牛 là tài sản quý giá, đừng 勿 tùy tiện đem mọi thứ ra trao đổi → sự vật, đồ vật.","t":"Hình thanh","e":"Hình phù 牛 (bò · loài vật) biểu nghĩa sự vật; thanh phù 勿 (wù) gợi âm đọc."}}}
    },
    {
     "word": "满",
@@ -277,7 +282,12 @@ window.boTroHSK4Lessons = [
     "meaning": "đầy; chứa đầy",
     "example": "他的房间里堆满了书。",
     "examplePinyin": "Tā de fáng jiān lǐ duī mǎn le shū.",
-    "exampleVi": "Phòng của anh ấy chất đầy sách."
+    "exampleVi": "Phòng của anh ấy chất đầy sách.",
+    "example2": "杯子里的水满了。",
+    "examplePinyin2": "Bēi zi lǐ de shuǐ mǎn le.",
+    "exampleVi2": "Nước trong cốc đầy rồi.",
+    "photo": "https://lh3.googleusercontent.com/d/1agsF9rloVyu1TNmUPQkJ4Djn6TSbnlFK=w640",
+    "memo": {"hv":"MÃN","s":"Nước 氵 tưới tràn hai 两 bờ cỏ 艹 chẳng thiếu giọt nào → đầy, chứa đầy.","chars":{"满":{"hv":"MÃN","p":[["氵","Thủy · nước"],["艹","Thảo · cỏ cây"],["两","Lưỡng · hai, đôi"]],"s":"Nước 氵 tưới tràn hai 两 bên bờ cỏ 艹 xanh tốt chẳng thiếu giọt nào → đầy đủ, mãn nguyện.","t":"Hình thanh","e":"Hình phù 氵 (nước) biểu nghĩa đầy tràn; thanh phù 㒼 (mán, giản thể hóa thành 艹 và 两) gợi âm đọc."}}}
    },
    {
     "word": "乱",
@@ -286,7 +296,12 @@ window.boTroHSK4Lessons = [
     "meaning": "lộn xộn, bừa bộn",
     "example": "东西放得很乱，找起来很不方便。",
     "examplePinyin": "Dōng xī fàng dé hěn luàn, zhǎo qǐ lái hěn bù fāng biàn.",
-    "exampleVi": "Đồ đạc để rất lộn xộn, tìm rất bất tiện."
+    "exampleVi": "Đồ đạc để rất lộn xộn, tìm rất bất tiện.",
+    "example2": "他的桌子很乱。",
+    "examplePinyin2": "Tā de zhuō zi hěn luàn.",
+    "exampleVi2": "Bàn của anh ấy rất bừa bộn.",
+    "photo": "https://lh3.googleusercontent.com/d/1j3uDUyh1h3-JF_cuQlceUDrrRO_8jndR=w640",
+    "memo": {"hv":"LOẠN","s":"Cái lưỡi 舌 quấn vào móc cong 乚 như cuộn tơ rối → lộn xộn, bừa bộn.","chars":{"乱":{"hv":"LOẠN","p":[["舌","Thiệt · cái lưỡi"],["乚","Ẩn · móc câu rối"]],"s":"Cái lưỡi 舌 uốn éo quấn vào chiếc móc cong 乚 nói năng lung tung → bừa bãi, hỗn loạn.","t":"Hội ý","e":"Dạng giản thể của 亂; gốc mô phỏng hai tay gỡ rối cuộn tơ trên khung, biểu thị sự hỗn loạn hoặc sửa trị."}}}
    },
    {
     "word": "邻居",
@@ -295,7 +310,12 @@ window.boTroHSK4Lessons = [
     "meaning": "hàng xóm",
     "example": "他很怀念以前在农村的邻居们。",
     "examplePinyin": "Tā hěn huái niàn yǐ qián zài nóng cūn de lín jū men.",
-    "exampleVi": "Anh ấy rất nhớ những người hàng xóm trước đây ở nông thôn."
+    "exampleVi": "Anh ấy rất nhớ những người hàng xóm trước đây ở nông thôn.",
+    "example2": "我的邻居是一位老奶奶。",
+    "examplePinyin2": "Wǒ de lín jū shì yí wèi lǎo nǎi nai.",
+    "exampleVi2": "Hàng xóm của tôi là một bà cụ.",
+    "photo": "https://lh3.googleusercontent.com/d/18hEeShFs1qYxtDO9IFO68VWqaAkviC9t=w640",
+    "memo": {"hv":"LÂN CƯ","s":"Trong xóm làng 阝 nghe lời truyền 令 sang thăm mái nhà 尸 xưa cũ 古 ngay sát vách → hàng xóm, láng giềng.","chars":{"邻":{"hv":"LÂN","p":[["令","Lệnh · lời truyền lệnh"],["阝","Ấp · vùng đất, xóm làng"]],"s":"Trong cùng xóm làng 阝 hễ có lệnh 令 gọi là mọi nhà sát vách liền sang giúp nhau → hàng xóm, láng giềng.","t":"Hình thanh","e":"Hình phù 阝 (Ấp · xóm làng) biểu nghĩa láng giềng gần bên; thanh phù 令 (lìng, giản thể từ 粦) gợi âm đọc."},"居":{"hv":"CƯ","p":[["尸","Thi · mái nhà"],["古","Cổ · xưa cũ"]],"s":"Dưới mái nhà 尸 có từ thời cổ xưa 古 là nơi con người sinh sống → ở, cư trú.","t":"Hình thanh","e":"Hình phù 尸 (Thi · dáng người ngồi, mái nhà) biểu nghĩa ở, cư trú; thanh phù 古 (gǔ) gợi âm đọc cổ."}}}
    },
    {
     "word": "姐妹",
@@ -304,7 +324,12 @@ window.boTroHSK4Lessons = [
     "meaning": "chị em gái",
     "example": "她们姐妹几个感情特别好。",
     "examplePinyin": "Tā men jiě mèi jǐ gè gǎn qíng tè bié hǎo.",
-    "exampleVi": "Mấy chị em họ tình cảm đặc biệt tốt."
+    "exampleVi": "Mấy chị em họ tình cảm đặc biệt tốt.",
+    "example2": "她们是姐妹，长得很像。",
+    "examplePinyin2": "Tā men shì jiě mèi, zhǎng de hěn xiàng.",
+    "exampleVi2": "Họ là chị em gái, trông rất giống nhau.",
+    "photo": "https://lh3.googleusercontent.com/d/1R7IDNPxEaU6YIsI5fGNkrF_Ax3ZpHmEf=w640",
+    "memo": {"hv":"TỶ MUỘI","s":"Hai cô gái 女, chị 且 lớn hơn đứng trước, em 未 nhỏ hơn theo sau → chị em gái.","chars":{"姐":{"e":"Hình phù 女 (Nữ · con gái) biểu nghĩa chị gái; thanh phù 且 (qiě) gợi âm đọc.","hv":"TỶ","p":[["女","Nữ · con gái"],["且","Thả · hơn nữa, lại"]],"s":"Cô gái 女 lớn hơn, lại 且 phải chăm lo cho các em → chị gái.","t":"Hình thanh"},"妹":{"e":"Hình phù 女 (Nữ · con gái) biểu nghĩa em gái; thanh phù 未 (wèi) gợi âm đọc.","hv":"MUỘI","p":[["女","Nữ · con gái"],["未","Vị · chưa"]],"s":"Cô gái 女 còn nhỏ, chưa 未 trưởng thành, theo sau chị → em gái.","t":"Hình thanh"}}}
    },
    {
     "word": "层次",
@@ -313,7 +338,12 @@ window.boTroHSK4Lessons = [
     "meaning": "tầng lớp, trình độ, cấp độ",
     "example": "这个小区居民的层次比较高。",
     "examplePinyin": "Zhè ge xiǎo qū jū mín de céng cì bǐ jiào gāo.",
-    "exampleVi": "Cư dân khu này thuộc tầng lớp tương đối cao."
+    "exampleVi": "Cư dân khu này thuộc tầng lớp tương đối cao.",
+    "example2": "他的汉语水平又上了一个层次。",
+    "examplePinyin2": "Tā de Hàn yǔ shuǐ píng yòu shàng le yí ge céng cì.",
+    "exampleVi2": "Trình độ tiếng Trung của anh ấy lại lên một cấp độ nữa.",
+    "photo": "https://lh3.googleusercontent.com/d/1fMKOGKP0hdFaU-c4VTEctbggEIA_quAr=w640",
+    "memo": {"hv":"TẦNG THỨ","s":"Tòa nhà 尸 xếp tầng chạm mây 云, chia thứ tự 冫 lần lượt 欠 rõ ràng → tầng lớp, cấp độ.","chars":{"层":{"hv":"TẦNG","p":[["尸","Thi · mái hiên, tòa nhà"],["云","Vân · đám mây"]],"s":"Tòa nhà 尸 cao vút chạm tới từng đám mây 云 trên trời → tầng, lớp.","t":"Hình thanh","e":"Hình phù 尸 (Thi · tòa nhà) biểu nghĩa tầng lầu; phần trong 云 giản thể hóa từ thanh phù 曾 (céng) trong chữ phồn thể 層."},"次":{"hv":"THỨ","p":[["冫","Băng · hai nét lạnh"],["欠","Khiếm · há miệng thổi hơi"]],"s":"Người há miệng 欠 hít hơi lạnh 冫 hết lượt này đến lượt khác → lần, thứ tự.","t":"Hình thanh","e":"Hình phù 欠 (thở dài, thiếu sót) biểu nghĩa thứ bậc; thanh phù 二 (biến thể 冫) gợi âm đọc."}}}
    },
    {
     "word": "厉害",
@@ -322,7 +352,12 @@ window.boTroHSK4Lessons = [
     "meaning": "ghê gớm, dữ dội; giỏi",
     "example": "大城市的生活压力真厉害。",
     "examplePinyin": "Dà chéng shì de shēng huó yā lì zhēn lì hài.",
-    "exampleVi": "Áp lực cuộc sống ở thành phố lớn thật ghê gớm."
+    "exampleVi": "Áp lực cuộc sống ở thành phố lớn thật ghê gớm.",
+    "example2": "他打篮球很厉害。",
+    "examplePinyin2": "Tā dǎ lán qiú hěn lì hai.",
+    "exampleVi2": "Anh ấy chơi bóng rổ rất giỏi.",
+    "photo": "https://lh3.googleusercontent.com/d/1sk6qk3DSOAN_tmCpLMtKAYXaXyqS47HC=w640",
+    "memo": {"hv":"LỆ HẠI","s":"Mài vách đá 厂 vạn 万 lần rồi nói ra lời 口 sắc nhọn 丰 vang khắp mái nhà 宀 khiến ai cũng nể → dữ dội, ghê gớm; lợi hại.","chars":{"厉":{"hv":"LỆ","p":[["厂","Hán · vách đá mài"],["万","Vạn · mười nghìn lần"]],"s":"Mài lưỡi dao vào vách đá 厂 đến vạn 万 lần cho sắc bén đáng sợ → lợi hại, dữ dội.","t":"Hình thanh","e":"Hình phù 厂 (vách đá mài) biểu nghĩa mài giũa, nghiêm khắc; thanh phù 万 (wàn, giản thể hóa từ 蠆) gợi âm đọc."},"害":{"hv":"HẠI","p":[["宀","Miên · mái nhà"],["丰","Phong · vật sắc nhọn, gai góc"],["口","Khẩu · cái miệng"]],"s":"Trong nhà 宀 có tiếng miệng 口 cãi vã, gai góc 丰 gây tổn thương → hại, đáng sợ.","t":"Hình thanh","e":"Hình phù 宀 (mái nhà) và 口 (miệng) biểu nghĩa lời nói gây tổn thương; thanh phù 丰 (vốn là 丯 jiè) gợi âm đọc cổ."}}}
    },
    {
     "word": "市区",
@@ -331,7 +366,12 @@ window.boTroHSK4Lessons = [
     "meaning": "khu vực nội thành, trung tâm thành phố",
     "example": "市区的房子太贵了，他买不起。",
     "examplePinyin": "Shì qū de fáng zi tài guì le, tā mǎi bù qǐ.",
-    "exampleVi": "Nhà ở nội thành đắt quá, anh ấy không mua nổi."
+    "exampleVi": "Nhà ở nội thành đắt quá, anh ấy không mua nổi.",
+    "example2": "我们住在市区，交通很方便。",
+    "examplePinyin2": "Wǒ men zhù zài shì qū, jiāo tōng hěn fāng biàn.",
+    "exampleVi2": "Chúng tôi sống ở nội thành, giao thông rất tiện lợi.",
+    "photo": "https://lh3.googleusercontent.com/d/1u8U6CawxOgjDqwlVKER1fFXLPySB5qyN=w640",
+    "memo": {"hv":"THỊ KHU","s":"Sạp hàng có mái che 亠 treo cờ vải 巾 nằm gọn trong ranh giới 匸 đánh dấu chéo 乂 sầm uất → khu nội thành, trung tâm thành phố.","chars":{"市":{"hv":"THỊ","p":[["亠","Đầu · mái che sạp hàng"],["巾","Cân · tấm vải, cờ hiệu"]],"s":"Dưới mái che 亠 treo lá cờ vải 巾 rực rỡ để tụ họp buôn bán → chợ, thành phố.","t":"Hình thanh","e":"Hình phù 冂 (khu đất, biến dạng cùng nét dưới thành 巾) biểu nghĩa nơi giao thương; phần trên vốn là thanh phù 之 (zhī) gợi âm đọc cổ."},"区":{"hv":"KHU","p":[["匸","Hệ · khung ranh giới"],["乂","Nghệ · dấu chéo chia vùng"]],"s":"Khoanh vùng khung đất 匸 rồi đánh dấu chéo 乂 chia ranh giới → khu vực.","t":"Hội ý","e":"Dạng giản thể của 區, kết hợp khung bao 匸 và nét 乂 (giản hóa từ 品) biểu thị khu vực được phân chia."}}}
    },
    {
     "word": "总算",
@@ -340,7 +380,12 @@ window.boTroHSK4Lessons = [
     "meaning": "cuối cùng thì cũng",
     "example": "他总算在城里站稳了脚跟。",
     "examplePinyin": "Tā zǒng suàn zài chéng lǐ zhàn wěn le jiǎo gēn.",
-    "exampleVi": "Cuối cùng anh ấy cũng đứng vững được ở thành phố."
+    "exampleVi": "Cuối cùng anh ấy cũng đứng vững được ở thành phố.",
+    "example2": "等了两个小时，车总算来了。",
+    "examplePinyin2": "Děng le liǎng ge xiǎo shí, chē zǒng suàn lái le.",
+    "exampleVi2": "Đợi hai tiếng đồng hồ, xe cuối cùng cũng đến.",
+    "photo": "https://lh3.googleusercontent.com/d/1OuuoJDYqJdAHasor68hpmNmAidnOjdyr=w640",
+    "memo": {"hv":"TỔNG TOÁN","s":"Gom mọi ý 丷 về một lòng 心 rồi dùng que tre ⺮ tính toán 具 kỹ càng, cuối cùng cũng xong → cuối cùng thì cũng.","chars":{"总":{"hv":"TỔNG","p":[["丷","Bát · hai luồng ý kiến"],["口","Khẩu · cái miệng"],["心","Tâm · trái tim"]],"s":"Nhiều luồng ý 丷 từ cái miệng 口 gom chung về một tấm lòng 心 → tổng hợp, luôn luôn.","t":"Hình thanh","e":"Vốn từ phồn thể 總 (hình phù 糹 biểu nghĩa gom sợi, thanh phù 悤 cōng gợi âm), giản thể hóa thành 总."},"算":{"hv":"TOÁN","p":[["⺮","Trúc · tre trúc"],["具","Cụ · công cụ, bàn tính"]],"s":"Dùng công cụ 具 bàn tính làm bằng những que tre ⺮ để đếm và lên kế hoạch → tính toán.","t":"Hội ý","e":"Kết hợp ⺮ (trúc · que tính bằng tre) và 具 (đôi tay cầm công cụ) để biểu thị hành động tính toán."}}}
    },
    {
     "word": "极",
