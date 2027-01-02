@@ -9,6 +9,7 @@
   var activeNum = 1, activeTab = 'vocab', pinyinVisible = true;
   var vFocus = -1; // -1 = danh sách từ; >=0 = vị trí trong nhóm đang học từng từ
   var vGroup = 0;
+  var vStrokeRun = 0, vQuiz = null;
   var flashDeck = [], flashIndex = 0;
   var dictIdx = 0, dictResults = {}, dictAttempts = {};
   var fillIdx = 0, fillResults = {};
@@ -55,6 +56,17 @@
   var V_ICON_VOL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4V5Z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>';
   var V_ICON_BOOK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>';
   var V_ICON_CHEV = '<svg class="ex-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
+  var V_ICON_LIST = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 6h11"/><path d="M10 12h11"/><path d="M10 18h11"/><path d="M4 6h1v4"/><path d="M4 10h2"/><path d="M6 18H4c0-1 2-2 2-3s-1-1.5-2-1"/></svg>';
+  var V_ICON_PENCIL = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg>';
+  function writeOutlineEnabled() { try { return localStorage.getItem('hoc-hsk-write-outline') !== 'hide'; } catch (e) { return true; } }
+  function syncWriteOutlineUI(show) {
+    var b = $('#vOutlineToggle');
+    if (b) { b.textContent = show ? 'Nét mờ: Hiện' : 'Nét mờ: Ẩn'; b.classList.toggle('is-off', !show); b.setAttribute('aria-pressed', show ? 'true' : 'false'); }
+    if (vQuiz && vQuiz.writers) vQuiz.writers.forEach(function (w) { try { if (show && w.showOutline) w.showOutline(); else if (!show && w.hideOutline) w.hideOutline(); } catch (e) {} });
+  }
+  function setWriteMode(id) { ['vWriteBtn', 'vQuizBtn'].forEach(function (x) { var b = $('#' + x); if (b) { var on = x === id; b.classList.toggle('active', on); b.setAttribute('aria-pressed', on ? 'true' : 'false'); } }); }
+  function cancelFocusWriting() { vStrokeRun++; if (vQuiz) { vQuiz.writers.forEach(function (w) { try { if (w.cancelQuiz) w.cancelQuiz(); } catch (e) {} }); vQuiz = null; } ['vWriteBtn', 'vQuizBtn'].forEach(function (id) { var b = $('#' + id); if (b) b.disabled = false; }); }
+  function markStreak() { try { if (window.Streak && Streak.qualify) Streak.qualify(); } catch (e) {} }
   function examplesOf(v) {
     var out = [];
     if (v.example) out.push({ zh: v.example, py: v.examplePinyin || '', vi: v.exampleVi || '' });
@@ -181,10 +193,11 @@
       '<div class="cn-track v-progress"><div class="cn-fill" style="width:' + ((w + 1) / idxs.length * 100) + '%"></div></div>' +
       (typeof SRS !== 'undefined' ? '<div class="v-srs-row"><button class="v-srs' + (srsHas(v) ? ' added' : '') + '" id="vSrsBtn" type="button"' + (srsHas(v) ? ' disabled' : '') + '>' + (srsHas(v) ? 'Đã thêm vào Ôn tập' : 'Thêm vào ôn tập') + '</button></div>' : '') +
       card +
-      '<div class="v-write"><div class="v-write-head"><div class="group-title">Luyện viết chữ Hán</div></div>' +
-      '<div class="v-seg" role="group" aria-label="Chế độ luyện viết"><button class="v-seg-btn" id="vWriteBtn" aria-pressed="false"><span>Thứ tự nét</span></button></div>' +
+      '<div class="v-write"><div class="v-write-head"><div class="group-title">Luyện viết chữ Hán</div>' +
+      '<button type="button" class="v-outline-pill' + (writeOutlineEnabled() ? '' : ' is-off') + '" id="vOutlineToggle" aria-pressed="' + (writeOutlineEnabled() ? 'true' : 'false') + '" title="Bật hoặc tắt nét mờ hướng dẫn khi tập viết">' + (writeOutlineEnabled() ? 'Nét mờ: Hiện' : 'Nét mờ: Ẩn') + '</button></div>' +
+      '<div class="v-seg" role="group" aria-label="Chế độ luyện viết"><button class="v-seg-btn" id="vWriteBtn" aria-pressed="false">' + V_ICON_LIST + '<span>Thứ tự nét</span></button><button class="v-seg-btn" id="vQuizBtn" aria-pressed="false">' + V_ICON_PENCIL + '<span>Tập viết</span></button></div>' +
       '<div class="v-write-stage" id="vWriteStage">' + chars.map(function (ch) { return '<span class="v-char">' + esc(ch) + '</span>'; }).join('') + '</div>' +
-      '<p class="game-note" id="vWriteStatus">Bấm “Thứ tự nét” để xem nét bút mẫu nhé!</p></div>' +
+      '<p class="game-note" id="vWriteStatus">Chọn “Thứ tự nét” để xem nét bút mẫu, hoặc “Tập viết” để tự vẽ từng nét nhé!</p></div>' +
       '<div class="v-nav"><button class="game-other" id="vPrev" ' + (w === 0 ? 'disabled' : '') + '>← Từ trước</button>' +
       (last ? '' : '<button class="action" id="vNext">Từ tiếp theo →</button>') + '</div>' + vocabMemoHTML(v) +
       (last ? '<div class="score-card v-end"><span class="level-badge">' + (groups.length > 1 ? 'Hoàn thành nhóm ' + (g + 1) : 'Hoàn thành bài ' + l.num) + '</span><h3>Bạn đã học hết ' + idxs.length + ' từ của ' + (groups.length > 1 ? 'nhóm ' + (g + 1) : 'bài ' + l.num) + '</h3><div class="v-end-actions"><button class="action" id="vAgain">' + (groups.length > 1 ? 'Học lại nhóm này' : 'Học lại bài này') + '</button>' + (g < groups.length - 1 ? '<button class="action" id="vNextGroup">Sang nhóm ' + (g + 2) + ' →</button>' : '') + '<button class="game-other" id="vList">Danh sách từ</button></div></div>' : '') +
@@ -193,22 +206,81 @@
   function animateStrokes() {
     var stage = $('#vWriteStage'); if (!stage) return;
     var l0 = lesson(); var v = l0.vocab[vocabGroups(l0)[vGroup][vFocus]]; if (!v) return;
+    markStreak(); cancelFocusWriting(); var run = vStrokeRun; setWriteMode('vWriteBtn');
+    var btn = $('#vWriteBtn'); if (btn) btn.disabled = true;
     var chars = Array.from(v.word);
     var size = chars.length === 1 ? 150 : chars.length === 2 ? 120 : 96;
     stage.innerHTML = '';
     if (typeof HanziWriter === 'undefined') {
       stage.innerHTML = chars.map(function (ch) { return '<span class="v-char">' + esc(ch) + '</span>'; }).join('');
       var st = $('#vWriteStatus'); if (st) st.textContent = 'Không tải được thư viện nét — kiểm tra mạng rồi thử lại nhé.';
+      if (btn) btn.disabled = false;
       return;
     }
     var chain = Promise.resolve();
     chars.forEach(function (ch) {
       chain = chain.then(function () {
+        if (run !== vStrokeRun) return;
         var el = document.createElement('div'); el.className = 'v-hw-cell'; stage.appendChild(el);
         var w = HanziWriter.create(el, ch, { width: size, height: size, padding: 6, strokeColor: '#15334d', outlineColor: 'rgba(21,51,77,.18)', delayBetweenStrokes: 200, strokeAnimationSpeed: 0.8 });
         return w.animateCharacter();
       });
     });
+    chain.then(function () { if (run === vStrokeRun) { var b = $('#vWriteBtn'); if (b) b.disabled = false; } });
+  }
+  function startFocusQuiz() {
+    var stage = $('#vWriteStage'); if (!stage) return;
+    var l0 = lesson(); var vi = vocabGroups(l0)[vGroup][vFocus]; var v = l0.vocab[vi]; if (!v) return;
+    markStreak(); cancelFocusWriting(); var run = vStrokeRun; setWriteMode('vQuizBtn');
+    function setStatus(t) { var el = $('#vWriteStatus'); if (el) el.textContent = t; }
+    var chars = Array.from(v.word);
+    var size = chars.length === 1 ? 200 : chars.length === 2 ? 150 : 110;
+    stage.innerHTML = '';
+    if (typeof HanziWriter === 'undefined') {
+      stage.innerHTML = chars.map(function (ch) { return '<span class="v-char">' + esc(ch) + '</span>'; }).join('');
+      setStatus('Không tải được thư viện nét — kiểm tra mạng rồi thử lại nhé.');
+      return;
+    }
+    vQuiz = { run: run, writers: [] };
+    var totalMistakes = 0, ci = 0;
+    function nextChar() {
+      if (run !== vStrokeRun) return;
+      if (ci >= chars.length) {
+        vQuiz = null; markStreak();
+        var writePts = totalMistakes === 0 ? 3 : totalMistakes <= 2 ? 2 : totalMistakes === 3 ? 1 : 0;
+        if (writePts > 0 && window.LB) LB.award('practice', 'write:bo-tro-hsk4:' + l0.num + ':' + vi, writePts, 30);
+        var stEl = $('#vWriteStatus');
+        if (writePts > 0) {
+          var badge = ' <span class="v-write-bonus">+' + writePts + ' điểm BXH ⭐</span> · <a class="v-write-lblink" href="bang-xep-hang">Xem Bảng xếp hạng →</a>';
+          if (stEl) stEl.innerHTML = (totalMistakes === 0
+            ? 'Xuất sắc — bạn viết đúng hết “' + esc(v.word) + '”, không sai nét nào!'
+            : 'Giỏi lắm! Bạn viết xong “' + esc(v.word) + '” chỉ với ' + totalMistakes + ' nét sai.') + badge;
+        } else {
+          setStatus('Hoàn thành! Bạn đã viết xong “' + v.word + '” với ' + totalMistakes + ' nét sai. Bấm “Tập viết” luyện lại (≤ 3 nét sai) để được cộng điểm Bảng xếp hạng nhé!');
+        }
+        return;
+      }
+      var ch = chars[ci];
+      var el = document.createElement('div'); el.className = 'v-hw-cell'; stage.appendChild(el);
+      var w;
+      try {
+        w = HanziWriter.create(el, ch, { width: size, height: size, padding: 6, strokeColor: '#15334d', outlineColor: 'rgba(21,51,77,.18)', showOutline: writeOutlineEnabled(), drawingColor: '#A54432', drawingWidth: 6 });
+      } catch (e) {
+        el.innerHTML = '<span class="v-char">' + esc(ch) + '</span>'; ci++; nextChar(); return;
+      }
+      vQuiz.writers.push(w);
+      setStatus(writeOutlineEnabled()
+        ? 'Tập viết chữ ' + (ci + 1) + '/' + chars.length + ' “' + ch + '” — bạn cứ đưa nét theo đúng thứ tự nhé.'
+        : 'Tập viết tự nhớ chữ ' + (ci + 1) + '/' + chars.length + ' “' + ch + '” — viết đúng nét thì nét sẽ hiện ra nhé.');
+      w.quiz({
+        showHintAfterMisses: 3,
+        highlightOnComplete: true,
+        onMistake: function () { totalMistakes++; setStatus('Nét này hơi lệch một chút — thử lại nhé! (đã sai ' + totalMistakes + ' nét)'); },
+        onCorrectStroke: function (data) { markStreak(); setStatus('Chuẩn luôn! Đúng nét ' + data.strokeNum + '/' + data.totalStrokes + ' của chữ “' + ch + '”.'); },
+        onComplete: function () { ci++; nextChar(); }
+      });
+    }
+    nextChar();
   }
 
   /* ===== Ngữ pháp ===== */
@@ -571,7 +643,8 @@
       if (Number(fa.getAttribute('data-fall')) === game.cur.idx) game.score += 10; else game.lives--;
       nextFall(); return;
     }
-    var id = e.target.id;
+    var _btn = e.target.closest ? e.target.closest('button') : null;
+    var id = (_btn && _btn.id) || e.target.id;
     if (id === 'pinyinToggle') { pinyinVisible = !pinyinVisible; syncPinyinUI(); }
     else if (id === 'backTop') window.scrollTo({ top: 0, behavior: 'smooth' });
     else if (id === 'vStart') { vFocus = 0; render(); window.scrollTo({ top: 0 }); }
@@ -583,6 +656,8 @@
     else if (id === 'vList') { vFocus = -1; render(); }
     else if (id === 'vSrsBtn') { var l1 = lesson(); var vi1 = vocabGroups(l1)[vGroup][vFocus]; if (typeof SRS !== 'undefined') { SRS.addManual(SRS.snapshotOf(l1.vocab[vi1]), { course: 'bo-tro-hsk4', lesson: l1.num, g: vGroup, w: vFocus }); var b1 = $('#vSrsBtn'); if (b1) { b1.textContent = 'Đã thêm vào Ôn tập'; b1.classList.add('added'); b1.disabled = true; } } }
     else if (id === 'vWriteBtn') animateStrokes();
+    else if (id === 'vQuizBtn') startFocusQuiz();
+    else if (id === 'vOutlineToggle') { var show = !writeOutlineEnabled(); try { localStorage.setItem('hoc-hsk-write-outline', show ? 'show' : 'hide'); } catch (err) {} syncWriteOutlineUI(show); }
     else if (id === 'flashClose') $('#flashOverlay').classList.remove('open');
     else if (id === 'flashCard') $('#flashCard').classList.toggle('flipped');
     else if (id === 'flashPrev') { flashIndex = (flashIndex - 1 + flashDeck.length) % flashDeck.length; renderFlash(); }
