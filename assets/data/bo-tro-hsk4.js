@@ -21,7 +21,44 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Wǒ hěn huái niàn xiǎo shí hou hé gē ge yì qǐ wán de rì zi.",
     "exampleVi2": "Tôi rất nhớ những ngày hồi nhỏ chơi cùng anh trai.",
     "photo": "https://lh3.googleusercontent.com/d/11Mjh_peHyqhhuL4rdI03ZQlewpJlHATL=w640",
-    "memo": {"hv": "HOÀI NIỆM", "s": "Trái tim 忄 ôm chặt ký ức xưa, lòng 心 cứ nghĩ về hôm nay 今 mà nhớ người cũ → hoài niệm, nhớ nhung.", "chars": {"怀": {"hv": "HOÀI", "p": [["忄", "Tâm · trái tim, cảm xúc"], ["不", "Bất · phần giản hóa của 褱 trong phồn thể 懷"]], "s": "Trái tim 忄 ôm giữ một điều không 不 buông được trong lòng → ôm ấp, hoài nhớ.", "t": "Hình thanh", "e": "Phồn thể 懷: hình phù 忄 (tâm) biểu nghĩa cảm xúc trong lòng, thanh phù 褱 gợi âm; giản thể rút gọn thành 怀."}, "念": {"hv": "NIỆM", "p": [["今", "Kim · nay, hiện tại"], ["心", "Tâm · trái tim, lòng"]], "s": "Lòng 心 lúc này 今 cứ nghĩ mãi về một người, một chuyện → niệm, nhớ nghĩ.", "t": "Hội ý", "e": "Kết hợp 今 (nay) ở trên và 心 (tim) ở dưới: điều đang chứa trong lòng, từ đó có nghĩa nghĩ nhớ, đọc niệm."}}}
+    "memo": {
+     "hv": "HOÀI NIỆM",
+     "s": "Trái tim 忄 ôm chặt ký ức xưa, lòng 心 cứ nghĩ về hôm nay 今 mà nhớ người cũ → hoài niệm, nhớ nhung.",
+     "chars": {
+      "怀": {
+       "hv": "HOÀI",
+       "p": [
+        [
+         "忄",
+         "Tâm · trái tim, cảm xúc"
+        ],
+        [
+         "不",
+         "Bất · phần giản hóa của 褱 trong phồn thể 懷"
+        ]
+       ],
+       "s": "Trái tim 忄 ôm giữ một điều không 不 buông được trong lòng → ôm ấp, hoài nhớ.",
+       "t": "Hình thanh",
+       "e": "Phồn thể 懷: hình phù 忄 (tâm) biểu nghĩa cảm xúc trong lòng, thanh phù 褱 gợi âm; giản thể rút gọn thành 怀."
+      },
+      "念": {
+       "hv": "NIỆM",
+       "p": [
+        [
+         "今",
+         "Kim · nay, hiện tại"
+        ],
+        [
+         "心",
+         "Tâm · trái tim, lòng"
+        ]
+       ],
+       "s": "Lòng 心 lúc này 今 cứ nghĩ mãi về một người, một chuyện → niệm, nhớ nghĩ.",
+       "t": "Hội ý",
+       "e": "Kết hợp 今 (nay) ở trên và 心 (tim) ở dưới: điều đang chứa trong lòng, từ đó có nghĩa nghĩ nhớ, đọc niệm."
+      }
+     }
+    }
    },
    {
     "word": "细节",
@@ -35,7 +72,44 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Qǐng nǐ zài shuō yí biàn, wǒ xiǎng tīng qīng chu xì jié.",
     "exampleVi2": "Bạn nói lại một lần nữa nhé, tôi muốn nghe rõ các chi tiết.",
     "photo": "https://lh3.googleusercontent.com/d/1mQGXPjQ70JXvub3SogrAVjujfX_aQ65C=w640",
-    "memo": {"hv": "TẾ TIẾT", "s": "Soi từng sợi tơ 纟 mảnh trên thửa ruộng chia ô 田 và từng đốt cỏ 艹 thẻ tre 卩 nhỏ xíu → chi tiết.", "chars": {"细": {"hv": "TẾ", "p": [["纟", "Mịch · sợi tơ"], ["田", "Điền · thửa ruộng chia ô"]], "s": "Chia thửa ruộng 田 thành từng ô nhỏ li ti như sợi tơ 纟 mảnh đòi hỏi sự chăm chút → tỉ mỉ, nhỏ.", "t": "Hình thanh", "e": "Hình phù 纟 (mịch · sợi tơ) biểu nghĩa sợi chỉ nhỏ mịn; thanh phù 田 (biến dạng từ 囟 xìn) gợi âm đọc."}, "节": {"hv": "TIẾT", "p": [["艹", "Thảo · cỏ cây, đốt trúc"], ["卩", "Tiết · thẻ tre phân đoạn"]], "s": "Cây cỏ 艹 được chia từng đốt theo thẻ tre phân đoạn 卩 rõ ràng → tiết, mùa, lễ tiết.", "t": "Hình thanh", "e": "Hình phù 艹 (giản thể từ 竹 · tre) biểu nghĩa đốt tre, tiết mục; thanh phù 卩 (jié) gợi âm đọc."}}}
+    "memo": {
+     "hv": "TẾ TIẾT",
+     "s": "Soi từng sợi tơ 纟 mảnh trên thửa ruộng chia ô 田 và từng đốt cỏ 艹 thẻ tre 卩 nhỏ xíu → chi tiết.",
+     "chars": {
+      "细": {
+       "hv": "TẾ",
+       "p": [
+        [
+         "纟",
+         "Mịch · sợi tơ"
+        ],
+        [
+         "田",
+         "Điền · thửa ruộng chia ô"
+        ]
+       ],
+       "s": "Chia thửa ruộng 田 thành từng ô nhỏ li ti như sợi tơ 纟 mảnh đòi hỏi sự chăm chút → tỉ mỉ, nhỏ.",
+       "t": "Hình thanh",
+       "e": "Hình phù 纟 (mịch · sợi tơ) biểu nghĩa sợi chỉ nhỏ mịn; thanh phù 田 (biến dạng từ 囟 xìn) gợi âm đọc."
+      },
+      "节": {
+       "hv": "TIẾT",
+       "p": [
+        [
+         "艹",
+         "Thảo · cỏ cây, đốt trúc"
+        ],
+        [
+         "卩",
+         "Tiết · thẻ tre phân đoạn"
+        ]
+       ],
+       "s": "Cây cỏ 艹 được chia từng đốt theo thẻ tre phân đoạn 卩 rõ ràng → tiết, mùa, lễ tiết.",
+       "t": "Hình thanh",
+       "e": "Hình phù 艹 (giản thể từ 竹 · tre) biểu nghĩa đốt tre, tiết mục; thanh phù 卩 (jié) gợi âm đọc."
+      }
+     }
+    }
    },
    {
     "word": "于是",
@@ -49,7 +123,44 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Yǔ xià de hěn dà, yú shì wǒ men jué dìng míng tiān zài qù.",
     "exampleVi2": "Mưa rất to, thế là chúng tôi quyết định mai hãy đi.",
     "photo": "https://lh3.googleusercontent.com/d/1u5qlOPKB0ZdqQu7SDlXTGXUex3dZK2iV=w640",
-    "memo": {"hv": "Ư THỊ", "s": "Qua hai tầng ngang 二 có móc trụ 亅 dưới mặt trời soi sáng 日 liền bước chân đi thẳng 疋 → thế là, do đó.", "chars": {"于": {"hv": "Ư", "p": [["二", "Nhị · hai tầng ngang"], ["亅", "Quyết · móc trụ thẳng"]], "s": "Chiếc móc trụ 亅 gắn vào hai thanh ngang 二 xác định rõ vị trí, mốc điểm → ở, về, đối với.", "t": "Giả tá", "e": "Vốn là chỉ sự luồng hơi thở thoát ra đều đặn, sau giả tá dùng rộng rãi làm giới từ “ở, tại, đối với”."}, "是": {"hv": "THỊ", "p": [["日", "Nhật · mặt trời soi sáng"], ["疋", "Sơ · bước chân đi thẳng"]], "s": "Dưới ánh mặt trời 日 soi rõ, bước chân đi thẳng 疋 theo lẽ phải → đúng vậy, là.", "t": "Hội ý", "e": "Kết hợp 日 (mặt trời) và biến thể 正 (ngay thẳng) biểu thị điều sáng tỏ, đúng đắn."}}}
+    "memo": {
+     "hv": "Ư THỊ",
+     "s": "Qua hai tầng ngang 二 có móc trụ 亅 dưới mặt trời soi sáng 日 liền bước chân đi thẳng 疋 → thế là, do đó.",
+     "chars": {
+      "于": {
+       "hv": "Ư",
+       "p": [
+        [
+         "二",
+         "Nhị · hai tầng ngang"
+        ],
+        [
+         "亅",
+         "Quyết · móc trụ thẳng"
+        ]
+       ],
+       "s": "Chiếc móc trụ 亅 gắn vào hai thanh ngang 二 xác định rõ vị trí, mốc điểm → ở, về, đối với.",
+       "t": "Giả tá",
+       "e": "Vốn là chỉ sự luồng hơi thở thoát ra đều đặn, sau giả tá dùng rộng rãi làm giới từ “ở, tại, đối với”."
+      },
+      "是": {
+       "hv": "THỊ",
+       "p": [
+        [
+         "日",
+         "Nhật · mặt trời soi sáng"
+        ],
+        [
+         "疋",
+         "Sơ · bước chân đi thẳng"
+        ]
+       ],
+       "s": "Dưới ánh mặt trời 日 soi rõ, bước chân đi thẳng 疋 theo lẽ phải → đúng vậy, là.",
+       "t": "Hội ý",
+       "e": "Kết hợp 日 (mặt trời) và biến thể 正 (ngay thẳng) biểu thị điều sáng tỏ, đúng đắn."
+      }
+     }
+    }
    },
    {
     "word": "失望",
@@ -63,7 +174,48 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Bǐ sài shū le, dà jiā dōu yǒu yì diǎn shī wàng.",
     "exampleVi2": "Thua trận, mọi người đều hơi thất vọng.",
     "photo": "https://lh3.googleusercontent.com/d/1JeZB_wpxxkjanv7SdW-BUSLtb6EJVMuV=w640",
-    "memo": {"hv": "THẤT VỌNG", "s": "Đánh rơi tuột 丿 món đồ nên người đàn ông 夫 ngước nhìn trăng 月 khuất xa 亡 nơi đức vua 王 mà hụt hẫng → thất vọng.", "chars": {"失": {"hv": "THẤT", "p": [["丿", "Phiệt · vật rơi tuột xuống"], ["夫", "Phu · người đàn ông"]], "s": "Anh chàng 夫 sơ ý để tuột rơi mất món đồ 丿 trên tay xuống đất → mất, thất vọng.", "t": "Hội ý", "e": "Mô phỏng bàn tay (biến dạng thành 夫) để vật trượt tuột rơi ra ngoài (nét 丿), biểu thị nghĩa đánh mất."}, "望": {"hv": "VỌNG", "p": [["亡", "Vong · đi xa, khuất dạng"], ["月", "Nguyệt · mặt trăng"], ["王", "Vương · vị vua"]], "s": "Vị vua 王 đứng ngóng trông vầng trăng 月 nơi phương xa 亡 với niềm mong mỏi → trông mong, hy vọng.", "t": "Hình thanh", "e": "Hình phù 月 (mặt trăng) và người ngẩng nhìn biểu nghĩa trông ngóng; thanh phù 亡 (wáng) gợi âm đọc."}}}
+    "memo": {
+     "hv": "THẤT VỌNG",
+     "s": "Đánh rơi tuột 丿 món đồ nên người đàn ông 夫 ngước nhìn trăng 月 khuất xa 亡 nơi đức vua 王 mà hụt hẫng → thất vọng.",
+     "chars": {
+      "失": {
+       "hv": "THẤT",
+       "p": [
+        [
+         "丿",
+         "Phiệt · vật rơi tuột xuống"
+        ],
+        [
+         "夫",
+         "Phu · người đàn ông"
+        ]
+       ],
+       "s": "Anh chàng 夫 sơ ý để tuột rơi mất món đồ 丿 trên tay xuống đất → mất, thất vọng.",
+       "t": "Hội ý",
+       "e": "Mô phỏng bàn tay (biến dạng thành 夫) để vật trượt tuột rơi ra ngoài (nét 丿), biểu thị nghĩa đánh mất."
+      },
+      "望": {
+       "hv": "VỌNG",
+       "p": [
+        [
+         "亡",
+         "Vong · đi xa, khuất dạng"
+        ],
+        [
+         "月",
+         "Nguyệt · mặt trăng"
+        ],
+        [
+         "王",
+         "Vương · vị vua"
+        ]
+       ],
+       "s": "Vị vua 王 đứng ngóng trông vầng trăng 月 nơi phương xa 亡 với niềm mong mỏi → trông mong, hy vọng.",
+       "t": "Hình thanh",
+       "e": "Hình phù 月 (mặt trăng) và người ngẩng nhìn biểu nghĩa trông ngóng; thanh phù 亡 (wáng) gợi âm đọc."
+      }
+     }
+    }
    },
    {
     "word": "连",
@@ -77,7 +229,28 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Tā lián zǎo fàn dōu méi chī jiù qù shàng bān le.",
     "exampleVi2": "Anh ấy đến bữa sáng cũng chưa ăn đã đi làm rồi.",
     "photo": "https://lh3.googleusercontent.com/d/1hmbmHDIvyjt9fHkGYv7ippS6VQrcywtL=w640",
-    "memo": {"hv": "LIÊN", "s": "Đoàn xe 车 nối đuôi trên đường 辶 không dứt → liên tiếp, ngay cả.", "chars": {"连": {"hv": "LIÊN", "p": [["辶", "Sước · bước đi"], ["车", "Xa · chiếc xe"]], "s": "Đoàn xe 车 nối đuôi chạy dài trên đường 辶 không dứt, kéo theo cả đoàn → liên tiếp, ngay cả.", "t": "Hội ý", "e": "Kết hợp 辶 (Sước · bước đi) và 车 (Xa · chiếc xe) để biểu thị xe nối tiếp nhau đi, nghĩa là liên kết."}}}
+    "memo": {
+     "hv": "LIÊN",
+     "s": "Đoàn xe 车 nối đuôi trên đường 辶 không dứt → liên tiếp, ngay cả.",
+     "chars": {
+      "连": {
+       "hv": "LIÊN",
+       "p": [
+        [
+         "辶",
+         "Sước · bước đi"
+        ],
+        [
+         "车",
+         "Xa · chiếc xe"
+        ]
+       ],
+       "s": "Đoàn xe 车 nối đuôi chạy dài trên đường 辶 không dứt, kéo theo cả đoàn → liên tiếp, ngay cả.",
+       "t": "Hội ý",
+       "e": "Kết hợp 辶 (Sước · bước đi) và 车 (Xa · chiếc xe) để biểu thị xe nối tiếp nhau đi, nghĩa là liên kết."
+      }
+     }
+    }
    },
    {
     "word": "之前",
@@ -91,7 +264,48 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Shuì jiào zhī qián, tā xǐ huan kàn jǐ yè shū.",
     "exampleVi2": "Trước khi ngủ, anh ấy thích đọc vài trang sách.",
     "photo": "https://lh3.googleusercontent.com/d/1eDIN4dzfCLNWEVgKC8Y5WGbJz5RO9JPc=w640",
-    "memo": {"hv": "CHI TIỀN", "s": "Theo dấu bước 之 quay về phía trước 前 của mốc thời gian → trước khi, trước đó.", "chars": {"之": {"hv": "CHI", "p": [["之", "Chi · dấu bước đi uốn lượn"]], "s": "Dấu chấm đầu dẫn bước chân uốn lượn thành chữ 之 nối liền trước sau → của, ở giữa, sau khi.", "t": "Chỉ sự", "e": "Mô phỏng bàn chân bước ra khỏi vạch đất 一, gốc nghĩa là “đi tới”, sau giả tá làm trợ từ."}, "前": {"hv": "TIỀN", "p": [["丷", "Bát ngửa · hai cái sừng"], ["一", "Nhất · mũi thuyền, một"], ["月", "Nguyệt · con thuyền, tháng"], ["刂", "Đao · mái chèo, dao đứng"]], "s": "Con thuyền 月 gắn hai sừng 丷 trên mũi 一 dùng mái chèo 刂 lướt thẳng tiến lên → phía trước, trước đây.", "t": "Hội ý", "e": "Vốn kết hợp 止 (bàn chân) và 舟 (con thuyền, nay thành 月) biểu thị tiến tới trước; thêm 刂 khi phân hóa với 剪."}}}
+    "memo": {
+     "hv": "CHI TIỀN",
+     "s": "Theo dấu bước 之 quay về phía trước 前 của mốc thời gian → trước khi, trước đó.",
+     "chars": {
+      "之": {
+       "hv": "CHI",
+       "p": [
+        [
+         "之",
+         "Chi · dấu bước đi uốn lượn"
+        ]
+       ],
+       "s": "Dấu chấm đầu dẫn bước chân uốn lượn thành chữ 之 nối liền trước sau → của, ở giữa, sau khi.",
+       "t": "Chỉ sự",
+       "e": "Mô phỏng bàn chân bước ra khỏi vạch đất 一, gốc nghĩa là “đi tới”, sau giả tá làm trợ từ."
+      },
+      "前": {
+       "hv": "TIỀN",
+       "p": [
+        [
+         "丷",
+         "Bát ngửa · hai cái sừng"
+        ],
+        [
+         "一",
+         "Nhất · mũi thuyền, một"
+        ],
+        [
+         "月",
+         "Nguyệt · con thuyền, tháng"
+        ],
+        [
+         "刂",
+         "Đao · mái chèo, dao đứng"
+        ]
+       ],
+       "s": "Con thuyền 月 gắn hai sừng 丷 trên mũi 一 dùng mái chèo 刂 lướt thẳng tiến lên → phía trước, trước đây.",
+       "t": "Hội ý",
+       "e": "Vốn kết hợp 止 (bàn chân) và 舟 (con thuyền, nay thành 月) biểu thị tiến tới trước; thêm 刂 khi phân hóa với 剪."
+      }
+     }
+    }
    },
    {
     "word": "区别",
@@ -105,7 +319,48 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Zhè liǎng ge cí de yì si yǒu shén me qū bié?",
     "exampleVi2": "Nghĩa của hai từ này có gì khác nhau?",
     "photo": "https://lh3.googleusercontent.com/d/1x_2-__iMVeGEgm_j7QzXauuEdQ_-d0Wm=w640",
-    "memo": {"hv": "KHU BIỆT", "s": "Khoanh từng khu 区 riêng rồi dùng dao 刂 tách biệt 别 ra → phân biệt, khác nhau.", "chars": {"区": {"hv": "KHU", "p": [["匸", "Hệ · khung ranh giới"], ["乂", "Nghệ · dấu chéo chia vùng"]], "s": "Khoanh vùng khung đất 匸 rồi đánh dấu chéo 乂 chia ranh giới → khu vực.", "t": "Hội ý", "e": "Dạng giản thể của 區, kết hợp khung bao 匸 và nét 乂 (giản hóa từ 品) biểu thị khu vực được phân chia."}, "别": {"hv": "BIỆT", "p": [["口", "Khẩu · cái miệng"], ["力", "Lực · sức mạnh"], ["刂", "Đao · con dao đứng"]], "s": "Miệng 口 ra sức 力 nói lời chia cắt như dao 刂 để rẽ lối riêng → tách biệt, khác.", "t": "Hội ý", "e": "Kết hợp 另 (biến thể từ 冎 · xương khớp) và 刂 (con dao) biểu thị việc róc tách xương, nghĩa là phân biệt, chia lìa."}}}
+    "memo": {
+     "hv": "KHU BIỆT",
+     "s": "Khoanh từng khu 区 riêng rồi dùng dao 刂 tách biệt 别 ra → phân biệt, khác nhau.",
+     "chars": {
+      "区": {
+       "hv": "KHU",
+       "p": [
+        [
+         "匸",
+         "Hệ · khung ranh giới"
+        ],
+        [
+         "乂",
+         "Nghệ · dấu chéo chia vùng"
+        ]
+       ],
+       "s": "Khoanh vùng khung đất 匸 rồi đánh dấu chéo 乂 chia ranh giới → khu vực.",
+       "t": "Hội ý",
+       "e": "Dạng giản thể của 區, kết hợp khung bao 匸 và nét 乂 (giản hóa từ 品) biểu thị khu vực được phân chia."
+      },
+      "别": {
+       "hv": "BIỆT",
+       "p": [
+        [
+         "口",
+         "Khẩu · cái miệng"
+        ],
+        [
+         "力",
+         "Lực · sức mạnh"
+        ],
+        [
+         "刂",
+         "Đao · con dao đứng"
+        ]
+       ],
+       "s": "Miệng 口 ra sức 力 nói lời chia cắt như dao 刂 để rẽ lối riêng → tách biệt, khác.",
+       "t": "Hội ý",
+       "e": "Kết hợp 另 (biến thể từ 冎 · xương khớp) và 刂 (con dao) biểu thị việc róc tách xương, nghĩa là phân biệt, chia lìa."
+      }
+     }
+    }
    },
    {
     "word": "成人",
@@ -119,7 +374,40 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Chéng rén yǐ hòu, tā kāi shǐ zì jǐ zhèng qián le.",
     "exampleVi2": "Sau khi trưởng thành, anh ấy bắt đầu tự kiếm tiền.",
     "photo": "https://lh3.googleusercontent.com/d/1PPf8OZAyj5gJ5lCRHrppWKXSQYaCeczA=w640",
-    "memo": {"hv": "THÀNH NHÂN", "s": "Người 人 cầm giáo 戈 lập công thành 成 danh, đủ trưởng thành → người lớn, thành nhân.", "chars": {"成": {"hv": "THÀNH", "p": [["丁", "Đinh · người lính"], ["戈", "Qua · cây giáo"]], "s": "Người lính 丁 cầm chắc cây giáo 戈 lập chiến công vang dội → thành công, hoàn thành.", "t": "Hình thanh", "e": "Hình phù 戈 (binh khí, vốn là 戊) biểu nghĩa bình định, hoàn thành; thanh phù 丁 (dīng) gợi âm đọc."}, "人": {"hv": "NHÂN", "p": [["人", "Nhân · dáng người bước hai chân"]], "s": "Hai nét chụm đầu xòe xuống như hai bước chân chữ 人 đang đi đứng → người, con người.", "t": "Tượng hình", "e": "Mô phỏng dáng người đứng nghiêng với thân và đôi chân bước đi."}}}
+    "memo": {
+     "hv": "THÀNH NHÂN",
+     "s": "Người 人 cầm giáo 戈 lập công thành 成 danh, đủ trưởng thành → người lớn, thành nhân.",
+     "chars": {
+      "成": {
+       "hv": "THÀNH",
+       "p": [
+        [
+         "丁",
+         "Đinh · người lính"
+        ],
+        [
+         "戈",
+         "Qua · cây giáo"
+        ]
+       ],
+       "s": "Người lính 丁 cầm chắc cây giáo 戈 lập chiến công vang dội → thành công, hoàn thành.",
+       "t": "Hình thanh",
+       "e": "Hình phù 戈 (binh khí, vốn là 戊) biểu nghĩa bình định, hoàn thành; thanh phù 丁 (dīng) gợi âm đọc."
+      },
+      "人": {
+       "hv": "NHÂN",
+       "p": [
+        [
+         "人",
+         "Nhân · dáng người bước hai chân"
+        ]
+       ],
+       "s": "Hai nét chụm đầu xòe xuống như hai bước chân chữ 人 đang đi đứng → người, con người.",
+       "t": "Tượng hình",
+       "e": "Mô phỏng dáng người đứng nghiêng với thân và đôi chân bước đi."
+      }
+     }
+    }
    },
    {
     "word": "之后",
@@ -133,7 +421,44 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Chī wán fàn zhī hòu, wǒ men yì qǐ qù sàn bù.",
     "exampleVi2": "Sau khi ăn cơm xong, chúng ta cùng đi dạo nhé.",
     "photo": "https://lh3.googleusercontent.com/d/1MLaK1oS_Tmk8E54oGVYMiS3tzQHgwlud=w640",
-    "memo": {"hv": "CHI HẬU", "s": "Theo dấu bước chân 之 đi qua rồi mới mở miệng 口 nói một 一 lời dưới mái che 丿 → sau, sau khi.", "chars": {"之": {"hv": "CHI", "p": [["之", "Chi · dấu bước đi uốn lượn"]], "s": "Dấu chấm đầu dẫn bước chân uốn lượn thành chữ 之 nối liền trước sau → của, ở giữa, sau khi.", "t": "Chỉ sự", "e": "Mô phỏng bàn chân bước ra khỏi vạch đất 一, gốc nghĩa là “đi tới”, sau giả tá làm trợ từ."}, "后": {"hv": "HẬU", "p": [["丿", "Phiệt · hai nét phẩy che"], ["一", "Nhất · một"], ["口", "Khẩu · cái miệng"]], "s": "Núp sau hai nét phẩy che 丿 và một 一 nét ngang, thò miệng 口 ra gọi phía sau → sau, sau này.", "t": "Hội ý", "e": "Vốn vẽ hình người kèm 口 (miệng ra lệnh) biểu thị vua chúa, hoàng hậu; nay cũng là dạng giản thể của 後 (phía sau)."}}}
+    "memo": {
+     "hv": "CHI HẬU",
+     "s": "Theo dấu bước chân 之 đi qua rồi mới mở miệng 口 nói một 一 lời dưới mái che 丿 → sau, sau khi.",
+     "chars": {
+      "之": {
+       "hv": "CHI",
+       "p": [
+        [
+         "之",
+         "Chi · dấu bước đi uốn lượn"
+        ]
+       ],
+       "s": "Dấu chấm đầu dẫn bước chân uốn lượn thành chữ 之 nối liền trước sau → của, ở giữa, sau khi.",
+       "t": "Chỉ sự",
+       "e": "Mô phỏng bàn chân bước ra khỏi vạch đất 一, gốc nghĩa là “đi tới”, sau giả tá làm trợ từ."
+      },
+      "后": {
+       "hv": "HẬU",
+       "p": [
+        [
+         "丿",
+         "Phiệt · hai nét phẩy che"
+        ],
+        [
+         "一",
+         "Nhất · một"
+        ],
+        [
+         "口",
+         "Khẩu · cái miệng"
+        ]
+       ],
+       "s": "Núp sau hai nét phẩy che 丿 và một 一 nét ngang, thò miệng 口 ra gọi phía sau → sau, sau này.",
+       "t": "Hội ý",
+       "e": "Vốn vẽ hình người kèm 口 (miệng ra lệnh) biểu thị vua chúa, hoàng hậu; nay cũng là dạng giản thể của 後 (phía sau)."
+      }
+     }
+    }
    },
    {
     "word": "几乎",
@@ -147,7 +472,36 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Tā jī hū měi tiān dōu qù pǎo bù.",
     "exampleVi2": "Anh ấy hầu như ngày nào cũng đi chạy bộ.",
     "photo": "https://lh3.googleusercontent.com/d/1KuXfB6QoONRIKVP1Uqu1JDq0YuWAgJ6c=w640",
-    "memo": {"hv":"CƠ HỒ","s":"Ngồi bên chiếc bàn nhỏ 几 thổi luồng hơi tỏa ra trên nét móc 乎 chạm sát mức tối đa rồi → hầu như.","chars":{"几":{"hv":"CƠ","p":[["几","Cơ · chiếc bàn nhỏ không tựa"]],"s":"Chiếc bàn nhỏ 几 bé xíu gần như chẳng chứa nổi mấy món đồ → hầu như, mấy.","t":"Tượng hình","e":"Mô phỏng hình chiếc bàn nhỏ thấp thời cổ; nay cũng dùng giả tá làm chữ giản thể của 幾 (mấy)."},"乎":{"hv":"HỒ","p":[["乎","Hô · luồng hơi tỏa ra trên nét móc"]],"s":"Từ nét phẩy và hai chấm tỏa hơi trên thân móc chữ 乎 thốt ra lời cảm thán → hầu như, nhỉ.","t":"Chỉ sự","e":"Mô phỏng luồng hơi tiếng nói tỏa dài ra trên nét móc, biểu thị âm thanh ngân vang, dùng làm trợ từ ngữ khí."}}}
+    "memo": {
+     "hv": "CƠ HỒ",
+     "s": "Ngồi bên chiếc bàn nhỏ 几 thổi luồng hơi tỏa ra trên nét móc 乎 chạm sát mức tối đa rồi → hầu như.",
+     "chars": {
+      "几": {
+       "hv": "CƠ",
+       "p": [
+        [
+         "几",
+         "Cơ · chiếc bàn nhỏ không tựa"
+        ]
+       ],
+       "s": "Chiếc bàn nhỏ 几 bé xíu gần như chẳng chứa nổi mấy món đồ → hầu như, mấy.",
+       "t": "Tượng hình",
+       "e": "Mô phỏng hình chiếc bàn nhỏ thấp thời cổ; nay cũng dùng giả tá làm chữ giản thể của 幾 (mấy)."
+      },
+      "乎": {
+       "hv": "HỒ",
+       "p": [
+        [
+         "乎",
+         "Hô · luồng hơi tỏa ra trên nét móc"
+        ]
+       ],
+       "s": "Từ nét phẩy và hai chấm tỏa hơi trên thân móc chữ 乎 thốt ra lời cảm thán → hầu như, nhỉ.",
+       "t": "Chỉ sự",
+       "e": "Mô phỏng luồng hơi tiếng nói tỏa dài ra trên nét móc, biểu thị âm thanh ngân vang, dùng làm trợ từ ngữ khí."
+      }
+     }
+    }
    },
    {
     "word": "做梦",
@@ -161,7 +515,44 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Zuó wǎn wǒ zuò mèng mèng jiàn zì jǐ huì fēi.",
     "exampleVi2": "Tối qua tôi nằm mơ thấy mình biết bay.",
     "photo": "https://lh3.googleusercontent.com/d/1XSWVHdzyCa7glj8wFBZiAiJL-CL8PocE=w640",
-    "memo": {"hv":"TỐ MỘNG","s":"Người 亻 dựa kinh nghiệm cũ 故 mà làm 做 việc ngay trong giấc mộng 梦 giữa rừng 林 đêm 夕 → nằm mơ, mơ ước.","chars":{"做":{"hv":"TỐ","p":[["亻","Nhân · người"],["故","Cố · chuyện cũ, nguyên do"]],"s":"Người 亻 dựa theo kinh nghiệm cũ 故 để bắt tay thực hiện mọi việc → làm, thực hiện.","t":"Hình thanh","e":"Hình phù 亻 (Nhân · người) biểu nghĩa hành động làm việc; thanh phù 故 (gù) gợi âm đọc."},"梦":{"hv":"MỘNG","p":[["林","Lâm · rừng cây"],["夕","Tịch · ban đêm, chiều tối"]],"s":"Trong khu rừng 林 tĩnh lặng vào ban đêm 夕, ta chìm vào giấc ngủ sâu → giấc mơ, ước mơ.","t":"Hình thanh","e":"Hình phù 夕 (đêm tối) biểu nghĩa giấc mơ; phần trên 林 giản lược từ thanh phù 瞢 (méng) gợi âm đọc."}}}
+    "memo": {
+     "hv": "TỐ MỘNG",
+     "s": "Người 亻 dựa kinh nghiệm cũ 故 mà làm 做 việc ngay trong giấc mộng 梦 giữa rừng 林 đêm 夕 → nằm mơ, mơ ước.",
+     "chars": {
+      "做": {
+       "hv": "TỐ",
+       "p": [
+        [
+         "亻",
+         "Nhân · người"
+        ],
+        [
+         "故",
+         "Cố · chuyện cũ, nguyên do"
+        ]
+       ],
+       "s": "Người 亻 dựa theo kinh nghiệm cũ 故 để bắt tay thực hiện mọi việc → làm, thực hiện.",
+       "t": "Hình thanh",
+       "e": "Hình phù 亻 (Nhân · người) biểu nghĩa hành động làm việc; thanh phù 故 (gù) gợi âm đọc."
+      },
+      "梦": {
+       "hv": "MỘNG",
+       "p": [
+        [
+         "林",
+         "Lâm · rừng cây"
+        ],
+        [
+         "夕",
+         "Tịch · ban đêm, chiều tối"
+        ]
+       ],
+       "s": "Trong khu rừng 林 tĩnh lặng vào ban đêm 夕, ta chìm vào giấc ngủ sâu → giấc mơ, ước mơ.",
+       "t": "Hình thanh",
+       "e": "Hình phù 夕 (đêm tối) biểu nghĩa giấc mơ; phần trên 林 giản lược từ thanh phù 瞢 (méng) gợi âm đọc."
+      }
+     }
+    }
    },
    {
     "word": "醒",
@@ -175,7 +566,28 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Wǒ zǎo shang liù diǎn jiù xǐng le.",
     "exampleVi2": "Buổi sáng sáu giờ tôi đã tỉnh dậy rồi.",
     "photo": "https://lh3.googleusercontent.com/d/1C5AbQvHMx9aqgoBCLcNz6L_lTPP5jrkb=w640",
-    "memo": {"hv":"TỈNH","s":"Uống rượu 酉 say tới lúc sao 星 sáng trên đầu thì giật mình → tỉnh dậy, tỉnh táo.","chars":{"醒":{"hv":"TỈNH","p":[["酉","Dậu · bình rượu"],["星","Tinh · ngôi sao sáng"]],"s":"Uống rượu 酉 say mèm tới lúc thấy ánh sao sáng 星 lấp lánh trên đầu liền giật mình → tỉnh giấc, nhắc nhở.","t":"Hình thanh","e":"Hình phù 酉 (Dậu · bình rượu) biểu nghĩa giã rượu, tỉnh táo; thanh phù 星 (xīng) gợi âm đọc."}}}
+    "memo": {
+     "hv": "TỈNH",
+     "s": "Uống rượu 酉 say tới lúc sao 星 sáng trên đầu thì giật mình → tỉnh dậy, tỉnh táo.",
+     "chars": {
+      "醒": {
+       "hv": "TỈNH",
+       "p": [
+        [
+         "酉",
+         "Dậu · bình rượu"
+        ],
+        [
+         "星",
+         "Tinh · ngôi sao sáng"
+        ]
+       ],
+       "s": "Uống rượu 酉 say mèm tới lúc thấy ánh sao sáng 星 lấp lánh trên đầu liền giật mình → tỉnh giấc, nhắc nhở.",
+       "t": "Hình thanh",
+       "e": "Hình phù 酉 (Dậu · bình rượu) biểu nghĩa giã rượu, tỉnh táo; thanh phù 星 (xīng) gợi âm đọc."
+      }
+     }
+    }
    },
    {
     "word": "心理",
@@ -189,7 +601,40 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Kǎo shì qián bǎo chí hǎo de xīn lǐ zhuàng tài hěn zhòng yào.",
     "exampleVi2": "Trước kỳ thi, giữ trạng thái tâm lý tốt là rất quan trọng.",
     "photo": "https://lh3.googleusercontent.com/d/1rxDMIsTdbMMWAJZ_4UPLF3W05ZZbbd4h=w640",
-    "memo": {"hv":"TÂM LÝ","s":"Trái tim 心 vận hành theo quy luật 理 như mài thớ ngọc 王 bên trong 里 → tâm lý, trạng thái trong lòng.","chars":{"心":{"hv":"TÂM","p":[["心","Tâm · trái tim"]],"s":"Hình dáng trái tim 心 với ba giọt máu đập nhịp nhàng trong lồng ngực → trái tim, tâm trí.","t":"Tượng hình","e":"Mô phỏng hình dáng quả tim của con người với các ngăn và mạch máu."},"理":{"hv":"LÝ","p":[["王","Ngọc · viên ngọc quý"],["里","Lý · bên trong, làng xóm"]],"s":"Người thợ tỉ mỉ gọt giũa vân bên trong 里 viên ngọc 王 theo quy tắc → lý lẽ, quản lý.","t":"Hình thanh","e":"Hình phù 王 (Ngọc · ngọc) biểu nghĩa mài giũa theo thớ ngọc; thanh phù 里 (lǐ) gợi âm đọc."}}}
+    "memo": {
+     "hv": "TÂM LÝ",
+     "s": "Trái tim 心 vận hành theo quy luật 理 như mài thớ ngọc 王 bên trong 里 → tâm lý, trạng thái trong lòng.",
+     "chars": {
+      "心": {
+       "hv": "TÂM",
+       "p": [
+        [
+         "心",
+         "Tâm · trái tim"
+        ]
+       ],
+       "s": "Hình dáng trái tim 心 với ba giọt máu đập nhịp nhàng trong lồng ngực → trái tim, tâm trí.",
+       "t": "Tượng hình",
+       "e": "Mô phỏng hình dáng quả tim của con người với các ngăn và mạch máu."
+      },
+      "理": {
+       "hv": "LÝ",
+       "p": [
+        [
+         "王",
+         "Ngọc · viên ngọc quý"
+        ],
+        [
+         "里",
+         "Lý · bên trong, làng xóm"
+        ]
+       ],
+       "s": "Người thợ tỉ mỉ gọt giũa vân bên trong 里 viên ngọc 王 theo quy tắc → lý lẽ, quản lý.",
+       "t": "Hình thanh",
+       "e": "Hình phù 王 (Ngọc · ngọc) biểu nghĩa mài giũa theo thớ ngọc; thanh phù 里 (lǐ) gợi âm đọc."
+      }
+     }
+    }
    },
    {
     "word": "超人",
@@ -203,7 +648,40 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Hái zi men dōu xǐ huan kàn chāo rén de gù shi.",
     "exampleVi2": "Bọn trẻ đều thích xem truyện siêu nhân.",
     "photo": "https://lh3.googleusercontent.com/d/1uMLXwkERJN5cxw46v1UGEMHNUMkm5CXr=w640",
-    "memo": {"hv":"SIÊU NHÂN","s":"Người 人 chạy 走 bứt phá vượt lên trước theo tiếng gọi 召, hơn hẳn người thường → siêu nhân.","chars":{"超":{"hv":"SIÊU","p":[["走","Tẩu · chạy nhanh"],["召","Triệu · vẫy gọi phía trước"]],"s":"Chạy 走 bứt phá thật nhanh theo tiếng vẫy gọi 召 ở phía trước → vượt qua, siêu việt.","t":"Hình thanh","e":"Hình phù 走 (Tẩu · chạy) biểu nghĩa nhảy vượt lên trước; thanh phù 召 (zhào) gợi âm đọc."},"人":{"hv":"NHÂN","p":[["人","Nhân · dáng người bước hai chân"]],"s":"Hai nét chụm đầu xòe xuống như hai bước chân chữ 人 đang đi đứng → người, con người.","t":"Tượng hình","e":"Mô phỏng dáng người đứng nghiêng với thân và đôi chân bước đi."}}}
+    "memo": {
+     "hv": "SIÊU NHÂN",
+     "s": "Người 人 chạy 走 bứt phá vượt lên trước theo tiếng gọi 召, hơn hẳn người thường → siêu nhân.",
+     "chars": {
+      "超": {
+       "hv": "SIÊU",
+       "p": [
+        [
+         "走",
+         "Tẩu · chạy nhanh"
+        ],
+        [
+         "召",
+         "Triệu · vẫy gọi phía trước"
+        ]
+       ],
+       "s": "Chạy 走 bứt phá thật nhanh theo tiếng vẫy gọi 召 ở phía trước → vượt qua, siêu việt.",
+       "t": "Hình thanh",
+       "e": "Hình phù 走 (Tẩu · chạy) biểu nghĩa nhảy vượt lên trước; thanh phù 召 (zhào) gợi âm đọc."
+      },
+      "人": {
+       "hv": "NHÂN",
+       "p": [
+        [
+         "人",
+         "Nhân · dáng người bước hai chân"
+        ]
+       ],
+       "s": "Hai nét chụm đầu xòe xuống như hai bước chân chữ 人 đang đi đứng → người, con người.",
+       "t": "Tượng hình",
+       "e": "Mô phỏng dáng người đứng nghiêng với thân và đôi chân bước đi."
+      }
+     }
+    }
    },
    {
     "word": "弱",
@@ -217,7 +695,28 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Zhè kē xiǎo shù hěn ruò, fēng yì chuī jiù dǎo.",
     "exampleVi2": "Cây nhỏ này rất yếu, gió thổi một cái là đổ.",
     "photo": "https://lh3.googleusercontent.com/d/1PHCg285HssivP-yJpPXVkAzJHE-v4k4I=w640",
-    "memo": {"hv":"NHƯỢC","s":"Hai cây cung 弓 cong mềm kèm nét lông tơ 彡 mảnh mai, chẳng còn sức căng → yếu, nhược.","chars":{"弱":{"e":"Kết hợp hai chữ 弓 (cung) cong mềm và nét 彡 mảnh, biểu thị sự mềm yếu, thiếu sức mạnh.","hv":"NHƯỢC","p":[["弓","Cung · cây cung"],["彡","Sam · nét lông tơ mảnh"]],"s":"Hai cây cung 弓 cong mềm thêm nét lông tơ 彡 mảnh mai, không còn lực căng dây → yếu, nhược.","t":"Hội ý"}}}
+    "memo": {
+     "hv": "NHƯỢC",
+     "s": "Hai cây cung 弓 cong mềm kèm nét lông tơ 彡 mảnh mai, chẳng còn sức căng → yếu, nhược.",
+     "chars": {
+      "弱": {
+       "e": "Kết hợp hai chữ 弓 (cung) cong mềm và nét 彡 mảnh, biểu thị sự mềm yếu, thiếu sức mạnh.",
+       "hv": "NHƯỢC",
+       "p": [
+        [
+         "弓",
+         "Cung · cây cung"
+        ],
+        [
+         "彡",
+         "Sam · nét lông tơ mảnh"
+        ]
+       ],
+       "s": "Hai cây cung 弓 cong mềm thêm nét lông tơ 彡 mảnh mai, không còn lực căng dây → yếu, nhược.",
+       "t": "Hội ý"
+      }
+     }
+    }
    },
    {
     "word": "外面",
@@ -231,7 +730,40 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Wài miàn xià yǔ le, jì de dài sǎn.",
     "exampleVi2": "Bên ngoài mưa rồi, nhớ mang theo ô.",
     "photo": "https://lh3.googleusercontent.com/d/1DQOb7HuHBRO-6I-gymiquhUqeMi_d3MK=w640",
-    "memo": {"hv":"NGOẠI DIỆN","s":"Khuôn mặt 面 hướng ra phía ngoài 外, rời khỏi nhà lúc tối 夕 → bên ngoài.","chars":{"外":{"hv":"NGOẠI","p":[["夕","Tịch · buổi tối, trăng khuyết"],["卜","Bốc · que bói"]],"s":"Buổi tối 夕 mang que bói 卜 ra khỏi nhà xem sao trời → bên ngoài, ngoại ngữ.","t":"Hội ý","e":"Kết hợp 夕 (buổi tối) và 卜 (bói toán) biểu thị việc bói vào ban đêm là khác lệ thường, từ đó sinh nghĩa bên ngoài."},"面":{"hv":"DIỆN","p":[["面","Diện · khuôn mặt trong khung vuông"]],"s":"Đường nét viền vuông vức bao quanh sống mũi và đôi mắt trên khuôn mặt 面 → mặt, bề mặt.","t":"Tượng hình","e":"Mô phỏng hình khuôn mặt người với đôi mắt (目) ở giữa và đường viền bao quanh."}}}
+    "memo": {
+     "hv": "NGOẠI DIỆN",
+     "s": "Khuôn mặt 面 hướng ra phía ngoài 外, rời khỏi nhà lúc tối 夕 → bên ngoài.",
+     "chars": {
+      "外": {
+       "hv": "NGOẠI",
+       "p": [
+        [
+         "夕",
+         "Tịch · buổi tối, trăng khuyết"
+        ],
+        [
+         "卜",
+         "Bốc · que bói"
+        ]
+       ],
+       "s": "Buổi tối 夕 mang que bói 卜 ra khỏi nhà xem sao trời → bên ngoài, ngoại ngữ.",
+       "t": "Hội ý",
+       "e": "Kết hợp 夕 (buổi tối) và 卜 (bói toán) biểu thị việc bói vào ban đêm là khác lệ thường, từ đó sinh nghĩa bên ngoài."
+      },
+      "面": {
+       "hv": "DIỆN",
+       "p": [
+        [
+         "面",
+         "Diện · khuôn mặt trong khung vuông"
+        ]
+       ],
+       "s": "Đường nét viền vuông vức bao quanh sống mũi và đôi mắt trên khuôn mặt 面 → mặt, bề mặt.",
+       "t": "Tượng hình",
+       "e": "Mô phỏng hình khuôn mặt người với đôi mắt (目) ở giữa và đường viền bao quanh."
+      }
+     }
+    }
    },
    {
     "word": "摸",
@@ -245,7 +777,28 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Tā mō le mō hái zi de tóu.",
     "exampleVi2": "Anh ấy xoa xoa đầu đứa trẻ.",
     "photo": "https://lh3.googleusercontent.com/d/1TlPzRehQQYEHxIJDaFu00o9MapnGPw1K=w640",
-    "memo": {"hv":"MÔ","s":"Bàn tay 扌 lần theo chữ 莫 mà sờ soạng, lục tìm → sờ, mó, lục túi.","chars":{"摸":{"e":"Hình phù 扌 (Thủ · tay) biểu nghĩa dùng tay sờ mó; thanh phù 莫 (mò) gợi âm đọc.","hv":"MÔ","p":[["扌","Thủ · bàn tay"],["莫","Mạc · chớ, không"]],"s":"Bàn tay 扌 đưa ra lần mò theo chữ 莫, sờ soạng tìm kiếm → sờ, mó.","t":"Hình thanh"}}}
+    "memo": {
+     "hv": "MÔ",
+     "s": "Bàn tay 扌 lần theo chữ 莫 mà sờ soạng, lục tìm → sờ, mó, lục túi.",
+     "chars": {
+      "摸": {
+       "e": "Hình phù 扌 (Thủ · tay) biểu nghĩa dùng tay sờ mó; thanh phù 莫 (mò) gợi âm đọc.",
+       "hv": "MÔ",
+       "p": [
+        [
+         "扌",
+         "Thủ · bàn tay"
+        ],
+        [
+         "莫",
+         "Mạc · chớ, không"
+        ]
+       ],
+       "s": "Bàn tay 扌 đưa ra lần mò theo chữ 莫, sờ soạng tìm kiếm → sờ, mó.",
+       "t": "Hình thanh"
+      }
+     }
+    }
    },
    {
     "word": "抓",
@@ -259,7 +812,28 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Jǐng chá zhuā zhù le nà ge xiǎo tōu.",
     "exampleVi2": "Cảnh sát đã bắt được tên trộm đó.",
     "photo": "https://lh3.googleusercontent.com/d/1l_hzGs2AbXQ8oiedlDu9a1YIk4iv9tCH=w640",
-    "memo": {"hv":"TRẢO","s":"Bàn tay 扌 quặp lại như móng vuốt 爪 chộp lấy đồ vật → nắm, bắt, chộp lấy.","chars":{"抓":{"e":"Hình phù 扌 (Thủ · tay) biểu nghĩa nắm bắt bằng tay; thanh phù 爪 (zhuǎ · móng vuốt) vừa gợi âm vừa gợi hình bàn tay quặp lại.","hv":"TRẢO","p":[["扌","Thủ · bàn tay"],["爪","Trảo · móng vuốt"]],"s":"Bàn tay 扌 quặp lại như móng vuốt 爪 để chộp giữ đồ vật → nắm bắt, chộp lấy.","t":"Hình thanh"}}}
+    "memo": {
+     "hv": "TRẢO",
+     "s": "Bàn tay 扌 quặp lại như móng vuốt 爪 chộp lấy đồ vật → nắm, bắt, chộp lấy.",
+     "chars": {
+      "抓": {
+       "e": "Hình phù 扌 (Thủ · tay) biểu nghĩa nắm bắt bằng tay; thanh phù 爪 (zhuǎ · móng vuốt) vừa gợi âm vừa gợi hình bàn tay quặp lại.",
+       "hv": "TRẢO",
+       "p": [
+        [
+         "扌",
+         "Thủ · bàn tay"
+        ],
+        [
+         "爪",
+         "Trảo · móng vuốt"
+        ]
+       ],
+       "s": "Bàn tay 扌 quặp lại như móng vuốt 爪 để chộp giữ đồ vật → nắm bắt, chộp lấy.",
+       "t": "Hình thanh"
+      }
+     }
+    }
    },
    {
     "word": "事物",
@@ -273,7 +847,52 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Wǒ men yào yòng xīn de yǎn guāng kàn shì wù.",
     "exampleVi2": "Chúng ta cần nhìn sự vật bằng con mắt mới.",
     "photo": "https://lh3.googleusercontent.com/d/18P8wz2B4A3QlW0kKH7QYHxYwKyfBVLdT=w640",
-    "memo": {"hv":"SỰ VẬT","s":"Bàn tay 彐 ghi chép mọi việc 事, con bò 牛 là của cải vật 物 quý chớ 勿 phí → sự vật, mọi thứ.","chars":{"事":{"hv":"SỰ","p":[["一","Nhất · một việc"],["口","Khẩu · lời nói"],["彐","Kệ · bàn tay cầm"],["亅","Quyết · cán bút thẳng"]],"s":"Một 一 miệng 口 bàn bạc rồi tay 彐 cầm cán bút 亅 ghi chép giải quyết → sự việc, công việc.","t":"Hội ý","e":"Gốc mô phỏng bàn tay cầm cán bút hoặc thẻ ghi chép công vụ, biểu thị công việc và sự việc."},"物":{"hv":"VẬT","p":[["牛","Ngưu · con bò"],["勿","Vật · đừng, chớ"]],"s":"Con bò 牛 là tài sản quý giá, đừng 勿 tùy tiện đem mọi thứ ra trao đổi → sự vật, đồ vật.","t":"Hình thanh","e":"Hình phù 牛 (bò · loài vật) biểu nghĩa sự vật; thanh phù 勿 (wù) gợi âm đọc."}}}
+    "memo": {
+     "hv": "SỰ VẬT",
+     "s": "Bàn tay 彐 ghi chép mọi việc 事, con bò 牛 là của cải vật 物 quý chớ 勿 phí → sự vật, mọi thứ.",
+     "chars": {
+      "事": {
+       "hv": "SỰ",
+       "p": [
+        [
+         "一",
+         "Nhất · một việc"
+        ],
+        [
+         "口",
+         "Khẩu · lời nói"
+        ],
+        [
+         "彐",
+         "Kệ · bàn tay cầm"
+        ],
+        [
+         "亅",
+         "Quyết · cán bút thẳng"
+        ]
+       ],
+       "s": "Một 一 miệng 口 bàn bạc rồi tay 彐 cầm cán bút 亅 ghi chép giải quyết → sự việc, công việc.",
+       "t": "Hội ý",
+       "e": "Gốc mô phỏng bàn tay cầm cán bút hoặc thẻ ghi chép công vụ, biểu thị công việc và sự việc."
+      },
+      "物": {
+       "hv": "VẬT",
+       "p": [
+        [
+         "牛",
+         "Ngưu · con bò"
+        ],
+        [
+         "勿",
+         "Vật · đừng, chớ"
+        ]
+       ],
+       "s": "Con bò 牛 là tài sản quý giá, đừng 勿 tùy tiện đem mọi thứ ra trao đổi → sự vật, đồ vật.",
+       "t": "Hình thanh",
+       "e": "Hình phù 牛 (bò · loài vật) biểu nghĩa sự vật; thanh phù 勿 (wù) gợi âm đọc."
+      }
+     }
+    }
    },
    {
     "word": "满",
@@ -287,7 +906,32 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Bēi zi lǐ de shuǐ mǎn le.",
     "exampleVi2": "Nước trong cốc đầy rồi.",
     "photo": "https://lh3.googleusercontent.com/d/1agsF9rloVyu1TNmUPQkJ4Djn6TSbnlFK=w640",
-    "memo": {"hv":"MÃN","s":"Nước 氵 tưới tràn hai 两 bờ cỏ 艹 chẳng thiếu giọt nào → đầy, chứa đầy.","chars":{"满":{"hv":"MÃN","p":[["氵","Thủy · nước"],["艹","Thảo · cỏ cây"],["两","Lưỡng · hai, đôi"]],"s":"Nước 氵 tưới tràn hai 两 bên bờ cỏ 艹 xanh tốt chẳng thiếu giọt nào → đầy đủ, mãn nguyện.","t":"Hình thanh","e":"Hình phù 氵 (nước) biểu nghĩa đầy tràn; thanh phù 㒼 (mán, giản thể hóa thành 艹 và 两) gợi âm đọc."}}}
+    "memo": {
+     "hv": "MÃN",
+     "s": "Nước 氵 tưới tràn hai 两 bờ cỏ 艹 chẳng thiếu giọt nào → đầy, chứa đầy.",
+     "chars": {
+      "满": {
+       "hv": "MÃN",
+       "p": [
+        [
+         "氵",
+         "Thủy · nước"
+        ],
+        [
+         "艹",
+         "Thảo · cỏ cây"
+        ],
+        [
+         "两",
+         "Lưỡng · hai, đôi"
+        ]
+       ],
+       "s": "Nước 氵 tưới tràn hai 两 bên bờ cỏ 艹 xanh tốt chẳng thiếu giọt nào → đầy đủ, mãn nguyện.",
+       "t": "Hình thanh",
+       "e": "Hình phù 氵 (nước) biểu nghĩa đầy tràn; thanh phù 㒼 (mán, giản thể hóa thành 艹 và 两) gợi âm đọc."
+      }
+     }
+    }
    },
    {
     "word": "乱",
@@ -301,7 +945,28 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Tā de zhuō zi hěn luàn.",
     "exampleVi2": "Bàn của anh ấy rất bừa bộn.",
     "photo": "https://lh3.googleusercontent.com/d/1j3uDUyh1h3-JF_cuQlceUDrrRO_8jndR=w640",
-    "memo": {"hv":"LOẠN","s":"Cái lưỡi 舌 quấn vào móc cong 乚 như cuộn tơ rối → lộn xộn, bừa bộn.","chars":{"乱":{"hv":"LOẠN","p":[["舌","Thiệt · cái lưỡi"],["乚","Ẩn · móc câu rối"]],"s":"Cái lưỡi 舌 uốn éo quấn vào chiếc móc cong 乚 nói năng lung tung → bừa bãi, hỗn loạn.","t":"Hội ý","e":"Dạng giản thể của 亂; gốc mô phỏng hai tay gỡ rối cuộn tơ trên khung, biểu thị sự hỗn loạn hoặc sửa trị."}}}
+    "memo": {
+     "hv": "LOẠN",
+     "s": "Cái lưỡi 舌 quấn vào móc cong 乚 như cuộn tơ rối → lộn xộn, bừa bộn.",
+     "chars": {
+      "乱": {
+       "hv": "LOẠN",
+       "p": [
+        [
+         "舌",
+         "Thiệt · cái lưỡi"
+        ],
+        [
+         "乚",
+         "Ẩn · móc câu rối"
+        ]
+       ],
+       "s": "Cái lưỡi 舌 uốn éo quấn vào chiếc móc cong 乚 nói năng lung tung → bừa bãi, hỗn loạn.",
+       "t": "Hội ý",
+       "e": "Dạng giản thể của 亂; gốc mô phỏng hai tay gỡ rối cuộn tơ trên khung, biểu thị sự hỗn loạn hoặc sửa trị."
+      }
+     }
+    }
    },
    {
     "word": "邻居",
@@ -315,7 +980,44 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Wǒ de lín jū shì yí wèi lǎo nǎi nai.",
     "exampleVi2": "Hàng xóm của tôi là một bà cụ.",
     "photo": "https://lh3.googleusercontent.com/d/18hEeShFs1qYxtDO9IFO68VWqaAkviC9t=w640",
-    "memo": {"hv":"LÂN CƯ","s":"Trong xóm làng 阝 nghe lời truyền 令 sang thăm mái nhà 尸 xưa cũ 古 ngay sát vách → hàng xóm, láng giềng.","chars":{"邻":{"hv":"LÂN","p":[["令","Lệnh · lời truyền lệnh"],["阝","Ấp · vùng đất, xóm làng"]],"s":"Trong cùng xóm làng 阝 hễ có lệnh 令 gọi là mọi nhà sát vách liền sang giúp nhau → hàng xóm, láng giềng.","t":"Hình thanh","e":"Hình phù 阝 (Ấp · xóm làng) biểu nghĩa láng giềng gần bên; thanh phù 令 (lìng, giản thể từ 粦) gợi âm đọc."},"居":{"hv":"CƯ","p":[["尸","Thi · mái nhà"],["古","Cổ · xưa cũ"]],"s":"Dưới mái nhà 尸 có từ thời cổ xưa 古 là nơi con người sinh sống → ở, cư trú.","t":"Hình thanh","e":"Hình phù 尸 (Thi · dáng người ngồi, mái nhà) biểu nghĩa ở, cư trú; thanh phù 古 (gǔ) gợi âm đọc cổ."}}}
+    "memo": {
+     "hv": "LÂN CƯ",
+     "s": "Trong xóm làng 阝 nghe lời truyền 令 sang thăm mái nhà 尸 xưa cũ 古 ngay sát vách → hàng xóm, láng giềng.",
+     "chars": {
+      "邻": {
+       "hv": "LÂN",
+       "p": [
+        [
+         "令",
+         "Lệnh · lời truyền lệnh"
+        ],
+        [
+         "阝",
+         "Ấp · vùng đất, xóm làng"
+        ]
+       ],
+       "s": "Trong cùng xóm làng 阝 hễ có lệnh 令 gọi là mọi nhà sát vách liền sang giúp nhau → hàng xóm, láng giềng.",
+       "t": "Hình thanh",
+       "e": "Hình phù 阝 (Ấp · xóm làng) biểu nghĩa láng giềng gần bên; thanh phù 令 (lìng, giản thể từ 粦) gợi âm đọc."
+      },
+      "居": {
+       "hv": "CƯ",
+       "p": [
+        [
+         "尸",
+         "Thi · mái nhà"
+        ],
+        [
+         "古",
+         "Cổ · xưa cũ"
+        ]
+       ],
+       "s": "Dưới mái nhà 尸 có từ thời cổ xưa 古 là nơi con người sinh sống → ở, cư trú.",
+       "t": "Hình thanh",
+       "e": "Hình phù 尸 (Thi · dáng người ngồi, mái nhà) biểu nghĩa ở, cư trú; thanh phù 古 (gǔ) gợi âm đọc cổ."
+      }
+     }
+    }
    },
    {
     "word": "姐妹",
@@ -329,7 +1031,44 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Tā men shì jiě mèi, zhǎng de hěn xiàng.",
     "exampleVi2": "Họ là chị em gái, trông rất giống nhau.",
     "photo": "https://lh3.googleusercontent.com/d/1R7IDNPxEaU6YIsI5fGNkrF_Ax3ZpHmEf=w640",
-    "memo": {"hv":"TỶ MUỘI","s":"Hai cô gái 女, chị 且 lớn hơn đứng trước, em 未 nhỏ hơn theo sau → chị em gái.","chars":{"姐":{"e":"Hình phù 女 (Nữ · con gái) biểu nghĩa chị gái; thanh phù 且 (qiě) gợi âm đọc.","hv":"TỶ","p":[["女","Nữ · con gái"],["且","Thả · hơn nữa, lại"]],"s":"Cô gái 女 lớn hơn, lại 且 phải chăm lo cho các em → chị gái.","t":"Hình thanh"},"妹":{"e":"Hình phù 女 (Nữ · con gái) biểu nghĩa em gái; thanh phù 未 (wèi) gợi âm đọc.","hv":"MUỘI","p":[["女","Nữ · con gái"],["未","Vị · chưa"]],"s":"Cô gái 女 còn nhỏ, chưa 未 trưởng thành, theo sau chị → em gái.","t":"Hình thanh"}}}
+    "memo": {
+     "hv": "TỶ MUỘI",
+     "s": "Hai cô gái 女, chị 且 lớn hơn đứng trước, em 未 nhỏ hơn theo sau → chị em gái.",
+     "chars": {
+      "姐": {
+       "e": "Hình phù 女 (Nữ · con gái) biểu nghĩa chị gái; thanh phù 且 (qiě) gợi âm đọc.",
+       "hv": "TỶ",
+       "p": [
+        [
+         "女",
+         "Nữ · con gái"
+        ],
+        [
+         "且",
+         "Thả · hơn nữa, lại"
+        ]
+       ],
+       "s": "Cô gái 女 lớn hơn, lại 且 phải chăm lo cho các em → chị gái.",
+       "t": "Hình thanh"
+      },
+      "妹": {
+       "e": "Hình phù 女 (Nữ · con gái) biểu nghĩa em gái; thanh phù 未 (wèi) gợi âm đọc.",
+       "hv": "MUỘI",
+       "p": [
+        [
+         "女",
+         "Nữ · con gái"
+        ],
+        [
+         "未",
+         "Vị · chưa"
+        ]
+       ],
+       "s": "Cô gái 女 còn nhỏ, chưa 未 trưởng thành, theo sau chị → em gái.",
+       "t": "Hình thanh"
+      }
+     }
+    }
    },
    {
     "word": "层次",
@@ -343,7 +1082,44 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Tā de Hàn yǔ shuǐ píng yòu shàng le yí ge céng cì.",
     "exampleVi2": "Trình độ tiếng Trung của anh ấy lại lên một cấp độ nữa.",
     "photo": "https://lh3.googleusercontent.com/d/1fMKOGKP0hdFaU-c4VTEctbggEIA_quAr=w640",
-    "memo": {"hv":"TẦNG THỨ","s":"Tòa nhà 尸 xếp tầng chạm mây 云, chia thứ tự 冫 lần lượt 欠 rõ ràng → tầng lớp, cấp độ.","chars":{"层":{"hv":"TẦNG","p":[["尸","Thi · mái hiên, tòa nhà"],["云","Vân · đám mây"]],"s":"Tòa nhà 尸 cao vút chạm tới từng đám mây 云 trên trời → tầng, lớp.","t":"Hình thanh","e":"Hình phù 尸 (Thi · tòa nhà) biểu nghĩa tầng lầu; phần trong 云 giản thể hóa từ thanh phù 曾 (céng) trong chữ phồn thể 層."},"次":{"hv":"THỨ","p":[["冫","Băng · hai nét lạnh"],["欠","Khiếm · há miệng thổi hơi"]],"s":"Người há miệng 欠 hít hơi lạnh 冫 hết lượt này đến lượt khác → lần, thứ tự.","t":"Hình thanh","e":"Hình phù 欠 (thở dài, thiếu sót) biểu nghĩa thứ bậc; thanh phù 二 (biến thể 冫) gợi âm đọc."}}}
+    "memo": {
+     "hv": "TẦNG THỨ",
+     "s": "Tòa nhà 尸 xếp tầng chạm mây 云, chia thứ tự 冫 lần lượt 欠 rõ ràng → tầng lớp, cấp độ.",
+     "chars": {
+      "层": {
+       "hv": "TẦNG",
+       "p": [
+        [
+         "尸",
+         "Thi · mái hiên, tòa nhà"
+        ],
+        [
+         "云",
+         "Vân · đám mây"
+        ]
+       ],
+       "s": "Tòa nhà 尸 cao vút chạm tới từng đám mây 云 trên trời → tầng, lớp.",
+       "t": "Hình thanh",
+       "e": "Hình phù 尸 (Thi · tòa nhà) biểu nghĩa tầng lầu; phần trong 云 giản thể hóa từ thanh phù 曾 (céng) trong chữ phồn thể 層."
+      },
+      "次": {
+       "hv": "THỨ",
+       "p": [
+        [
+         "冫",
+         "Băng · hai nét lạnh"
+        ],
+        [
+         "欠",
+         "Khiếm · há miệng thổi hơi"
+        ]
+       ],
+       "s": "Người há miệng 欠 hít hơi lạnh 冫 hết lượt này đến lượt khác → lần, thứ tự.",
+       "t": "Hình thanh",
+       "e": "Hình phù 欠 (thở dài, thiếu sót) biểu nghĩa thứ bậc; thanh phù 二 (biến thể 冫) gợi âm đọc."
+      }
+     }
+    }
    },
    {
     "word": "厉害",
@@ -357,7 +1133,48 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Tā dǎ lán qiú hěn lì hai.",
     "exampleVi2": "Anh ấy chơi bóng rổ rất giỏi.",
     "photo": "https://lh3.googleusercontent.com/d/1sk6qk3DSOAN_tmCpLMtKAYXaXyqS47HC=w640",
-    "memo": {"hv":"LỆ HẠI","s":"Mài vách đá 厂 vạn 万 lần rồi nói ra lời 口 sắc nhọn 丰 vang khắp mái nhà 宀 khiến ai cũng nể → dữ dội, ghê gớm; lợi hại.","chars":{"厉":{"hv":"LỆ","p":[["厂","Hán · vách đá mài"],["万","Vạn · mười nghìn lần"]],"s":"Mài lưỡi dao vào vách đá 厂 đến vạn 万 lần cho sắc bén đáng sợ → lợi hại, dữ dội.","t":"Hình thanh","e":"Hình phù 厂 (vách đá mài) biểu nghĩa mài giũa, nghiêm khắc; thanh phù 万 (wàn, giản thể hóa từ 蠆) gợi âm đọc."},"害":{"hv":"HẠI","p":[["宀","Miên · mái nhà"],["丰","Phong · vật sắc nhọn, gai góc"],["口","Khẩu · cái miệng"]],"s":"Trong nhà 宀 có tiếng miệng 口 cãi vã, gai góc 丰 gây tổn thương → hại, đáng sợ.","t":"Hình thanh","e":"Hình phù 宀 (mái nhà) và 口 (miệng) biểu nghĩa lời nói gây tổn thương; thanh phù 丰 (vốn là 丯 jiè) gợi âm đọc cổ."}}}
+    "memo": {
+     "hv": "LỆ HẠI",
+     "s": "Mài vách đá 厂 vạn 万 lần rồi nói ra lời 口 sắc nhọn 丰 vang khắp mái nhà 宀 khiến ai cũng nể → dữ dội, ghê gớm; lợi hại.",
+     "chars": {
+      "厉": {
+       "hv": "LỆ",
+       "p": [
+        [
+         "厂",
+         "Hán · vách đá mài"
+        ],
+        [
+         "万",
+         "Vạn · mười nghìn lần"
+        ]
+       ],
+       "s": "Mài lưỡi dao vào vách đá 厂 đến vạn 万 lần cho sắc bén đáng sợ → lợi hại, dữ dội.",
+       "t": "Hình thanh",
+       "e": "Hình phù 厂 (vách đá mài) biểu nghĩa mài giũa, nghiêm khắc; thanh phù 万 (wàn, giản thể hóa từ 蠆) gợi âm đọc."
+      },
+      "害": {
+       "hv": "HẠI",
+       "p": [
+        [
+         "宀",
+         "Miên · mái nhà"
+        ],
+        [
+         "丰",
+         "Phong · vật sắc nhọn, gai góc"
+        ],
+        [
+         "口",
+         "Khẩu · cái miệng"
+        ]
+       ],
+       "s": "Trong nhà 宀 có tiếng miệng 口 cãi vã, gai góc 丰 gây tổn thương → hại, đáng sợ.",
+       "t": "Hình thanh",
+       "e": "Hình phù 宀 (mái nhà) và 口 (miệng) biểu nghĩa lời nói gây tổn thương; thanh phù 丰 (vốn là 丯 jiè) gợi âm đọc cổ."
+      }
+     }
+    }
    },
    {
     "word": "市区",
@@ -371,7 +1188,44 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Wǒ men zhù zài shì qū, jiāo tōng hěn fāng biàn.",
     "exampleVi2": "Chúng tôi sống ở nội thành, giao thông rất tiện lợi.",
     "photo": "https://lh3.googleusercontent.com/d/1u8U6CawxOgjDqwlVKER1fFXLPySB5qyN=w640",
-    "memo": {"hv":"THỊ KHU","s":"Sạp hàng có mái che 亠 treo cờ vải 巾 nằm gọn trong ranh giới 匸 đánh dấu chéo 乂 sầm uất → khu nội thành, trung tâm thành phố.","chars":{"市":{"hv":"THỊ","p":[["亠","Đầu · mái che sạp hàng"],["巾","Cân · tấm vải, cờ hiệu"]],"s":"Dưới mái che 亠 treo lá cờ vải 巾 rực rỡ để tụ họp buôn bán → chợ, thành phố.","t":"Hình thanh","e":"Hình phù 冂 (khu đất, biến dạng cùng nét dưới thành 巾) biểu nghĩa nơi giao thương; phần trên vốn là thanh phù 之 (zhī) gợi âm đọc cổ."},"区":{"hv":"KHU","p":[["匸","Hệ · khung ranh giới"],["乂","Nghệ · dấu chéo chia vùng"]],"s":"Khoanh vùng khung đất 匸 rồi đánh dấu chéo 乂 chia ranh giới → khu vực.","t":"Hội ý","e":"Dạng giản thể của 區, kết hợp khung bao 匸 và nét 乂 (giản hóa từ 品) biểu thị khu vực được phân chia."}}}
+    "memo": {
+     "hv": "THỊ KHU",
+     "s": "Sạp hàng có mái che 亠 treo cờ vải 巾 nằm gọn trong ranh giới 匸 đánh dấu chéo 乂 sầm uất → khu nội thành, trung tâm thành phố.",
+     "chars": {
+      "市": {
+       "hv": "THỊ",
+       "p": [
+        [
+         "亠",
+         "Đầu · mái che sạp hàng"
+        ],
+        [
+         "巾",
+         "Cân · tấm vải, cờ hiệu"
+        ]
+       ],
+       "s": "Dưới mái che 亠 treo lá cờ vải 巾 rực rỡ để tụ họp buôn bán → chợ, thành phố.",
+       "t": "Hình thanh",
+       "e": "Hình phù 冂 (khu đất, biến dạng cùng nét dưới thành 巾) biểu nghĩa nơi giao thương; phần trên vốn là thanh phù 之 (zhī) gợi âm đọc cổ."
+      },
+      "区": {
+       "hv": "KHU",
+       "p": [
+        [
+         "匸",
+         "Hệ · khung ranh giới"
+        ],
+        [
+         "乂",
+         "Nghệ · dấu chéo chia vùng"
+        ]
+       ],
+       "s": "Khoanh vùng khung đất 匸 rồi đánh dấu chéo 乂 chia ranh giới → khu vực.",
+       "t": "Hội ý",
+       "e": "Dạng giản thể của 區, kết hợp khung bao 匸 và nét 乂 (giản hóa từ 品) biểu thị khu vực được phân chia."
+      }
+     }
+    }
    },
    {
     "word": "总算",
@@ -385,7 +1239,48 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Děng le liǎng ge xiǎo shí, chē zǒng suàn lái le.",
     "exampleVi2": "Đợi hai tiếng đồng hồ, xe cuối cùng cũng đến.",
     "photo": "https://lh3.googleusercontent.com/d/1OuuoJDYqJdAHasor68hpmNmAidnOjdyr=w640",
-    "memo": {"hv":"TỔNG TOÁN","s":"Gom mọi ý 丷 về một lòng 心 rồi dùng que tre ⺮ tính toán 具 kỹ càng, cuối cùng cũng xong → cuối cùng thì cũng.","chars":{"总":{"hv":"TỔNG","p":[["丷","Bát · hai luồng ý kiến"],["口","Khẩu · cái miệng"],["心","Tâm · trái tim"]],"s":"Nhiều luồng ý 丷 từ cái miệng 口 gom chung về một tấm lòng 心 → tổng hợp, luôn luôn.","t":"Hình thanh","e":"Vốn từ phồn thể 總 (hình phù 糹 biểu nghĩa gom sợi, thanh phù 悤 cōng gợi âm), giản thể hóa thành 总."},"算":{"hv":"TOÁN","p":[["⺮","Trúc · tre trúc"],["具","Cụ · công cụ, bàn tính"]],"s":"Dùng công cụ 具 bàn tính làm bằng những que tre ⺮ để đếm và lên kế hoạch → tính toán.","t":"Hội ý","e":"Kết hợp ⺮ (trúc · que tính bằng tre) và 具 (đôi tay cầm công cụ) để biểu thị hành động tính toán."}}}
+    "memo": {
+     "hv": "TỔNG TOÁN",
+     "s": "Gom mọi ý 丷 về một lòng 心 rồi dùng que tre ⺮ tính toán 具 kỹ càng, cuối cùng cũng xong → cuối cùng thì cũng.",
+     "chars": {
+      "总": {
+       "hv": "TỔNG",
+       "p": [
+        [
+         "丷",
+         "Bát · hai luồng ý kiến"
+        ],
+        [
+         "口",
+         "Khẩu · cái miệng"
+        ],
+        [
+         "心",
+         "Tâm · trái tim"
+        ]
+       ],
+       "s": "Nhiều luồng ý 丷 từ cái miệng 口 gom chung về một tấm lòng 心 → tổng hợp, luôn luôn.",
+       "t": "Hình thanh",
+       "e": "Vốn từ phồn thể 總 (hình phù 糹 biểu nghĩa gom sợi, thanh phù 悤 cōng gợi âm), giản thể hóa thành 总."
+      },
+      "算": {
+       "hv": "TOÁN",
+       "p": [
+        [
+         "⺮",
+         "Trúc · tre trúc"
+        ],
+        [
+         "具",
+         "Cụ · công cụ, bàn tính"
+        ]
+       ],
+       "s": "Dùng công cụ 具 bàn tính làm bằng những que tre ⺮ để đếm và lên kế hoạch → tính toán.",
+       "t": "Hội ý",
+       "e": "Kết hợp ⺮ (trúc · que tính bằng tre) và 具 (đôi tay cầm công cụ) để biểu thị hành động tính toán."
+      }
+     }
+    }
    },
    {
     "word": "极",
@@ -399,7 +1294,28 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Jīn tiān rè jí le.",
     "exampleVi2": "Hôm nay nóng cực kỳ.",
     "photo": "https://lh3.googleusercontent.com/d/1RbyhOcfl8HjTRWhIAA9X74jjscHx209O=w640",
-    "memo": {"hv":"CỰC","s":"Leo ngọn cây 木 cao nhất với tới 及 đỉnh tận cùng → cực kỳ, vô cùng.","chars":{"极":{"hv":"CỰC","p":[["木","Mộc · cây gỗ"],["及","Cập · với tới, chạm đến"]],"s":"Leo lên ngọn cây 木 cao nhất để với tới 及 đỉnh tận cùng → cực điểm, rất mực.","t":"Hình thanh","e":"Hình phù 木 (gỗ · xà nóc nhà) biểu nghĩa điểm cao nhất, cực độ; thanh phù 及 (jí) gợi âm đọc."}}}
+    "memo": {
+     "hv": "CỰC",
+     "s": "Leo ngọn cây 木 cao nhất với tới 及 đỉnh tận cùng → cực kỳ, vô cùng.",
+     "chars": {
+      "极": {
+       "hv": "CỰC",
+       "p": [
+        [
+         "木",
+         "Mộc · cây gỗ"
+        ],
+        [
+         "及",
+         "Cập · với tới, chạm đến"
+        ]
+       ],
+       "s": "Leo lên ngọn cây 木 cao nhất để với tới 及 đỉnh tận cùng → cực điểm, rất mực.",
+       "t": "Hình thanh",
+       "e": "Hình phù 木 (gỗ · xà nóc nhà) biểu nghĩa điểm cao nhất, cực độ; thanh phù 及 (jí) gợi âm đọc."
+      }
+     }
+    }
    },
    {
     "word": "前头",
@@ -413,7 +1329,52 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Xué xiào jiù zài qián tou.",
     "exampleVi2": "Trường học ở ngay phía trước.",
     "photo": "https://lh3.googleusercontent.com/d/1FeoDjaRaR8MVt0lO-e5JnS85I6zavOpt=w640",
-    "memo": {"hv":"TIỀN ĐẦU","s":"Con thuyền 月 lướt chèo 刂 tiến lên phía trước 前, cái đầu 头 dẫn đầu đoàn → phía trước, đằng trước.","chars":{"前":{"hv":"TIỀN","p":[["丷","Bát ngửa · hai cái sừng"],["一","Nhất · mũi thuyền, một"],["月","Nguyệt · con thuyền, tháng"],["刂","Đao · mái chèo, dao đứng"]],"s":"Con thuyền 月 gắn hai sừng 丷 trên mũi 一 dùng mái chèo 刂 lướt thẳng tiến lên → phía trước, trước đây.","t":"Hội ý","e":"Vốn kết hợp 止 (bàn chân) và 舟 (con thuyền, nay thành 月) biểu thị tiến tới trước; thêm 刂 khi phân hóa với 剪."},"头":{"hv":"ĐẦU","p":[["⺀","Hai chấm · mái tóc, đôi mắt"],["大","Đại · người dang tay"]],"s":"Trên đỉnh người lớn 大 có hai chấm tròn ⺀ tượng trưng cho cái đầu đang gật gù → cái đầu.","t":"Hình thanh","e":"Phồn thể 頭 gồm hình phù 頁 (cái đầu) và thanh phù 豆 (dòu); chữ 头 là dạng giản thể hóa từ lối viết thảo thư."}}}
+    "memo": {
+     "hv": "TIỀN ĐẦU",
+     "s": "Con thuyền 月 lướt chèo 刂 tiến lên phía trước 前, cái đầu 头 dẫn đầu đoàn → phía trước, đằng trước.",
+     "chars": {
+      "前": {
+       "hv": "TIỀN",
+       "p": [
+        [
+         "丷",
+         "Bát ngửa · hai cái sừng"
+        ],
+        [
+         "一",
+         "Nhất · mũi thuyền, một"
+        ],
+        [
+         "月",
+         "Nguyệt · con thuyền, tháng"
+        ],
+        [
+         "刂",
+         "Đao · mái chèo, dao đứng"
+        ]
+       ],
+       "s": "Con thuyền 月 gắn hai sừng 丷 trên mũi 一 dùng mái chèo 刂 lướt thẳng tiến lên → phía trước, trước đây.",
+       "t": "Hội ý",
+       "e": "Vốn kết hợp 止 (bàn chân) và 舟 (con thuyền, nay thành 月) biểu thị tiến tới trước; thêm 刂 khi phân hóa với 剪."
+      },
+      "头": {
+       "hv": "ĐẦU",
+       "p": [
+        [
+         "⺀",
+         "Hai chấm · mái tóc, đôi mắt"
+        ],
+        [
+         "大",
+         "Đại · người dang tay"
+        ]
+       ],
+       "s": "Trên đỉnh người lớn 大 có hai chấm tròn ⺀ tượng trưng cho cái đầu đang gật gù → cái đầu.",
+       "t": "Hình thanh",
+       "e": "Phồn thể 頭 gồm hình phù 頁 (cái đầu) và thanh phù 豆 (dòu); chữ 头 là dạng giản thể hóa từ lối viết thảo thư."
+      }
+     }
+    }
    },
    {
     "word": "大哥",
@@ -427,7 +1388,40 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Wǒ dà gē bǐ wǒ dà wǔ suì.",
     "exampleVi2": "Anh cả của tôi hơn tôi năm tuổi.",
     "photo": "https://lh3.googleusercontent.com/d/1xdPK9MXf7Vamo7cGmUs5bLRm8y0UZgKD=w640",
-    "memo": {"hv":"ĐẠI CA","s":"Người lớn 大 dang tay che chở, tiếng gọi 可可 chồng nhau thành 哥 → anh cả.","chars":{"大":{"hv":"ĐẠI","p":[["大","Đại · người dang rộng hai tay hai chân"]],"s":"Hình người dang rộng hai tay hai chân 大 ra hết cỡ để đo kích thước → to lớn, đại.","t":"Tượng hình","e":"Mô phỏng dáng người trưởng thành đứng thẳng dang rộng hai tay hai chân, biểu thị sự to lớn."},"哥":{"e":"Gồm hai chữ 可 chồng lên nhau, vốn gợi tiếng hát, tiếng gọi; sau dùng để gọi anh trai.","hv":"CA","p":[["可","Khả · có thể"],["可","Khả · có thể"]],"s":"Hai chữ 可 chồng lên nhau như tiếng gọi vang hai lần → anh trai.","t":"Hội ý"}}}
+    "memo": {
+     "hv": "ĐẠI CA",
+     "s": "Người lớn 大 dang tay che chở, tiếng gọi 可可 chồng nhau thành 哥 → anh cả.",
+     "chars": {
+      "大": {
+       "hv": "ĐẠI",
+       "p": [
+        [
+         "大",
+         "Đại · người dang rộng hai tay hai chân"
+        ]
+       ],
+       "s": "Hình người dang rộng hai tay hai chân 大 ra hết cỡ để đo kích thước → to lớn, đại.",
+       "t": "Tượng hình",
+       "e": "Mô phỏng dáng người trưởng thành đứng thẳng dang rộng hai tay hai chân, biểu thị sự to lớn."
+      },
+      "哥": {
+       "e": "Gồm hai chữ 可 chồng lên nhau, vốn gợi tiếng hát, tiếng gọi; sau dùng để gọi anh trai.",
+       "hv": "CA",
+       "p": [
+        [
+         "可",
+         "Khả · có thể"
+        ],
+        [
+         "可",
+         "Khả · có thể"
+        ]
+       ],
+       "s": "Hai chữ 可 chồng lên nhau như tiếng gọi vang hai lần → anh trai.",
+       "t": "Hội ý"
+      }
+     }
+    }
    },
    {
     "word": "袋",
@@ -441,7 +1435,28 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Qǐng gěi wǒ yí ge dài zi.",
     "exampleVi2": "Cho tôi một cái túi nhé.",
     "photo": "https://lh3.googleusercontent.com/d/1nxyYq6LS8qhAI1scZRvYZyHqr9wSV3H0=w640",
-    "memo": {"hv":"ĐẠI","s":"Khâu vải áo 衣 thành túi thay thế 代 đôi tay đựng đồ → túi; một túi.","chars":{"袋":{"hv":"ĐẠI","p":[["代","Đại · thay thế"],["衣","Y · vải vóc, áo"]],"s":"Khâu mảnh vải áo 衣 lại để thay thế 代 đôi tay đựng đồ mang theo → cái túi, bao.","t":"Hình thanh","e":"Hình phù 衣 (Y · vải vóc) biểu nghĩa chiếc túi đựng bằng vải; thanh phù 代 (dài) gợi âm đọc."}}}
+    "memo": {
+     "hv": "ĐẠI",
+     "s": "Khâu vải áo 衣 thành túi thay thế 代 đôi tay đựng đồ → túi; một túi.",
+     "chars": {
+      "袋": {
+       "hv": "ĐẠI",
+       "p": [
+        [
+         "代",
+         "Đại · thay thế"
+        ],
+        [
+         "衣",
+         "Y · vải vóc, áo"
+        ]
+       ],
+       "s": "Khâu mảnh vải áo 衣 lại để thay thế 代 đôi tay đựng đồ mang theo → cái túi, bao.",
+       "t": "Hình thanh",
+       "e": "Hình phù 衣 (Y · vải vóc) biểu nghĩa chiếc túi đựng bằng vải; thanh phù 代 (dài) gợi âm đọc."
+      }
+     }
+    }
    },
    {
     "word": "城里",
@@ -455,7 +1470,44 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Chéng lǐ de rén hěn duō.",
     "exampleVi2": "Người trong thành phố rất đông.",
     "photo": "https://lh3.googleusercontent.com/d/11qHztXR845G3ecdGeLd3Eixs39TSctUk=w640",
-    "memo": {"hv":"THÀNH LÝ","s":"Bên trong 里 ruộng 田 đất 土 của tường thành 城 đắp đất → trong thành phố.","chars":{"城":{"hv":"THÀNH","p":[["土","Thổ · đất"],["成","Thành · hoàn thành"]],"s":"Đắp đất 土 đá xây tường thành kiên cố đến khi hoàn thành 成 → thành phố, tường thành.","t":"Hình thanh","e":"Hình phù 土 (Thổ · đất) biểu nghĩa tường thành đắp bằng đất; thanh phù 成 (chéng) gợi âm đọc."},"里":{"hv":"LÝ","p":[["田","Điền · ruộng đồng"],["土","Thổ · đất đai"]],"s":"Khoảnh ruộng 田 gắn liền với mảnh đất 土 tạo nên một xóm làng bình yên bên trong → bên trong, dặm.","t":"Hội ý","e":"Kết hợp 田 (Điền · ruộng đồng) và 土 (Thổ · đất đai) để biểu thị làng xóm sinh sống và đơn vị đo khoảng cách."}}}
+    "memo": {
+     "hv": "THÀNH LÝ",
+     "s": "Bên trong 里 ruộng 田 đất 土 của tường thành 城 đắp đất → trong thành phố.",
+     "chars": {
+      "城": {
+       "hv": "THÀNH",
+       "p": [
+        [
+         "土",
+         "Thổ · đất"
+        ],
+        [
+         "成",
+         "Thành · hoàn thành"
+        ]
+       ],
+       "s": "Đắp đất 土 đá xây tường thành kiên cố đến khi hoàn thành 成 → thành phố, tường thành.",
+       "t": "Hình thanh",
+       "e": "Hình phù 土 (Thổ · đất) biểu nghĩa tường thành đắp bằng đất; thanh phù 成 (chéng) gợi âm đọc."
+      },
+      "里": {
+       "hv": "LÝ",
+       "p": [
+        [
+         "田",
+         "Điền · ruộng đồng"
+        ],
+        [
+         "土",
+         "Thổ · đất đai"
+        ]
+       ],
+       "s": "Khoảnh ruộng 田 gắn liền với mảnh đất 土 tạo nên một xóm làng bình yên bên trong → bên trong, dặm.",
+       "t": "Hội ý",
+       "e": "Kết hợp 田 (Điền · ruộng đồng) và 土 (Thổ · đất đai) để biểu thị làng xóm sinh sống và đơn vị đo khoảng cách."
+      }
+     }
+    }
    },
    {
     "word": "独生子女",
@@ -469,7 +1521,64 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Tā shì dú shēng zǐ nǚ, méi yǒu xiōng dì jiě mèi.",
     "exampleVi2": "Anh ấy là con một, không có anh chị em.",
     "photo": "https://lh3.googleusercontent.com/d/1xLB6K_9KbvJypGmMwWoR-BfcPeCm06nk=w640",
-    "memo": {"hv":"ĐỘC SINH TỬ NỮ","s":"Một mình 犭 như thú độc hành, sinh 生 ra một con 子 hay con gái 女 duy nhất → con một.","chars":{"独":{"e":"Phồn thể 獨: hình phù 犭 (thú) biểu nghĩa loài thú đi lẻ, thanh phù 蜀 gợi âm; giản thể rút gọn phần phải thành 虫.","hv":"ĐỘC","p":[["犭","Khuyển · con chó, loài thú"],["虫","Trùng · côn trùng"]],"s":"Loài thú 犭 đi một mình lẻ loi như con trùng 虫 đơn độc → một mình, độc nhất.","t":"Hình thanh"},"生":{"hv":"SINH","p":[["生","Sinh · mầm non vươn lên từ đất"]],"s":"Mầm non 生 xanh mơn mởn đội đất vươn mình đâm chồi nảy lộc → sinh ra, cuộc sống.","t":"Tượng hình","e":"Mô phỏng hình mầm cây non vươn lên khỏi mặt đất, biểu thị sự sinh sôi và phát triển."},"子":{"hv":"TỬ","p":[["子","Tử · em bé quấn tã dang tay"]],"s":"Hình ảnh em bé quấn tã dang hai tay nhỏ xíu 子 ra đòi bế → con cái, hạt nhỏ.","t":"Tượng hình","e":"Mô phỏng hình em bé quấn tã có đầu tròn và hai tay dang rộng, biểu thị con cái, trẻ nhỏ."},"女":{"hv":"NỮ","p":[["女","Nữ · người phụ nữ dáng dịu dàng"]],"s":"Dáng người phụ nữ khoanh tay ngồi dịu dàng uyển chuyển 女 → phụ nữ, con gái.","t":"Tượng hình","e":"Mô phỏng dáng người phụ nữ thời cổ quỳ ngồi, hai tay khoanh gọn trước ngực."}}}
+    "memo": {
+     "hv": "ĐỘC SINH TỬ NỮ",
+     "s": "Một mình 犭 như thú độc hành, sinh 生 ra một con 子 hay con gái 女 duy nhất → con một.",
+     "chars": {
+      "独": {
+       "e": "Phồn thể 獨: hình phù 犭 (thú) biểu nghĩa loài thú đi lẻ, thanh phù 蜀 gợi âm; giản thể rút gọn phần phải thành 虫.",
+       "hv": "ĐỘC",
+       "p": [
+        [
+         "犭",
+         "Khuyển · con chó, loài thú"
+        ],
+        [
+         "虫",
+         "Trùng · côn trùng"
+        ]
+       ],
+       "s": "Loài thú 犭 đi một mình lẻ loi như con trùng 虫 đơn độc → một mình, độc nhất.",
+       "t": "Hình thanh"
+      },
+      "生": {
+       "hv": "SINH",
+       "p": [
+        [
+         "生",
+         "Sinh · mầm non vươn lên từ đất"
+        ]
+       ],
+       "s": "Mầm non 生 xanh mơn mởn đội đất vươn mình đâm chồi nảy lộc → sinh ra, cuộc sống.",
+       "t": "Tượng hình",
+       "e": "Mô phỏng hình mầm cây non vươn lên khỏi mặt đất, biểu thị sự sinh sôi và phát triển."
+      },
+      "子": {
+       "hv": "TỬ",
+       "p": [
+        [
+         "子",
+         "Tử · em bé quấn tã dang tay"
+        ]
+       ],
+       "s": "Hình ảnh em bé quấn tã dang hai tay nhỏ xíu 子 ra đòi bế → con cái, hạt nhỏ.",
+       "t": "Tượng hình",
+       "e": "Mô phỏng hình em bé quấn tã có đầu tròn và hai tay dang rộng, biểu thị con cái, trẻ nhỏ."
+      },
+      "女": {
+       "hv": "NỮ",
+       "p": [
+        [
+         "女",
+         "Nữ · người phụ nữ dáng dịu dàng"
+        ]
+       ],
+       "s": "Dáng người phụ nữ khoanh tay ngồi dịu dàng uyển chuyển 女 → phụ nữ, con gái.",
+       "t": "Tượng hình",
+       "e": "Mô phỏng dáng người phụ nữ thời cổ quỳ ngồi, hai tay khoanh gọn trước ngực."
+      }
+     }
+    }
    },
    {
     "word": "羡慕",
@@ -483,7 +1592,52 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Wǒ hěn xiàn mù tā de Hàn yǔ shuǐ píng.",
     "exampleVi2": "Tôi rất ngưỡng mộ trình độ tiếng Trung của anh ấy.",
     "photo": "https://lh3.googleusercontent.com/d/1bAMaPXGENQFU0oIy99F0Aw9wsAt-mgsf=w640",
-    "memo": {"hv":"TIỆN MỘ","s":"Nhìn đàn dê 羊 nối lượt 次 gặm cỏ trên đồng cỏ 艹 rộng lớn 大 dưới ánh mặt trời 日 làm trái tim ⺗ ao ước → ngưỡng mộ.","chars":{"羡":{"hv":"TIỆN","p":[["羊","Dương · con dê"],["次","Thứ · hàng lượt, kế tiếp"]],"s":"Thấy đàn dê 羊 béo mượt xếp hàng lần lượt 次 mà thèm thuồng ước ao → ngưỡng mộ.","t":"Hội ý","e":"Kết hợp 羊 (dương · thịt dê ngon) và 次 (biến dạng từ 㳄 · nước dãi) để biểu thị sự thèm muốn, ngưỡng mộ."},"慕":{"hv":"MỘ","p":[["艹","Thảo · đồng cỏ"],["日","Nhật · mặt trời"],["大","Đại · rộng lớn"],["⺗","Tâm · trái tim"]],"s":"Đứng giữa đồng cỏ 艹 ngắm mặt trời 日 rộng lớn 大 bằng cả trái tim ⺗ → ngưỡng mộ.","t":"Hình thanh","e":"Hình phù ⺗ (tình cảm) biểu nghĩa yêu mến, ngưỡng mộ; thanh phù 莫 (mò) gợi âm đọc."}}}
+    "memo": {
+     "hv": "TIỆN MỘ",
+     "s": "Nhìn đàn dê 羊 nối lượt 次 gặm cỏ trên đồng cỏ 艹 rộng lớn 大 dưới ánh mặt trời 日 làm trái tim ⺗ ao ước → ngưỡng mộ.",
+     "chars": {
+      "羡": {
+       "hv": "TIỆN",
+       "p": [
+        [
+         "羊",
+         "Dương · con dê"
+        ],
+        [
+         "次",
+         "Thứ · hàng lượt, kế tiếp"
+        ]
+       ],
+       "s": "Thấy đàn dê 羊 béo mượt xếp hàng lần lượt 次 mà thèm thuồng ước ao → ngưỡng mộ.",
+       "t": "Hội ý",
+       "e": "Kết hợp 羊 (dương · thịt dê ngon) và 次 (biến dạng từ 㳄 · nước dãi) để biểu thị sự thèm muốn, ngưỡng mộ."
+      },
+      "慕": {
+       "hv": "MỘ",
+       "p": [
+        [
+         "艹",
+         "Thảo · đồng cỏ"
+        ],
+        [
+         "日",
+         "Nhật · mặt trời"
+        ],
+        [
+         "大",
+         "Đại · rộng lớn"
+        ],
+        [
+         "⺗",
+         "Tâm · trái tim"
+        ]
+       ],
+       "s": "Đứng giữa đồng cỏ 艹 ngắm mặt trời 日 rộng lớn 大 bằng cả trái tim ⺗ → ngưỡng mộ.",
+       "t": "Hình thanh",
+       "e": "Hình phù ⺗ (tình cảm) biểu nghĩa yêu mến, ngưỡng mộ; thanh phù 莫 (mò) gợi âm đọc."
+      }
+     }
+    }
    },
    {
     "word": "生活费",
@@ -497,7 +1651,56 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Tā měi ge yuè de shēng huó fèi shì liǎng qiān kuài.",
     "exampleVi2": "Chi phí sinh hoạt mỗi tháng của anh ấy là hai nghìn tệ.",
     "photo": "https://lh3.googleusercontent.com/d/1L2pvt1YqtWbl7i72Q7xbzLeFtrXu7Z3N=w640",
-    "memo": {"hv":"SINH HOẠT PHÍ","s":"Mầm sống 生 nhờ nước 氵 ướt lưỡi 舌 mà sống 活, tiền bạc 贝 vung tay 弗 chi ra → chi phí sinh hoạt.","chars":{"生":{"hv":"SINH","p":[["生","Sinh · mầm non vươn lên từ đất"]],"s":"Mầm non 生 xanh mơn mởn đội đất vươn mình đâm chồi nảy lộc → sinh ra, cuộc sống.","t":"Tượng hình","e":"Mô phỏng hình mầm cây non vươn lên khỏi mặt đất, biểu thị sự sinh sôi và phát triển."},"活":{"hv":"HOẠT","p":[["氵","Thủy · nước"],["舌","Thiệt · cái lưỡi"]],"s":"Có nước 氵 thấm ướt đầu lưỡi 舌 thì con người mới tồn tại được → sống, sinh hoạt.","t":"Hình thanh","e":"Hình phù 氵 (nước) biểu nghĩa dòng chảy, sự sống; thanh phù 舌 (shé, vốn là 𠯑 guā) gợi âm đọc."},"费":{"hv":"PHÍ","p":[["弗","Phất · vung tay tiêu tán"],["贝","Bối · vỏ sò, tiền bạc"]],"s":"Vung tay 弗 ném tiền bạc 贝 đi liên tục như nước chảy → chi phí, hao tốn.","t":"Hình thanh","e":"Hình phù 贝 (Bối · tiền bạc) biểu nghĩa sự tiêu tốn, chi phí; thanh phù 弗 (fú) gợi âm đọc."}}}
+    "memo": {
+     "hv": "SINH HOẠT PHÍ",
+     "s": "Mầm sống 生 nhờ nước 氵 ướt lưỡi 舌 mà sống 活, tiền bạc 贝 vung tay 弗 chi ra → chi phí sinh hoạt.",
+     "chars": {
+      "生": {
+       "hv": "SINH",
+       "p": [
+        [
+         "生",
+         "Sinh · mầm non vươn lên từ đất"
+        ]
+       ],
+       "s": "Mầm non 生 xanh mơn mởn đội đất vươn mình đâm chồi nảy lộc → sinh ra, cuộc sống.",
+       "t": "Tượng hình",
+       "e": "Mô phỏng hình mầm cây non vươn lên khỏi mặt đất, biểu thị sự sinh sôi và phát triển."
+      },
+      "活": {
+       "hv": "HOẠT",
+       "p": [
+        [
+         "氵",
+         "Thủy · nước"
+        ],
+        [
+         "舌",
+         "Thiệt · cái lưỡi"
+        ]
+       ],
+       "s": "Có nước 氵 thấm ướt đầu lưỡi 舌 thì con người mới tồn tại được → sống, sinh hoạt.",
+       "t": "Hình thanh",
+       "e": "Hình phù 氵 (nước) biểu nghĩa dòng chảy, sự sống; thanh phù 舌 (shé, vốn là 𠯑 guā) gợi âm đọc."
+      },
+      "费": {
+       "hv": "PHÍ",
+       "p": [
+        [
+         "弗",
+         "Phất · vung tay tiêu tán"
+        ],
+        [
+         "贝",
+         "Bối · vỏ sò, tiền bạc"
+        ]
+       ],
+       "s": "Vung tay 弗 ném tiền bạc 贝 đi liên tục như nước chảy → chi phí, hao tốn.",
+       "t": "Hình thanh",
+       "e": "Hình phù 贝 (Bối · tiền bạc) biểu nghĩa sự tiêu tốn, chi phí; thanh phù 弗 (fú) gợi âm đọc."
+      }
+     }
+    }
    },
    {
     "word": "疑问",
@@ -511,7 +1714,48 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Nǐ yǒu shén me yí wèn ma?",
     "exampleVi2": "Bạn có thắc mắc gì không?",
     "photo": "https://lh3.googleusercontent.com/d/1XaAqj-Je1hr2YPAotU1LnPoQmrn6uggq=w640",
-    "memo": {"hv":"NGHI VẤN","s":"Đứng ngơ ngác bước chân 疋 chẳng biết đi đâu nên mở miệng 口 trước cửa 门 hỏi → thắc mắc, nghi vấn.","chars":{"疑":{"e":"Gốc mô phỏng dáng người cầm gậy đứng ngơ ngác, do dự không biết đi hướng nào, biểu thị sự nghi ngờ.","hv":"NGHI","p":[["匕","Chủy · vật cong như thìa"],["矢","Thỉ · mũi tên"],["疋","Sơ · bước chân"]],"s":"Bước chân 疋 ngập ngừng, tay cầm vật cong 匕 và mũi tên 矢 mà ngơ ngác không biết đi hướng nào → nghi ngờ, thắc mắc.","t":"Hội ý"},"问":{"e":"Kết hợp 门 (cửa) và 口 (miệng): mở miệng hỏi trước cửa, biểu thị hành động hỏi.","hv":"VẤN","p":[["门","Môn · cánh cửa"],["口","Khẩu · cái miệng"]],"s":"Đứng trước cửa 门 mở miệng 口 lên tiếng hỏi thăm → hỏi, vấn đề.","t":"Hội ý"}}}
+    "memo": {
+     "hv": "NGHI VẤN",
+     "s": "Đứng ngơ ngác bước chân 疋 chẳng biết đi đâu nên mở miệng 口 trước cửa 门 hỏi → thắc mắc, nghi vấn.",
+     "chars": {
+      "疑": {
+       "e": "Gốc mô phỏng dáng người cầm gậy đứng ngơ ngác, do dự không biết đi hướng nào, biểu thị sự nghi ngờ.",
+       "hv": "NGHI",
+       "p": [
+        [
+         "匕",
+         "Chủy · vật cong như thìa"
+        ],
+        [
+         "矢",
+         "Thỉ · mũi tên"
+        ],
+        [
+         "疋",
+         "Sơ · bước chân"
+        ]
+       ],
+       "s": "Bước chân 疋 ngập ngừng, tay cầm vật cong 匕 và mũi tên 矢 mà ngơ ngác không biết đi hướng nào → nghi ngờ, thắc mắc.",
+       "t": "Hội ý"
+      },
+      "问": {
+       "e": "Kết hợp 门 (cửa) và 口 (miệng): mở miệng hỏi trước cửa, biểu thị hành động hỏi.",
+       "hv": "VẤN",
+       "p": [
+        [
+         "门",
+         "Môn · cánh cửa"
+        ],
+        [
+         "口",
+         "Khẩu · cái miệng"
+        ]
+       ],
+       "s": "Đứng trước cửa 门 mở miệng 口 lên tiếng hỏi thăm → hỏi, vấn đề.",
+       "t": "Hội ý"
+      }
+     }
+    }
    },
    {
     "word": "高考",
@@ -525,7 +1769,40 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Gāo kǎo duì hěn duō xué sheng lái shuō fēi cháng zhòng yào.",
     "exampleVi2": "Kỳ thi đại học rất quan trọng đối với nhiều học sinh.",
     "photo": "https://lh3.googleusercontent.com/d/1ijWmdipY_reWwg6_8HyCzCzRxpP8stZs=w640",
-    "memo": {"hv":"CAO KHẢO","s":"Tòa lầu 高 vươn cao, bậc thầy già 耂 đặt câu hỏi 丂 thử tài để vào đại học → kỳ thi đại học.","chars":{"高":{"hv":"CAO","p":[["高","Cao · tòa lầu hai tầng mái nhọn"]],"s":"Tòa lầu gác mái nhọn nhiều tầng vươn thẳng lên trời xanh sừng sững 高 → cao.","t":"Tượng hình","e":"Mô phỏng hình tòa lầu cao có mái nhọn, tầng gác và cửa nền."},"考":{"hv":"KHẢO","p":[["耂","Lão · bậc thầy già"],["丂","Khảo · nét uốn thử thách"]],"s":"Bậc thầy già 耂 đặt ra câu hỏi uốn lượn 丂 để thử tài học trò → thi cử, cân nhắc.","t":"Hình thanh","e":"Hình phù 耂 (lão · người già) biểu nghĩa tuổi thọ, bậc tiền bối; thanh phù 丂 (kǎo) gợi âm đọc."}}}
+    "memo": {
+     "hv": "CAO KHẢO",
+     "s": "Tòa lầu 高 vươn cao, bậc thầy già 耂 đặt câu hỏi 丂 thử tài để vào đại học → kỳ thi đại học.",
+     "chars": {
+      "高": {
+       "hv": "CAO",
+       "p": [
+        [
+         "高",
+         "Cao · tòa lầu hai tầng mái nhọn"
+        ]
+       ],
+       "s": "Tòa lầu gác mái nhọn nhiều tầng vươn thẳng lên trời xanh sừng sững 高 → cao.",
+       "t": "Tượng hình",
+       "e": "Mô phỏng hình tòa lầu cao có mái nhọn, tầng gác và cửa nền."
+      },
+      "考": {
+       "hv": "KHẢO",
+       "p": [
+        [
+         "耂",
+         "Lão · bậc thầy già"
+        ],
+        [
+         "丂",
+         "Khảo · nét uốn thử thách"
+        ]
+       ],
+       "s": "Bậc thầy già 耂 đặt ra câu hỏi uốn lượn 丂 để thử tài học trò → thi cử, cân nhắc.",
+       "t": "Hình thanh",
+       "e": "Hình phù 耂 (lão · người già) biểu nghĩa tuổi thọ, bậc tiền bối; thanh phù 丂 (kǎo) gợi âm đọc."
+      }
+     }
+    }
    },
    {
     "word": "填",
@@ -539,7 +1816,28 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Qǐng bǎ nǐ de míng zi tián zài zhè lǐ.",
     "exampleVi2": "Hãy điền tên của bạn vào đây.",
     "photo": "https://lh3.googleusercontent.com/d/1KCqjQ5rz2lSsEDfvjcvKtiw7_Fk9MYBL=w640",
-    "memo": {"hv":"ĐIỀN","s":"Lấy đất 土 lấp thật 真 chặt vào chỗ trống cho đầy → điền vào mẫu đơn.","chars":{"填":{"hv":"ĐIỀN","p":[["土","Thổ · đất"],["真","Chân · thật, đầy đặn"]],"s":"Lấy đất 土 lấp thật 真 chặt vào chỗ trũng cho bằng phẳng → lấp đầy, điền (thông tin).","t":"Hình thanh","e":"Hình phù 土 (Thổ · đất) biểu nghĩa lấp đầy bằng đất; thanh phù 真 (zhēn) gợi âm đọc cổ."}}}
+    "memo": {
+     "hv": "ĐIỀN",
+     "s": "Lấy đất 土 lấp thật 真 chặt vào chỗ trống cho đầy → điền vào mẫu đơn.",
+     "chars": {
+      "填": {
+       "hv": "ĐIỀN",
+       "p": [
+        [
+         "土",
+         "Thổ · đất"
+        ],
+        [
+         "真",
+         "Chân · thật, đầy đặn"
+        ]
+       ],
+       "s": "Lấy đất 土 lấp thật 真 chặt vào chỗ trũng cho bằng phẳng → lấp đầy, điền (thông tin).",
+       "t": "Hình thanh",
+       "e": "Hình phù 土 (Thổ · đất) biểu nghĩa lấp đầy bằng đất; thanh phù 真 (zhēn) gợi âm đọc cổ."
+      }
+     }
+    }
    },
    {
     "word": "志愿",
@@ -553,7 +1851,44 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Tā de zhì yuàn shì dāng yì míng yī shēng.",
     "exampleVi2": "Nguyện vọng của anh ấy là trở thành bác sĩ.",
     "photo": "https://lh3.googleusercontent.com/d/1s5H8ZHz_LxcbO6is2014IRhaVBQnUIw_=w640",
-    "memo": {"hv":"CHÍ NGUYỆN","s":"Lòng 心 của người sĩ 士 hướng về một mục tiêu, mong ước từ nguồn 原 sâu trong tim 心 → nguyện vọng đăng ký trường.","chars":{"志":{"e":"Kết hợp 士 (người học thức) và 心 (trái tim), biểu thị lòng hướng về một mục tiêu, ý chí.","hv":"CHÍ","p":[["士","Sĩ · người học thức"],["心","Tâm · trái tim"]],"s":"Trái tim 心 của người sĩ 士 luôn hướng về một mục tiêu phía trước → ý chí, chí hướng.","t":"Hội ý"},"愿":{"hv":"NGUYỆN","p":[["原","Nguyên · nguồn gốc"],["心","Tâm · trái tim"]],"s":"Mong ước xuất phát từ tận nguồn gốc 原 sâu thẳm của trái tim 心 → nguyện ý, sẵn lòng.","t":"Hình thanh","e":"Hình phù 心 (tâm ý) biểu nghĩa mong ước, nguyện vọng; thanh phù 原 (yuán) gợi âm đọc."}}}
+    "memo": {
+     "hv": "CHÍ NGUYỆN",
+     "s": "Lòng 心 của người sĩ 士 hướng về một mục tiêu, mong ước từ nguồn 原 sâu trong tim 心 → nguyện vọng đăng ký trường.",
+     "chars": {
+      "志": {
+       "e": "Kết hợp 士 (người học thức) và 心 (trái tim), biểu thị lòng hướng về một mục tiêu, ý chí.",
+       "hv": "CHÍ",
+       "p": [
+        [
+         "士",
+         "Sĩ · người học thức"
+        ],
+        [
+         "心",
+         "Tâm · trái tim"
+        ]
+       ],
+       "s": "Trái tim 心 của người sĩ 士 luôn hướng về một mục tiêu phía trước → ý chí, chí hướng.",
+       "t": "Hội ý"
+      },
+      "愿": {
+       "hv": "NGUYỆN",
+       "p": [
+        [
+         "原",
+         "Nguyên · nguồn gốc"
+        ],
+        [
+         "心",
+         "Tâm · trái tim"
+        ]
+       ],
+       "s": "Mong ước xuất phát từ tận nguồn gốc 原 sâu thẳm của trái tim 心 → nguyện ý, sẵn lòng.",
+       "t": "Hình thanh",
+       "e": "Hình phù 心 (tâm ý) biểu nghĩa mong ước, nguyện vọng; thanh phù 原 (yuán) gợi âm đọc."
+      }
+     }
+    }
    },
    {
     "word": "求",
@@ -567,7 +1902,28 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Tā qù Běi jīng qiú xué.",
     "exampleVi2": "Anh ấy đến Bắc Kinh để học tập.",
     "photo": "https://lh3.googleusercontent.com/d/1TmC9zJ151NT-CSDNECajRDHUB0GyRM7j=w640",
-    "memo": {"hv":"CẦU","s":"Chỉ một 一 giọt nước 氺 giữa cơn khát cũng phải tìm cho được → cầu, tìm kiếm; 求学 là đi học xa.","chars":{"求":{"hv":"CẦU","p":[["一","Nhất · một"],["氺","Thủy · nước (biến thể 水)"]],"s":"Chỉ cần một 一 giọt nước 氺 mát giữa cơn khát cũng phải xin cho được → cầu xin, yêu cầu.","t":"Giả tá","e":"Vốn tượng hình chiếc áo lông thú, được giả tá dùng để chỉ sự tìm kiếm, cầu xin."}}}
+    "memo": {
+     "hv": "CẦU",
+     "s": "Chỉ một 一 giọt nước 氺 giữa cơn khát cũng phải tìm cho được → cầu, tìm kiếm; 求学 là đi học xa.",
+     "chars": {
+      "求": {
+       "hv": "CẦU",
+       "p": [
+        [
+         "一",
+         "Nhất · một"
+        ],
+        [
+         "氺",
+         "Thủy · nước (biến thể 水)"
+        ]
+       ],
+       "s": "Chỉ cần một 一 giọt nước 氺 mát giữa cơn khát cũng phải xin cho được → cầu xin, yêu cầu.",
+       "t": "Giả tá",
+       "e": "Vốn tượng hình chiếc áo lông thú, được giả tá dùng để chỉ sự tìm kiếm, cầu xin."
+      }
+     }
+    }
    },
    {
     "word": "指导",
@@ -581,7 +1937,44 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Xiè xie lǎo shī de zhǐ dǎo.",
     "exampleVi2": "Cảm ơn sự hướng dẫn của thầy/cô.",
     "photo": "https://lh3.googleusercontent.com/d/18sGJaYhcmNqu8uq4KnyIrRiQ_wrka7XF=w640",
-    "memo": {"hv":"CHỈ ĐẠO","s":"Ngón tay 扌 trỏ theo ý chỉ 旨, bàn tay 寸 chỉ dọc con đường 巳 → hướng dẫn, chỉ đạo.","chars":{"指":{"hv":"CHỈ","p":[["扌","Thủ · bàn tay"],["旨","Chỉ · ý chỉ, mục đích"]],"s":"Dùng ngón tay 扌 trỏ thẳng về hướng chỉ định 旨 rõ ràng → ngón tay, chỉ trỏ.","t":"Hình thanh","e":"Hình phù 扌 (bàn tay) biểu nghĩa ngón tay, động tác chỉ hướng; thanh phù 旨 (zhǐ) gợi âm đọc."},"导":{"hv":"ĐẠO","p":[["巳","Tỵ · con đường uốn lượn"],["寸","Thốn · bàn tay"]],"s":"Bàn tay 寸 giơ ra chỉ dọc theo con đường uốn lượn 巳 phía trước → dẫn dắt, hướng dẫn.","t":"Hình thanh","e":"Hình phù 寸 (Thốn · bàn tay) biểu nghĩa dẫn dắt; phần trên 巳 giản thể hóa từ thanh phù 道 (dào) trong chữ phồn thể 導."}}}
+    "memo": {
+     "hv": "CHỈ ĐẠO",
+     "s": "Ngón tay 扌 trỏ theo ý chỉ 旨, bàn tay 寸 chỉ dọc con đường 巳 → hướng dẫn, chỉ đạo.",
+     "chars": {
+      "指": {
+       "hv": "CHỈ",
+       "p": [
+        [
+         "扌",
+         "Thủ · bàn tay"
+        ],
+        [
+         "旨",
+         "Chỉ · ý chỉ, mục đích"
+        ]
+       ],
+       "s": "Dùng ngón tay 扌 trỏ thẳng về hướng chỉ định 旨 rõ ràng → ngón tay, chỉ trỏ.",
+       "t": "Hình thanh",
+       "e": "Hình phù 扌 (bàn tay) biểu nghĩa ngón tay, động tác chỉ hướng; thanh phù 旨 (zhǐ) gợi âm đọc."
+      },
+      "导": {
+       "hv": "ĐẠO",
+       "p": [
+        [
+         "巳",
+         "Tỵ · con đường uốn lượn"
+        ],
+        [
+         "寸",
+         "Thốn · bàn tay"
+        ]
+       ],
+       "s": "Bàn tay 寸 giơ ra chỉ dọc theo con đường uốn lượn 巳 phía trước → dẫn dắt, hướng dẫn.",
+       "t": "Hình thanh",
+       "e": "Hình phù 寸 (Thốn · bàn tay) biểu nghĩa dẫn dắt; phần trên 巳 giản thể hóa từ thanh phù 道 (dào) trong chữ phồn thể 導."
+      }
+     }
+    }
    },
    {
     "word": "方向",
@@ -595,7 +1988,44 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Wǒ men zǒu cuò fāng xiàng le.",
     "exampleVi2": "Chúng ta đi sai hướng rồi.",
     "photo": "https://lh3.googleusercontent.com/d/19TyyYUB9Jje0oXwcd2jleeJUme4paW6L=w640",
-    "memo": {"hv":"PHƯƠNG HƯỚNG","s":"Đứng giữa bốn phương 方 nhìn ngôi nhà 冂 có ống khói 丿 và ô cửa sổ 口 quay về lối nào → phương hướng.","chars":{"方":{"hv":"PHƯƠNG","p":[["方","Phương · hình vuông, bốn phương"]],"s":"Tấm biển vuông vắn 方 chỉ rõ đường đi khắp bốn bề rất dễ tìm → phương hướng, thuận tiện.","t":"Tượng hình","e":"Cổ tự mô phỏng hình lưỡi cày có tay cầm (hoặc hai thuyền ghép đôi), sau mở rộng chỉ phương hướng, hình vuông."},"向":{"hv":"HƯỚNG","p":[["丿","Phiệt · ống khói trên nóc"],["冂","Quynh · khung nhà"],["口","Khẩu · ô cửa sổ"]],"s":"Trên nóc nhà có ống khói 丿, khung tường 冂 mở ô cửa sổ 口 hướng ra ngoài → hướng về.","t":"Tượng hình","e":"Mô phỏng ngôi nhà (冂 có nóc 丿) với một ô cửa sổ (口) mở ra ngoài, từ đó dẫn nghĩa thành phương hướng."}}}
+    "memo": {
+     "hv": "PHƯƠNG HƯỚNG",
+     "s": "Đứng giữa bốn phương 方 nhìn ngôi nhà 冂 có ống khói 丿 và ô cửa sổ 口 quay về lối nào → phương hướng.",
+     "chars": {
+      "方": {
+       "hv": "PHƯƠNG",
+       "p": [
+        [
+         "方",
+         "Phương · hình vuông, bốn phương"
+        ]
+       ],
+       "s": "Tấm biển vuông vắn 方 chỉ rõ đường đi khắp bốn bề rất dễ tìm → phương hướng, thuận tiện.",
+       "t": "Tượng hình",
+       "e": "Cổ tự mô phỏng hình lưỡi cày có tay cầm (hoặc hai thuyền ghép đôi), sau mở rộng chỉ phương hướng, hình vuông."
+      },
+      "向": {
+       "hv": "HƯỚNG",
+       "p": [
+        [
+         "丿",
+         "Phiệt · ống khói trên nóc"
+        ],
+        [
+         "冂",
+         "Quynh · khung nhà"
+        ],
+        [
+         "口",
+         "Khẩu · ô cửa sổ"
+        ]
+       ],
+       "s": "Trên nóc nhà có ống khói 丿, khung tường 冂 mở ô cửa sổ 口 hướng ra ngoài → hướng về.",
+       "t": "Tượng hình",
+       "e": "Mô phỏng ngôi nhà (冂 có nóc 丿) với một ô cửa sổ (口) mở ra ngoài, từ đó dẫn nghĩa thành phương hướng."
+      }
+     }
+    }
    },
    {
     "word": "生长",
@@ -609,7 +2039,36 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Zhè zhǒng zhí wù shēng zhǎng zài nán fāng.",
     "exampleVi2": "Loài cây này sinh trưởng ở miền Nam.",
     "photo": "https://lh3.googleusercontent.com/d/1_XxIJ_2V8IzzIMWL4MAyDKh4hox69ZfV=w640",
-    "memo": {"hv":"SINH TRƯỞNG","s":"Mầm non 生 đội đất vươn lên, ngày càng lớn 长 như cụ già tóc dài chống gậy → sinh trưởng, lớn lên.","chars":{"生":{"hv":"SINH","p":[["生","Sinh · mầm non vươn lên từ đất"]],"s":"Mầm non 生 xanh mơn mởn đội đất vươn mình đâm chồi nảy lộc → sinh ra, cuộc sống.","t":"Tượng hình","e":"Mô phỏng hình mầm cây non vươn lên khỏi mặt đất, biểu thị sự sinh sôi và phát triển."},"长":{"hv":"TRƯỞNG","p":[["长","Trường/Trưởng · mái tóc dài và cây gậy"]],"s":"Hình ảnh cụ già tóc dài chống gậy 长 từng ngày tích lũy kinh nghiệm, càng sống lâu càng lớn mạnh → lớn lên, hiệu trưởng.","t":"Tượng hình","e":"Mô phỏng hình người già tóc dài cầm gậy, biểu thị nghĩa dài và lớn tuổi (giản thể từ 長)."}}}
+    "memo": {
+     "hv": "SINH TRƯỞNG",
+     "s": "Mầm non 生 đội đất vươn lên, ngày càng lớn 长 như cụ già tóc dài chống gậy → sinh trưởng, lớn lên.",
+     "chars": {
+      "生": {
+       "hv": "SINH",
+       "p": [
+        [
+         "生",
+         "Sinh · mầm non vươn lên từ đất"
+        ]
+       ],
+       "s": "Mầm non 生 xanh mơn mởn đội đất vươn mình đâm chồi nảy lộc → sinh ra, cuộc sống.",
+       "t": "Tượng hình",
+       "e": "Mô phỏng hình mầm cây non vươn lên khỏi mặt đất, biểu thị sự sinh sôi và phát triển."
+      },
+      "长": {
+       "hv": "TRƯỞNG",
+       "p": [
+        [
+         "长",
+         "Trường/Trưởng · mái tóc dài và cây gậy"
+        ]
+       ],
+       "s": "Hình ảnh cụ già tóc dài chống gậy 长 từng ngày tích lũy kinh nghiệm, càng sống lâu càng lớn mạnh → lớn lên, hiệu trưởng.",
+       "t": "Tượng hình",
+       "e": "Mô phỏng hình người già tóc dài cầm gậy, biểu thị nghĩa dài và lớn tuổi (giản thể từ 長)."
+      }
+     }
+    }
    },
    {
     "word": "年代",
@@ -623,7 +2082,40 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Nà ge nián dài méi yǒu shǒu jī.",
     "exampleVi2": "Thời đại đó không có điện thoại di động.",
     "photo": "https://lh3.googleusercontent.com/d/1C9NjsUA67D2ZZOCpsIHXkr-5JvuZBlye=w640",
-    "memo": {"hv":"NIÊN ĐẠI","s":"Người gánh bó lúa 年 qua từng mùa, người 亻 thay thế 弋 nhau theo thời gian → thời đại, những năm tháng.","chars":{"年":{"hv":"NIÊN","p":[["年","Niên · người gánh bó lúa nặng trĩu"]],"s":"Chữ 年 như dáng người gánh bó lúa nặng trĩu về nhà mỗi mùa thu hoạch → năm.","t":"Hội ý","e":"Vốn kết hợp 禾 (bông lúa) và 人 (người) mô phỏng cảnh gánh lúa thu hoạch, từ đó biểu thị một vụ mùa hay một năm."},"代":{"e":"Hình phù 亻 (Nhân · người) biểu nghĩa sự thay người, nối đời; thanh phù 弋 (yì) gợi âm đọc.","hv":"ĐẠI","p":[["亻","Nhân · người"],["弋","Dặc · chiếc cọc, mũi tên có dây"]],"s":"Người 亻 này nối tiếp người kia như mũi tên 弋 truyền tay nhau → thay thế, đời, thời đại.","t":"Hình thanh"}}}
+    "memo": {
+     "hv": "NIÊN ĐẠI",
+     "s": "Người gánh bó lúa 年 qua từng mùa, người 亻 thay thế 弋 nhau theo thời gian → thời đại, những năm tháng.",
+     "chars": {
+      "年": {
+       "hv": "NIÊN",
+       "p": [
+        [
+         "年",
+         "Niên · người gánh bó lúa nặng trĩu"
+        ]
+       ],
+       "s": "Chữ 年 như dáng người gánh bó lúa nặng trĩu về nhà mỗi mùa thu hoạch → năm.",
+       "t": "Hội ý",
+       "e": "Vốn kết hợp 禾 (bông lúa) và 人 (người) mô phỏng cảnh gánh lúa thu hoạch, từ đó biểu thị một vụ mùa hay một năm."
+      },
+      "代": {
+       "e": "Hình phù 亻 (Nhân · người) biểu nghĩa sự thay người, nối đời; thanh phù 弋 (yì) gợi âm đọc.",
+       "hv": "ĐẠI",
+       "p": [
+        [
+         "亻",
+         "Nhân · người"
+        ],
+        [
+         "弋",
+         "Dặc · chiếc cọc, mũi tên có dây"
+        ]
+       ],
+       "s": "Người 亻 này nối tiếp người kia như mũi tên 弋 truyền tay nhau → thay thế, đời, thời đại.",
+       "t": "Hình thanh"
+      }
+     }
+    }
    },
    {
     "word": "引路",
@@ -637,7 +2129,44 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Lǎo rén tí zhe dēng wèi wǒ men yǐn lù.",
     "exampleVi2": "Ông cụ xách đèn dẫn đường cho chúng tôi.",
     "photo": "https://lh3.googleusercontent.com/d/1hg63CzE3gjZUDrYUq9l-ToJ3kbGojbo3=w640",
-    "memo": {"hv":"DẪN LỘ","s":"Kéo dây 丨 trên cung 弓 dẫn người đi theo con đường 路 mà chân 足 ai cũng bước → dẫn đường, chỉ đường.","chars":{"引":{"hv":"DẪN","p":[["弓","Cung · cây cung"],["丨","Cổn · dây kéo thẳng"]],"s":"Kéo căng sợi dây thẳng 丨 trên cây cung 弓 về phía mình → kéo, thu hút, dẫn đến.","t":"Hội ý","e":"Kết hợp 弓 (cây cung) và 丨 (dây kéo thẳng) biểu thị động tác giương cung, kéo giãn."},"路":{"hv":"LỘ","p":[["足","Túc · bàn chân"],["各","Các · mỗi người"]],"s":"Nơi bàn chân 足 của mỗi người 各 đều bước qua mỗi ngày → con đường.","t":"Hình thanh","e":"Hình phù 足 (Túc · bàn chân) biểu nghĩa con đường đi lại; thanh phù 各 (gè) gợi âm đọc."}}}
+    "memo": {
+     "hv": "DẪN LỘ",
+     "s": "Kéo dây 丨 trên cung 弓 dẫn người đi theo con đường 路 mà chân 足 ai cũng bước → dẫn đường, chỉ đường.",
+     "chars": {
+      "引": {
+       "hv": "DẪN",
+       "p": [
+        [
+         "弓",
+         "Cung · cây cung"
+        ],
+        [
+         "丨",
+         "Cổn · dây kéo thẳng"
+        ]
+       ],
+       "s": "Kéo căng sợi dây thẳng 丨 trên cây cung 弓 về phía mình → kéo, thu hút, dẫn đến.",
+       "t": "Hội ý",
+       "e": "Kết hợp 弓 (cây cung) và 丨 (dây kéo thẳng) biểu thị động tác giương cung, kéo giãn."
+      },
+      "路": {
+       "hv": "LỘ",
+       "p": [
+        [
+         "足",
+         "Túc · bàn chân"
+        ],
+        [
+         "各",
+         "Các · mỗi người"
+        ]
+       ],
+       "s": "Nơi bàn chân 足 của mỗi người 各 đều bước qua mỗi ngày → con đường.",
+       "t": "Hình thanh",
+       "e": "Hình phù 足 (Túc · bàn chân) biểu nghĩa con đường đi lại; thanh phù 各 (gè) gợi âm đọc."
+      }
+     }
+    }
    },
    {
     "word": "依靠",
@@ -651,7 +2180,44 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Hái zi yī kào fù mǔ shēng huó.",
     "exampleVi2": "Trẻ con dựa vào bố mẹ để sống.",
     "photo": "https://lh3.googleusercontent.com/d/1baM-128Oxy5Bgl4F0uNsZDDoeJN1rOq1=w640",
-    "memo": {"hv":"Y KHÁO","s":"Người 亻 nép bên áo 衣 của người thân, hai lưng 非 dựa sát thầm thì 告 → dựa vào, ỷ lại.","chars":{"依":{"e":"Hình phù 亻 (Nhân · người) biểu nghĩa nương tựa; thanh phù 衣 (yī) gợi âm đọc.","hv":"Y","p":[["亻","Nhân · người"],["衣","Y · áo, vải vóc"]],"s":"Người 亻 nép sát vào vạt áo 衣 của người bên cạnh để tìm chỗ dựa → dựa vào, theo.","t":"Hình thanh"},"靠":{"hv":"KHÁO","p":[["告","Cáo · thưa nói"],["非","Phi · hai người quay lưng"]],"s":"Hai người đứng dựa lưng sát vào nhau 非 mà thầm thì nói chuyện 告 → dựa vào, sát bên.","t":"Hình thanh","e":"Hình phù 非 (Phi · hai bên quay lưng) biểu nghĩa dựa lưng vào nhau; thanh phù 告 (gào) gợi âm đọc."}}}
+    "memo": {
+     "hv": "Y KHÁO",
+     "s": "Người 亻 nép bên áo 衣 của người thân, hai lưng 非 dựa sát thầm thì 告 → dựa vào, ỷ lại.",
+     "chars": {
+      "依": {
+       "e": "Hình phù 亻 (Nhân · người) biểu nghĩa nương tựa; thanh phù 衣 (yī) gợi âm đọc.",
+       "hv": "Y",
+       "p": [
+        [
+         "亻",
+         "Nhân · người"
+        ],
+        [
+         "衣",
+         "Y · áo, vải vóc"
+        ]
+       ],
+       "s": "Người 亻 nép sát vào vạt áo 衣 của người bên cạnh để tìm chỗ dựa → dựa vào, theo.",
+       "t": "Hình thanh"
+      },
+      "靠": {
+       "hv": "KHÁO",
+       "p": [
+        [
+         "告",
+         "Cáo · thưa nói"
+        ],
+        [
+         "非",
+         "Phi · hai người quay lưng"
+        ]
+       ],
+       "s": "Hai người đứng dựa lưng sát vào nhau 非 mà thầm thì nói chuyện 告 → dựa vào, sát bên.",
+       "t": "Hình thanh",
+       "e": "Hình phù 非 (Phi · hai bên quay lưng) biểu nghĩa dựa lưng vào nhau; thanh phù 告 (gào) gợi âm đọc."
+      }
+     }
+    }
    },
    {
     "word": "承担",
@@ -665,7 +2231,44 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Tā chéng dān le quán bù fèi yòng.",
     "exampleVi2": "Anh ấy đã gánh chịu toàn bộ chi phí.",
     "photo": "https://lh3.googleusercontent.com/d/1DdfSFVwxTl9sLDUPFgETIjrbUuY0zscd=w640",
-    "memo": {"hv":"THỪA ĐẢM","s":"Đôi tay nâng đỡ vật nặng từ dưới lên, từ bình minh 旦 tay 扌 đã gánh việc → gánh vác, đảm nhận trách nhiệm.","chars":{"承":{"e":"Gốc mô phỏng đôi tay nâng đỡ một người hoặc vật từ bên dưới, biểu thị tiếp nhận và gánh chịu.","hv":"THỪA","p":[["手","Thủ · đôi tay nâng đỡ"],["三","Tam · ba nét ngang như vật được nâng"]],"s":"Đôi tay 手 nâng đỡ ba 三 nét ngang như vật nặng đặt trên tay → tiếp nhận, gánh chịu.","t":"Hội ý"},"担":{"hv":"ĐẢM","p":[["扌","Thủ · bàn tay"],["旦","Đán · bình minh"]],"s":"Từ sáng sớm bình minh 旦 đôi tay 扌 đã gánh vác công việc nặng → gánh vác, lo lắng.","t":"Hình thanh","e":"Hình phù 扌 (bàn tay) biểu nghĩa gánh vác, đảm nhận; thanh phù 旦 (dàn) gợi âm đọc (giản thể hóa)."}}}
+    "memo": {
+     "hv": "THỪA ĐẢM",
+     "s": "Đôi tay nâng đỡ vật nặng từ dưới lên, từ bình minh 旦 tay 扌 đã gánh việc → gánh vác, đảm nhận trách nhiệm.",
+     "chars": {
+      "承": {
+       "e": "Gốc mô phỏng đôi tay nâng đỡ một người hoặc vật từ bên dưới, biểu thị tiếp nhận và gánh chịu.",
+       "hv": "THỪA",
+       "p": [
+        [
+         "手",
+         "Thủ · đôi tay nâng đỡ"
+        ],
+        [
+         "三",
+         "Tam · ba nét ngang như vật được nâng"
+        ]
+       ],
+       "s": "Đôi tay 手 nâng đỡ ba 三 nét ngang như vật nặng đặt trên tay → tiếp nhận, gánh chịu.",
+       "t": "Hội ý"
+      },
+      "担": {
+       "hv": "ĐẢM",
+       "p": [
+        [
+         "扌",
+         "Thủ · bàn tay"
+        ],
+        [
+         "旦",
+         "Đán · bình minh"
+        ]
+       ],
+       "s": "Từ sáng sớm bình minh 旦 đôi tay 扌 đã gánh vác công việc nặng → gánh vác, lo lắng.",
+       "t": "Hình thanh",
+       "e": "Hình phù 扌 (bàn tay) biểu nghĩa gánh vác, đảm nhận; thanh phù 旦 (dàn) gợi âm đọc (giản thể hóa)."
+      }
+     }
+    }
    },
    {
     "word": "责任",
@@ -679,7 +2282,44 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Bǎo hù huán jìng shì dà jiā de zé rèn.",
     "exampleVi2": "Bảo vệ môi trường là trách nhiệm của mọi người.",
     "photo": "https://lh3.googleusercontent.com/d/14WGCcuHUKFMmKUss0knEg_rVbIoMEixH=w640",
-    "memo": {"hv":"TRÁCH NHIỆM","s":"Sổ nợ 龶 ghi rõ tiền bạc 贝 khiến người 亻 ấy tự giác đứng ra gánh vác trọng trách 壬 đến cùng → trách nhiệm.","chars":{"责":{"hv":"TRÁCH","p":[["龶","Chủ · ba vạch sổ ghi nợ"],["贝","Bối · vỏ sò, tiền bạc"]],"s":"Sổ ghi ba vạch 龶 nhắc nhở phải trả đủ số tiền 贝 đã vay → trách nhiệm.","t":"Hình thanh","e":"Hình phù 贝 (Bối · tiền bạc) biểu nghĩa đòi nợ, trách nhiệm; thanh phù 朿 (cì, biến thể thành 龶) gợi âm đọc."},"任":{"hv":"NHIỆM","p":[["亻","Nhân · người"],["壬","Nhâm · gánh vác trọng trách"]],"s":"Người 亻 đứng thẳng vai gánh chữ Nhâm 壬 đầy trọng trách trên mình → nhiệm vụ, trách nhiệm.","t":"Hình thanh","e":"Hình phù 亻 (Nhân · người) biểu nghĩa con người gánh vác; thanh phù 壬 (rén) gợi âm đọc."}}}
+    "memo": {
+     "hv": "TRÁCH NHIỆM",
+     "s": "Sổ nợ 龶 ghi rõ tiền bạc 贝 khiến người 亻 ấy tự giác đứng ra gánh vác trọng trách 壬 đến cùng → trách nhiệm.",
+     "chars": {
+      "责": {
+       "hv": "TRÁCH",
+       "p": [
+        [
+         "龶",
+         "Chủ · ba vạch sổ ghi nợ"
+        ],
+        [
+         "贝",
+         "Bối · vỏ sò, tiền bạc"
+        ]
+       ],
+       "s": "Sổ ghi ba vạch 龶 nhắc nhở phải trả đủ số tiền 贝 đã vay → trách nhiệm.",
+       "t": "Hình thanh",
+       "e": "Hình phù 贝 (Bối · tiền bạc) biểu nghĩa đòi nợ, trách nhiệm; thanh phù 朿 (cì, biến thể thành 龶) gợi âm đọc."
+      },
+      "任": {
+       "hv": "NHIỆM",
+       "p": [
+        [
+         "亻",
+         "Nhân · người"
+        ],
+        [
+         "壬",
+         "Nhâm · gánh vác trọng trách"
+        ]
+       ],
+       "s": "Người 亻 đứng thẳng vai gánh chữ Nhâm 壬 đầy trọng trách trên mình → nhiệm vụ, trách nhiệm.",
+       "t": "Hình thanh",
+       "e": "Hình phù 亻 (Nhân · người) biểu nghĩa con người gánh vác; thanh phù 壬 (rén) gợi âm đọc."
+      }
+     }
+    }
    },
    {
     "word": "承受",
@@ -693,7 +2333,48 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Tā chéng shòu le hěn dà de yā lì.",
     "exampleVi2": "Anh ấy đã chịu đựng áp lực rất lớn.",
     "photo": "https://lh3.googleusercontent.com/d/1S8rE6iCDGsooOD0rS_BI6l6O0D2_EhRS=w640",
-    "memo": {"hv":"THỪA THỤ","s":"Đôi tay nâng đỡ vật nặng, tay trên 爫 trao xuống tay dưới 又 đón lấy → chịu đựng, gánh chịu.","chars":{"承":{"e":"Gốc mô phỏng đôi tay nâng đỡ một người hoặc vật từ bên dưới, biểu thị tiếp nhận và gánh chịu.","hv":"THỪA","p":[["手","Thủ · đôi tay nâng đỡ"],["三","Tam · ba nét ngang như vật được nâng"]],"s":"Đôi tay 手 nâng đỡ ba 三 nét ngang như vật nặng đặt trên tay → tiếp nhận, gánh chịu.","t":"Hội ý"},"受":{"hv":"THỤ","p":[["爫","Trảo · bàn tay trên đưa xuống"],["冖","Mịch · món quà được bọc"],["又","Hựu · bàn tay dưới đón lấy"]],"s":"Tay trên 爫 trao món quà 冖 xuống cho bàn tay dưới 又 cẩn thận đón lấy → nhận, chịu đựng.","t":"Hội ý","e":"Kết hợp 爫 (bàn tay trên đưa xuống), 冖 (vật trao) và 又 (bàn tay dưới đón lấy) biểu thị hành động tiếp nhận."}}}
+    "memo": {
+     "hv": "THỪA THỤ",
+     "s": "Đôi tay nâng đỡ vật nặng, tay trên 爫 trao xuống tay dưới 又 đón lấy → chịu đựng, gánh chịu.",
+     "chars": {
+      "承": {
+       "e": "Gốc mô phỏng đôi tay nâng đỡ một người hoặc vật từ bên dưới, biểu thị tiếp nhận và gánh chịu.",
+       "hv": "THỪA",
+       "p": [
+        [
+         "手",
+         "Thủ · đôi tay nâng đỡ"
+        ],
+        [
+         "三",
+         "Tam · ba nét ngang như vật được nâng"
+        ]
+       ],
+       "s": "Đôi tay 手 nâng đỡ ba 三 nét ngang như vật nặng đặt trên tay → tiếp nhận, gánh chịu.",
+       "t": "Hội ý"
+      },
+      "受": {
+       "hv": "THỤ",
+       "p": [
+        [
+         "爫",
+         "Trảo · bàn tay trên đưa xuống"
+        ],
+        [
+         "冖",
+         "Mịch · món quà được bọc"
+        ],
+        [
+         "又",
+         "Hựu · bàn tay dưới đón lấy"
+        ]
+       ],
+       "s": "Tay trên 爫 trao món quà 冖 xuống cho bàn tay dưới 又 cẩn thận đón lấy → nhận, chịu đựng.",
+       "t": "Hội ý",
+       "e": "Kết hợp 爫 (bàn tay trên đưa xuống), 冖 (vật trao) và 又 (bàn tay dưới đón lấy) biểu thị hành động tiếp nhận."
+      }
+     }
+    }
    },
    {
     "word": "南京",
@@ -707,7 +2388,56 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Wǒ qù nián qù Nán jīng lǚ yóu le.",
     "exampleVi2": "Năm ngoái tôi đã đi du lịch Nam Kinh.",
     "photo": "https://lh3.googleusercontent.com/d/1CPwBPfPCnqltF_bNbI7agw5grEMAwb3K=w640",
-    "memo": {"hv":"NAM KINH","s":"Tháp 十 mái 冂 trang trí 丷 treo chuông 干, từ nóc lầu 亠 qua cửa thành 口 nhìn chân đồi 小 hiện ra cố đô → Nam Kinh.","chars":{"南":{"hv":"NAM","p":[["十","Thập · đỉnh tháp"],["冂","Quynh · khung mái"],["丷","Bát · hai nét trang trí"],["干","Can · chiếc chuông đồng"]],"s":"Dưới khung mái 冂 có đỉnh tháp 十 treo chiếc chuông 干 gắn hai nét 丷 hướng nắng ấm → phương Nam.","t":"Tượng hình","e":"Vốn mô phỏng hình nhạc khí chuông đồng treo thời cổ, về sau được dùng giả tá để chỉ phương nam."},"京":{"hv":"KINH","p":[["亠","Đầu · nóc lầu cao"],["口","Khẩu · cửa thành"],["小","Tiểu · chân đồi nhỏ"]],"s":"Tòa lầu mái nhọn 亠 có cửa thành 口 uy nghi đặt trên ngọn đồi 小 → kinh đô, thủ đô.","t":"Tượng hình","e":"Mô phỏng tòa lầu thành cao lớn dựng trên gò đất cao, biểu thị kinh đô, kinh thành."}}}
+    "memo": {
+     "hv": "NAM KINH",
+     "s": "Tháp 十 mái 冂 trang trí 丷 treo chuông 干, từ nóc lầu 亠 qua cửa thành 口 nhìn chân đồi 小 hiện ra cố đô → Nam Kinh.",
+     "chars": {
+      "南": {
+       "hv": "NAM",
+       "p": [
+        [
+         "十",
+         "Thập · đỉnh tháp"
+        ],
+        [
+         "冂",
+         "Quynh · khung mái"
+        ],
+        [
+         "丷",
+         "Bát · hai nét trang trí"
+        ],
+        [
+         "干",
+         "Can · chiếc chuông đồng"
+        ]
+       ],
+       "s": "Dưới khung mái 冂 có đỉnh tháp 十 treo chiếc chuông 干 gắn hai nét 丷 hướng nắng ấm → phương Nam.",
+       "t": "Tượng hình",
+       "e": "Vốn mô phỏng hình nhạc khí chuông đồng treo thời cổ, về sau được dùng giả tá để chỉ phương nam."
+      },
+      "京": {
+       "hv": "KINH",
+       "p": [
+        [
+         "亠",
+         "Đầu · nóc lầu cao"
+        ],
+        [
+         "口",
+         "Khẩu · cửa thành"
+        ],
+        [
+         "小",
+         "Tiểu · chân đồi nhỏ"
+        ]
+       ],
+       "s": "Tòa lầu mái nhọn 亠 có cửa thành 口 uy nghi đặt trên ngọn đồi 小 → kinh đô, thủ đô.",
+       "t": "Tượng hình",
+       "e": "Mô phỏng tòa lầu thành cao lớn dựng trên gò đất cao, biểu thị kinh đô, kinh thành."
+      }
+     }
+    }
    },
    {
     "word": "80后",
@@ -721,7 +2451,32 @@ window.boTroHSK4Lessons = [
     "examplePinyin2": "Hěn duō bā líng hòu yǐ jīng yǒu le zì jǐ de hái zi.",
     "exampleVi2": "Nhiều người thế hệ 8x đã có con của riêng mình.",
     "photo": "https://lh3.googleusercontent.com/d/1jqzofLzHuWJbPjxWmX_w_vBeR1daugTz=w640",
-    "memo": {"hv":"80 HẬU","s":"Sinh trong những năm 1980, thuộc thế hệ sau 后 mốc tám mươi → thế hệ 8x.","chars":{"后":{"hv":"HẬU","p":[["丿","Phiệt · hai nét phẩy che"],["一","Nhất · một"],["口","Khẩu · cái miệng"]],"s":"Núp sau hai nét phẩy che 丿 và một 一 nét ngang, thò miệng 口 ra gọi phía sau → sau, sau này.","t":"Hội ý","e":"Vốn vẽ hình người kèm 口 (miệng ra lệnh) biểu thị vua chúa, hoàng hậu; nay cũng là dạng giản thể của 後 (phía sau)."}}}
+    "memo": {
+     "hv": "80 HẬU",
+     "s": "Sinh trong những năm 1980, thuộc thế hệ sau 后 mốc tám mươi → thế hệ 8x.",
+     "chars": {
+      "后": {
+       "hv": "HẬU",
+       "p": [
+        [
+         "丿",
+         "Phiệt · hai nét phẩy che"
+        ],
+        [
+         "一",
+         "Nhất · một"
+        ],
+        [
+         "口",
+         "Khẩu · cái miệng"
+        ]
+       ],
+       "s": "Núp sau hai nét phẩy che 丿 và một 一 nét ngang, thò miệng 口 ra gọi phía sau → sau, sau này.",
+       "t": "Hội ý",
+       "e": "Vốn vẽ hình người kèm 口 (miệng ra lệnh) biểu thị vua chúa, hoàng hậu; nay cũng là dạng giản thể của 後 (phía sau)."
+      }
+     }
+    }
    }
   ],
   "text": [
@@ -3788,11 +5543,2263 @@ window.boTroHSK4Lessons = [
  {
   "num": 2,
   "bookNum": 26,
-  "han": "手术室外的等待",
-  "pinyin": "Shǒushùshì wài de děngdài",
-  "translation": "Chờ đợi ngoài phòng phẫu thuật",
+  "han": "父母的三场手术",
+  "pinyin": "Fùmǔ de sān chǎng shǒushù",
+  "translation": "Ba ca phẫu thuật của bố mẹ",
   "ready": false,
-  "vocab": [],
+  "vocab": [
+   {
+    "word": "手术",
+    "pinyin": "shǒushù",
+    "pos": "danh từ, động từ",
+    "meaning": "ca phẫu thuật; phẫu thuật",
+    "example": "医生说明天要做手术。",
+    "examplePinyin": "Yī shēng shuō míng tiān yào zuò shǒu shù.",
+    "exampleVi": "Bác sĩ nói ngày mai phải phẫu thuật.",
+    "example2": "妈妈的手术做了四个多小时。",
+    "examplePinyin2": "Mā mā de shǒu shù zuò le sì gè duō xiǎo shí.",
+    "exampleVi2": "Ca phẫu thuật của mẹ kéo dài hơn bốn tiếng.",
+    "photo": "https://lh3.googleusercontent.com/d/1NmOAUzCFgPzTJjJQbn1KDgW4Kmz2MggL=w640",
+    "memo": {
+     "hv": "THỦ THUẬT",
+     "s": "Bàn tay 手 khéo léo dùng kỹ thuật 术 mở cơ thể chữa bệnh → ca phẫu thuật.",
+     "chars": {
+      "手": {
+       "hv": "THỦ",
+       "p": [
+        [
+         "手",
+         "Thủ · bàn tay"
+        ]
+       ],
+       "s": "Bàn tay năm ngón xòe ra nắm lấy mọi việc → tay, thủ thuật.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Bàn tay năm ngón xòe ra nắm lấy mọi việc → tay, thủ thuật."
+      },
+      "术": {
+       "hv": "THUẬT",
+       "p": [
+        [
+         "木",
+         "Mộc · cây, gỗ"
+        ],
+        [
+         "丶",
+         "Chủ · một điểm, một nét"
+        ]
+       ],
+       "s": "Người thợ khắc dấu 丶 lên gỗ 木 để làm đường dẫn, tay nghề khéo léo → kỹ thuật, thủ thuật.",
+       "t": "Hội ý",
+       "e": "Hội ý: 木 (Mộc · cây, gỗ) + 丶 (Chủ · một điểm, một nét) ghép lại gợi nghĩa của chữ 术."
+      }
+     }
+    }
+   },
+   {
+    "word": "回忆",
+    "pinyin": "huíyì",
+    "pos": "động từ, danh từ",
+    "meaning": "nhớ lại; hồi ức, kỷ niệm",
+    "example": "我经常回忆小时候的生活。",
+    "examplePinyin": "Wǒ jīng cháng huí yì xiǎo shí hòu de shēng huó.",
+    "exampleVi": "Tôi thường nhớ lại cuộc sống hồi nhỏ.",
+    "example2": "我不敢回忆那几年的生活。",
+    "examplePinyin2": "Wǒ bù gǎn huí yì nà jǐ nián de shēng huó.",
+    "exampleVi2": "Tôi không dám nhớ lại cuộc sống những năm đó.",
+    "photo": "https://lh3.googleusercontent.com/d/1uBZVadgQUrVfRuZVV6QwU-rrXL-DYb9c=w640",
+    "memo": {
+     "hv": "HỒI ỨC",
+     "s": "Quay về 回 trong lòng, ký ức 忆 cũ hiện lên → nhớ lại, hồi ức.",
+     "chars": {
+      "回": {
+       "hv": "HỒI",
+       "p": [
+        [
+         "口",
+         "Khẩu · miệng, vòng nhỏ"
+        ],
+        [
+         "囗",
+         "Vi · vòng bao quanh"
+        ]
+       ],
+       "s": "Đi một vòng囗 rồi quay về điểm 口 ban đầu → trở về, quay lại.",
+       "t": "Hội ý",
+       "e": "Hội ý: 口 (Khẩu · miệng, vòng nhỏ) + 囗 (Vi · vòng bao quanh) ghép lại gợi nghĩa của chữ 回."
+      },
+      "忆": {
+       "hv": "ỨC",
+       "p": [
+        [
+         "忄",
+         "Tâm · trái tim"
+        ],
+        [
+         "乙",
+         "Ất · nét cong, gợi âm ức"
+        ]
+       ],
+       "s": "Trái tim 忄 giữ một nét cong 乙 của chuyện xưa không buông → nhớ lại, ký ức.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 忄 (Tâm · trái tim) biểu nghĩa, phần còn lại gợi âm; trái tim 忄 giữ một nét cong 乙 của chuyện xưa không buông → nghĩa nhớ lại."
+      }
+     }
+    }
+   },
+   {
+    "word": "陆续",
+    "pinyin": "lùxù",
+    "pos": "phó từ",
+    "meaning": "lần lượt, nối tiếp nhau, dần dần",
+    "example": "学生们陆续走进教室。",
+    "examplePinyin": "Xué shēng men lù xù zǒu jìn jiào shì.",
+    "exampleVi": "Học sinh lần lượt bước vào lớp.",
+    "example2": "父母陆续生病，家里很困难。",
+    "examplePinyin2": "Fù mǔ lù xù shēng bìng jiā lǐ hěn kùn nán.",
+    "exampleVi2": "Bố mẹ lần lượt ốm, gia đình rất khó khăn.",
+    "photo": "https://lh3.googleusercontent.com/d/1AARv7fAnq-5p_aDBWukTLez8Y7fz9jxv=w640",
+    "memo": {
+     "hv": "LỤC TỤC",
+     "s": "Đất liền 陆 nối tiếp 续 nhau, hết người này đến người khác → lần lượt.",
+     "chars": {
+      "陆": {
+       "hv": "LỤC",
+       "p": [
+        [
+         "阝",
+         "Phụ · gò đất, đồi"
+        ],
+        [
+         "击",
+         "Kích · đánh, gợi âm lục"
+        ]
+       ],
+       "s": "Gò đất 阝 cao dần lên khỏi mặt nước → đất liền, lần lượt nối nhau.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 阝 (Phụ · gò đất, đồi) biểu nghĩa, phần còn lại gợi âm; gò đất 阝 cao dần lên khỏi mặt nước → nghĩa lần lượt."
+      },
+      "续": {
+       "hv": "TỤC",
+       "p": [
+        [
+         "纟",
+         "Mịch · sợi tơ"
+        ],
+        [
+         "卖",
+         "Mại · bán, gợi âm tục"
+        ]
+       ],
+       "s": "Sợi tơ 纟 nối dài không đứt, hết cuộn này sang cuộn khác → tiếp tục, nối tiếp.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 纟 (Mịch · sợi tơ) biểu nghĩa, phần còn lại gợi âm; sợi tơ 纟 nối dài không đứt, hết cuộn này sang cuộn khác → nghĩa lần lượt."
+      }
+     }
+    }
+   },
+   {
+    "word": "治疗",
+    "pinyin": "zhìliáo",
+    "pos": "động từ, danh từ",
+    "meaning": "điều trị, chữa trị",
+    "example": "医生正在治疗他的病。",
+    "examplePinyin": "Yī shēng zhèng zài zhì liáo tā de bìng.",
+    "exampleVi": "Bác sĩ đang điều trị bệnh cho anh ấy.",
+    "example2": "后边的治疗让妈妈觉得受不了。",
+    "examplePinyin2": "Hòu bian de zhì liáo ràng mā mā jiào de shòu bù le.",
+    "exampleVi2": "Việc điều trị sau đó khiến mẹ cảm thấy không chịu nổi.",
+    "photo": "https://lh3.googleusercontent.com/d/1JHDsy30LosLI0QDXBpjU5JqBcYdQBX3I=w640",
+    "memo": {
+     "hv": "TRỊ LIỆU",
+     "s": "Chữa trị 治 cho bệnh khỏi hẳn, trị liệu 疗 đến nơi đến chốn → điều trị.",
+     "chars": {
+      "治": {
+       "hv": "TRỊ",
+       "p": [
+        [
+         "氵",
+         "Thủy · nước"
+        ],
+        [
+         "台",
+         "Đài · đài, gợi âm trị"
+        ]
+       ],
+       "s": "Dẫn nước 氵 vào đài 台 cho chảy đúng dòng, trị thủy cho yên → chữa trị, quản trị.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 氵 (Thủy · nước) biểu nghĩa, phần còn lại gợi âm; dẫn nước 氵 vào đài 台 cho chảy đúng dòng, trị thủy cho yên → nghĩa điều trị."
+      },
+      "疗": {
+       "hv": "LIỆU",
+       "p": [
+        [
+         "疒",
+         "Nạch · bệnh tật"
+        ],
+        [
+         "了",
+         "Liễu · xong, gợi âm liệu"
+        ]
+       ],
+       "s": "Bệnh 疒 được chữa cho xong 了, khỏi hẳn → điều trị, trị liệu.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 疒 (Nạch · bệnh tật) biểu nghĩa, phần còn lại gợi âm; bệnh 疒 được chữa cho xong 了, khỏi hẳn → nghĩa điều trị."
+      }
+     }
+    }
+   },
+   {
+    "word": "使",
+    "pinyin": "shǐ",
+    "pos": "động từ",
+    "meaning": "khiến, làm cho",
+    "example": "他的话使我很感动。",
+    "examplePinyin": "Tā de huà shǐ wǒ hěn gǎn dòng.",
+    "exampleVi": "Lời của anh ấy khiến tôi rất cảm động.",
+    "example2": "这场病使我感到害怕。",
+    "examplePinyin2": "Zhè chǎng bìng shǐ wǒ gǎn dào hài pà.",
+    "exampleVi2": "Trận ốm này khiến tôi cảm thấy sợ hãi.",
+    "photo": "https://lh3.googleusercontent.com/d/1RjHAfj5hFYJet2IBaVx-bCmoz14ipHdA=w640",
+    "memo": {
+     "hv": "SỬ",
+     "s": "Sai khiến 使 người khác phải thay đổi theo ý mình → khiến, làm cho.",
+     "chars": {
+      "使": {
+       "hv": "SỬ",
+       "p": [
+        [
+         "亻",
+         "Nhân · người"
+        ],
+        [
+         "吏",
+         "Lại · quan lại, gợi âm sử"
+        ]
+       ],
+       "s": "Người 亻 sai quan lại 吏 đi làm việc, khiến người khác phải làm → khiến, sai khiến.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 亻 (Nhân · người) biểu nghĩa, phần còn lại gợi âm; người 亻 sai quan lại 吏 đi làm việc, khiến người khác phải làm → nghĩa khiến."
+      }
+     }
+    }
+   },
+   {
+    "word": "胸部",
+    "pinyin": "xiōngbù",
+    "pos": "danh từ",
+    "meaning": "ngực, vùng ngực",
+    "example": "他的胸部有点疼。",
+    "examplePinyin": "Tā de xiōng bù yǒu diǎn téng.",
+    "exampleVi": "Ngực của anh ấy hơi đau.",
+    "example2": "妈妈觉得左胸部好像有东西。",
+    "examplePinyin2": "Mā mā jiào de zuǒ xiōng bù hǎo xiàng yǒu dōng xī.",
+    "exampleVi2": "Mẹ cảm thấy ngực trái hình như có gì đó.",
+    "photo": "https://lh3.googleusercontent.com/d/1WFuVFeNos7gR2DG3lmcG-I-wTbM6248A=w640",
+    "memo": {
+     "hv": "HUNG BỘ",
+     "s": "Phần ngực 胸 của cơ thể, một bộ phận 部 rõ ràng → vùng ngực.",
+     "chars": {
+      "胸": {
+       "hv": "HUNG",
+       "p": [
+        [
+         "月",
+         "Nhục · thịt, cơ thể"
+        ],
+        [
+         "匈",
+         "Hung · gợi âm hung"
+        ]
+       ],
+       "s": "Phần thịt 月 ở phía trước cơ thể, nơi tim phổi nằm → ngực, lồng ngực.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 月 (Nhục · thịt, cơ thể) biểu nghĩa, phần còn lại gợi âm; phần thịt 月 ở phía trước cơ thể, nơi tim phổi nằm → nghĩa ngực."
+      },
+      "部": {
+       "hv": "BỘ",
+       "p": [
+        [
+         "咅",
+         "Phẫu · gợi âm bộ"
+        ],
+        [
+         "阝",
+         "Ấp · vùng đất, khu vực"
+        ]
+       ],
+       "s": "Chia vùng đất 阝 thành từng khu, từng phần → bộ phận, khu vực.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 咅 (Phẫu · gợi âm bộ) biểu nghĩa, phần còn lại gợi âm; chia vùng đất 阝 thành từng khu, từng phần → nghĩa ngực."
+      }
+     }
+    }
+   },
+   {
+    "word": "表面上",
+    "pinyin": "biǎomiànshang",
+    "pos": "trạng từ",
+    "meaning": "bề ngoài, trên bề mặt",
+    "example": "他表面上很平静，心里却很紧张。",
+    "examplePinyin": "Tā biǎo miàn shàng hěn píng jìng, xīn lǐ què hěn jǐn zhāng.",
+    "exampleVi": "Bề ngoài anh ấy rất bình tĩnh, trong lòng lại rất căng thẳng.",
+    "example2": "他表面上平静，心里却很害怕。",
+    "examplePinyin2": "Tā biǎo miàn shang píng jìng xīn lǐ què hěn hài pà.",
+    "exampleVi2": "Bề ngoài anh ấy bình tĩnh, trong lòng lại rất sợ.",
+    "photo": "https://lh3.googleusercontent.com/d/1a6zlLOIbDDU2oOmMGigZw7LCKtpaNRT7=w640",
+    "memo": {
+     "hv": "BIỂU DIỆN THƯỢNG",
+     "s": "Ở trên 上 bề mặt 表, phần nhìn thấy được → bề ngoài.",
+     "chars": {
+      "表": {
+       "hv": "BIỂU",
+       "p": [
+        [
+         "衣",
+         "Y · áo"
+        ],
+        [
+         "毛",
+         "Mao · lông"
+        ]
+       ],
+       "s": "Lớp lông 毛 bên ngoài áo 衣, phần nhìn thấy đầu tiên → bề mặt, biểu hiện.",
+       "t": "Hội ý",
+       "e": "Hội ý: 衣 (Y · áo) + 毛 (Mao · lông) ghép lại gợi nghĩa của chữ 表."
+      },
+      "面": {
+       "hv": "DIỆN",
+       "p": [
+        [
+         "面",
+         "Diện · khuôn mặt"
+        ]
+       ],
+       "s": "Khuôn mặt với mắt mũi nhìn thẳng ra ngoài → mặt, bề mặt.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Khuôn mặt với mắt mũi nhìn thẳng ra ngoài → mặt, bề mặt."
+      },
+      "上": {
+       "hv": "THƯỢNG",
+       "p": [
+        [
+         "一",
+         "Nhất · mặt phẳng"
+        ],
+        [
+         "丨",
+         "nét chỉ lên trên"
+        ]
+       ],
+       "s": "Nét chỉ lên trên mặt phẳng 一 → ở trên, phía trên.",
+       "t": "Chỉ sự",
+       "e": "Chỉ sự: Nét chỉ lên trên mặt phẳng 一 → ở trên, phía trên."
+      }
+     }
+    }
+   },
+   {
+    "word": "医学",
+    "pinyin": "yīxué",
+    "pos": "danh từ",
+    "meaning": "y học",
+    "example": "她在大学学医学。",
+    "examplePinyin": "Tā zài dà xué xué yī xué.",
+    "exampleVi": "Cô ấy học y học ở đại học.",
+    "example2": "现在医学发达了，很多病都能治好。",
+    "examplePinyin2": "Xiàn zài yī xué fā dá le hěn duō bìng dōu néng zhì hǎo.",
+    "exampleVi2": "Bây giờ y học phát triển rồi, nhiều bệnh đều chữa khỏi được.",
+    "photo": "https://lh3.googleusercontent.com/d/1jC5wMYYcLLJw0Ci_pgLprLGIvbi8wfE3=w640",
+    "memo": {
+     "hv": "Y HỌC",
+     "s": "Khoa học 学 về chữa bệnh 医 → y học.",
+     "chars": {
+      "医": {
+       "hv": "Y",
+       "p": [
+        [
+         "匸",
+         "Hệ · hộp đựng"
+        ],
+        [
+         "矢",
+         "Thỉ · mũi tên"
+        ]
+       ],
+       "s": "Hộp thuốc 匸 đựng kim châm như mũi tên 矢 nhỏ để chữa bệnh → y, chữa bệnh.",
+       "t": "Hội ý",
+       "e": "Hội ý: 匸 (Hệ · hộp đựng) + 矢 (Thỉ · mũi tên) ghép lại gợi nghĩa của chữ 医."
+      },
+      "学": {
+       "hv": "HỌC",
+       "p": [
+        [
+         "⺍",
+         "nét học trên mái"
+        ],
+        [
+         "子",
+         "Tử · đứa trẻ"
+        ]
+       ],
+       "s": "Đứa trẻ 子 ngồi dưới mái nhà học chữ → học tập, học vấn.",
+       "t": "Hội ý",
+       "e": "Hội ý: ⺍ (nét học trên mái) + 子 (Tử · đứa trẻ) ghép lại gợi nghĩa của chữ 学."
+      }
+     }
+    }
+   },
+   {
+    "word": "医疗",
+    "pinyin": "yīliáo",
+    "pos": "danh từ, tính từ",
+    "meaning": "y tế, chăm sóc y tế",
+    "example": "这里的医疗条件很好。",
+    "examplePinyin": "Zhè lǐ de yī liáo tiáo jiàn hěn hǎo.",
+    "exampleVi": "Điều kiện y tế ở đây rất tốt.",
+    "example2": "医疗技术水平提高了。",
+    "examplePinyin2": "Yī liáo jì shù shuǐ píng tí gāo le.",
+    "exampleVi2": "Trình độ kỹ thuật y tế đã được nâng cao.",
+    "photo": "https://lh3.googleusercontent.com/d/1-HZxlpIvB1vQtJWsUCf84P4sWNPitN98=w640",
+    "memo": {
+     "hv": "Y LIỆU",
+     "s": "Chữa trị 疗 bệnh bằng y 医 thuật → y tế, chăm sóc y tế.",
+     "chars": {
+      "医": {
+       "hv": "Y",
+       "p": [
+        [
+         "匸",
+         "Hệ · hộp đựng"
+        ],
+        [
+         "矢",
+         "Thỉ · mũi tên"
+        ]
+       ],
+       "s": "Hộp thuốc 匸 đựng kim châm như mũi tên 矢 nhỏ để chữa bệnh → y, chữa bệnh.",
+       "t": "Hội ý",
+       "e": "Hội ý: 匸 (Hệ · hộp đựng) + 矢 (Thỉ · mũi tên) ghép lại gợi nghĩa của chữ 医."
+      },
+      "疗": {
+       "hv": "LIỆU",
+       "p": [
+        [
+         "疒",
+         "Nạch · bệnh tật"
+        ],
+        [
+         "了",
+         "Liễu · xong, gợi âm liệu"
+        ]
+       ],
+       "s": "Bệnh 疒 được chữa cho xong 了, khỏi hẳn → điều trị, trị liệu.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 疒 (Nạch · bệnh tật) biểu nghĩa, phần còn lại gợi âm; bệnh 疒 được chữa cho xong 了, khỏi hẳn → nghĩa y tế."
+      }
+     }
+    }
+   },
+   {
+    "word": "提高",
+    "pinyin": "tígāo",
+    "pos": "động từ",
+    "meaning": "nâng cao, cải thiện",
+    "example": "我想提高汉语水平。",
+    "examplePinyin": "Wǒ xiǎng tí gāo hàn yǔ shuǐ píng.",
+    "exampleVi": "Tôi muốn nâng cao trình độ tiếng Trung.",
+    "example2": "我想提高自己的汉语水平。",
+    "examplePinyin2": "Wǒ xiǎng tí gāo zì jǐ de hàn yǔ shuǐ píng.",
+    "exampleVi2": "Tôi muốn nâng cao trình độ tiếng Trung của mình.",
+    "photo": "https://lh3.googleusercontent.com/d/1pkdQJ4cx1NiyXJgLURSW00gzHIolZ-WV=w640",
+    "memo": {
+     "hv": "ĐỀ CAO",
+     "s": "Nhấc 提 lên chỗ cao 高 hơn → nâng cao, cải thiện.",
+     "chars": {
+      "提": {
+       "hv": "ĐỀ",
+       "p": [
+        [
+         "扌",
+         "Thủ · bàn tay"
+        ],
+        [
+         "是",
+         "Thị · đúng, gợi âm đề"
+        ]
+       ],
+       "s": "Bàn tay 扌 nhấc vật lên cao, đưa lên → nâng lên, đề xuất.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 扌 (Thủ · bàn tay) biểu nghĩa, phần còn lại gợi âm; bàn tay 扌 nhấc vật lên cao, đưa lên → nghĩa nâng cao."
+      },
+      "高": {
+       "hv": "CAO",
+       "p": [
+        [
+         "高",
+         "Cao · tòa tháp cao"
+        ]
+       ],
+       "s": "Tòa tháp nhiều tầng vươn lên trời → cao.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Tòa tháp nhiều tầng vươn lên trời → cao."
+      }
+     }
+    }
+   },
+   {
+    "word": "治",
+    "pinyin": "zhì",
+    "pos": "động từ",
+    "meaning": "chữa, trị",
+    "example": "这种药能治感冒。",
+    "examplePinyin": "Zhè zhǒng yào néng zhì gǎn mào.",
+    "exampleVi": "Loại thuốc này có thể chữa cảm cúm.",
+    "example2": "很多病都能治好。",
+    "examplePinyin2": "Hěn duō bìng dōu néng zhì hǎo.",
+    "exampleVi2": "Nhiều bệnh đều có thể chữa khỏi.",
+    "photo": "https://lh3.googleusercontent.com/d/1UwDva04pORceidHQMbGX7mDm6i3XDXD1=w640",
+    "memo": {
+     "hv": "TRỊ",
+     "s": "Dẫn nước 氵 chảy đúng dòng, chữa cho yên → chữa, trị.",
+     "chars": {
+      "治": {
+       "hv": "TRỊ",
+       "p": [
+        [
+         "氵",
+         "Thủy · nước"
+        ],
+        [
+         "台",
+         "Đài · đài, gợi âm trị"
+        ]
+       ],
+       "s": "Dẫn nước 氵 vào đài 台 cho chảy đúng dòng, trị thủy cho yên → chữa trị, quản trị.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 氵 (Thủy · nước) biểu nghĩa, phần còn lại gợi âm; dẫn nước 氵 vào đài 台 cho chảy đúng dòng, trị thủy cho yên → nghĩa chữa."
+      }
+     }
+    }
+   },
+   {
+    "word": "表面",
+    "pinyin": "biǎomiàn",
+    "pos": "danh từ",
+    "meaning": "bề mặt, mặt ngoài",
+    "example": "桌子的表面很光滑。",
+    "examplePinyin": "Zhuō zi de biǎo miàn hěn guāng huá.",
+    "exampleVi": "Bề mặt bàn rất nhẵn.",
+    "example2": "桌子的表面很干净。",
+    "examplePinyin2": "Zhuō zi de biǎo miàn hěn gàn jìng.",
+    "exampleVi2": "Bề mặt bàn rất sạch.",
+    "photo": "https://lh3.googleusercontent.com/d/1p8OafZJBjM7g3hHxU3UE7TbVb1vHWATT=w640",
+    "memo": {
+     "hv": "BIỂU DIỆN",
+     "s": "Mặt 表 ngoài cùng, khuôn mặt 面 của vật → bề mặt, mặt ngoài.",
+     "chars": {
+      "表": {
+       "hv": "BIỂU",
+       "p": [
+        [
+         "衣",
+         "Y · áo"
+        ],
+        [
+         "毛",
+         "Mao · lông"
+        ]
+       ],
+       "s": "Lớp lông 毛 bên ngoài áo 衣, phần nhìn thấy đầu tiên → bề mặt, biểu hiện.",
+       "t": "Hội ý",
+       "e": "Hội ý: 衣 (Y · áo) + 毛 (Mao · lông) ghép lại gợi nghĩa của chữ 表."
+      },
+      "面": {
+       "hv": "DIỆN",
+       "p": [
+        [
+         "面",
+         "Diện · khuôn mặt"
+        ]
+       ],
+       "s": "Khuôn mặt với mắt mũi nhìn thẳng ra ngoài → mặt, bề mặt.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Khuôn mặt với mắt mũi nhìn thẳng ra ngoài → mặt, bề mặt."
+      }
+     }
+    }
+   },
+   {
+    "word": "平静",
+    "pinyin": "píngjìng",
+    "pos": "tính từ",
+    "meaning": "bình tĩnh, yên tĩnh",
+    "example": "湖面很平静。",
+    "examplePinyin": "Hú miàn hěn píng jìng.",
+    "exampleVi": "Mặt hồ rất yên tĩnh.",
+    "example2": "妈妈这次显得平静多了。",
+    "examplePinyin2": "Mā mā zhè cì xiǎn de píng jìng duō le.",
+    "exampleVi2": "Lần này mẹ tỏ ra bình tĩnh hơn nhiều.",
+    "photo": "https://lh3.googleusercontent.com/d/1xpzGONNU6Z5Gt8tqQHVv94gfs5eIa3xa=w640",
+    "memo": {
+     "hv": "BÌNH TĨNH",
+     "s": "Mặt nước phẳng 平, lòng yên tĩnh 静 → bình tĩnh, yên tĩnh.",
+     "chars": {
+      "平": {
+       "hv": "BÌNH",
+       "p": [
+        [
+         "平",
+         "Bình · mặt phẳng cân bằng"
+        ]
+       ],
+       "s": "Mặt nước phẳng lặng, hai bên cân nhau → bằng phẳng, bình yên.",
+       "t": "Chỉ sự",
+       "e": "Chỉ sự: Mặt nước phẳng lặng, hai bên cân nhau → bằng phẳng, bình yên."
+      },
+      "静": {
+       "hv": "TĨNH",
+       "p": [
+        [
+         "青",
+         "Thanh · xanh, gợi âm tĩnh"
+        ],
+        [
+         "争",
+         "Tranh · tranh giành"
+        ]
+       ],
+       "s": "Màu xanh 青 của trời yên, không còn tranh 争 giành → yên tĩnh, lặng.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 青 (Thanh · xanh, gợi âm tĩnh) biểu nghĩa, phần còn lại gợi âm; màu xanh 青 của trời yên, không còn tranh 争 giành → nghĩa bình tĩnh."
+      }
+     }
+    }
+   },
+   {
+    "word": "掩盖",
+    "pinyin": "yǎngài",
+    "pos": "động từ",
+    "meaning": "che giấu, che đậy",
+    "example": "他用笑掩盖紧张。",
+    "examplePinyin": "Tā yòng xiào yǎn gài jǐn zhāng.",
+    "exampleVi": "Anh ấy dùng nụ cười để che giấu sự căng thẳng.",
+    "example2": "平静掩盖不了内心的害怕。",
+    "examplePinyin2": "Píng jìng yǎn gài bù le nèi xīn de hài pà.",
+    "exampleVi2": "Sự bình tĩnh không che giấu được nỗi sợ trong lòng.",
+    "photo": "https://lh3.googleusercontent.com/d/1TDgHP4NjmFFcpw4gMB2i8NUZHR4kv4K0=w640",
+    "memo": {
+     "hv": "YỂM CÁI",
+     "s": "Bàn tay che 掩, đậy nắp 盖 giấu đi → che giấu, che đậy.",
+     "chars": {
+      "掩": {
+       "hv": "YỂM",
+       "p": [
+        [
+         "扌",
+         "Thủ · bàn tay"
+        ],
+        [
+         "奄",
+         "Yểm · che phủ, gợi âm yểm"
+        ]
+       ],
+       "s": "Bàn tay 扌 che phủ 奄 lên vật để giấu đi → che đậy, che giấu.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 扌 (Thủ · bàn tay) biểu nghĩa, phần còn lại gợi âm; bàn tay 扌 che phủ 奄 lên vật để giấu đi → nghĩa che giấu."
+      },
+      "盖": {
+       "hv": "CÁI",
+       "p": [
+        [
+         "⺾",
+         "Thảo · cỏ"
+        ],
+        [
+         "皿",
+         "Mãnh · đồ đựng"
+        ]
+       ],
+       "s": "Lấy cỏ ⺾ đậy lên đồ đựng 皿 làm nắp → cái nắp, đậy, đắp.",
+       "t": "Hội ý",
+       "e": "Hội ý: ⺾ (Thảo · cỏ) + 皿 (Mãnh · đồ đựng) ghép lại gợi nghĩa của chữ 盖."
+      }
+     }
+    }
+   },
+   {
+    "word": "能干",
+    "pinyin": "nénggàn",
+    "pos": "tính từ",
+    "meaning": "giỏi giang, tháo vát",
+    "example": "她是个很能干的人。",
+    "examplePinyin": "Tā shì gè hěn néng gàn de rén.",
+    "exampleVi": "Cô ấy là một người rất giỏi giang.",
+    "example2": "妈妈曾经那么能干、乐观。",
+    "examplePinyin2": "Mā mā céng jīng nà me néng gàn lè guān.",
+    "exampleVi2": "Mẹ từng giỏi giang và lạc quan đến thế.",
+    "photo": "https://lh3.googleusercontent.com/d/1zYqW95PSEhGDAqOUHdooGaSXvliB4Q5s=w640",
+    "memo": {
+     "hv": "NĂNG CAN",
+     "s": "Có khả năng 能, xắn tay làm 干 việc gì cũng xong → giỏi giang, tháo vát.",
+     "chars": {
+      "能": {
+       "hv": "NĂNG",
+       "p": [
+        [
+         "能",
+         "Năng · con gấu mạnh"
+        ]
+       ],
+       "s": "Con gấu khỏe mạnh, làm được nhiều việc → có khả năng, giỏi.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Con gấu khỏe mạnh, làm được nhiều việc → có khả năng, giỏi."
+      },
+      "干": {
+       "hv": "CAN",
+       "p": [
+        [
+         "干",
+         "Can · cái chĩa, vũ khí"
+        ]
+       ],
+       "s": "Cầm chĩa xông vào làm việc, xắn tay vào → làm, đảm đương.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Cầm chĩa xông vào làm việc, xắn tay vào → làm, đảm đương."
+      }
+     }
+    }
+   },
+   {
+    "word": "竟然",
+    "pinyin": "jìngrán",
+    "pos": "phó từ",
+    "meaning": "không ngờ, vậy mà lại",
+    "example": "他竟然忘了我的生日。",
+    "examplePinyin": "Tā jìng rán wàng le wǒ de shēng rì.",
+    "exampleVi": "Anh ấy vậy mà lại quên sinh nhật của tôi.",
+    "example2": "她现在竟然穿上了病人的衣服。",
+    "examplePinyin2": "Tā xiàn zài jìng rán chuān shang le bìng rén de yī fu.",
+    "exampleVi2": "Bây giờ mẹ vậy mà lại mặc bộ quần áo bệnh nhân.",
+    "photo": "https://lh3.googleusercontent.com/d/12_Feg1K8IPpLqtKkoGoNF27hZd_RhxJq=w640",
+    "memo": {
+     "hv": "CÁNH NHIÊN",
+     "s": "Đi đến cuối cùng 竟, kết quả vậy mà 然 ngoài dự đoán → không ngờ, vậy mà lại.",
+     "chars": {
+      "竟": {
+       "hv": "CÁNH",
+       "p": [
+        [
+         "音",
+         "Âm · âm thanh"
+        ],
+        [
+         "儿",
+         "Nhi · người"
+        ]
+       ],
+       "s": "Tiếng nhạc 音 tấu đến cuối, người 儿 đứng nghe hết → cuối cùng, rốt cuộc.",
+       "t": "Hội ý",
+       "e": "Hội ý: 音 (Âm · âm thanh) + 儿 (Nhi · người) ghép lại gợi nghĩa của chữ 竟."
+      },
+      "然": {
+       "hv": "NHIÊN",
+       "p": [
+        [
+         "然",
+         "Nhiên · thịt chó nướng trên lửa"
+        ]
+       ],
+       "s": "Thịt nướng trên lửa cháy bùng lên bất ngờ → như vậy, vậy mà.",
+       "t": "Hội ý",
+       "e": "Hội ý: 然 (Nhiên · thịt chó nướng trên lửa) ghép lại gợi nghĩa của chữ 然."
+      }
+     }
+    }
+   },
+   {
+    "word": "心情",
+    "pinyin": "xīnqíng",
+    "pos": "danh từ",
+    "meaning": "tâm trạng",
+    "example": "今天我的心情很好。",
+    "examplePinyin": "Jīn tiān wǒ de xīn qíng hěn hǎo.",
+    "exampleVi": "Hôm nay tâm trạng tôi rất tốt.",
+    "example2": "她的心情越来越好。",
+    "examplePinyin2": "Tā de xīn qíng yuè lái yuè hǎo.",
+    "exampleVi2": "Tâm trạng của mẹ ngày càng tốt hơn.",
+    "photo": "https://lh3.googleusercontent.com/d/1LSXM2NZFy2Ryda5_bEnvABNOi9vKxeDR=w640",
+    "memo": {
+     "hv": "TÂM TÌNH",
+     "s": "Trái tim 心 rung động, tình cảm 情 thay đổi → tâm trạng.",
+     "chars": {
+      "心": {
+       "hv": "TÂM",
+       "p": [
+        [
+         "心",
+         "Tâm · trái tim"
+        ]
+       ],
+       "s": "Trái tim với các mạch máu → tim, lòng, tâm trạng.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Trái tim với các mạch máu → tim, lòng, tâm trạng."
+      },
+      "情": {
+       "hv": "TÌNH",
+       "p": [
+        [
+         "忄",
+         "Tâm · trái tim"
+        ],
+        [
+         "青",
+         "Thanh · xanh, gợi âm tình"
+        ]
+       ],
+       "s": "Trái tim 忄 rung động trước cảnh sắc xanh 青 → tình cảm, tâm trạng.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 忄 (Tâm · trái tim) biểu nghĩa, phần còn lại gợi âm; trái tim 忄 rung động trước cảnh sắc xanh 青 → nghĩa tâm trạng."
+      }
+     }
+    }
+   },
+   {
+    "word": "沉重",
+    "pinyin": "chénzhòng",
+    "pos": "tính từ",
+    "meaning": "nặng nề (về trọng lượng hoặc tâm trạng)",
+    "example": "听到消息后，他心情很沉重。",
+    "examplePinyin": "Tīng dào xiāo xī hòu, tā xīn qíng hěn chén zhòng.",
+    "exampleVi": "Sau khi nghe tin, tâm trạng anh ấy rất nặng nề.",
+    "example2": "这身衣服让人心情沉重。",
+    "examplePinyin2": "Zhè shēn yī fu ràng rén xīn qíng chén zhòng.",
+    "exampleVi2": "Bộ quần áo này khiến người ta tâm trạng nặng nề.",
+    "photo": "https://lh3.googleusercontent.com/d/1qwKW4W450m1kqU-8Y88hmdmyR-NQjOsT=w640",
+    "memo": {
+     "hv": "TRẦM TRỌNG",
+     "s": "Chìm 沉 xuống, nặng 重 trĩu trong lòng → nặng nề.",
+     "chars": {
+      "沉": {
+       "hv": "TRẦM",
+       "p": [
+        [
+         "氵",
+         "Thủy · nước"
+        ],
+        [
+         "冗",
+         "Nhũng · gợi âm trầm"
+        ]
+       ],
+       "s": "Vật chìm sâu xuống nước 氵, nặng trĩu → chìm, nặng nề.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 氵 (Thủy · nước) biểu nghĩa, phần còn lại gợi âm; vật chìm sâu xuống nước 氵, nặng trĩu → nghĩa nặng nề (về trọng lượng hoặc tâm trạng)."
+      },
+      "重": {
+       "hv": "TRỌNG",
+       "p": [
+        [
+         "重",
+         "Trọng · người vác nặng"
+        ]
+       ],
+       "s": "Người gánh vật nặng trên vai, bước chậm → nặng, quan trọng.",
+       "t": "Hội ý",
+       "e": "Hội ý: 重 (Trọng · người vác nặng) ghép lại gợi nghĩa của chữ 重."
+      }
+     }
+    }
+   },
+   {
+    "word": "泪水",
+    "pinyin": "lèishuǐ",
+    "pos": "danh từ",
+    "meaning": "nước mắt",
+    "example": "她的泪水流了下来。",
+    "examplePinyin": "Tā de lèi shuǐ liú le xià lái.",
+    "exampleVi": "Nước mắt cô ấy chảy xuống.",
+    "example2": "我的泪水马上流了下来。",
+    "examplePinyin2": "Wǒ de lèi shuǐ mǎ shang liú le xià lái.",
+    "exampleVi2": "Nước mắt tôi lập tức chảy xuống.",
+    "photo": "https://lh3.googleusercontent.com/d/17yMUzTgOrFtjy6M-B7ev3yvXVSM4jtZR=w640",
+    "memo": {
+     "hv": "LỆ THỦY",
+     "s": "Nước 水 mắt chảy từ mắt, giọt lệ 泪 → nước mắt.",
+     "chars": {
+      "泪": {
+       "hv": "LỆ",
+       "p": [
+        [
+         "氵",
+         "Thủy · nước"
+        ],
+        [
+         "目",
+         "Mục · con mắt"
+        ]
+       ],
+       "s": "Nước 氵 chảy ra từ mắt 目 → nước mắt.",
+       "t": "Hội ý",
+       "e": "Hội ý: 氵 (Thủy · nước) + 目 (Mục · con mắt) ghép lại gợi nghĩa của chữ 泪."
+      },
+      "水": {
+       "hv": "THỦY",
+       "p": [
+        [
+         "水",
+         "Thủy · dòng nước"
+        ]
+       ],
+       "s": "Dòng nước chảy với các giọt bắn hai bên → nước.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Dòng nước chảy với các giọt bắn hai bên → nước."
+      }
+     }
+    }
+   },
+   {
+    "word": "守",
+    "pinyin": "shǒu",
+    "pos": "động từ",
+    "meaning": "canh giữ; tuân thủ, giữ",
+    "example": "我们要守信用。",
+    "examplePinyin": "Wǒ men yào shǒu xìn yòng.",
+    "exampleVi": "Chúng ta phải giữ chữ tín.",
+    "example2": "妈妈没让我们守着她。",
+    "examplePinyin2": "Mā mā méi ràng wǒ men shǒu zhe tā.",
+    "exampleVi2": "Mẹ không để chúng tôi trông nom mẹ.",
+    "photo": "https://lh3.googleusercontent.com/d/1yAKN89kqtUZOqDzBBoyDsmSyuBjGxl4V=w640",
+    "memo": {
+     "hv": "THỦ",
+     "s": "Giữ mái nhà 宀 đúng phép tắc, không rời → canh giữ, trông nom.",
+     "chars": {
+      "守": {
+       "hv": "THỦ",
+       "p": [
+        [
+         "宀",
+         "Miên · mái nhà"
+        ],
+        [
+         "寸",
+         "Thốn · gang tay, quy tắc"
+        ]
+       ],
+       "s": "Giữ mái nhà 宀 theo đúng phép tắc 寸, không rời vị trí → canh giữ, tuân thủ.",
+       "t": "Hội ý",
+       "e": "Hội ý: 宀 (Miên · mái nhà) + 寸 (Thốn · gang tay, quy tắc) ghép lại gợi nghĩa của chữ 守."
+      }
+     }
+    }
+   },
+   {
+    "word": "操心",
+    "pinyin": "cāoxīn",
+    "pos": "động từ",
+    "meaning": "lo lắng, bận tâm lo liệu",
+    "example": "妈妈总为我操心。",
+    "examplePinyin": "Mā mā zǒng wèi wǒ cāo xīn.",
+    "exampleVi": "Mẹ luôn lo lắng cho tôi.",
+    "example2": "以后你就多操些心。",
+    "examplePinyin2": "Yǐ hòu nǐ jiù duō cāo xiē xīn.",
+    "exampleVi2": "Sau này con lo liệu nhiều hơn một chút nhé.",
+    "photo": "https://lh3.googleusercontent.com/d/1RyPcL1o3Knh0mCvBJIKB7ILrM3g8bN3j=w640",
+    "memo": {
+     "hv": "THAO TÂM",
+     "s": "Bàn tay 扌 lo liệu mọi việc, trái tim 心 không yên → lo lắng, bận tâm.",
+     "chars": {
+      "操": {
+       "hv": "THAO",
+       "p": [
+        [
+         "扌",
+         "Thủ · bàn tay"
+        ],
+        [
+         "喿",
+         "Táo · gợi âm thao"
+        ]
+       ],
+       "s": "Bàn tay 扌 nắm giữ, xoay xở mọi việc → thao tác, lo liệu.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 扌 (Thủ · bàn tay) biểu nghĩa, phần còn lại gợi âm; bàn tay 扌 nắm giữ, xoay xở mọi việc → nghĩa lo lắng."
+      },
+      "心": {
+       "hv": "TÂM",
+       "p": [
+        [
+         "心",
+         "Tâm · trái tim"
+        ]
+       ],
+       "s": "Trái tim với các mạch máu → tim, lòng, tâm trạng.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Trái tim với các mạch máu → tim, lòng, tâm trạng."
+      }
+     }
+    }
+   },
+   {
+    "word": "来不及",
+    "pinyin": "láibují",
+    "pos": "động từ",
+    "meaning": "không kịp",
+    "example": "时间太紧，来不及吃饭了。",
+    "examplePinyin": "Shí jiān tài jǐn, lái bù jí chī fàn le.",
+    "exampleVi": "Thời gian quá gấp, không kịp ăn cơm nữa.",
+    "example2": "我怕很多事情来不及做。",
+    "examplePinyin2": "Wǒ pà hěn duō shì qíng lái bù jí zuò.",
+    "exampleVi2": "Tôi sợ nhiều việc không kịp làm.",
+    "photo": "https://lh3.googleusercontent.com/d/1dTC9UFk1Kx8cEMR_uWfJxEwKYFh5W8ne=w640",
+    "memo": {
+     "hv": "LAI BẤT CẬP",
+     "s": "Đến 来 mà không 不 kịp 及 nữa → không kịp.",
+     "chars": {
+      "来": {
+       "hv": "LAI",
+       "p": [
+        [
+         "来",
+         "Lai · cây lúa mì đến mùa"
+        ]
+       ],
+       "s": "Cây lúa chín đến mùa thu hoạch, người đến gặt → đến, tới.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Cây lúa chín đến mùa thu hoạch, người đến gặt → đến, tới."
+      },
+      "不": {
+       "hv": "BẤT",
+       "p": [
+        [
+         "不",
+         "Bất · nụ hoa chưa nở"
+        ]
+       ],
+       "s": "Nụ hoa chưa nở, chưa thành → không, chẳng.",
+       "t": "Chỉ sự",
+       "e": "Chỉ sự: Nụ hoa chưa nở, chưa thành → không, chẳng."
+      },
+      "及": {
+       "hv": "CẬP",
+       "p": [
+        [
+         "及",
+         "Cập · tay với theo người"
+        ]
+       ],
+       "s": "Bàn tay với theo kịp người đi trước → kịp, đến kịp.",
+       "t": "Hội ý",
+       "e": "Hội ý: 及 (Cập · tay với theo người) ghép lại gợi nghĩa của chữ 及."
+      }
+     }
+    }
+   },
+   {
+    "word": "来得及",
+    "pinyin": "láidejí",
+    "pos": "động từ",
+    "meaning": "kịp, còn kịp",
+    "example": "现在出发还来得及。",
+    "examplePinyin": "Xiàn zài chū fā hái lái de jí.",
+    "exampleVi": "Bây giờ xuất phát vẫn còn kịp.",
+    "example2": "一切都来得及，你别担心。",
+    "examplePinyin2": "Yī qiè dōu lái de jí nǐ bié dān xīn.",
+    "exampleVi2": "Mọi thứ vẫn còn kịp, bạn đừng lo.",
+    "photo": "https://lh3.googleusercontent.com/d/1cj2bgS5ycQkHQh-MXEVHjYgwZWYyng5n=w640",
+    "memo": {
+     "hv": "LAI ĐẮC CẬP",
+     "s": "Đến 来 và nắm được 得, vẫn kịp 及 → còn kịp.",
+     "chars": {
+      "来": {
+       "hv": "LAI",
+       "p": [
+        [
+         "来",
+         "Lai · cây lúa mì đến mùa"
+        ]
+       ],
+       "s": "Cây lúa chín đến mùa thu hoạch, người đến gặt → đến, tới.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Cây lúa chín đến mùa thu hoạch, người đến gặt → đến, tới."
+      },
+      "得": {
+       "hv": "ĐẮC",
+       "p": [
+        [
+         "彳",
+         "Xích · bước đi"
+        ],
+        [
+         "寸",
+         "Thốn · gang tay nắm được"
+        ]
+       ],
+       "s": "Đi 彳 rồi nắm được 寸 vật mình muốn → được, đạt được.",
+       "t": "Hội ý",
+       "e": "Hội ý: 彳 (Xích · bước đi) + 寸 (Thốn · gang tay nắm được) ghép lại gợi nghĩa của chữ 得."
+      },
+      "及": {
+       "hv": "CẬP",
+       "p": [
+        [
+         "及",
+         "Cập · tay với theo người"
+        ]
+       ],
+       "s": "Bàn tay với theo kịp người đi trước → kịp, đến kịp.",
+       "t": "Hội ý",
+       "e": "Hội ý: 及 (Cập · tay với theo người) ghép lại gợi nghĩa của chữ 及."
+      }
+     }
+    }
+   },
+   {
+    "word": "期间",
+    "pinyin": "qījiān",
+    "pos": "danh từ",
+    "meaning": "trong thời gian, thời kỳ",
+    "example": "考试期间不能用手机。",
+    "examplePinyin": "Kǎo shì qī jiān bù néng yòng shǒu jī.",
+    "exampleVi": "Trong thời gian thi không được dùng điện thoại.",
+    "example2": "手术期间，我一直很担心。",
+    "examplePinyin2": "Shǒu shù qī jiān wǒ yī zhí hěn dān xīn.",
+    "exampleVi2": "Trong thời gian phẫu thuật, tôi luôn rất lo lắng.",
+    "photo": "https://lh3.googleusercontent.com/d/1ApEry7pBmQcHJ-r9jspvna55NBl5Tj1A=w640",
+    "memo": {
+     "hv": "KỲ GIAN",
+     "s": "Chu kỳ 期 của mặt trăng, khoảng gian 间 định sẵn → trong thời gian, thời kỳ.",
+     "chars": {
+      "期": {
+       "hv": "KỲ",
+       "p": [
+        [
+         "其",
+         "Kỳ · cái sàng, gợi âm kỳ"
+        ],
+        [
+         "月",
+         "Nguyệt · mặt trăng, tháng"
+        ]
+       ],
+       "s": "Mặt trăng 月 tròn khuyết theo chu kỳ định sẵn → thời kỳ, kỳ hạn.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 其 (Kỳ · cái sàng, gợi âm kỳ) biểu nghĩa, phần còn lại gợi âm; mặt trăng 月 tròn khuyết theo chu kỳ định sẵn → nghĩa trong thời gian."
+      },
+      "间": {
+       "hv": "GIAN",
+       "p": [
+        [
+         "门",
+         "Môn · cửa"
+        ],
+        [
+         "日",
+         "Nhật · mặt trời"
+        ]
+       ],
+       "s": "Ánh nắng 日 lọt qua khe cửa 门 → khoảng giữa, gian.",
+       "t": "Hội ý",
+       "e": "Hội ý: 门 (Môn · cửa) + 日 (Nhật · mặt trời) ghép lại gợi nghĩa của chữ 间."
+      }
+     }
+    }
+   },
+   {
+    "word": "头脑",
+    "pinyin": "tóunǎo",
+    "pos": "danh từ",
+    "meaning": "đầu óc, trí óc",
+    "example": "他头脑很清楚。",
+    "examplePinyin": "Tā tóu nǎo hěn qīng chǔ.",
+    "exampleVi": "Đầu óc anh ấy rất rõ ràng.",
+    "example2": "我头脑里反复出现以前的情景。",
+    "examplePinyin2": "Wǒ tóu nǎo lǐ fǎn fù chū xiàn yǐ qián de qíng jǐng.",
+    "exampleVi2": "Trong đầu óc tôi lặp đi lặp lại cảnh tượng trước đây.",
+    "photo": "https://lh3.googleusercontent.com/d/1ZHSz-i_BkcG4f2Yp75vSE7nJS6KoLtO7=w640",
+    "memo": {
+     "hv": "ĐẦU NÃO",
+     "s": "Cái đầu 头 chứa bộ não 脑 suy nghĩ → đầu óc, trí óc.",
+     "chars": {
+      "头": {
+       "hv": "ĐẦU",
+       "p": [
+        [
+         "头",
+         "Đầu · cái đầu"
+        ]
+       ],
+       "s": "Phần trên cùng của cơ thể → đầu.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Phần trên cùng của cơ thể → đầu."
+      },
+      "脑": {
+       "hv": "NÃO",
+       "p": [
+        [
+         "月",
+         "Nhục · thịt, cơ thể"
+        ],
+        [
+         "㐫",
+         "gợi âm não"
+        ]
+       ],
+       "s": "Phần thịt 月 nằm trong hộp sọ, nơi suy nghĩ → não, đầu óc.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 月 (Nhục · thịt, cơ thể) biểu nghĩa, phần còn lại gợi âm; phần thịt 月 nằm trong hộp sọ, nơi suy nghĩ → nghĩa đầu óc."
+      }
+     }
+    }
+   },
+   {
+    "word": "相处",
+    "pinyin": "xiāngchǔ",
+    "pos": "động từ",
+    "meaning": "ở chung, hòa hợp, giao tiếp với nhau",
+    "example": "我们相处得很好。",
+    "examplePinyin": "Wǒ men xiāng chǔ dé hěn hǎo.",
+    "exampleVi": "Chúng tôi ở chung với nhau rất hòa hợp.",
+    "example2": "我和妈妈相处得很好。",
+    "examplePinyin2": "Wǒ hé mā mā xiāng chǔ de hěn hǎo.",
+    "exampleVi2": "Tôi và mẹ ở chung với nhau rất hòa hợp.",
+    "photo": "https://lh3.googleusercontent.com/d/1sfb4oF-irX2WJrU1Qdxf8WbBcz4YuXut=w640",
+    "memo": {
+     "hv": "TƯƠNG XỨ",
+     "s": "Nhìn nhau 相, ở chung 处 một nơi → ở chung, hòa hợp.",
+     "chars": {
+      "相": {
+       "hv": "TƯƠNG",
+       "p": [
+        [
+         "木",
+         "Mộc · cây"
+        ],
+        [
+         "目",
+         "Mục · con mắt"
+        ]
+       ],
+       "s": "Mắt 目 nhìn kỹ cây 木 để đánh giá → lẫn nhau, xem xét.",
+       "t": "Hội ý",
+       "e": "Hội ý: 木 (Mộc · cây) + 目 (Mục · con mắt) ghép lại gợi nghĩa của chữ 相."
+      },
+      "处": {
+       "hv": "XỨ",
+       "p": [
+        [
+         "夂",
+         "Truy · bước chân chậm"
+        ],
+        [
+         "卜",
+         "Bốc · bói, gợi âm xứ"
+        ]
+       ],
+       "s": "Dừng chân 夂 ở một nơi, ở lại đó → ở, xử lý, nơi chốn.",
+       "t": "Hội ý",
+       "e": "Hội ý: 夂 (Truy · bước chân chậm) + 卜 (Bốc · bói, gợi âm xứ) ghép lại gợi nghĩa của chữ 处."
+      }
+     }
+    }
+   },
+   {
+    "word": "情景",
+    "pinyin": "qíngjǐng",
+    "pos": "danh từ",
+    "meaning": "cảnh tượng, tình cảnh",
+    "example": "我忘不了当时的情景。",
+    "examplePinyin": "Wǒ wàng bù liǎo dāng shí de qíng jǐng.",
+    "exampleVi": "Tôi không quên được cảnh tượng lúc đó.",
+    "example2": "我忘不了当时的情景。",
+    "examplePinyin2": "Wǒ wàng bù le dāng shí de qíng jǐng.",
+    "exampleVi2": "Tôi không quên được cảnh tượng lúc đó.",
+    "photo": "https://lh3.googleusercontent.com/d/1qZEmfSBF0a5qPvuZMve-tBcucg4AY5bt=w640",
+    "memo": {
+     "hv": "TÌNH CẢNH",
+     "s": "Ánh nắng 日 chiếu thành khung cảnh 景 → cảnh tượng, tình cảnh.",
+     "chars": {
+      "情": {
+       "hv": "TÌNH",
+       "p": [
+        [
+         "忄",
+         "Tâm · trái tim"
+        ],
+        [
+         "青",
+         "Thanh · xanh, gợi âm tình"
+        ]
+       ],
+       "s": "Trái tim 忄 rung động trước cảnh sắc xanh 青 → tình cảm, tâm trạng.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 忄 (Tâm · trái tim) biểu nghĩa, phần còn lại gợi âm; trái tim 忄 rung động trước cảnh sắc xanh 青 → nghĩa cảnh tượng."
+      },
+      "景": {
+       "hv": "CẢNH",
+       "p": [
+        [
+         "日",
+         "Nhật · mặt trời"
+        ],
+        [
+         "京",
+         "Kinh · kinh đô, gợi âm cảnh"
+        ]
+       ],
+       "s": "Ánh nắng 日 chiếu lên kinh thành 京 tạo khung cảnh → cảnh vật, phong cảnh.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 日 (Nhật · mặt trời) biểu nghĩa, phần còn lại gợi âm; ánh nắng 日 chiếu lên kinh thành 京 tạo khung cảnh → nghĩa cảnh tượng."
+      }
+     }
+    }
+   },
+   {
+    "word": "按摩",
+    "pinyin": "ànmó",
+    "pos": "động từ, danh từ",
+    "meaning": "mát-xa, xoa bóp",
+    "example": "她帮妈妈按摩肩膀。",
+    "examplePinyin": "Tā bāng mā mā àn mó jiān bǎng.",
+    "exampleVi": "Cô ấy mát-xa vai giúp mẹ.",
+    "example2": "我给妈妈按摩头和身体。",
+    "examplePinyin2": "Wǒ gěi mā mā àn mó tóu hé shēn tǐ.",
+    "exampleVi2": "Tôi mát-xa đầu và cơ thể cho mẹ.",
+    "photo": "https://lh3.googleusercontent.com/d/12R3LJbeL9FFgQzVeXIWhX8FtzBHmIP2s=w640",
+    "memo": {
+     "hv": "ÁN MA",
+     "s": "Bàn tay ấn 按 xuống, xoa 摩 qua lại → mát-xa, xoa bóp.",
+     "chars": {
+      "按": {
+       "hv": "ÁN",
+       "p": [
+        [
+         "扌",
+         "Thủ · bàn tay"
+        ],
+        [
+         "安",
+         "An · yên, gợi âm án"
+        ]
+       ],
+       "s": "Bàn tay 扌 ấn xuống cho yên 安, xoa dịu → ấn, mát-xa.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 扌 (Thủ · bàn tay) biểu nghĩa, phần còn lại gợi âm; bàn tay 扌 ấn xuống cho yên 安, xoa dịu → nghĩa mát-xa."
+      },
+      "摩": {
+       "hv": "MA",
+       "p": [
+        [
+         "麻",
+         "Ma · cây gai, gợi âm ma"
+        ],
+        [
+         "手",
+         "Thủ · bàn tay"
+        ]
+       ],
+       "s": "Bàn tay 手 xoa qua lại như vuốt sợi gai 麻 → xoa, mát-xa.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 麻 (Ma · cây gai, gợi âm ma) biểu nghĩa, phần còn lại gợi âm; bàn tay 手 xoa qua lại như vuốt sợi gai 麻 → nghĩa mát-xa."
+      }
+     }
+    }
+   },
+   {
+    "word": "好",
+    "pinyin": "hǎo",
+    "pos": "tính từ, động từ",
+    "meaning": "tốt; ham thích (đọc hào khi chỉ sở thích)",
+    "example": "他是个好人，总是帮助别人。",
+    "examplePinyin": "Tā shì gè hǎo rén, zǒng shì bāng zhù bié rén.",
+    "exampleVi": "Anh ấy là người tốt, luôn giúp đỡ người khác.",
+    "example2": "她是个好妈妈，总是为我操心。",
+    "examplePinyin2": "Tā shì gè hǎo mā mā zǒng shì wèi wǒ cāo xīn.",
+    "exampleVi2": "Mẹ là một người mẹ tốt, luôn lo lắng cho tôi.",
+    "photo": "https://lh3.googleusercontent.com/d/1ia-ivo5Af7X9WtFPQENAESjCcVpGWp_H=w640",
+    "memo": {
+     "hv": "HẢO",
+     "s": "Mẹ 女 ôm con 子, điều đẹp nhất → tốt; ham thích đọc hào.",
+     "chars": {
+      "好": {
+       "hv": "HẢO",
+       "p": [
+        [
+         "女",
+         "Nữ · người phụ nữ"
+        ],
+        [
+         "子",
+         "Tử · đứa trẻ"
+        ]
+       ],
+       "s": "Mẹ 女 ôm con 子, cảnh đẹp nhất đời → tốt, đẹp; ham thích đọc hào.",
+       "t": "Hội ý",
+       "e": "Hội ý: 女 (Nữ · người phụ nữ) + 子 (Tử · đứa trẻ) ghép lại gợi nghĩa của chữ 好."
+      }
+     }
+    }
+   },
+   {
+    "word": "缓解",
+    "pinyin": "huǎnjiě",
+    "pos": "động từ",
+    "meaning": "làm dịu, giảm bớt, xoa dịu",
+    "example": "听音乐能缓解压力。",
+    "examplePinyin": "Tīng yīn yuè néng huǎn jiě yā lì.",
+    "exampleVi": "Nghe nhạc có thể làm giảm áp lực.",
+    "example2": "按摩能缓解她的不舒服。",
+    "examplePinyin2": "Àn mó néng huǎn jiě tā de bù shū fu.",
+    "exampleVi2": "Mát-xa có thể làm dịu sự khó chịu của mẹ.",
+    "photo": "https://lh3.googleusercontent.com/d/18GaK7f_EsODN2Dr5kexdfBnKpbYGwJrb=w640",
+    "memo": {
+     "hv": "HOÃN GIẢI",
+     "s": "Thả lỏng sợi tơ, tháo gỡ 解 nút thắt → làm dịu, giảm bớt.",
+     "chars": {
+      "缓": {
+       "hv": "HOÃN",
+       "p": [
+        [
+         "纟",
+         "Mịch · sợi tơ"
+        ],
+        [
+         "爰",
+         "Viên · gợi âm hoãn"
+        ]
+       ],
+       "s": "Sợi tơ 纟 thả lỏng dần, không căng nữa → chậm lại, làm dịu.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 纟 (Mịch · sợi tơ) biểu nghĩa, phần còn lại gợi âm; sợi tơ 纟 thả lỏng dần, không căng nữa → nghĩa làm dịu."
+      },
+      "解": {
+       "hv": "GIẢI",
+       "p": [
+        [
+         "角",
+         "Giác · sừng"
+        ],
+        [
+         "刀",
+         "Đao · dao"
+        ],
+        [
+         "牛",
+         "Ngưu · con bò"
+        ]
+       ],
+       "s": "Dùng dao 刀 mổ tách sừng 角 bò 牛 ra từng phần → tháo gỡ, giải quyết.",
+       "t": "Hội ý",
+       "e": "Hội ý: 角 (Giác · sừng) + 刀 (Đao · dao) + 牛 (Ngưu · con bò) ghép lại gợi nghĩa của chữ 解."
+      }
+     }
+    }
+   },
+   {
+    "word": "摇",
+    "pinyin": "yáo",
+    "pos": "động từ",
+    "meaning": "lắc, rung, đung đưa",
+    "example": "风把树摇来摇去。",
+    "examplePinyin": "Fēng bǎ shù yáo lái yáo qù.",
+    "exampleVi": "Gió làm cây đung đưa qua lại.",
+    "example2": "她摇摇手，说没事。",
+    "examplePinyin2": "Tā yáo yáo shǒu shuō méi shì.",
+    "exampleVi2": "Mẹ lắc lắc tay, nói không sao.",
+    "photo": "https://lh3.googleusercontent.com/d/1-8YMozI9pEF7vwv1op99WEpxx5Mvby3P=w640",
+    "memo": {
+     "hv": "DAO",
+     "s": "Bàn tay 扌 lắc qua lắc lại → lắc, đung đưa.",
+     "chars": {
+      "摇": {
+       "hv": "DAO",
+       "p": [
+        [
+         "扌",
+         "Thủ · bàn tay"
+        ],
+        [
+         "䍃",
+         "Diêu · gợi âm dao"
+        ]
+       ],
+       "s": "Bàn tay 扌 lắc qua lắc lại → lắc, rung, đung đưa.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 扌 (Thủ · bàn tay) biểu nghĩa, phần còn lại gợi âm; bàn tay 扌 lắc qua lắc lại → nghĩa lắc."
+      }
+     }
+    }
+   },
+   {
+    "word": "小声",
+    "pinyin": "xiǎoshēng",
+    "pos": "trạng từ",
+    "meaning": "nhỏ giọng, khẽ",
+    "example": "请小声说话。",
+    "examplePinyin": "Qǐng xiǎo shēng shuō huà.",
+    "exampleVi": "Xin hãy nói nhỏ giọng.",
+    "example2": "她小声地说：“冷。”",
+    "examplePinyin2": "Tā xiǎo shēng de shuō lěng",
+    "exampleVi2": "Mẹ nói khẽ: “Lạnh.”",
+    "photo": "https://lh3.googleusercontent.com/d/1q9ucBthoFTrN2LhA-q6BUDOQXA8AC_V2=w640",
+    "memo": {
+     "hv": "TIỂU THANH",
+     "s": "Tiếng 声 nhỏ 小, khẽ khàng → nhỏ giọng, khẽ.",
+     "chars": {
+      "小": {
+       "hv": "TIỂU",
+       "p": [
+        [
+         "小",
+         "Tiểu · vật nhỏ bị chia"
+        ]
+       ],
+       "s": "Vật bị chia thành những mảnh nhỏ → nhỏ, bé.",
+       "t": "Chỉ sự",
+       "e": "Chỉ sự: Vật bị chia thành những mảnh nhỏ → nhỏ, bé."
+      },
+      "声": {
+       "hv": "THANH",
+       "p": [
+        [
+         "声",
+         "Thanh · tiếng khánh vang"
+        ]
+       ],
+       "s": "Tiếng khánh đá vang lên khi gõ → âm thanh, tiếng.",
+       "t": "Hội ý",
+       "e": "Hội ý: 声 (Thanh · tiếng khánh vang) ghép lại gợi nghĩa của chữ 声."
+      }
+     }
+    }
+   },
+   {
+    "word": "盖",
+    "pinyin": "gài",
+    "pos": "động từ",
+    "meaning": "đậy, phủ, đắp",
+    "example": "他给孩子盖上被子。",
+    "examplePinyin": "Tā gěi hái zi gài shàng bèi zi.",
+    "exampleVi": "Anh ấy đắp chăn cho đứa trẻ.",
+    "example2": "她让我盖件衣服睡。",
+    "examplePinyin2": "Tā ràng wǒ gài jiàn yī fu shuì.",
+    "exampleVi2": "Mẹ bảo tôi đắp thêm áo mà ngủ.",
+    "photo": "https://lh3.googleusercontent.com/d/1nAqsGbWDJgex0cgf16U6w4ORBhX2H_-a=w640",
+    "memo": {
+     "hv": "CÁI",
+     "s": "Đậy nắp 盖 lên, phủ kín → đắp, phủ, đậy.",
+     "chars": {
+      "盖": {
+       "hv": "CÁI",
+       "p": [
+        [
+         "⺾",
+         "Thảo · cỏ"
+        ],
+        [
+         "皿",
+         "Mãnh · đồ đựng"
+        ]
+       ],
+       "s": "Lấy cỏ ⺾ đậy lên đồ đựng 皿 làm nắp → cái nắp, đậy, đắp.",
+       "t": "Hội ý",
+       "e": "Hội ý: ⺾ (Thảo · cỏ) + 皿 (Mãnh · đồ đựng) ghép lại gợi nghĩa của chữ 盖."
+      }
+     }
+    }
+   },
+   {
+    "word": "披",
+    "pinyin": "pī",
+    "pos": "động từ",
+    "meaning": "khoác (lên vai)",
+    "example": "她披了一件外套。",
+    "examplePinyin": "Tā pī le yī jiàn wài tào.",
+    "exampleVi": "Cô ấy khoác một chiếc áo khoác.",
+    "example2": "我披上了一件衣服。",
+    "examplePinyin2": "Wǒ pī shang le yī jiàn yī fu.",
+    "exampleVi2": "Tôi khoác thêm một chiếc áo.",
+    "photo": "https://lh3.googleusercontent.com/d/1Uc7_tqlQ7FZz1Pbv1Ffiq0MgP6kvEMxP=w640",
+    "memo": {
+     "hv": "PHI",
+     "s": "Khoác tấm da 皮 lên vai → khoác lên vai.",
+     "chars": {
+      "披": {
+       "hv": "PHI",
+       "p": [
+        [
+         "扌",
+         "Thủ · bàn tay"
+        ],
+        [
+         "皮",
+         "Bì · da, gợi âm phi"
+        ]
+       ],
+       "s": "Bàn tay 扌 khoác tấm da 皮 lên vai làm áo → khoác, choàng.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 扌 (Thủ · bàn tay) biểu nghĩa, phần còn lại gợi âm; bàn tay 扌 khoác tấm da 皮 lên vai làm áo → nghĩa khoác (lên vai)."
+      }
+     }
+    }
+   },
+   {
+    "word": "提醒",
+    "pinyin": "tíxǐng",
+    "pos": "động từ",
+    "meaning": "nhắc nhở",
+    "example": "谢谢你提醒我。",
+    "examplePinyin": "Xiè xiè nǐ tí xǐng wǒ.",
+    "exampleVi": "Cảm ơn bạn đã nhắc tôi.",
+    "example2": "妈妈提醒我注意身体。",
+    "examplePinyin2": "Mā mā tí xǐng wǒ zhù yì shēn tǐ.",
+    "exampleVi2": "Mẹ nhắc tôi chú ý sức khỏe.",
+    "photo": "https://lh3.googleusercontent.com/d/1N1g1RALFxG3gqc9F6dRMWvpItOKAoDIs=w640",
+    "memo": {
+     "hv": "ĐỀ TỈNH",
+     "s": "Nhấc 提 lên cho tỉnh 醒 lại → nhắc nhở.",
+     "chars": {
+      "提": {
+       "hv": "ĐỀ",
+       "p": [
+        [
+         "扌",
+         "Thủ · bàn tay"
+        ],
+        [
+         "是",
+         "Thị · đúng, gợi âm đề"
+        ]
+       ],
+       "s": "Bàn tay 扌 nhấc vật lên cao, đưa lên → nâng lên, đề xuất.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 扌 (Thủ · bàn tay) biểu nghĩa, phần còn lại gợi âm; bàn tay 扌 nhấc vật lên cao, đưa lên → nghĩa nhắc nhở."
+      },
+      "醒": {
+       "hv": "TỈNH",
+       "p": [
+        [
+         "酉",
+         "Dậu · bình rượu"
+        ],
+        [
+         "星",
+         "Tinh · ngôi sao, gợi âm tỉnh"
+        ]
+       ],
+       "s": "Say rượu 酉 rồi tỉnh lại khi thấy sao 星 → tỉnh giấc, nhắc cho tỉnh.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 酉 (Dậu · bình rượu) biểu nghĩa, phần còn lại gợi âm; say rượu 酉 rồi tỉnh lại khi thấy sao 星 → nghĩa nhắc nhở."
+      }
+     }
+    }
+   },
+   {
+    "word": "在乎",
+    "pinyin": "zàihu",
+    "pos": "động từ",
+    "meaning": "để tâm, coi trọng, quan tâm",
+    "example": "他很在乎别人的看法。",
+    "examplePinyin": "Tā hěn zài hū bié rén de kàn fǎ.",
+    "exampleVi": "Anh ấy rất để tâm đến ý kiến của người khác.",
+    "example2": "别太在乎钱。",
+    "examplePinyin2": "Bié tài zài hū qián.",
+    "exampleVi2": "Đừng quá để tâm đến tiền.",
+    "photo": "https://lh3.googleusercontent.com/d/1004dFP9R1Vb5UPR4BPwMC5rv3gRCz3Dq=w640",
+    "memo": {
+     "hv": "TẠI HỒ",
+     "s": "Ở tại 在 trong lòng, hơi thở 乎 cũng nghĩ tới → để tâm, quan tâm.",
+     "chars": {
+      "在": {
+       "hv": "TẠI",
+       "p": [
+        [
+         "土",
+         "Thổ · đất"
+        ],
+        [
+         "才",
+         "Tài · gợi âm tại"
+        ]
+       ],
+       "s": "Đứng trên đất 土 ở một nơi nhất định → ở, tại, tồn tại.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 土 (Thổ · đất) biểu nghĩa, phần còn lại gợi âm; đứng trên đất 土 ở một nơi nhất định → nghĩa để tâm."
+      },
+      "乎": {
+       "hv": "HỒ",
+       "p": [
+        [
+         "乎",
+         "Hồ · hơi thở thoát ra"
+        ]
+       ],
+       "s": "Hơi thở phả ra kèm tiếng hỏi → trợ từ, trong 在乎 là để tâm.",
+       "t": "Chỉ sự",
+       "e": "Chỉ sự: Hơi thở phả ra kèm tiếng hỏi → trợ từ, trong 在乎 là để tâm."
+      }
+     }
+    }
+   },
+   {
+    "word": "偷偷",
+    "pinyin": "tōutōu",
+    "pos": "phó từ",
+    "meaning": "lén lút, âm thầm",
+    "example": "他偷偷看了我一眼。",
+    "examplePinyin": "Tā tōu tōu kàn le wǒ yī yǎn.",
+    "exampleVi": "Anh ấy lén nhìn tôi một cái.",
+    "example2": "我偷偷地擦泪。",
+    "examplePinyin2": "Wǒ tōu tōu de cā lèi.",
+    "exampleVi2": "Tôi lén lau nước mắt.",
+    "photo": "https://lh3.googleusercontent.com/d/1Bmco7BBUB9j70F_c1GcWOOXl-n7gzczS=w640",
+    "memo": {
+     "hv": "THÂU THÂU",
+     "s": "Người 亻 lén lút làm việc mờ ám → lén lút, âm thầm.",
+     "chars": {
+      "偷": {
+       "hv": "THÂU",
+       "p": [
+        [
+         "亻",
+         "Nhân · người"
+        ],
+        [
+         "俞",
+         "Du · gợi âm thâu"
+        ]
+       ],
+       "s": "Người 亻 lén lút lấy đồ của người khác → trộm, lén lút.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 亻 (Nhân · người) biểu nghĩa, phần còn lại gợi âm; người 亻 lén lút lấy đồ của người khác → nghĩa lén lút."
+      }
+     }
+    }
+   },
+   {
+    "word": "擦",
+    "pinyin": "cā",
+    "pos": "động từ",
+    "meaning": "lau, chà",
+    "example": "她擦了擦眼泪。",
+    "examplePinyin": "Tā cā le cā yǎn lèi.",
+    "exampleVi": "Cô ấy lau nước mắt.",
+    "example2": "她擦了擦眼泪，笑了。",
+    "examplePinyin2": "Tā cā le cā yǎn lèi xiào le.",
+    "exampleVi2": "Cô ấy lau nước mắt rồi cười.",
+    "photo": "https://lh3.googleusercontent.com/d/1sbRZonOzedS3koZWe86z2QIeXGDtM6G4=w640",
+    "memo": {
+     "hv": "SÁT",
+     "s": "Bàn tay 扌 chà qua lại cho sạch → lau, chà.",
+     "chars": {
+      "擦": {
+       "hv": "SÁT",
+       "p": [
+        [
+         "扌",
+         "Thủ · bàn tay"
+        ],
+        [
+         "察",
+         "Sát · xem xét, gợi âm sát"
+        ]
+       ],
+       "s": "Bàn tay 扌 chà qua chà lại cho sạch → lau, chà.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 扌 (Thủ · bàn tay) biểu nghĩa, phần còn lại gợi âm; bàn tay 扌 chà qua chà lại cho sạch → nghĩa lau."
+      }
+     }
+    }
+   },
+   {
+    "word": "难受",
+    "pinyin": "nánshòu",
+    "pos": "tính từ",
+    "meaning": "khó chịu (cơ thể); đau lòng, khổ sở",
+    "example": "我今天有点难受，想休息。",
+    "examplePinyin": "Wǒ jīn tiān yǒu diǎn nán shòu, xiǎng xiū xī.",
+    "exampleVi": "Hôm nay tôi hơi khó chịu, muốn nghỉ ngơi.",
+    "example2": "我怕她心里难受。",
+    "examplePinyin2": "Wǒ pà tā xīn lǐ nán shòu.",
+    "exampleVi2": "Tôi sợ trong lòng mẹ đau lòng.",
+    "photo": "https://lh3.googleusercontent.com/d/1C_I65_8MEJhwILizhgRpF-tIYxuEq2g3=w640",
+    "memo": {
+     "hv": "NAN THỤ",
+     "s": "Khó 难 mà phải chịu 受 đựng → khó chịu, đau lòng.",
+     "chars": {
+      "难": {
+       "hv": "NAN",
+       "p": [
+        [
+         "又",
+         "Hựu · bàn tay"
+        ],
+        [
+         "隹",
+         "Truy · chim"
+        ]
+       ],
+       "s": "Bắt con chim 隹 bằng tay 又 thật khó → khó khăn, khó chịu.",
+       "t": "Hội ý",
+       "e": "Hội ý: 又 (Hựu · bàn tay) + 隹 (Truy · chim) ghép lại gợi nghĩa của chữ 难."
+      },
+      "受": {
+       "hv": "THỤ",
+       "p": [
+        [
+         "受",
+         "Thụ · tay trao tay nhận"
+        ]
+       ],
+       "s": "Một tay trao, một tay nhận lấy → nhận, chịu đựng.",
+       "t": "Hội ý",
+       "e": "Hội ý: 受 (Thụ · tay trao tay nhận) ghép lại gợi nghĩa của chữ 受."
+      }
+     }
+    }
+   },
+   {
+    "word": "坚强",
+    "pinyin": "jiānqiáng",
+    "pos": "tính từ",
+    "meaning": "kiên cường, mạnh mẽ",
+    "example": "她很坚强，从不放弃。",
+    "examplePinyin": "Tā hěn jiān qiáng, cóng bù fàng qì.",
+    "exampleVi": "Cô ấy rất kiên cường, không bao giờ bỏ cuộc.",
+    "example2": "你要坚强一些。",
+    "examplePinyin2": "Nǐ yào jiān qiáng yī xiē.",
+    "exampleVi2": "Bạn phải kiên cường hơn một chút.",
+    "photo": "https://lh3.googleusercontent.com/d/1ky3KquLoZOoxxrqeddy3s87KIE5JEQ5l=w640",
+    "memo": {
+     "hv": "KIÊN CƯỜNG",
+     "s": "Cứng kiên 坚 như đá, mạnh cường 强 không gục → kiên cường.",
+     "chars": {
+      "坚": {
+       "hv": "KIÊN",
+       "p": [
+        [
+         "臤",
+         "gợi âm kiên"
+        ],
+        [
+         "土",
+         "Thổ · đất"
+        ]
+       ],
+       "s": "Đất 土 nén chặt cứng như đá → cứng, kiên cường.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 臤 (gợi âm kiên) biểu nghĩa, phần còn lại gợi âm; đất 土 nén chặt cứng như đá → nghĩa kiên cường."
+      },
+      "强": {
+       "hv": "CƯỜNG",
+       "p": [
+        [
+         "弓",
+         "Cung · cây cung"
+        ],
+        [
+         "虽",
+         "Tuy · gợi âm cường"
+        ]
+       ],
+       "s": "Cây cung 弓 căng mạnh, bắn xa → mạnh mẽ, cường tráng.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 弓 (Cung · cây cung) biểu nghĩa, phần còn lại gợi âm; cây cung 弓 căng mạnh, bắn xa → nghĩa kiên cường."
+      }
+     }
+    }
+   },
+   {
+    "word": "然而",
+    "pinyin": "rán'ér",
+    "pos": "liên từ",
+    "meaning": "tuy nhiên, thế nhưng",
+    "example": "他很累，然而还在工作。",
+    "examplePinyin": "Tā hěn lèi, rán ér hái zài gōng zuò.",
+    "exampleVi": "Anh ấy rất mệt, tuy nhiên vẫn đang làm việc.",
+    "example2": "她很累，然而还在坚持。",
+    "examplePinyin2": "Tā hěn lèi rán ér hái zài jiān chí.",
+    "exampleVi2": "Cô ấy rất mệt, tuy nhiên vẫn đang kiên trì.",
+    "photo": "https://lh3.googleusercontent.com/d/1yRF4tMlYjn1M8pmYkSr5hNKTMfOnrwj7=w640",
+    "memo": {
+     "hv": "NHIÊN NHI",
+     "s": "Vậy mà 然, nối tiếp 而 trái ngược → tuy nhiên, thế nhưng.",
+     "chars": {
+      "然": {
+       "hv": "NHIÊN",
+       "p": [
+        [
+         "然",
+         "Nhiên · thịt chó nướng trên lửa"
+        ]
+       ],
+       "s": "Thịt nướng trên lửa cháy bùng lên bất ngờ → như vậy, vậy mà.",
+       "t": "Hội ý",
+       "e": "Hội ý: 然 (Nhiên · thịt chó nướng trên lửa) ghép lại gợi nghĩa của chữ 然."
+      },
+      "而": {
+       "hv": "NHI",
+       "p": [
+        [
+         "而",
+         "Nhi · bộ râu"
+        ]
+       ],
+       "s": "Bộ râu dài buông xuống, nối tiếp ý → mà, và, thế mà.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Bộ râu dài buông xuống, nối tiếp ý → mà, và, thế mà."
+      }
+     }
+    }
+   },
+   {
+    "word": "连续",
+    "pinyin": "liánxù",
+    "pos": "phó từ, tính từ",
+    "meaning": "liên tục, liên tiếp",
+    "example": "他连续工作了三天。",
+    "examplePinyin": "Tā lián xù gōng zuò le sān tiān.",
+    "exampleVi": "Anh ấy làm việc liên tục ba ngày.",
+    "example2": "连续两次手术，身体受不了。",
+    "examplePinyin2": "Lián xù liǎng cì shǒu shù shēn tǐ shòu bù le.",
+    "exampleVi2": "Hai ca phẫu thuật liên tiếp, cơ thể không chịu nổi.",
+    "photo": "https://lh3.googleusercontent.com/d/18ROG9nF_eGOJyS3yc6QPAO7y3WimsE6G=w640",
+    "memo": {
+     "hv": "LIÊN TỤC",
+     "s": "Xe nối đuôi liên 连, tiếp tục 续 không ngắt → liên tục, liên tiếp.",
+     "chars": {
+      "连": {
+       "hv": "LIÊN",
+       "p": [
+        [
+         "辶",
+         "Sước · bước đi"
+        ],
+        [
+         "车",
+         "Xa · chiếc xe"
+        ]
+       ],
+       "s": "Đoàn xe 车 nối đuôi chạy trên đường 辶 không dứt → liên tiếp, liên tục.",
+       "t": "Hội ý",
+       "e": "Hội ý: 辶 (Sước · bước đi) + 车 (Xa · chiếc xe) ghép lại gợi nghĩa của chữ 连."
+      },
+      "续": {
+       "hv": "TỤC",
+       "p": [
+        [
+         "纟",
+         "Mịch · sợi tơ"
+        ],
+        [
+         "卖",
+         "Mại · bán, gợi âm tục"
+        ]
+       ],
+       "s": "Sợi tơ 纟 nối dài không đứt, hết cuộn này sang cuộn khác → tiếp tục, nối tiếp.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 纟 (Mịch · sợi tơ) biểu nghĩa, phần còn lại gợi âm; sợi tơ 纟 nối dài không đứt, hết cuộn này sang cuộn khác → nghĩa liên tục."
+      }
+     }
+    }
+   },
+   {
+    "word": "脚",
+    "pinyin": "jiǎo",
+    "pos": "danh từ",
+    "meaning": "chân, bàn chân",
+    "example": "我的脚有点疼。",
+    "examplePinyin": "Wǒ de jiǎo yǒu diǎn téng.",
+    "exampleVi": "Chân tôi hơi đau.",
+    "example2": "爸爸说他的脚不太舒服。",
+    "examplePinyin2": "Bà bà shuō tā de jiǎo bù tài shū fu.",
+    "exampleVi2": "Bố nói chân bố hơi khó chịu.",
+    "photo": "https://lh3.googleusercontent.com/d/1kCm8Dy2d5A2kYcJWI6cDp3vn2sf8tJ5G=w640",
+    "memo": {
+     "hv": "CƯỚC",
+     "s": "Phần cuối chân chạm đất → bàn chân.",
+     "chars": {
+      "脚": {
+       "hv": "CƯỚC",
+       "p": [
+        [
+         "月",
+         "Nhục · thịt, cơ thể"
+        ],
+        [
+         "却",
+         "Khước · gợi âm cước"
+        ]
+       ],
+       "s": "Phần thịt 月 ở cuối chân, chạm đất khi đi → bàn chân.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 月 (Nhục · thịt, cơ thể) biểu nghĩa, phần còn lại gợi âm; phần thịt 月 ở cuối chân, chạm đất khi đi → nghĩa chân."
+      }
+     }
+    }
+   },
+   {
+    "word": "怀疑",
+    "pinyin": "huáiyí",
+    "pos": "động từ, danh từ",
+    "meaning": "nghi ngờ, hoài nghi",
+    "example": "我怀疑他说错了。",
+    "examplePinyin": "Wǒ huái yí tā shuō cuò le.",
+    "exampleVi": "Tôi nghi ngờ anh ấy nói sai rồi.",
+    "example2": "他怀疑是有些问题了。",
+    "examplePinyin2": "Tā huái yí shì yǒu xiē wèn tí le.",
+    "exampleVi2": "Bố nghi ngờ là có vấn đề gì đó rồi.",
+    "photo": "https://lh3.googleusercontent.com/d/1a8TUml0dRIhBXGFvC-79Bg2ReYGFeAZU=w640",
+    "memo": {
+     "hv": "HOÀI NGHI",
+     "s": "Trong lòng hoài 怀 một điều, ngập ngừng nghi 疑 → nghi ngờ, hoài nghi.",
+     "chars": {
+      "怀": {
+       "hv": "HOÀI",
+       "p": [
+        [
+         "忄",
+         "Tâm · trái tim"
+        ],
+        [
+         "不",
+         "Bất · phần giản hóa của 褱"
+        ]
+       ],
+       "s": "Trái tim 忄 ôm giữ điều không buông được → ôm ấp, hoài nghi, nhớ.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 忄 (Tâm · trái tim) biểu nghĩa, phần còn lại gợi âm; trái tim 忄 ôm giữ điều không buông được → nghĩa nghi ngờ."
+      },
+      "疑": {
+       "hv": "NGHI",
+       "p": [
+        [
+         "疑",
+         "Nghi · người đứng ngập ngừng"
+        ]
+       ],
+       "s": "Người đứng giữa ngã ba, ngập ngừng không biết đi đâu → nghi ngờ.",
+       "t": "Hội ý",
+       "e": "Hội ý: 疑 (Nghi · người đứng ngập ngừng) ghép lại gợi nghĩa của chữ 疑."
+      }
+     }
+    }
+   },
+   {
+    "word": "签字",
+    "pinyin": "qiānzì",
+    "pos": "động từ",
+    "meaning": "ký tên",
+    "example": "请在这里签字。",
+    "examplePinyin": "Qǐng zài zhè lǐ qiān zì.",
+    "exampleVi": "Xin ký tên ở đây.",
+    "example2": "签字时我更加害怕。",
+    "examplePinyin2": "Qiān zì shí wǒ gèng jiā hài pà.",
+    "exampleVi2": "Khi ký tên tôi càng sợ hơn.",
+    "photo": "https://lh3.googleusercontent.com/d/1YBmE7SwlQrFI2nHJpNmOpohIt3XWkvia=w640",
+    "memo": {
+     "hv": "THIÊM TỰ",
+     "s": "Ký thiêm 签 tên chữ 字 của mình xác nhận → ký tên.",
+     "chars": {
+      "签": {
+       "hv": "THIÊM",
+       "p": [
+        [
+         "⺮",
+         "Trúc · tre"
+        ],
+        [
+         "佥",
+         "Thiêm · gợi âm thiêm"
+        ]
+       ],
+       "s": "Thẻ tre ⺮ ghi tên, ký xác nhận → ký tên, thẻ.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần ⺮ (Trúc · tre) biểu nghĩa, phần còn lại gợi âm; thẻ tre ⺮ ghi tên, ký xác nhận → nghĩa ký tên."
+      },
+      "字": {
+       "hv": "TỰ",
+       "p": [
+        [
+         "宀",
+         "Miên · mái nhà"
+        ],
+        [
+         "子",
+         "Tử · đứa trẻ"
+        ]
+       ],
+       "s": "Đứa trẻ 子 trong nhà 宀 học viết chữ → chữ, tên chữ.",
+       "t": "Hội ý",
+       "e": "Hội ý: 宀 (Miên · mái nhà) + 子 (Tử · đứa trẻ) ghép lại gợi nghĩa của chữ 字."
+      }
+     }
+    }
+   },
+   {
+    "word": "反而",
+    "pinyin": "fǎn'ér",
+    "pos": "phó từ",
+    "meaning": "ngược lại, trái lại",
+    "example": "雨不但没停，反而更大了。",
+    "examplePinyin": "Yǔ bù dàn méi tíng, fǎn ér gèng dà le.",
+    "exampleVi": "Mưa chẳng những không tạnh, ngược lại còn lớn hơn.",
+    "example2": "这次我反而更加害怕。",
+    "examplePinyin2": "Zhè cì wǒ fǎn ér gèng jiā hài pà.",
+    "exampleVi2": "Lần này tôi ngược lại càng sợ hơn.",
+    "photo": "https://lh3.googleusercontent.com/d/1qxoXYYv5wFOeQdHcBm3qKNYCjjIzucGa=w640",
+    "memo": {
+     "hv": "PHẢN NHI",
+     "s": "Lật ngược phản 反 lại, vậy mà nhiên 然 trái hẳn → ngược lại, trái lại.",
+     "chars": {
+      "反": {
+       "hv": "PHẢN",
+       "p": [
+        [
+         "反",
+         "Phản · tay lật ngược"
+        ]
+       ],
+       "s": "Bàn tay lật ngược vật lại phía sau → ngược lại, phản.",
+       "t": "Hội ý",
+       "e": "Hội ý: 反 (Phản · tay lật ngược) ghép lại gợi nghĩa của chữ 反."
+      },
+      "而": {
+       "hv": "NHI",
+       "p": [
+        [
+         "而",
+         "Nhi · bộ râu"
+        ]
+       ],
+       "s": "Bộ râu dài buông xuống, nối tiếp ý → mà, và, thế mà.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Bộ râu dài buông xuống, nối tiếp ý → mà, và, thế mà."
+      }
+     }
+    }
+   },
+   {
+    "word": "念",
+    "pinyin": "niàn",
+    "pos": "động từ",
+    "meaning": "đọc thành tiếng; nhớ, mong nhớ",
+    "example": "她念了一首诗。",
+    "examplePinyin": "Tā niàn le yī shǒu shī.",
+    "exampleVi": "Cô ấy đọc một bài thơ.",
+    "example2": "我念故事给他听。",
+    "examplePinyin2": "Wǒ niàn gù shì gěi tā tīng.",
+    "exampleVi2": "Tôi đọc truyện cho bố nghe.",
+    "photo": "https://lh3.googleusercontent.com/d/1DwJkN4Gs1N_01cyouvQJ18_-q12ISnsJ=w640",
+    "memo": {
+     "hv": "NIỆM",
+     "s": "Lòng 心 lúc này 今 nghĩ và đọc thành tiếng → đọc thành tiếng, nhớ.",
+     "chars": {
+      "念": {
+       "hv": "NIỆM",
+       "p": [
+        [
+         "今",
+         "Kim · nay"
+        ],
+        [
+         "心",
+         "Tâm · trái tim"
+        ]
+       ],
+       "s": "Lòng 心 lúc này 今 nghĩ mãi một điều, đọc thành tiếng → niệm, đọc, nhớ.",
+       "t": "Hội ý",
+       "e": "Hội ý: 今 (Kim · nay) + 心 (Tâm · trái tim) ghép lại gợi nghĩa của chữ 念."
+      }
+     }
+    }
+   },
+   {
+    "word": "挺",
+    "pinyin": "tǐng",
+    "pos": "phó từ, động từ",
+    "meaning": "khá, rất; chịu đựng, ưỡn",
+    "example": "今天挺冷的。",
+    "examplePinyin": "Jīn tiān tǐng lěng de.",
+    "exampleVi": "Hôm nay khá lạnh.",
+    "example2": "我们挺过了最困难的日子。",
+    "examplePinyin2": "Wǒ men tǐng guò le zuì kùn nán de rì zi.",
+    "exampleVi2": "Chúng tôi đã vượt qua những ngày khó khăn nhất.",
+    "photo": "https://lh3.googleusercontent.com/d/1k3Q3vFvvbiofvUNVR6RXjjHg8l7Yxi2i=w640",
+    "memo": {
+     "hv": "ĐĨNH",
+     "s": "Chống thẳng đĩnh 挺 người lên chịu đựng → khá, rất; chịu đựng.",
+     "chars": {
+      "挺": {
+       "hv": "ĐĨNH",
+       "p": [
+        [
+         "扌",
+         "Thủ · bàn tay"
+        ],
+        [
+         "廷",
+         "Đình · triều đình, gợi âm đĩnh"
+        ]
+       ],
+       "s": "Bàn tay 扌 chống thẳng người lên, ưỡn ra → ưỡn, chịu đựng; khá, rất.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 扌 (Thủ · bàn tay) biểu nghĩa, phần còn lại gợi âm; bàn tay 扌 chống thẳng người lên, ưỡn ra → nghĩa khá."
+      }
+     }
+    }
+   },
+   {
+    "word": "翻看",
+    "pinyin": "fānkàn",
+    "pos": "động từ",
+    "meaning": "lật xem, giở xem",
+    "example": "他翻看旧照片。",
+    "examplePinyin": "Tā fān kàn jiù zhào piān.",
+    "exampleVi": "Anh ấy lật xem những bức ảnh cũ.",
+    "example2": "我可以翻看那几年的经历了。",
+    "examplePinyin2": "Wǒ kě yǐ fān kàn nà jǐ nián de jīng lì le.",
+    "exampleVi2": "Tôi có thể lật xem lại những trải nghiệm mấy năm đó rồi.",
+    "photo": "https://lh3.googleusercontent.com/d/1Llcgd2DOY8gCozy11cQqwOHOfrkmTosM=w640",
+    "memo": {
+     "hv": "PHIÊN KHÁN",
+     "s": "Lật phiên 翻 từng trang, nhìn khán 看 lại → lật xem, giở xem.",
+     "chars": {
+      "翻": {
+       "hv": "PHIÊN",
+       "p": [
+        [
+         "番",
+         "Phiên · lượt, gợi âm phiên"
+        ],
+        [
+         "羽",
+         "Vũ · lông chim, cánh"
+        ]
+       ],
+       "s": "Cánh chim 羽 lật qua lật lại từng lượt 番 → lật, giở.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 番 (Phiên · lượt, gợi âm phiên) biểu nghĩa, phần còn lại gợi âm; cánh chim 羽 lật qua lật lại từng lượt 番 → nghĩa lật xem."
+      },
+      "看": {
+       "hv": "KHÁN",
+       "p": [
+        [
+         "手",
+         "Thủ · bàn tay"
+        ],
+        [
+         "目",
+         "Mục · con mắt"
+        ]
+       ],
+       "s": "Bàn tay 手 che trên mắt 目 để nhìn xa → nhìn, xem.",
+       "t": "Hội ý",
+       "e": "Hội ý: 手 (Thủ · bàn tay) + 目 (Mục · con mắt) ghép lại gợi nghĩa của chữ 看."
+      }
+     }
+    }
+   }
+  ],
   "text": [],
   "grammar": []
  },
