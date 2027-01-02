@@ -8,85 +8,40 @@
 <title>Bổ trợ HSK4 · Bài 1–14 — Hải Anh Ant</title>
 <meta name="robots" content="noindex">
 <link rel="stylesheet" href="assets/theme.css?v=20261229history">
-<style>
-.bt-lock{max-width:420px;margin:28px auto;text-align:center;padding:28px 22px}
-.bt-lock .bt-seal{font-size:34px;color:#b23a2e}
-.bt-lock input{width:100%;box-sizing:border-box;padding:12px 14px;font-size:16px;border:1px solid #c9bfa8;border-radius:10px;background:#fffdf6;margin:14px 0 10px}
-.bt-lock button{width:100%;padding:12px;font-size:16px;border:0;border-radius:10px;background:#1d3a5f;color:#fff;cursor:pointer}
-.bt-err{color:#b23a2e;min-height:1.4em;margin:8px 0 0}
-.bt-lessons{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px;margin:16px 0}
-.bt-lesson{text-align:left;padding:14px 16px;border:1px solid #ddd2ba;border-radius:14px;background:#fffdf6;cursor:pointer;font:inherit}
-.bt-lesson:hover{border-color:#1d3a5f}
-.bt-lesson.active{border-color:#b23a2e;box-shadow:0 0 0 1px #b23a2e inset}
-.bt-lesson .bt-num{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#8a7a55}
-.bt-lesson .bt-han{display:block;font-size:21px;color:#1d3a5f;margin:4px 0 2px}
-.bt-lesson .bt-vi{display:block;font-size:14px;color:#5b5342}
-.bt-lesson .bt-soon{display:inline-block;margin-top:8px;font-size:12px;color:#8a7a55;border:1px dashed #c9bfa8;border-radius:999px;padding:2px 9px}
-.bt-lesson[disabled]{opacity:.62;cursor:default}
-.bt-vocab{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
-.bt-word{border:1px solid #e3d9c2;border-radius:14px;padding:14px 16px;background:#fffdf6}
-.bt-word .bt-w{font-size:26px;color:#1d3a5f}
-.bt-word .bt-py{color:#b23a2e;margin-left:8px}
-.bt-word .bt-pos{font-size:12px;color:#8a7a55;margin-left:6px}
-.bt-word .bt-mean{margin:6px 0 10px;font-weight:600}
-.bt-word .bt-ex{font-size:17px;line-height:1.55}
-.bt-word .bt-expy{color:#7a6a4a;font-size:14px;line-height:1.5}
-.bt-word .bt-exvi{color:#5b5342;font-size:14px;line-height:1.5}
-.bt-para{margin:0 0 22px}
-.bt-para .bt-zh{font-size:19px;line-height:1.85;color:#223}
-.bt-para .bt-tr{color:#5b5342;line-height:1.65;margin-top:6px}
-.bt-empty{color:#8a7a55;font-style:italic;padding:18px 4px}
-body.bt-nopy .bt-py,body.bt-nopy .bt-expy{display:none}
-@media(max-width:640px){.bt-para .bt-zh{font-size:18px}}
-</style>
 </head>
 <body>
 <div class="app">
-  <div class="study-bar">
-    <a class="home-brand" href="./" aria-label="Về trang chủ"><span class="brand-mark">海英</span><span>Trang chủ</span></a>
-    <span class="study-crumb">Bổ trợ HSK4</span>
-    <a class="srs-link" href="/on-tap">Ôn tập <span class="srs-badge" data-srs-badge hidden></span></a>
-    <div class="header-actions"><span class="user-slot" data-user-slot></span><span class="streak-slot" data-streak-slot></span></div>
-  </div>
+<div class="study-bar"><a class="home-brand" href="./" aria-label="Về trang chủ"><span class="brand-mark">海英</span><span>Trang chủ</span></a><span class="study-crumb" id="studyCrumb">Bổ trợ HSK4 · Bài 1–14</span><a class="srs-link" href="/on-tap">Ôn tập <span class="srs-badge" data-srs-badge hidden></span></a><button class="pinyin-toggle" id="pinyinToggle">Pinyin · Ẩn</button><div class="header-actions"><span class="user-slot" data-user-slot></span><span class="streak-slot" data-streak-slot></span></div></div>
 
-  <main class="main" style="max-width:980px;margin:18px auto 0">
-    <section class="lesson-head">
-      <div class="lesson-kicker"><span class="seal-mini">补</span> Khóa bổ trợ · cần mật khẩu</div>
-      <h2>Bổ trợ HSK4</h2>
-      <div class="lesson-pinyin pinyin">Bài 1–14 · từ vựng · bài khóa · ngữ pháp</div>
-      <p>Khóa bổ trợ theo giáo trình tổng hợp sơ cấp quyển 4, bổ sung dần từng bài. Nhấn phím P để ẩn/hiện pinyin.</p>
-    </section>
+<main class="main" id="btLockMain" style="max-width:980px;margin:18px auto 0" hidden>
+<section class="lesson-head">
+<div class="lesson-kicker"><span class="seal-mini">补</span> Khóa bổ trợ · cần mật khẩu</div>
+<h2>Bổ trợ HSK4</h2>
+<div class="lesson-pinyin pinyin">Bài 1–14 · từ vựng · ngữ pháp · bài khóa</div>
+<p>Bổ trợ thêm từ vựng cho trình độ HSK4, bổ sung dần từng bài.</p>
+</section>
+<section class="panel"><article class="info-card">
+<h3>Khóa học có mật khẩu</h3>
+<p>Nhập mật khẩu để vào học.</p>
+<form id="btLockForm">
+<input class="dictation-input" id="btLockPass" type="password" autocomplete="current-password" placeholder="Mật khẩu" aria-label="Mật khẩu">
+<div class="toolbar"><button class="primary" type="submit">Mở khóa</button></div>
+<p class="lb-gate-err" id="btLockErr" role="alert"></p>
+</form>
+</article></section>
+</main>
 
-    <section class="panel bt-lock" id="btLock" hidden>
-      <div class="bt-seal han" aria-hidden="true">锁</div>
-      <h3>Khóa học có mật khẩu</h3>
-      <p>Nhập mật khẩu để vào học.</p>
-      <form id="btLockForm">
-        <input id="btLockPass" type="password" autocomplete="current-password" placeholder="Mật khẩu" aria-label="Mật khẩu">
-        <button type="submit">Mở khóa</button>
-        <p class="bt-err" id="btLockErr" role="alert"></p>
-      </form>
-    </section>
-
-    <div id="btContent" hidden>
-      <nav class="bt-lessons" id="btLessons" aria-label="Danh sách bài"></nav>
-      <section class="lesson-head" id="btHead"></section>
-      <nav class="maintabs" aria-label="Phần học">
-        <button class="maintab active" type="button" data-bt-tab="vocab">Từ vựng</button>
-        <button class="maintab" type="button" data-bt-tab="text">Bài khóa</button>
-        <button class="maintab" type="button" data-bt-tab="grammar">Ngữ pháp</button>
-      </nav>
-      <section class="panel" id="btPanel"></section>
-    </div>
-  </main>
-
-  <footer class="attrib"><p class="attrib-note">Trang được biên soạn với mục đích học tập cá nhân.</p></footer>
+<div class="layout" id="btLayout" hidden>
+<aside class="rail"><p class="rail-title">CHỌN BÀI HỌC</p><nav class="lesson-nav" id="lessonNav"></nav></aside>
+<main class="main">
+<section class="lesson-head" id="lessonHead"></section>
+<nav class="maintabs" aria-label="Nội dung bài học"><button class="maintab active" data-main="vocab">Từ vựng</button><button class="maintab" data-main="grammar">Ngữ pháp</button><button class="maintab" data-main="analysis">Bài khóa</button></nav>
+<section class="panel" id="vocabPanel"></section><section class="panel" id="grammarPanel" hidden></section><section class="panel" id="analysisPanel" hidden></section>
+</main></div>
+<footer class="attrib"><p class="attrib-note">Trang được biên soạn với mục đích học tập cá nhân.</p></footer>
 </div>
-
-<script src="assets/data/bo-tro-hsk4.js?v=20270102"></script>
-<script src="assets/tone-tools.js?v=20261209"></script><script src="assets/srs.js?v=20261216a"></script>
-<script src="assets/streak.js?v=20261216a"></script>
-<script src="assets/leaderboard.js?v=20261229history"></script>
-<script src="assets/haiying-3d.js?v=20261209"></script>
-<script src="assets/bo-tro-hsk4.js?v=20270102"></script>
+<nav class="bottom-nav" id="btBottomNav" aria-label="Điều hướng bài học" hidden><button class="active" data-main="vocab"><span class="han">词</span><span>Từ vựng</span></button><button data-main="grammar"><span class="han">法</span><span>Ngữ pháp</span></button><button data-main="analysis"><span class="han">文</span><span>Bài khóa</span></button></nav>
+<button class="back-top" id="backTop" aria-label="Về đầu trang">↑ Về đầu trang</button>
+<script src="assets/data/bo-tro-hsk4.js?v=20270102b"></script>
+<script src="assets/tone-tools.js?v=20261209"></script><script src="assets/srs.js?v=20261216a"></script><script src="assets/streak.js?v=20261216a"></script><script src="assets/leaderboard.js?v=20261229history"></script><script src="assets/haiying-3d.js?v=20261209"></script><script src="assets/bo-tro-hsk4.js?v=20270102b"></script>
 </body></html>
