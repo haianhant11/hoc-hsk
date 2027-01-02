@@ -16645,11 +16645,2031 @@ window.boTroHSK4Lessons = [
  {
   "num": 4,
   "bookNum": 28,
-  "han": "山上的通知书",
-  "pinyin": "Shān shang de tōngzhīshū",
-  "translation": "Giấy báo trên núi",
+  "han": "所有的努力都朝向阳光",
+  "pinyin": "Suǒyǒu de nǔlì dōu cháoxiàng yángguāng",
+  "translation": "Mọi nỗ lực đều hướng về ánh nắng",
   "ready": false,
-  "vocab": [],
+  "vocab": [
+   {
+    "word": "登",
+    "pinyin": "dēng",
+    "pos": "động từ",
+    "meaning": "leo lên, lên; đăng (báo, tin)",
+    "example": "我们登上了山顶。",
+    "examplePinyin": "Wǒ men dēng shàng le shān dǐng.",
+    "exampleVi": "Chúng tôi leo lên đỉnh núi.",
+    "example2": "在做出决定之前，他登上了去三清山的火车。",
+    "examplePinyin2": "Zài zuò chū jué dìng zhī qián tā dēng shàng le qù sān qīng shān de huǒ chē.",
+    "exampleVi2": "Trước khi đưa ra quyết định, anh ấy lên chuyến tàu đi núi Tam Thanh.",
+    "photo": "https://lh3.googleusercontent.com/d/1rBqPDWUPfrl-kXVfW7HlFg4-H-C6JIME=w640",
+    "memo": {
+     "hv": "ĐĂNG",
+     "s": "Bước chân 登 leo lên từng bậc, lên tới đỉnh núi → leo lên, lên.",
+     "chars": {
+      "登": {
+       "hv": "ĐĂNG",
+       "p": [
+        [
+         "登",
+         "Đăng · bước lên, leo lên"
+        ]
+       ],
+       "s": "Hai chân bước lên bục cao, leo dần lên trên → leo lên, lên, đăng.",
+       "t": "Hội ý",
+       "e": "Hội ý: 登 (Đăng · bước lên, leo lên) ghép lại gợi nghĩa của chữ 登."
+      }
+     }
+    }
+   },
+   {
+    "word": "校长",
+    "pinyin": "xiàozhǎng",
+    "pos": "danh từ",
+    "meaning": "hiệu trưởng",
+    "example": "校长在会上讲话。",
+    "examplePinyin": "Xiào zhǎng zài huì shàng jiǎng huà.",
+    "exampleVi": "Hiệu trưởng phát biểu trong cuộc họp.",
+    "example2": "校长上周公布了学校的安排。",
+    "examplePinyin2": "Xiào zhǎng shàng zhōu gōng bù le xué xiào de ān pái.",
+    "exampleVi2": "Tuần trước hiệu trưởng công bố sự sắp xếp của trường.",
+    "photo": "https://lh3.googleusercontent.com/d/1f8UE9TRpt_2hUofqdVz1t4pQiT-Zbjcv=w640",
+    "memo": {
+     "hv": "HIỆU TRƯỞNG",
+     "s": "Người đứng đầu 长 của trường học 校 → hiệu trưởng.",
+     "chars": {
+      "校": {
+       "hv": "HIỆU",
+       "p": [
+        [
+         "木",
+         "Mộc · gỗ"
+        ],
+        [
+         "交",
+         "Giao · giao nhau, gợi âm hiệu"
+        ]
+       ],
+       "s": "Nhà gỗ 木 nơi thầy trò giao nhau 交 học tập → trường học, hiệu.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 木 (Mộc · gỗ) biểu nghĩa, phần còn lại gợi âm; nhà gỗ 木 nơi thầy trò giao nhau 交 học tập → nghĩa hiệu trưởng."
+      },
+      "长": {
+       "hv": "TRƯỞNG",
+       "p": [
+        [
+         "长",
+         "Trưởng · lớn, đứng đầu"
+        ]
+       ],
+       "s": "Người lớn tuổi, đứng đầu một tập thể → trưởng, người đứng đầu.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Người lớn tuổi, đứng đầu một tập thể → trưởng, người đứng đầu."
+      }
+     }
+    }
+   },
+   {
+    "word": "派",
+    "pinyin": "pài",
+    "pos": "động từ",
+    "meaning": "cử, phái, sai đi",
+    "example": "学校派他去北京学习。",
+    "examplePinyin": "Xué xiào pài tā qù běi jīng xué xí.",
+    "exampleVi": "Trường cử anh ấy đi Bắc Kinh học.",
+    "example2": "一部分人要被派到农村的学校工作。",
+    "examplePinyin2": "Yí bù fen rén yào bèi pài dào nóng cūn de xué xiào gōng zuò.",
+    "exampleVi2": "Một bộ phận người sẽ bị cử đến trường ở nông thôn làm việc.",
+    "photo": "https://lh3.googleusercontent.com/d/1Cf1jvIMudRfDqqgxqmcxp_XxFgDBfZ-f=w640",
+    "memo": {
+     "hv": "PHÁI",
+     "s": "Dòng nước rẽ nhánh, cử người đi nơi khác → phái, cử đi.",
+     "chars": {
+      "派": {
+       "hv": "PHÁI",
+       "p": [
+        [
+         "氵",
+         "Thủy · nước"
+        ],
+        [
+         "派",
+         "Phái · dòng nước rẽ nhánh"
+        ]
+       ],
+       "s": "Dòng nước 氵 rẽ nhánh chảy đi các nơi → cử đi, phái đi, phe phái.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 氵 (Thủy · nước) biểu nghĩa, phần còn lại gợi âm; dòng nước 氵 rẽ nhánh chảy đi các nơi → nghĩa cử."
+      }
+     }
+    }
+   },
+   {
+    "word": "分配",
+    "pinyin": "fēnpèi",
+    "pos": "động từ",
+    "meaning": "phân phối, phân chia, phân công",
+    "example": "老师分配了任务。",
+    "examplePinyin": "Lǎo shī fēn pèi le rèn wù.",
+    "exampleVi": "Giáo viên phân công nhiệm vụ.",
+    "example2": "如果不听分配，饭碗就没了。",
+    "examplePinyin2": "Rú guǒ bù tīng fēn pèi fàn wǎn jiù méi le.",
+    "exampleVi2": "Nếu không nghe theo phân công, bát cơm sẽ không còn.",
+    "photo": "https://lh3.googleusercontent.com/d/19cHPWHly5lCUxy91wLsSaOIBV-vop5sV=w640",
+    "memo": {
+     "hv": "PHÂN PHỐI",
+     "s": "Chia 分 rồi phối 配 cho từng người → phân phối, phân công.",
+     "chars": {
+      "分": {
+       "hv": "PHÂN",
+       "p": [
+        [
+         "八",
+         "Bát · chia ra"
+        ],
+        [
+         "刀",
+         "Đao · dao"
+        ]
+       ],
+       "s": "Dùng dao 刀 chia 八 vật ra thành phần → chia, phân.",
+       "t": "Hội ý",
+       "e": "Hội ý: 八 (Bát · chia ra) + 刀 (Đao · dao) ghép lại gợi nghĩa của chữ 分."
+      },
+      "配": {
+       "hv": "PHỐI",
+       "p": [
+        [
+         "酉",
+         "Dậu · rượu"
+        ],
+        [
+         "己",
+         "Kỷ · mình, gợi âm phối"
+        ]
+       ],
+       "s": "Pha rượu 酉 cho hợp với mình 己, ghép cho vừa → phối hợp, phân phối.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 酉 (Dậu · rượu) biểu nghĩa, phần còn lại gợi âm; pha rượu 酉 cho hợp với mình 己, ghép cho vừa → nghĩa phân phối."
+      }
+     }
+    }
+   },
+   {
+    "word": "资格",
+    "pinyin": "zīgé",
+    "pos": "danh từ",
+    "meaning": "tư cách, điều kiện, trình độ chuyên môn",
+    "example": "他有参加比赛的资格。",
+    "examplePinyin": "Tā yǒu cān jiā bǐ sài de zī gé.",
+    "exampleVi": "Anh ấy có tư cách tham gia cuộc thi.",
+    "example2": "他发现自己根本没有资格去热爱这个世界。",
+    "examplePinyin2": "Tā fā xiàn zì jǐ gēn běn méi yǒu zī gé qù rè ài zhè ge shì jiè.",
+    "exampleVi2": "Anh ấy phát hiện mình căn bản không có tư cách để yêu tha thiết thế giới này.",
+    "photo": "https://lh3.googleusercontent.com/d/1UvdnkLhia0Hr6WethZyIWD-K-G59KVMo=w640",
+    "memo": {
+     "hv": "TƯ CÁCH",
+     "s": "Tư 资 chất đạt chuẩn cách 格 mới được làm → tư cách, điều kiện.",
+     "chars": {
+      "资": {
+       "hv": "TƯ",
+       "p": [
+        [
+         "次",
+         "Thứ · thứ tự, gợi âm tư"
+        ],
+        [
+         "贝",
+         "Bối · tiền của"
+        ]
+       ],
+       "s": "Tiền của 贝 xếp theo thứ tự 次 để dùng → tư cách, vốn, tài nguyên.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 次 (Thứ · thứ tự, gợi âm tư) biểu nghĩa, phần còn lại gợi âm; tiền của 贝 xếp theo thứ tự 次 để dùng → nghĩa tư cách."
+      },
+      "格": {
+       "hv": "CÁCH",
+       "p": [
+        [
+         "木",
+         "Mộc · gỗ"
+        ],
+        [
+         "各",
+         "Các · mỗi, gợi âm cách"
+        ]
+       ],
+       "s": "Khung gỗ 木 chia mỗi ô 各 một ngăn theo chuẩn → khuôn cách, tư cách.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 木 (Mộc · gỗ) biểu nghĩa, phần còn lại gợi âm; khung gỗ 木 chia mỗi ô 各 một ngăn theo chuẩn → nghĩa tư cách."
+      }
+     }
+    }
+   },
+   {
+    "word": "热爱",
+    "pinyin": "rè'ài",
+    "pos": "động từ",
+    "meaning": "yêu tha thiết, đam mê",
+    "example": "我热爱汉语。",
+    "examplePinyin": "Wǒ rè ài hàn yǔ.",
+    "exampleVi": "Tôi yêu tha thiết tiếng Trung.",
+    "example2": "他觉得自己没有资格去热爱这个世界。",
+    "examplePinyin2": "Tā jué de zì jǐ méi yǒu zī gé qù rè ài zhè ge shì jiè.",
+    "exampleVi2": "Anh ấy cảm thấy mình không có tư cách để yêu tha thiết thế giới này.",
+    "photo": "https://lh3.googleusercontent.com/d/17Q9ElcKXuW98AspbkGMe41NZWgbeuNkR=w640",
+    "memo": {
+     "hv": "NHIỆT ÁI",
+     "s": "Nóng nhiệt 热 như lửa, yêu ái 爱 hết lòng → yêu tha thiết.",
+     "chars": {
+      "热": {
+       "hv": "NHIỆT",
+       "p": [
+        [
+         "执",
+         "Chấp · cầm, gợi âm nhiệt"
+        ],
+        [
+         "灬",
+         "Hỏa · lửa"
+        ]
+       ],
+       "s": "Cầm 执 vật trên lửa 灬 cho nóng lên → nóng, nhiệt tình.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 执 (Chấp · cầm, gợi âm nhiệt) biểu nghĩa, phần còn lại gợi âm; cầm 执 vật trên lửa 灬 cho nóng lên → nghĩa yêu tha thiết."
+      },
+      "爱": {
+       "hv": "ÁI",
+       "p": [
+        [
+         "爱",
+         "Ái · yêu thương"
+        ]
+       ],
+       "s": "Tấm lòng hướng về người mình quý mến, muốn che chở → yêu.",
+       "t": "Hội ý",
+       "e": "Hội ý: 爱 (Ái · yêu thương) ghép lại gợi nghĩa của chữ 爱."
+      }
+     }
+    }
+   },
+   {
+    "word": "录取",
+    "pinyin": "lùqǔ",
+    "pos": "động từ",
+    "meaning": "tuyển chọn, nhận vào học",
+    "example": "他被大学录取了。",
+    "examplePinyin": "Tā bèi dà xué lù qǔ le.",
+    "exampleVi": "Anh ấy được trường đại học nhận vào học.",
+    "example2": "他收到了大学的录取通知书。",
+    "examplePinyin2": "Tā shōu dào le dà xué de lù qǔ tōng zhī shū.",
+    "exampleVi2": "Anh ấy nhận được giấy báo trúng tuyển đại học.",
+    "photo": "https://lh3.googleusercontent.com/d/1lZTD1FggfYWwLLC9YoGYpDCvZATXJKlC=w640",
+    "memo": {
+     "hv": "LỤC THỦ",
+     "s": "Ghi lục 录 tên, chọn thủ 取 vào trường → tuyển chọn, nhận vào học.",
+     "chars": {
+      "录": {
+       "hv": "LỤC",
+       "p": [
+        [
+         "彐",
+         "Kệ · bàn tay ghi chép"
+        ],
+        [
+         "录",
+         "Lục · ghi lại"
+        ]
+       ],
+       "s": "Tay ghi chép lại tên người được chọn → ghi, tuyển chọn, nhận vào.",
+       "t": "Hội ý",
+       "e": "Hội ý: 彐 (Kệ · bàn tay ghi chép) + 录 (Lục · ghi lại) ghép lại gợi nghĩa của chữ 录."
+      },
+      "取": {
+       "hv": "THỦ",
+       "p": [
+        [
+         "耳",
+         "Nhĩ · tai"
+        ],
+        [
+         "又",
+         "Hựu · tay"
+        ]
+       ],
+       "s": "Tay 又 nắm lấy tai 耳, lấy về cho mình → lấy, chọn lấy.",
+       "t": "Hội ý",
+       "e": "Hội ý: 耳 (Nhĩ · tai) + 又 (Hựu · tay) ghép lại gợi nghĩa của chữ 取."
+      }
+     }
+    }
+   },
+   {
+    "word": "通知书",
+    "pinyin": "tōngzhīshū",
+    "pos": "danh từ",
+    "meaning": "giấy thông báo, thư thông báo",
+    "example": "他收到了录取通知书。",
+    "examplePinyin": "Tā shōu dào le lù qǔ tōng zhī shū.",
+    "exampleVi": "Anh ấy nhận được giấy báo trúng tuyển.",
+    "example2": "从收到大学录取通知书的那一刻起，他就知道要更努力。",
+    "examplePinyin2": "Cóng shōu dào dà xué lù qǔ tōng zhī shū de nà yí kè qǐ tā jiù zhī dào yào gèng nǔ lì.",
+    "exampleVi2": "Từ khoảnh khắc nhận được giấy báo trúng tuyển đại học, anh ấy đã biết phải nỗ lực hơn.",
+    "photo": "https://lh3.googleusercontent.com/d/1m9v4GD-v9wOi6c8Ee6KEn3AdPQ1LWj9Z=w640",
+    "memo": {
+     "hv": "THÔNG TRI THƯ",
+     "s": "Thông thông 知 báo bằng văn thư 书 → giấy thông báo.",
+     "chars": {
+      "通": {
+       "hv": "THÔNG",
+       "p": [
+        [
+         "辶",
+         "Sước · đi"
+        ],
+        [
+         "甬",
+         "Dũng · đường, gợi âm thông"
+        ]
+       ],
+       "s": "Đi 辶 qua con đường 甬 không bị chặn → thông suốt, thông báo.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 辶 (Sước · đi) biểu nghĩa, phần còn lại gợi âm; đi 辶 qua con đường 甬 không bị chặn → nghĩa giấy thông báo."
+      },
+      "知": {
+       "hv": "TRI",
+       "p": [
+        [
+         "矢",
+         "Thỉ · mũi tên"
+        ],
+        [
+         "口",
+         "Khẩu · miệng"
+        ]
+       ],
+       "s": "Lời nói 口 nhanh và trúng như mũi tên 矢 → biết, hiểu biết.",
+       "t": "Hội ý",
+       "e": "Hội ý: 矢 (Thỉ · mũi tên) + 口 (Khẩu · miệng) ghép lại gợi nghĩa của chữ 知."
+      },
+      "书": {
+       "hv": "THƯ",
+       "p": [
+        [
+         "书",
+         "Thư · viết, sách"
+        ]
+       ],
+       "s": "Nét bút viết thành chữ trên giấy → sách, thư, văn bản.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Nét bút viết thành chữ trên giấy → sách, thư, văn bản."
+      }
+     }
+    }
+   },
+   {
+    "word": "梦想",
+    "pinyin": "mèngxiǎng",
+    "pos": "danh từ, động từ",
+    "meaning": "ước mơ; mơ ước",
+    "example": "我的梦想是当老师。",
+    "examplePinyin": "Wǒ de mèng xiǎng shì dāng lǎo shī.",
+    "exampleVi": "Ước mơ của tôi là làm giáo viên.",
+    "example2": "要想实现自己的梦想，只有更努力地学习和工作才行。",
+    "examplePinyin2": "Yào xiǎng shí xiàn zì jǐ de mèng xiǎng zhǐ yǒu gèng nǔ lì de xué xí hé gōng zuò cái xíng.",
+    "exampleVi2": "Muốn thực hiện ước mơ của mình, chỉ có học tập và làm việc nỗ lực hơn mới được.",
+    "photo": "https://lh3.googleusercontent.com/d/1hqo08EK3tG4tXIimmimbTw9_QcWyamzI=w640",
+    "memo": {
+     "hv": "MỘNG TƯỞNG",
+     "s": "Trong mơ mộng 梦 nghĩ tưởng 想 tới điều mong muốn → ước mơ.",
+     "chars": {
+      "梦": {
+       "hv": "MỘNG",
+       "p": [
+        [
+         "林",
+         "Lâm · rừng"
+        ],
+        [
+         "夕",
+         "Tịch · buổi tối"
+        ]
+       ],
+       "s": "Buổi tối 夕 nằm mơ thấy rừng 林 xa xôi → giấc mơ, ước mơ.",
+       "t": "Hội ý",
+       "e": "Hội ý: 林 (Lâm · rừng) + 夕 (Tịch · buổi tối) ghép lại gợi nghĩa của chữ 梦."
+      },
+      "想": {
+       "hv": "TƯỞNG",
+       "p": [
+        [
+         "相",
+         "Tương · hình dáng, gợi âm tưởng"
+        ],
+        [
+         "心",
+         "Tâm · trái tim"
+        ]
+       ],
+       "s": "Trong tim 心 hiện lên hình dáng 相 của điều mong muốn → nghĩ, mơ tưởng.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 相 (Tương · hình dáng, gợi âm tưởng) biểu nghĩa, phần còn lại gợi âm; trong tim 心 hiện lên hình dáng 相 của điều mong muốn → nghĩa ước mơ."
+      }
+     }
+    }
+   },
+   {
+    "word": "排",
+    "pinyin": "pái",
+    "pos": "động từ, danh từ, lượng từ",
+    "meaning": "xếp, xếp hàng; hàng, dãy",
+    "example": "学生们排成一排。",
+    "examplePinyin": "Xué shēng men pái chéng yī pái.",
+    "exampleVi": "Học sinh xếp thành một hàng.",
+    "example2": "他教的班级平均成绩总排在年级头三名。",
+    "examplePinyin2": "Tā jiào de bān jí píng jūn chéng jì zǒng pái zài nián jí tóu sān míng.",
+    "exampleVi2": "Thành tích trung bình của lớp anh ấy dạy luôn xếp trong ba vị trí đầu khối.",
+    "photo": "https://lh3.googleusercontent.com/d/1sqii_nScxJ40umAkjyzzNL5kd61j6V-h=w640",
+    "memo": {
+     "hv": "BÀI",
+     "s": "Sắp xếp thành hàng bài → xếp, hàng.",
+     "chars": {
+      "排": {
+       "hv": "BÀI",
+       "p": [
+        [
+         "扌",
+         "Thủ · bàn tay"
+        ],
+        [
+         "非",
+         "Phi · không, gợi âm bài"
+        ]
+       ],
+       "s": "Tay 扌 sắp xếp mọi vật thành hàng ngay ngắn → xếp, hàng, dãy.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 扌 (Thủ · bàn tay) biểu nghĩa, phần còn lại gợi âm; tay 扌 sắp xếp mọi vật thành hàng ngay ngắn → nghĩa xếp."
+      }
+     }
+    }
+   },
+   {
+    "word": "年级",
+    "pinyin": "niánjí",
+    "pos": "danh từ",
+    "meaning": "khối lớp, năm học, cấp lớp",
+    "example": "你上几年级？",
+    "examplePinyin": "Nǐ shàng jǐ nián jí?",
+    "exampleVi": "Bạn học khối mấy?",
+    "example2": "他教的班级总排在年级头三名。",
+    "examplePinyin2": "Tā jiào de bān jí zǒng pái zài nián jí tóu sān míng.",
+    "exampleVi2": "Lớp anh ấy dạy luôn xếp trong ba vị trí đầu khối.",
+    "photo": "https://lh3.googleusercontent.com/d/1lLpy3fm2uc0unRfI7pc4O_RtYERyxanK=w640",
+    "memo": {
+     "hv": "NIÊN CẤP",
+     "s": "Cấp cấp bậc theo năm niên học → khối lớp.",
+     "chars": {
+      "年": {
+       "hv": "NIÊN",
+       "p": [
+        [
+         "年",
+         "Niên · năm, mùa lúa"
+        ]
+       ],
+       "s": "Mùa lúa chín quay vòng theo năm → năm, niên.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Mùa lúa chín quay vòng theo năm → năm, niên."
+      },
+      "级": {
+       "hv": "CẤP",
+       "p": [
+        [
+         "纟",
+         "Mịch · sợi tơ"
+        ],
+        [
+         "及",
+         "Cập · kịp, gợi âm cấp"
+        ]
+       ],
+       "s": "Sợi tơ 纟 nối tiếp nhau từng bậc 及 → cấp, bậc, khối lớp.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 纟 (Mịch · sợi tơ) biểu nghĩa, phần còn lại gợi âm; sợi tơ 纟 nối tiếp nhau từng bậc 及 → nghĩa khối lớp."
+      }
+     }
+    }
+   },
+   {
+    "word": "头",
+    "pinyin": "tóu",
+    "pos": "danh từ",
+    "meaning": "đầu; người đứng đầu; phía đầu",
+    "example": "我的头有点疼。",
+    "examplePinyin": "Wǒ de tóu yǒu diǎn téng.",
+    "exampleVi": "Đầu tôi hơi đau.",
+    "example2": "他的班级成绩总排在年级头三名。",
+    "examplePinyin2": "Tā de bān jí chéng jì zǒng pái zài nián jí tóu sān míng.",
+    "exampleVi2": "Thành tích lớp anh ấy luôn xếp trong ba vị trí đầu khối.",
+    "photo": "https://lh3.googleusercontent.com/d/10bFW6VM9hnLki3gVwaR2x49C0hNwC2Rq=w640",
+    "memo": {
+     "hv": "ĐẦU",
+     "s": "Phần đầu, phía đầu tiên → đầu, đầu tiên.",
+     "chars": {
+      "头": {
+       "hv": "ĐẦU",
+       "p": [
+        [
+         "头",
+         "Đầu · cái đầu"
+        ]
+       ],
+       "s": "Phần trên cùng của cơ thể, nơi bắt đầu → đầu, phía đầu, đứng đầu.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Phần trên cùng của cơ thể, nơi bắt đầu → đầu, phía đầu, đứng đầu."
+      }
+     }
+    }
+   },
+   {
+    "word": "公平",
+    "pinyin": "gōngpíng",
+    "pos": "tính từ",
+    "meaning": "công bằng",
+    "example": "比赛很公平。",
+    "examplePinyin": "Bǐ sài hěn gōng píng.",
+    "exampleVi": "Cuộc thi rất công bằng.",
+    "example2": "他觉得这一切都很不公平。",
+    "examplePinyin2": "Tā jué de zhè yí qiè dōu hěn bù gōng píng.",
+    "exampleVi2": "Anh ấy cảm thấy tất cả những điều này đều rất không công bằng.",
+    "photo": "https://lh3.googleusercontent.com/d/1bReA34BzyACzZ9pg5Sk91CvrzMAYPQRa=w640",
+    "memo": {
+     "hv": "CÔNG BÌNH",
+     "s": "Chia công đều, cân bình không nghiêng → công bằng.",
+     "chars": {
+      "公": {
+       "hv": "CÔNG",
+       "p": [
+        [
+         "八",
+         "Bát · chia ra"
+        ],
+        [
+         "厶",
+         "Tư · riêng tư"
+        ]
+       ],
+       "s": "Chia đều 八 phần riêng 厶 cho mọi người → công cộng, công bằng.",
+       "t": "Hội ý",
+       "e": "Hội ý: 八 (Bát · chia ra) + 厶 (Tư · riêng tư) ghép lại gợi nghĩa của chữ 公."
+      },
+      "平": {
+       "hv": "BÌNH",
+       "p": [
+        [
+         "平",
+         "Bình · bằng phẳng"
+        ]
+       ],
+       "s": "Mặt nước yên, không nghiêng bên nào → bằng, bình, công bằng.",
+       "t": "Chỉ sự",
+       "e": "Chỉ sự: Mặt nước yên, không nghiêng bên nào → bằng, bình, công bằng."
+      }
+     }
+    }
+   },
+   {
+    "word": "未来",
+    "pinyin": "wèilái",
+    "pos": "danh từ",
+    "meaning": "tương lai",
+    "example": "未来会更好。",
+    "examplePinyin": "Wèi lái huì gèng hǎo.",
+    "exampleVi": "Tương lai sẽ tốt hơn.",
+    "example2": "女朋友对他们的未来失去了信心。",
+    "examplePinyin2": "Nǚ péng you duì tā men de wèi lái shī qù le xìn xīn.",
+    "exampleVi2": "Bạn gái đã mất lòng tin vào tương lai của họ.",
+    "photo": "https://lh3.googleusercontent.com/d/17OQJTYzkei6LHIy6k6PsmlSZNMSOIWi2=w640",
+    "memo": {
+     "hv": "VỊ LAI",
+     "s": "Chưa vị tới nhưng sẽ lai đến → tương lai.",
+     "chars": {
+      "未": {
+       "hv": "VỊ",
+       "p": [
+        [
+         "未",
+         "Vị · chưa, cành cây còn non"
+        ]
+       ],
+       "s": "Cây còn non, chưa đến lúc trưởng thành → chưa, vị (tương lai chưa đến).",
+       "t": "Chỉ sự",
+       "e": "Chỉ sự: Cây còn non, chưa đến lúc trưởng thành → chưa, vị (tương lai chưa đến)."
+      },
+      "来": {
+       "hv": "LAI",
+       "p": [
+        [
+         "来",
+         "Lai · đến"
+        ]
+       ],
+       "s": "Người từ xa đi đến gần → đến, tới.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Người từ xa đi đến gần → đến, tới."
+      }
+     }
+    }
+   },
+   {
+    "word": "信心",
+    "pinyin": "xìnxīn",
+    "pos": "danh từ",
+    "meaning": "lòng tin, sự tự tin, niềm tin",
+    "example": "我对自己有信心。",
+    "examplePinyin": "Wǒ duì zì jǐ yǒu xìn xīn.",
+    "exampleVi": "Tôi có lòng tin vào bản thân.",
+    "example2": "她对他们的未来失去了信心。",
+    "examplePinyin2": "Tā duì tā men de wèi lái shī qù le xìn xīn.",
+    "exampleVi2": "Cô ấy đã mất lòng tin vào tương lai của họ.",
+    "photo": "https://lh3.googleusercontent.com/d/1qI15U-3b4yRiLi9kZTg6VyFdMemVT_mm=w640",
+    "memo": {
+     "hv": "TÍN TÂM",
+     "s": "Tin tín trong tim tâm → lòng tin, niềm tin.",
+     "chars": {
+      "信": {
+       "hv": "TÍN",
+       "p": [
+        [
+         "亻",
+         "Nhân · người"
+        ],
+        [
+         "言",
+         "Ngôn · lời nói"
+        ]
+       ],
+       "s": "Người 亻 nói lời 言 đáng tin, giữ đúng lời → tin, lòng tin.",
+       "t": "Hội ý",
+       "e": "Hội ý: 亻 (Nhân · người) + 言 (Ngôn · lời nói) ghép lại gợi nghĩa của chữ 信."
+      },
+      "心": {
+       "hv": "TÂM",
+       "p": [
+        [
+         "心",
+         "Tâm · trái tim"
+        ]
+       ],
+       "s": "Trái tim trong lồng ngực, nơi chứa cảm xúc → tim, lòng.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Trái tim trong lồng ngực, nơi chứa cảm xúc → tim, lòng."
+      }
+     }
+    }
+   },
+   {
+    "word": "旅行社",
+    "pinyin": "lǚxíngshè",
+    "pos": "danh từ",
+    "meaning": "công ty du lịch",
+    "example": "我们通过旅行社订票。",
+    "examplePinyin": "Wǒ men tōng guò lǚ xíng shè dìng piào.",
+    "exampleVi": "Chúng tôi đặt vé qua công ty du lịch.",
+    "example2": "旅行社安排他和一个老人同住。",
+    "examplePinyin2": "Lǚ xíng shè ān pái tā hé yī gè lǎo rén tóng zhù.",
+    "exampleVi2": "Công ty du lịch sắp xếp anh ấy ở cùng một ông lão.",
+    "photo": "https://lh3.googleusercontent.com/d/18Kq0eiyCQKHoA8fx3NYw1GZ-rAfmzXeJ=w640",
+    "memo": {
+     "hv": "LỮ HÀNH XÃ",
+     "s": "Tổ chức xã làm lữ hành → công ty du lịch.",
+     "chars": {
+      "旅": {
+       "hv": "LỮ",
+       "p": [
+        [
+         "旅",
+         "Lữ · đi xa, đội quân"
+        ]
+       ],
+       "s": "Người đi xa nhà theo đoàn, dừng chân nơi lạ → du lịch, lữ hành.",
+       "t": "Hội ý",
+       "e": "Hội ý: 旅 (Lữ · đi xa, đội quân) ghép lại gợi nghĩa của chữ 旅."
+      },
+      "行": {
+       "hv": "HÀNH",
+       "p": [
+        [
+         "行",
+         "Hành · đi, đường đi"
+        ]
+       ],
+       "s": "Ngã tư đường, bước chân đi trên đường → đi, thực hiện.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Ngã tư đường, bước chân đi trên đường → đi, thực hiện."
+      },
+      "社": {
+       "hv": "XÃ",
+       "p": [
+        [
+         "礻",
+         "Thị · lễ, thần"
+        ],
+        [
+         "土",
+         "Thổ · đất"
+        ]
+       ],
+       "s": "Nơi tế lễ 礻 trên mảnh đất 土 của cộng đồng → xã, công ty, tổ chức.",
+       "t": "Hội ý",
+       "e": "Hội ý: 礻 (Thị · lễ, thần) + 土 (Thổ · đất) ghép lại gợi nghĩa của chữ 社."
+      }
+     }
+    }
+   },
+   {
+    "word": "伙伴",
+    "pinyin": "huǒbàn",
+    "pos": "danh từ",
+    "meaning": "bạn đồng hành, đối tác, bạn cùng làm việc",
+    "example": "他是我的好伙伴。",
+    "examplePinyin": "Tā shì wǒ de hǎo huǒ bàn.",
+    "exampleVi": "Anh ấy là người bạn đồng hành tốt của tôi.",
+    "example2": "其他游客都有伙伴，只有他和老人是单独来的。",
+    "examplePinyin2": "Qí tā yóu kè dōu yǒu huǒ bàn zhǐ yǒu tā hé lǎo rén shì dān dú lái de.",
+    "exampleVi2": "Các du khách khác đều có bạn đồng hành, chỉ có anh ấy và ông lão là đến một mình.",
+    "photo": "https://lh3.googleusercontent.com/d/1Q-40xOQyDZAR_XdwM1j2sYdu6__HFaFy=w640",
+    "memo": {
+     "hv": "HỎA BẠN",
+     "s": "Người quây bên lửa hỏa, bạn bạn đồng hành → bạn đồng hành.",
+     "chars": {
+      "伙": {
+       "hv": "HỎA",
+       "p": [
+        [
+         "亻",
+         "Nhân · người"
+        ],
+        [
+         "火",
+         "Hỏa · lửa, gợi âm hỏa"
+        ]
+       ],
+       "s": "Người 亻 quây quần bên lửa 火 ăn uống cùng nhau → bạn đồng hành, nhóm.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 亻 (Nhân · người) biểu nghĩa, phần còn lại gợi âm; người 亻 quây quần bên lửa 火 ăn uống cùng nhau → nghĩa bạn đồng hành."
+      },
+      "伴": {
+       "hv": "BẠN",
+       "p": [
+        [
+         "亻",
+         "Nhân · người"
+        ],
+        [
+         "半",
+         "Bán · một nửa, gợi âm bạn"
+        ]
+       ],
+       "s": "Người 亻 đi cùng, như nửa kia 半 bên cạnh → bạn, đồng hành.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 亻 (Nhân · người) biểu nghĩa, phần còn lại gợi âm; người 亻 đi cùng, như nửa kia 半 bên cạnh → nghĩa bạn đồng hành."
+      }
+     }
+    }
+   },
+   {
+    "word": "单独",
+    "pinyin": "dāndú",
+    "pos": "phó từ, tính từ",
+    "meaning": "riêng, một mình, riêng lẻ",
+    "example": "我想单独和你谈谈。",
+    "examplePinyin": "Wǒ xiǎng dān dú hé nǐ tán tán.",
+    "exampleVi": "Tôi muốn nói chuyện riêng với bạn.",
+    "example2": "只有他和老人是单独来的。",
+    "examplePinyin2": "Zhǐ yǒu tā hé lǎo rén shì dān dú lái de.",
+    "exampleVi2": "Chỉ có anh ấy và ông lão là đến một mình.",
+    "photo": "https://lh3.googleusercontent.com/d/1oBaDOLWFjdPO0FdgoUplLBTWIMXN7lGS=w640",
+    "memo": {
+     "hv": "ĐƠN ĐỘC",
+     "s": "Một đơn, độc một mình → riêng, một mình.",
+     "chars": {
+      "单": {
+       "hv": "ĐƠN",
+       "p": [
+        [
+         "单",
+         "Đơn · một, đơn lẻ"
+        ]
+       ],
+       "s": "Chỉ một mình, không có đôi → đơn, riêng lẻ.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Chỉ một mình, không có đôi → đơn, riêng lẻ."
+      },
+      "独": {
+       "hv": "ĐỘC",
+       "p": [
+        [
+         "犭",
+         "Khuyển · chó"
+        ],
+        [
+         "虫",
+         "Trùng · sâu, gợi âm độc"
+        ]
+       ],
+       "s": "Con chó 犭 một mình giữ nhà → một mình, độc, riêng.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 犭 (Khuyển · chó) biểu nghĩa, phần còn lại gợi âm; con chó 犭 một mình giữ nhà → nghĩa riêng."
+      }
+     }
+    }
+   },
+   {
+    "word": "礼貌",
+    "pinyin": "lǐmào",
+    "pos": "danh từ, tính từ",
+    "meaning": "lễ phép, lịch sự; phép lịch sự",
+    "example": "他很有礼貌。",
+    "examplePinyin": "Tā hěn yǒu lǐ mào.",
+    "exampleVi": "Anh ấy rất lễ phép.",
+    "example2": "他有时只礼貌性地“嗯”一声。",
+    "examplePinyin2": "Tā yǒu shí zhǐ lǐ mào xìng de ńg yī shēng.",
+    "exampleVi2": "Có lúc anh ấy chỉ lịch sự “ừ” một tiếng.",
+    "photo": "https://lh3.googleusercontent.com/d/1McVoTu2abxYikLc0sLJYJm5bW901FSer=w640",
+    "memo": {
+     "hv": "LỄ MẠO",
+     "s": "Lễ lễ phép, mạo vẻ ngoài lịch sự → lễ phép, lịch sự.",
+     "chars": {
+      "礼": {
+       "hv": "LỄ",
+       "p": [
+        [
+         "礻",
+         "Thị · lễ, thần"
+        ],
+        [
+         "乚",
+         "Ất · nét cong, gợi âm lễ"
+        ]
+       ],
+       "s": "Cử chỉ kính cẩn 礻 khi làm lễ → lễ phép, phép lịch sự.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 礻 (Thị · lễ, thần) biểu nghĩa, phần còn lại gợi âm; cử chỉ kính cẩn 礻 khi làm lễ → nghĩa lễ phép."
+      },
+      "貌": {
+       "hv": "MẠO",
+       "p": [
+        [
+         "貌",
+         "Mạo · vẻ ngoài, khuôn mặt"
+        ]
+       ],
+       "s": "Vẻ mặt và dáng vẻ bên ngoài của người → diện mạo, vẻ.",
+       "t": "Hình thanh",
+       "e": "Vẻ mặt và dáng vẻ bên ngoài của người → diện mạo, vẻ."
+      }
+     }
+    }
+   },
+   {
+    "word": "嗯",
+    "pinyin": "ǹg / ńg",
+    "pos": "thán từ",
+    "meaning": "ừ, ừm, hả, vâng",
+    "example": "嗯，我知道了。",
+    "examplePinyin": "ń, wǒ zhī dào le.",
+    "exampleVi": "Ừ, tôi biết rồi.",
+    "example2": "他只“嗯”一声，算是回答老人的问话。",
+    "examplePinyin2": "Tā zhǐ ńg yī shēng suàn shì huí dá lǎo rén de wèn huà.",
+    "exampleVi2": "Anh ấy chỉ “ừ” một tiếng, coi như trả lời câu hỏi của ông lão.",
+    "photo": "https://lh3.googleusercontent.com/d/1QBz6JXD1BhG3GzzEFbatNBCflO5kN2LY=w640",
+    "memo": {
+     "hv": "ÂN",
+     "s": "Miệng phát tiếng đáp nhẹ → ừ, ừm.",
+     "chars": {
+      "嗯": {
+       "hv": "ÂN",
+       "p": [
+        [
+         "口",
+         "Khẩu · miệng"
+        ],
+        [
+         "恩",
+         "Ân · ơn, gợi âm ân"
+        ]
+       ],
+       "s": "Miệng 口 phát ra tiếng đáp nhẹ → ừ, ừm, vâng.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 口 (Khẩu · miệng) biểu nghĩa, phần còn lại gợi âm; miệng 口 phát ra tiếng đáp nhẹ → nghĩa ừ."
+      }
+     }
+    }
+   },
+   {
+    "word": "缆车",
+    "pinyin": "lǎnchē",
+    "pos": "danh từ",
+    "meaning": "cáp treo",
+    "example": "我们坐缆车上山。",
+    "examplePinyin": "Wǒ men zuò lǎn chē shàng shān.",
+    "exampleVi": "Chúng tôi đi cáp treo lên núi.",
+    "example2": "大家坐缆车上了山。",
+    "examplePinyin2": "Dà jiā zuò lǎn chē shàng le shān.",
+    "exampleVi2": "Mọi người đi cáp treo lên núi.",
+    "photo": "https://lh3.googleusercontent.com/d/1A3pkrXvVJJ-d6DhTtUa1sdxu-BZWW6NK=w640",
+    "memo": {
+     "hv": "LÃM XA",
+     "s": "Dây lãm kéo xe xa lên núi → cáp treo.",
+     "chars": {
+      "缆": {
+       "hv": "LÃM",
+       "p": [
+        [
+         "纟",
+         "Mịch · sợi dây"
+        ],
+        [
+         "览",
+         "Lãm · xem, gợi âm lãm"
+        ]
+       ],
+       "s": "Sợi dây 纟 to kéo xe qua núi để ngắm cảnh 览 → dây cáp.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 纟 (Mịch · sợi dây) biểu nghĩa, phần còn lại gợi âm; sợi dây 纟 to kéo xe qua núi để ngắm cảnh 览 → nghĩa cáp treo."
+      },
+      "车": {
+       "hv": "XA",
+       "p": [
+        [
+         "车",
+         "Xa · xe"
+        ]
+       ],
+       "s": "Bánh xe và thùng xe nhìn từ trên xuống → xe.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Bánh xe và thùng xe nhìn từ trên xuống → xe."
+      }
+     }
+    }
+   },
+   {
+    "word": "升",
+    "pinyin": "shēng",
+    "pos": "động từ, lượng từ",
+    "meaning": "dâng lên, tăng lên; lít",
+    "example": "太阳升起来了。",
+    "examplePinyin": "Tài yáng shēng qǐ lái le.",
+    "exampleVi": "Mặt trời mọc lên rồi.",
+    "example2": "等缆车升到山上，他们才发现山上是阴天。",
+    "examplePinyin2": "Děng lǎn chē shēng dào shān shang tā men cái fā xiàn shān shang shì yīn tiān.",
+    "exampleVi2": "Đợi cáp treo lên tới trên núi, họ mới phát hiện trên núi trời âm u.",
+    "photo": "https://lh3.googleusercontent.com/d/1AHcqJ2-7XCDBH1wiLZNnQvzXYvZWFc4j=w640",
+    "memo": {
+     "hv": "THĂNG",
+     "s": "Dâng thăng lên cao → dâng lên, lên.",
+     "chars": {
+      "升": {
+       "hv": "THĂNG",
+       "p": [
+        [
+         "升",
+         "Thăng · dâng lên"
+        ]
+       ],
+       "s": "Vật từ thấp dâng dần lên cao → dâng lên, tăng lên, mọc.",
+       "t": "Chỉ sự",
+       "e": "Chỉ sự: Vật từ thấp dâng dần lên cao → dâng lên, tăng lên, mọc."
+      }
+     }
+    }
+   },
+   {
+    "word": "雾",
+    "pinyin": "wù",
+    "pos": "danh từ",
+    "meaning": "sương mù",
+    "example": "今天早上雾很大。",
+    "examplePinyin": "Jīn tiān zǎo shàng wù hěn dà.",
+    "exampleVi": "Sáng nay sương mù rất dày.",
+    "example2": "大雾几乎盖住了整座大山。",
+    "examplePinyin2": "Dà wù jǐ hū gài zhù le zhěng zuò dà shān.",
+    "exampleVi2": "Sương mù lớn gần như che phủ cả ngọn núi lớn.",
+    "photo": "https://lh3.googleusercontent.com/d/1hzyXN__t2Y9TRvlkAqxKaT6x9tNie2Be=w640",
+    "memo": {
+     "hv": "VỤ",
+     "s": "Hơi nước vụ phủ kín → sương mù.",
+     "chars": {
+      "雾": {
+       "hv": "VỤ",
+       "p": [
+        [
+         "雨",
+         "Vũ · mưa"
+        ],
+        [
+         "务",
+         "Vụ · việc, gợi âm vụ"
+        ]
+       ],
+       "s": "Hơi nước như mưa 雨 mỏng phủ kín mặt đất → sương mù.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 雨 (Vũ · mưa) biểu nghĩa, phần còn lại gợi âm; hơi nước như mưa 雨 mỏng phủ kín mặt đất → nghĩa sương mù."
+      }
+     }
+    }
+   },
+   {
+    "word": "牌子",
+    "pinyin": "páizi",
+    "pos": "danh từ",
+    "meaning": "biển hiệu, bảng, nhãn hiệu",
+    "example": "门口挂着一个牌子。",
+    "examplePinyin": "Mén kǒu guà zhe yí gè pái zi.",
+    "exampleVi": "Trước cửa treo một tấm biển.",
+    "example2": "每走到一块牌子前，导游就会停下来。",
+    "examplePinyin2": "Měi zǒu dào yí kuài pái zi qián dǎo yóu jiù huì tíng xià lai.",
+    "exampleVi2": "Mỗi khi đi đến trước một tấm biển, hướng dẫn viên lại dừng lại.",
+    "photo": "https://lh3.googleusercontent.com/d/180Qys3CntbBDPm-0keib2amXVoaTv6Ka=w640",
+    "memo": {
+     "hv": "BÀI TỬ",
+     "s": "Tấm bài dựng lên ghi chỉ dẫn, thêm tử → biển, bảng.",
+     "chars": {
+      "牌": {
+       "hv": "BÀI",
+       "p": [
+        [
+         "片",
+         "Phiến · tấm mỏng"
+        ],
+        [
+         "卑",
+         "Ty · thấp, gợi âm bài"
+        ]
+       ],
+       "s": "Tấm mỏng 片 dựng lên ghi tên, chỉ dẫn → biển hiệu, bảng.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 片 (Phiến · tấm mỏng) biểu nghĩa, phần còn lại gợi âm; tấm mỏng 片 dựng lên ghi tên, chỉ dẫn → nghĩa biển hiệu."
+      },
+      "子": {
+       "hv": "TỬ",
+       "p": [
+        [
+         "子",
+         "Tử · đứa trẻ"
+        ]
+       ],
+       "s": "Đứa trẻ nhỏ quấn tã → con, trẻ; hậu tố danh từ.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Đứa trẻ nhỏ quấn tã → con, trẻ; hậu tố danh từ."
+      }
+     }
+    }
+   },
+   {
+    "word": "图片",
+    "pinyin": "túpiàn",
+    "pos": "danh từ",
+    "meaning": "hình ảnh, tranh ảnh, ảnh",
+    "example": "这张图片很漂亮。",
+    "examplePinyin": "Zhè zhāng tú piàn hěn piào liàng.",
+    "exampleVi": "Hình này rất đẹp.",
+    "example2": "导游指着上面的图片给大家介绍景点。",
+    "examplePinyin2": "Dǎo yóu zhǐ zhe shàng miàn de tú piàn gěi dà jiā jiè shào jǐng diǎn.",
+    "exampleVi2": "Hướng dẫn viên chỉ vào hình ảnh phía trên giới thiệu điểm tham quan cho mọi người.",
+    "photo": "https://lh3.googleusercontent.com/d/17bjFyUxkdRUOde1dVYi9vJnwjg2JDLvE=w640",
+    "memo": {
+     "hv": "ĐỒ PHIẾN",
+     "s": "Hình đồ trên tấm phiến → hình ảnh, tranh ảnh.",
+     "chars": {
+      "图": {
+       "hv": "ĐỒ",
+       "p": [
+        [
+         "图",
+         "Đồ · bản vẽ, tranh"
+        ]
+       ],
+       "s": "Khung vẽ hình ảnh bên trong → tranh, hình, bản đồ.",
+       "t": "Hội ý",
+       "e": "Hội ý: 图 (Đồ · bản vẽ, tranh) ghép lại gợi nghĩa của chữ 图."
+      },
+      "片": {
+       "hv": "PHIẾN",
+       "p": [
+        [
+         "片",
+         "Phiến · tấm mỏng"
+        ]
+       ],
+       "s": "Một tấm mỏng tách ra từ thân cây → tấm, mảnh, hình ảnh.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Một tấm mỏng tách ra từ thân cây → tấm, mảnh, hình ảnh."
+      }
+     }
+    }
+   },
+   {
+    "word": "绕",
+    "pinyin": "rào",
+    "pos": "động từ",
+    "meaning": "đi vòng, quấn quanh, vòng qua",
+    "example": "我们绕过那座山。",
+    "examplePinyin": "Wǒ men rào guò nà zuò shān.",
+    "exampleVi": "Chúng tôi đi vòng qua ngọn núi đó.",
+    "example2": "难道就是为了绕着山走一圈吗？",
+    "examplePinyin2": "Nán dào jiù shì wèi le rào zhe shān zǒu yī quān ma.",
+    "exampleVi2": "Lẽ nào chỉ để đi vòng quanh núi một vòng sao?",
+    "photo": "https://lh3.googleusercontent.com/d/1XH-mVB61SA59kMKZt4Tw70TyPj3k89Jr=w640",
+    "memo": {
+     "hv": "NHIỄU",
+     "s": "Sợi tơ quấn nhiễu vòng quanh → đi vòng, vòng quanh.",
+     "chars": {
+      "绕": {
+       "hv": "NHIỄU",
+       "p": [
+        [
+         "纟",
+         "Mịch · sợi tơ"
+        ],
+        [
+         "尧",
+         "Nghiêu · cao, gợi âm nhiễu"
+        ]
+       ],
+       "s": "Sợi tơ 纟 quấn quanh vật nhiều vòng → vòng quanh, đi vòng.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 纟 (Mịch · sợi tơ) biểu nghĩa, phần còn lại gợi âm; sợi tơ 纟 quấn quanh vật nhiều vòng → nghĩa đi vòng."
+      }
+     }
+    }
+   },
+   {
+    "word": "吹",
+    "pinyin": "chuī",
+    "pos": "động từ",
+    "meaning": "thổi; thổi kèn, sáo; khoác lác",
+    "example": "风吹着树叶。",
+    "examplePinyin": "Fēng chuī zhe shù yè.",
+    "exampleVi": "Gió thổi lá cây.",
+    "example2": "这时，山里吹来了一阵风。",
+    "examplePinyin2": "Zhè shí shān lǐ chuī lái le yī zhèn fēng.",
+    "exampleVi2": "Lúc này, trong núi thổi tới một cơn gió.",
+    "photo": "https://lh3.googleusercontent.com/d/1BRSxqjzzekGKNTX7b0vcUZFmicf5BPhu=w640",
+    "memo": {
+     "hv": "XUY",
+     "s": "Miệng xuy hà hơi → thổi.",
+     "chars": {
+      "吹": {
+       "hv": "XUY",
+       "p": [
+        [
+         "口",
+         "Khẩu · miệng"
+        ],
+        [
+         "欠",
+         "Khiếm · há miệng, gợi âm xuy"
+        ]
+       ],
+       "s": "Miệng 口 há ra hà hơi cho gió ra → thổi.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 口 (Khẩu · miệng) biểu nghĩa, phần còn lại gợi âm; miệng 口 há ra hà hơi cho gió ra → nghĩa thổi."
+      }
+     }
+    }
+   },
+   {
+    "word": "阵",
+    "pinyin": "zhèn",
+    "pos": "lượng từ, danh từ",
+    "meaning": "cơn, trận, đợt; một lúc",
+    "example": "一阵风吹来。",
+    "examplePinyin": "Yī zhèn fēng chuī lái.",
+    "exampleVi": "Một cơn gió thổi tới.",
+    "example2": "山里吹来了一阵风。",
+    "examplePinyin2": "Shān lǐ chuī lái le yī zhèn fēng.",
+    "exampleVi2": "Trong núi thổi tới một cơn gió.",
+    "photo": "https://lh3.googleusercontent.com/d/1U0NswHa3ilSm7yH9i5U4YCulR5Cpff7F=w640",
+    "memo": {
+     "hv": "TRẬN",
+     "s": "Dàn trận, một đợt → cơn, trận, đợt.",
+     "chars": {
+      "阵": {
+       "hv": "TRẬN",
+       "p": [
+        [
+         "阝",
+         "Phụ · gò đất"
+        ],
+        [
+         "车",
+         "Xa · xe"
+        ]
+       ],
+       "s": "Xe 车 dàn trận trên gò đất 阝 → trận, cơn, đợt.",
+       "t": "Hội ý",
+       "e": "Hội ý: 阝 (Phụ · gò đất) + 车 (Xa · xe) ghép lại gợi nghĩa của chữ 阵."
+      }
+     }
+    }
+   },
+   {
+    "word": "无聊",
+    "pinyin": "wúliáo",
+    "pos": "tính từ",
+    "meaning": "nhàm chán, buồn chán",
+    "example": "这部电影很无聊。",
+    "examplePinyin": "Zhè bù diàn yǐng hěn wú liáo.",
+    "exampleVi": "Bộ phim này rất nhàm chán.",
+    "example2": "有的游客不想再看那些无聊的图画。",
+    "examplePinyin2": "Yǒu de yóu kè bù xiǎng zài kàn nà xiē wú liáo de tú huà.",
+    "exampleVi2": "Có du khách không muốn xem những bức tranh nhàm chán đó nữa.",
+    "photo": "https://lh3.googleusercontent.com/d/1ZZOYQcKk8OTdeScssxYCoZH-KRSm1-Mr=w640",
+    "memo": {
+     "hv": "VÔ LIÊU",
+     "s": "Không vô có gì để tán liêu → nhàm chán.",
+     "chars": {
+      "无": {
+       "hv": "VÔ",
+       "p": [
+        [
+         "无",
+         "Vô · không có"
+        ]
+       ],
+       "s": "Hai tay trống không, chẳng có gì → không, vô.",
+       "t": "Hội ý",
+       "e": "Hội ý: 无 (Vô · không có) ghép lại gợi nghĩa của chữ 无."
+      },
+      "聊": {
+       "hv": "LIÊU",
+       "p": [
+        [
+         "耳",
+         "Nhĩ · tai"
+        ],
+        [
+         "卯",
+         "Mão · gợi âm liêu"
+        ]
+       ],
+       "s": "Tai 耳 nghe chuyện phiếm cho đỡ buồn → tán gẫu, nhàm chán (无聊).",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 耳 (Nhĩ · tai) biểu nghĩa, phần còn lại gợi âm; tai 耳 nghe chuyện phiếm cho đỡ buồn → nghĩa nhàm chán."
+      }
+     }
+    }
+   },
+   {
+    "word": "图画",
+    "pinyin": "túhuà",
+    "pos": "danh từ",
+    "meaning": "tranh vẽ, hình vẽ",
+    "example": "孩子画了一幅图画。",
+    "examplePinyin": "Hái zi huà le yī fú tú huà.",
+    "exampleVi": "Đứa trẻ vẽ một bức tranh.",
+    "example2": "他们不想再跟着导游看那些无聊的图画。",
+    "examplePinyin2": "Tā men bù xiǎng zài gēn zhe dǎo yóu kàn nà xiē wú liáo de tú huà.",
+    "exampleVi2": "Họ không muốn đi theo hướng dẫn viên xem những bức tranh nhàm chán đó nữa.",
+    "photo": "https://lh3.googleusercontent.com/d/1KM9GWesV2PJ4rtln3N3ZIofRHmT_k29q=w640",
+    "memo": {
+     "hv": "ĐỒ HỌA",
+     "s": "Hình đồ vẽ họa → tranh vẽ.",
+     "chars": {
+      "图": {
+       "hv": "ĐỒ",
+       "p": [
+        [
+         "图",
+         "Đồ · bản vẽ, tranh"
+        ]
+       ],
+       "s": "Khung vẽ hình ảnh bên trong → tranh, hình, bản đồ.",
+       "t": "Hội ý",
+       "e": "Hội ý: 图 (Đồ · bản vẽ, tranh) ghép lại gợi nghĩa của chữ 图."
+      },
+      "画": {
+       "hv": "HỌA",
+       "p": [
+        [
+         "画",
+         "Họa · vẽ"
+        ]
+       ],
+       "s": "Tay cầm bút vẽ khung hình trên giấy → vẽ, tranh vẽ.",
+       "t": "Hội ý",
+       "e": "Hội ý: 画 (Họa · vẽ) ghép lại gợi nghĩa của chữ 画."
+      }
+     }
+    }
+   },
+   {
+    "word": "山谷",
+    "pinyin": "shāngǔ",
+    "pos": "danh từ",
+    "meaning": "thung lũng, khe núi",
+    "example": "山谷里有一条河。",
+    "examplePinyin": "Shān gǔ lǐ yǒu yī tiáo hé.",
+    "exampleVi": "Trong thung lũng có một con sông.",
+    "example2": "忽然，山谷里传来一阵喊声。",
+    "examplePinyin2": "Hū rán shān gǔ lǐ chuán lái yī zhèn hǎn shēng.",
+    "exampleVi2": "Bỗng nhiên, trong thung lũng truyền tới một tràng tiếng hét.",
+    "photo": "https://lh3.googleusercontent.com/d/1G5XYk_6_CTA-W2NszxIcdg1pgRnQvwYY=w640",
+    "memo": {
+     "hv": "SƠN CỐC",
+     "s": "Khe cốc giữa núi sơn → thung lũng.",
+     "chars": {
+      "山": {
+       "hv": "SƠN",
+       "p": [
+        [
+         "山",
+         "Sơn · núi"
+        ]
+       ],
+       "s": "Ba ngọn núi nhô lên → núi, sơn.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Ba ngọn núi nhô lên → núi, sơn."
+      },
+      "谷": {
+       "hv": "CỐC",
+       "p": [
+        [
+         "谷",
+         "Cốc · thung lũng"
+        ]
+       ],
+       "s": "Khe sâu giữa hai sườn núi, nước chảy qua → thung lũng, khe núi.",
+       "t": "Hội ý",
+       "e": "Hội ý: 谷 (Cốc · thung lũng) ghép lại gợi nghĩa của chữ 谷."
+      }
+     }
+    }
+   },
+   {
+    "word": "台阶",
+    "pinyin": "táijiē",
+    "pos": "danh từ",
+    "meaning": "bậc thang, bậc thềm",
+    "example": "小心台阶。",
+    "examplePinyin": "Xiǎo xīn tái jiē.",
+    "exampleVi": "Cẩn thận bậc thang.",
+    "example2": "他站在高高的台阶上。",
+    "examplePinyin2": "Tā zhàn zài gāo gāo de tái jiē shang.",
+    "exampleVi2": "Anh ấy đứng trên bậc thang cao cao.",
+    "photo": "https://lh3.googleusercontent.com/d/13euAkyf4ekh4pmbSq0pLFvtbo1UxJWFe=w640",
+    "memo": {
+     "hv": "ĐÀI GIAI",
+     "s": "Bậc giai lên đài cao → bậc thang.",
+     "chars": {
+      "台": {
+       "hv": "ĐÀI",
+       "p": [
+        [
+         "台",
+         "Đài · bục cao"
+        ]
+       ],
+       "s": "Bục cao dựng lên để đứng → đài, bậc, sân khấu.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Bục cao dựng lên để đứng → đài, bậc, sân khấu."
+      },
+      "阶": {
+       "hv": "GIAI",
+       "p": [
+        [
+         "阝",
+         "Phụ · gò đất"
+        ],
+        [
+         "介",
+         "Giới · ở giữa, gợi âm giai"
+        ]
+       ],
+       "s": "Bậc đất 阝 nối từng tầng ở giữa 介 → bậc thang, giai cấp.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 阝 (Phụ · gò đất) biểu nghĩa, phần còn lại gợi âm; bậc đất 阝 nối từng tầng ở giữa 介 → nghĩa bậc thang."
+      }
+     }
+    }
+   },
+   {
+    "word": "松树",
+    "pinyin": "sōngshù",
+    "pos": "danh từ",
+    "meaning": "cây thông",
+    "example": "山上有很多松树。",
+    "examplePinyin": "Shān shàng yǒu hěn duō sōng shù.",
+    "exampleVi": "Trên núi có nhiều cây thông.",
+    "example2": "这时，一棵松树吸引了他。",
+    "examplePinyin2": "Zhè shí yì kē sōng shù xī yǐn le tā.",
+    "exampleVi2": "Lúc này, một cây thông thu hút anh ấy.",
+    "photo": "https://lh3.googleusercontent.com/d/1rhGY0xaAwASfXWaxZUC-scHACF7p8PBh=w640",
+    "memo": {
+     "hv": "TÙNG THỤ",
+     "s": "Cây thụ tùng xanh quanh năm → cây thông.",
+     "chars": {
+      "松": {
+       "hv": "TÙNG",
+       "p": [
+        [
+         "木",
+         "Mộc · cây"
+        ],
+        [
+         "公",
+         "Công · gợi âm tùng"
+        ]
+       ],
+       "s": "Cây 木 xanh quanh năm trên núi → cây thông, tùng.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 木 (Mộc · cây) biểu nghĩa, phần còn lại gợi âm; cây 木 xanh quanh năm trên núi → nghĩa cây thông."
+      },
+      "树": {
+       "hv": "THỤ",
+       "p": [
+        [
+         "木",
+         "Mộc · cây"
+        ],
+        [
+         "对",
+         "Đối · đối diện, gợi âm thụ"
+        ]
+       ],
+       "s": "Cây 木 đứng thẳng, cành lá sum suê → cây, trồng cây.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 木 (Mộc · cây) biểu nghĩa, phần còn lại gợi âm; cây 木 đứng thẳng, cành lá sum suê → nghĩa cây thông."
+      }
+     }
+    }
+   },
+   {
+    "word": "主干",
+    "pinyin": "zhǔgàn",
+    "pos": "danh từ",
+    "meaning": "thân chính; phần chính, trục chính",
+    "example": "这棵树的主干很粗。",
+    "examplePinyin": "Zhè kē shù de zhǔ gàn hěn cū.",
+    "exampleVi": "Thân chính của cây này rất to.",
+    "example2": "树的主干直直地指向天空。",
+    "examplePinyin2": "Shù de zhǔ gàn zhí zhí de zhǐ xiàng tiān kōng.",
+    "exampleVi2": "Thân chính của cây thẳng tắp chỉ lên bầu trời.",
+    "photo": "https://lh3.googleusercontent.com/d/1o8SJozcDRDiw20qfq-JKCzyDUJpusjm0=w640",
+    "memo": {
+     "hv": "CHỦ CAN",
+     "s": "Thân can chính chủ của cây → thân chính.",
+     "chars": {
+      "主": {
+       "hv": "CHỦ",
+       "p": [
+        [
+         "丶",
+         "Chủ · điểm chính, ngọn lửa"
+        ],
+        [
+         "王",
+         "Vương · vua"
+        ]
+       ],
+       "s": "Ngọn lửa 丶 chính trên đèn, người 王 làm chủ → chủ, chính.",
+       "t": "Chỉ sự",
+       "e": "Chỉ sự: Ngọn lửa 丶 chính trên đèn, người 王 làm chủ → chủ, chính."
+      },
+      "干": {
+       "hv": "CAN",
+       "p": [
+        [
+         "干",
+         "Can · thân cây, cán"
+        ]
+       ],
+       "s": "Thân chính cứng cáp của cây → thân chính, cốt cán.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Thân chính cứng cáp của cây → thân chính, cốt cán."
+      }
+     }
+    }
+   },
+   {
+    "word": "树枝",
+    "pinyin": "shùzhī",
+    "pos": "danh từ",
+    "meaning": "cành cây",
+    "example": "树枝上有一只鸟。",
+    "examplePinyin": "Shù zhī shàng yǒu yī zhī niǎo.",
+    "exampleVi": "Trên cành cây có một con chim.",
+    "example2": "所有的树枝却都伸往另一个方向。",
+    "examplePinyin2": "Suǒ yǒu de shù zhī què dōu shēn wǎng lìng yí gè fāng xiàng.",
+    "exampleVi2": "Nhưng tất cả cành cây lại đều vươn về một hướng khác.",
+    "photo": "https://lh3.googleusercontent.com/d/1E1nWkXhA77fZkZis-tqAaj8sYYbyJjKI=w640",
+    "memo": {
+     "hv": "THỤ CHI",
+     "s": "Nhánh chi của cây thụ → cành cây.",
+     "chars": {
+      "树": {
+       "hv": "THỤ",
+       "p": [
+        [
+         "木",
+         "Mộc · cây"
+        ],
+        [
+         "对",
+         "Đối · đối diện, gợi âm thụ"
+        ]
+       ],
+       "s": "Cây 木 đứng thẳng, cành lá sum suê → cây, trồng cây.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 木 (Mộc · cây) biểu nghĩa, phần còn lại gợi âm; cây 木 đứng thẳng, cành lá sum suê → nghĩa cành cây."
+      },
+      "枝": {
+       "hv": "CHI",
+       "p": [
+        [
+         "木",
+         "Mộc · cây"
+        ],
+        [
+         "支",
+         "Chi · nhánh, gợi âm chi"
+        ]
+       ],
+       "s": "Nhánh 支 mọc ra từ thân cây 木 → cành cây.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 木 (Mộc · cây) biểu nghĩa, phần còn lại gợi âm; nhánh 支 mọc ra từ thân cây 木 → nghĩa cành cây."
+      }
+     }
+    }
+   },
+   {
+    "word": "小伙子",
+    "pinyin": "xiǎohuǒzi",
+    "pos": "danh từ",
+    "meaning": "chàng trai trẻ, thanh niên",
+    "example": "那个小伙子很热情。",
+    "examplePinyin": "Nà ge xiǎo huǒ zi hěn rè qíng.",
+    "exampleVi": "Chàng trai trẻ đó rất nhiệt tình.",
+    "example2": "老人说：“小伙子，想喊就喊吧。”",
+    "examplePinyin2": "Lǎo rén shuō xiǎo huǒ zi xiǎng hǎn jiù hǎn ba",
+    "exampleVi2": "Ông lão nói: “Chàng trai trẻ, muốn hét thì hét đi.”",
+    "photo": "https://lh3.googleusercontent.com/d/1CBhqg-5fwCDeT3Yx_rWL9Aim4k34bWct=w640",
+    "memo": {
+     "hv": "TIỂU HỎA TỬ",
+     "s": "Chàng tiểu hỏa tử trẻ → chàng trai trẻ.",
+     "chars": {
+      "小": {
+       "hv": "TIỂU",
+       "p": [
+        [
+         "小",
+         "Tiểu · nhỏ"
+        ]
+       ],
+       "s": "Ba chấm nhỏ, vật bé → nhỏ, tiểu.",
+       "t": "Chỉ sự",
+       "e": "Chỉ sự: Ba chấm nhỏ, vật bé → nhỏ, tiểu."
+      },
+      "伙": {
+       "hv": "HỎA",
+       "p": [
+        [
+         "亻",
+         "Nhân · người"
+        ],
+        [
+         "火",
+         "Hỏa · lửa, gợi âm hỏa"
+        ]
+       ],
+       "s": "Người 亻 quây quần bên lửa 火 ăn uống cùng nhau → bạn đồng hành, nhóm.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 亻 (Nhân · người) biểu nghĩa, phần còn lại gợi âm; người 亻 quây quần bên lửa 火 ăn uống cùng nhau → nghĩa chàng trai trẻ."
+      },
+      "子": {
+       "hv": "TỬ",
+       "p": [
+        [
+         "子",
+         "Tử · đứa trẻ"
+        ]
+       ],
+       "s": "Đứa trẻ nhỏ quấn tã → con, trẻ; hậu tố danh từ.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Đứa trẻ nhỏ quấn tã → con, trẻ; hậu tố danh từ."
+      }
+     }
+    }
+   },
+   {
+    "word": "项目",
+    "pinyin": "xiàngmù",
+    "pos": "danh từ",
+    "meaning": "dự án, hạng mục, mục",
+    "example": "这是一个新项目。",
+    "examplePinyin": "Zhè shì yí gè xīn xiàng mù.",
+    "exampleVi": "Đây là một dự án mới.",
+    "example2": "他带上研究了一半的项目去了农村学校。",
+    "examplePinyin2": "Tā dài shàng yán jiū le yí bàn de xiàng mù qù le nóng cūn xué xiào.",
+    "exampleVi2": "Anh ấy mang theo dự án nghiên cứu được một nửa đến trường nông thôn.",
+    "photo": "https://lh3.googleusercontent.com/d/1FIqLkYhALNt9uFJ8EKzAa6PTtYGszHS1=w640",
+    "memo": {
+     "hv": "HẠNG MỤC",
+     "s": "Mục hạng công việc → dự án.",
+     "chars": {
+      "项": {
+       "hv": "HẠNG",
+       "p": [
+        [
+         "工",
+         "Công · công việc, gợi âm hạng"
+        ],
+        [
+         "页",
+         "Hiệt · đầu, trang"
+        ]
+       ],
+       "s": "Đầu trang 页 ghi một mục công việc 工 → hạng mục, dự án.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 工 (Công · công việc, gợi âm hạng) biểu nghĩa, phần còn lại gợi âm; đầu trang 页 ghi một mục công việc 工 → nghĩa dự án."
+      },
+      "目": {
+       "hv": "MỤC",
+       "p": [
+        [
+         "目",
+         "Mục · mắt"
+        ]
+       ],
+       "s": "Con mắt nhìn thẳng → mắt, mục, hạng mục.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Con mắt nhìn thẳng → mắt, mục, hạng mục."
+      }
+     }
+    }
+   },
+   {
+    "word": "省",
+    "pinyin": "shěng",
+    "pos": "danh từ, động từ",
+    "meaning": "tỉnh; tiết kiệm, bớt",
+    "example": "他住在山东省。",
+    "examplePinyin": "Tā zhù zài shān dōng shěng.",
+    "exampleVi": "Anh ấy sống ở tỉnh Sơn Đông.",
+    "example2": "两年后，省里传来了一个好消息。",
+    "examplePinyin2": "Liǎng nián hòu shěng li chuán lái le yī gè hǎo xiāo xi.",
+    "exampleVi2": "Hai năm sau, trong tỉnh truyền tới một tin tốt.",
+    "photo": "https://lh3.googleusercontent.com/d/12Xj2aud3xLAgTijddhkl_XEv7hi_VuYc=w640",
+    "memo": {
+     "hv": "TỈNH",
+     "s": "Đất tỉnh, bớt thừa → tỉnh; tiết kiệm.",
+     "chars": {
+      "省": {
+       "hv": "TỈNH",
+       "p": [
+        [
+         "少",
+         "Thiểu · ít"
+        ],
+        [
+         "目",
+         "Mục · mắt"
+        ]
+       ],
+       "s": "Mắt 目 nhìn kỹ, bớt 少 điều thừa → tỉnh; tiết kiệm, bớt.",
+       "t": "Hội ý",
+       "e": "Hội ý: 少 (Thiểu · ít) + 目 (Mục · mắt) ghép lại gợi nghĩa của chữ 省."
+      }
+     }
+    }
+   },
+   {
+    "word": "善良",
+    "pinyin": "shànliáng",
+    "pos": "tính từ",
+    "meaning": "lương thiện, tốt bụng",
+    "example": "她很善良，常常帮助别人。",
+    "examplePinyin": "Tā hěn shàn liáng, cháng cháng bāng zhù bié rén.",
+    "exampleVi": "Cô ấy rất tốt bụng, thường giúp đỡ người khác.",
+    "example2": "他永远不会忘记那个善良的老人。",
+    "examplePinyin2": "Tā yǒng yuǎn bù huì wàng jì nà gè shàn liáng de lǎo rén.",
+    "exampleVi2": "Anh ấy vĩnh viễn sẽ không quên ông lão tốt bụng đó.",
+    "photo": "https://lh3.googleusercontent.com/d/1Mfzqzq40tIWg5SxI_dSIiTtmCzfaCm_u=w640",
+    "memo": {
+     "hv": "THIỆN LƯƠNG",
+     "s": "Thiện tốt, lương hiền → lương thiện, tốt bụng.",
+     "chars": {
+      "善": {
+       "hv": "THIỆN",
+       "p": [
+        [
+         "羊",
+         "Dương · con dê"
+        ],
+        [
+         "口",
+         "Khẩu · miệng"
+        ]
+       ],
+       "s": "Lời nói 口 hiền lành như con dê 羊 → tốt, lương thiện.",
+       "t": "Hội ý",
+       "e": "Hội ý: 羊 (Dương · con dê) + 口 (Khẩu · miệng) ghép lại gợi nghĩa của chữ 善."
+      },
+      "良": {
+       "hv": "LƯƠNG",
+       "p": [
+        [
+         "良",
+         "Lương · tốt, hiền"
+        ]
+       ],
+       "s": "Người hiền lành, phẩm chất tốt → tốt, lương thiện.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Người hiền lành, phẩm chất tốt → tốt, lương thiện."
+      }
+     }
+    }
+   },
+   {
+    "word": "明确",
+    "pinyin": "míngquè",
+    "pos": "tính từ, động từ",
+    "meaning": "rõ ràng; xác định rõ",
+    "example": "目标很明确。",
+    "examplePinyin": "Mù biāo hěn míng què.",
+    "exampleVi": "Mục tiêu rất rõ ràng.",
+    "example2": "学校的态度非常明确。",
+    "examplePinyin2": "Xué xiào de tài dù fēi cháng míng què.",
+    "exampleVi2": "Thái độ của trường vô cùng rõ ràng.",
+    "photo": "https://lh3.googleusercontent.com/d/1Rfo09fOp69y0tNCS6XwFEXsW1H55AfLe=w640",
+    "memo": {
+     "hv": "MINH XÁC",
+     "s": "Sáng minh, xác chắc rõ ràng → rõ ràng.",
+     "chars": {
+      "明": {
+       "hv": "MINH",
+       "p": [
+        [
+         "日",
+         "Nhật · mặt trời"
+        ],
+        [
+         "月",
+         "Nguyệt · mặt trăng"
+        ]
+       ],
+       "s": "Mặt trời 日 và mặt trăng 月 cùng sáng → sáng, rõ ràng.",
+       "t": "Hội ý",
+       "e": "Hội ý: 日 (Nhật · mặt trời) + 月 (Nguyệt · mặt trăng) ghép lại gợi nghĩa của chữ 明."
+      },
+      "确": {
+       "hv": "XÁC",
+       "p": [
+        [
+         "石",
+         "Thạch · đá"
+        ],
+        [
+         "角",
+         "Giác · góc, gợi âm xác"
+        ]
+       ],
+       "s": "Đá 石 cứng chắc, góc cạnh rõ ràng → chắc chắn, xác thực.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 石 (Thạch · đá) biểu nghĩa, phần còn lại gợi âm; đá 石 cứng chắc, góc cạnh rõ ràng → nghĩa rõ ràng."
+      }
+     }
+    }
+   },
+   {
+    "word": "平均",
+    "pinyin": "píngjūn",
+    "pos": "tính từ, động từ",
+    "meaning": "trung bình, bình quân",
+    "example": "平均每天学习两小时。",
+    "examplePinyin": "Píng jūn měi tiān xué xí liǎng xiǎo shí.",
+    "exampleVi": "Trung bình mỗi ngày học hai tiếng.",
+    "example2": "他教的班级平均成绩总排在年级头三名。",
+    "examplePinyin2": "Tā jiào de bān jí píng jūn chéng jì zǒng pái zài nián jí tóu sān míng.",
+    "exampleVi2": "Thành tích trung bình của lớp anh ấy dạy luôn xếp trong ba vị trí đầu khối.",
+    "photo": "https://lh3.googleusercontent.com/d/1Wqgq__IkOoOlZ-caGgnkXnTM-YlBYl6l=w640",
+    "memo": {
+     "hv": "BÌNH QUÂN",
+     "s": "Cân bình, chia quân đều → trung bình.",
+     "chars": {
+      "平": {
+       "hv": "BÌNH",
+       "p": [
+        [
+         "平",
+         "Bình · bằng phẳng"
+        ]
+       ],
+       "s": "Mặt nước yên, không nghiêng bên nào → bằng, bình, công bằng.",
+       "t": "Chỉ sự",
+       "e": "Chỉ sự: Mặt nước yên, không nghiêng bên nào → bằng, bình, công bằng."
+      },
+      "均": {
+       "hv": "QUÂN",
+       "p": [
+        [
+         "土",
+         "Thổ · đất"
+        ],
+        [
+         "匀",
+         "Doãn · đều, gợi âm quân"
+        ]
+       ],
+       "s": "Đất 土 chia đều 匀 cho mọi người → đều, bình quân, trung bình.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 土 (Thổ · đất) biểu nghĩa, phần còn lại gợi âm; đất 土 chia đều 匀 cho mọi người → nghĩa trung bình."
+      }
+     }
+    }
+   },
+   {
+    "word": "交往",
+    "pinyin": "jiāowǎng",
+    "pos": "động từ",
+    "meaning": "giao du, qua lại, kết giao",
+    "example": "他们交往了两年。",
+    "examplePinyin": "Tā men jiāo wǎng le liǎng nián.",
+    "exampleVi": "Họ đã qua lại với nhau hai năm.",
+    "example2": "虽然他们已经交往了三年，可是她还是离开了他。",
+    "examplePinyin2": "Suī rán tā men yǐ jīng jiāo wǎng le sān nián kě shì tā hái shì lí kāi le tā.",
+    "exampleVi2": "Tuy họ đã qua lại ba năm, nhưng cô ấy vẫn rời bỏ anh ấy.",
+    "photo": "https://lh3.googleusercontent.com/d/1zd-odvtHjeZWVN80x-sz2i_Xz_41r4w1=w640",
+    "memo": {
+     "hv": "GIAO VÃNG",
+     "s": "Giao nhau, vãng qua lại → qua lại, kết giao.",
+     "chars": {
+      "交": {
+       "hv": "GIAO",
+       "p": [
+        [
+         "交",
+         "Giao · giao nhau"
+        ]
+       ],
+       "s": "Hai chân bắt chéo, hai bên gặp nhau → giao, kết giao, qua lại.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Hai chân bắt chéo, hai bên gặp nhau → giao, kết giao, qua lại."
+      },
+      "往": {
+       "hv": "VÃNG",
+       "p": [
+        [
+         "彳",
+         "Xích · bước đi"
+        ],
+        [
+         "主",
+         "Chủ · gợi âm vãng"
+        ]
+       ],
+       "s": "Bước đi 彳 hướng về phía trước → đi tới, qua lại.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 彳 (Xích · bước đi) biểu nghĩa, phần còn lại gợi âm; bước đi 彳 hướng về phía trước → nghĩa giao du."
+      }
+     }
+    }
+   },
+   {
+    "word": "无所谓",
+    "pinyin": "wúsuǒwèi",
+    "pos": "động từ, tính từ",
+    "meaning": "không sao cả, thế nào cũng được, không quan trọng",
+    "example": "去哪儿都无所谓。",
+    "examplePinyin": "Qù nǎ ér dōu wú suǒ wèi.",
+    "exampleVi": "Đi đâu cũng được, không sao cả.",
+    "example2": "他觉得这无所谓。",
+    "examplePinyin2": "Tā jué de zhè wú suǒ wèi.",
+    "exampleVi2": "Anh ấy cảm thấy điều này không sao cả.",
+    "photo": "https://lh3.googleusercontent.com/d/18RsvUAGxHlhLpKvvMWhCJsLFumdh7f7F=w640",
+    "memo": {
+     "hv": "VÔ SỞ VỊ",
+     "s": "Không vô sở vị, gọi sao cũng được → không sao cả, thế nào cũng được.",
+     "chars": {
+      "无": {
+       "hv": "VÔ",
+       "p": [
+        [
+         "无",
+         "Vô · không có"
+        ]
+       ],
+       "s": "Hai tay trống không, chẳng có gì → không, vô.",
+       "t": "Hội ý",
+       "e": "Hội ý: 无 (Vô · không có) ghép lại gợi nghĩa của chữ 无."
+      },
+      "所": {
+       "hv": "SỞ",
+       "p": [
+        [
+         "户",
+         "Hộ · cửa"
+        ],
+        [
+         "斤",
+         "Cân · rìu, gợi âm sở"
+        ]
+       ],
+       "s": "Nơi cửa 户 có người canh giữ → nơi, chỗ; sở.",
+       "t": "Hội ý",
+       "e": "Hội ý: 户 (Hộ · cửa) + 斤 (Cân · rìu, gợi âm sở) ghép lại gợi nghĩa của chữ 所."
+      },
+      "谓": {
+       "hv": "VỊ",
+       "p": [
+        [
+         "讠",
+         "Ngôn · lời nói"
+        ],
+        [
+         "胃",
+         "Vị · dạ dày, gợi âm vị"
+        ]
+       ],
+       "s": "Lời nói 讠 gọi tên một điều → gọi là, nói là.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 讠 (Ngôn · lời nói) biểu nghĩa, phần còn lại gợi âm; lời nói 讠 gọi tên một điều → nghĩa không sao cả."
+      }
+     }
+    }
+   },
+   {
+    "word": "性",
+    "pinyin": "xìng",
+    "pos": "danh từ, hậu tố",
+    "meaning": "tính chất, tính; giới tính; hậu tố chỉ tính chất",
+    "example": "这种药的安全性很高。",
+    "examplePinyin": "Zhè zhǒng yào de ān quán xìng hěn gāo.",
+    "exampleVi": "Tính an toàn của loại thuốc này rất cao.",
+    "example2": "他只礼貌性地“嗯”一声。",
+    "examplePinyin2": "Tā zhǐ lǐ mào xìng de ńg yī shēng.",
+    "exampleVi2": "Anh ấy chỉ lịch sự “ừ” một tiếng.",
+    "photo": "https://lh3.googleusercontent.com/d/11jEDFl4z5cj44PFT5seg4U57YqnKxcIU=w640",
+    "memo": {
+     "hv": "TÍNH",
+     "s": "Bản tính sinh ra trong tâm → tính chất; hậu tố tính.",
+     "chars": {
+      "性": {
+       "hv": "TÍNH",
+       "p": [
+        [
+         "忄",
+         "Tâm · trái tim"
+        ],
+        [
+         "生",
+         "Sinh · sinh ra, gợi âm tính"
+        ]
+       ],
+       "s": "Bản chất sinh 生 ra cùng trái tim 忄 → tính chất, tính.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 忄 (Tâm · trái tim) biểu nghĩa, phần còn lại gợi âm; bản chất sinh 生 ra cùng trái tim 忄 → nghĩa tính chất."
+      }
+     }
+    }
+   },
+   {
+    "word": "另",
+    "pinyin": "lìng",
+    "pos": "tính từ, phó từ",
+    "meaning": "khác; ngoài ra, riêng",
+    "example": "我还有另一个问题。",
+    "examplePinyin": "Wǒ hái yǒu lìng yí gè wèn tí.",
+    "exampleVi": "Tôi còn một câu hỏi khác.",
+    "example2": "所有的树枝却都伸往另一个方向。",
+    "examplePinyin2": "Suǒ yǒu de shù zhī què dōu shēn wǎng lìng yí gè fāng xiàng.",
+    "exampleVi2": "Nhưng tất cả cành cây lại đều vươn về một hướng khác.",
+    "photo": "https://lh3.googleusercontent.com/d/1UaxJIyU-TLTD1qHgLPCCDRTfyDbSHbdw=w640",
+    "memo": {
+     "hv": "LÁNH",
+     "s": "Nói thêm điều lánh khác → khác, ngoài ra.",
+     "chars": {
+      "另": {
+       "hv": "LÁNH",
+       "p": [
+        [
+         "口",
+         "Khẩu · miệng"
+        ],
+        [
+         "力",
+         "Lực · sức"
+        ]
+       ],
+       "s": "Miệng 口 nói thêm một điều khác nữa → khác, ngoài ra, riêng.",
+       "t": "Hội ý",
+       "e": "Hội ý: 口 (Khẩu · miệng) + 力 (Lực · sức) ghép lại gợi nghĩa của chữ 另."
+      }
+     }
+    }
+   }
+  ],
   "text": [],
   "grammar": []
  },
