@@ -142,7 +142,12 @@ window.boTroHSK4Lessons = [
     "meaning": "hầu như, gần như",
     "example": "城里几乎看不到星星。",
     "examplePinyin": "Chéng lǐ jī hū kàn bú dào xīng xīng.",
-    "exampleVi": "Ở thành phố hầu như không nhìn thấy sao."
+    "exampleVi": "Ở thành phố hầu như không nhìn thấy sao.",
+    "example2": "他几乎每天都去跑步。",
+    "examplePinyin2": "Tā jī hū měi tiān dōu qù pǎo bù.",
+    "exampleVi2": "Anh ấy hầu như ngày nào cũng đi chạy bộ.",
+    "photo": "https://lh3.googleusercontent.com/d/1KuXfB6QoONRIKVP1Uqu1JDq0YuWAgJ6c=w640",
+    "memo": {"hv":"CƠ HỒ","s":"Ngồi bên chiếc bàn nhỏ 几 thổi luồng hơi tỏa ra trên nét móc 乎 chạm sát mức tối đa rồi → hầu như.","chars":{"几":{"hv":"CƠ","p":[["几","Cơ · chiếc bàn nhỏ không tựa"]],"s":"Chiếc bàn nhỏ 几 bé xíu gần như chẳng chứa nổi mấy món đồ → hầu như, mấy.","t":"Tượng hình","e":"Mô phỏng hình chiếc bàn nhỏ thấp thời cổ; nay cũng dùng giả tá làm chữ giản thể của 幾 (mấy)."},"乎":{"hv":"HỒ","p":[["乎","Hô · luồng hơi tỏa ra trên nét móc"]],"s":"Từ nét phẩy và hai chấm tỏa hơi trên thân móc chữ 乎 thốt ra lời cảm thán → hầu như, nhỉ.","t":"Chỉ sự","e":"Mô phỏng luồng hơi tiếng nói tỏa dài ra trên nét móc, biểu thị âm thanh ngân vang, dùng làm trợ từ ngữ khí."}}}
    },
    {
     "word": "做梦",
@@ -151,7 +156,12 @@ window.boTroHSK4Lessons = [
     "meaning": "nằm mơ; mơ ước",
     "example": "他经常做梦回到小时候的家。",
     "examplePinyin": "Tā jīng cháng zuò mèng huí dào xiǎo shí hòu de jiā.",
-    "exampleVi": "Anh ấy thường mơ thấy mình trở về ngôi nhà thời thơ ấu."
+    "exampleVi": "Anh ấy thường mơ thấy mình trở về ngôi nhà thời thơ ấu.",
+    "example2": "昨晚我做梦梦见自己会飞。",
+    "examplePinyin2": "Zuó wǎn wǒ zuò mèng mèng jiàn zì jǐ huì fēi.",
+    "exampleVi2": "Tối qua tôi nằm mơ thấy mình biết bay.",
+    "photo": "https://lh3.googleusercontent.com/d/1XSWVHdzyCa7glj8wFBZiAiJL-CL8PocE=w640",
+    "memo": {"hv":"TỐ MỘNG","s":"Người 亻 dựa kinh nghiệm cũ 故 mà làm 做 việc ngay trong giấc mộng 梦 giữa rừng 林 đêm 夕 → nằm mơ, mơ ước.","chars":{"做":{"hv":"TỐ","p":[["亻","Nhân · người"],["故","Cố · chuyện cũ, nguyên do"]],"s":"Người 亻 dựa theo kinh nghiệm cũ 故 để bắt tay thực hiện mọi việc → làm, thực hiện.","t":"Hình thanh","e":"Hình phù 亻 (Nhân · người) biểu nghĩa hành động làm việc; thanh phù 故 (gù) gợi âm đọc."},"梦":{"hv":"MỘNG","p":[["林","Lâm · rừng cây"],["夕","Tịch · ban đêm, chiều tối"]],"s":"Trong khu rừng 林 tĩnh lặng vào ban đêm 夕, ta chìm vào giấc ngủ sâu → giấc mơ, ước mơ.","t":"Hình thanh","e":"Hình phù 夕 (đêm tối) biểu nghĩa giấc mơ; phần trên 林 giản lược từ thanh phù 瞢 (méng) gợi âm đọc."}}}
    },
    {
     "word": "醒",
@@ -160,7 +170,12 @@ window.boTroHSK4Lessons = [
     "meaning": "tỉnh dậy",
     "example": "梦醒了，他发现自己还在城里。",
     "examplePinyin": "Mèng xǐng le, tā fā xiàn zì jǐ hái zài chéng lǐ.",
-    "exampleVi": "Tỉnh giấc mơ, anh ấy phát hiện mình vẫn ở thành phố."
+    "exampleVi": "Tỉnh giấc mơ, anh ấy phát hiện mình vẫn ở thành phố.",
+    "example2": "我早上六点就醒了。",
+    "examplePinyin2": "Wǒ zǎo shang liù diǎn jiù xǐng le.",
+    "exampleVi2": "Buổi sáng sáu giờ tôi đã tỉnh dậy rồi.",
+    "photo": "https://lh3.googleusercontent.com/d/1C5AbQvHMx9aqgoBCLcNz6L_lTPP5jrkb=w640",
+    "memo": {"hv":"TỈNH","s":"Uống rượu 酉 say tới lúc sao 星 sáng trên đầu thì giật mình → tỉnh dậy, tỉnh táo.","chars":{"醒":{"hv":"TỈNH","p":[["酉","Dậu · bình rượu"],["星","Tinh · ngôi sao sáng"]],"s":"Uống rượu 酉 say mèm tới lúc thấy ánh sao sáng 星 lấp lánh trên đầu liền giật mình → tỉnh giấc, nhắc nhở.","t":"Hình thanh","e":"Hình phù 酉 (Dậu · bình rượu) biểu nghĩa giã rượu, tỉnh táo; thanh phù 星 (xīng) gợi âm đọc."}}}
    },
    {
     "word": "心理",
@@ -169,7 +184,12 @@ window.boTroHSK4Lessons = [
     "meaning": "tâm lý",
     "example": "面对压力，他需要调整自己的心理状态。",
     "examplePinyin": "Miàn duì yā lì, tā xū yào tiáo zhěng zì jǐ de xīn lǐ zhuàng tài.",
-    "exampleVi": "Đối mặt với áp lực, anh ấy cần điều chỉnh trạng thái tâm lý của mình."
+    "exampleVi": "Đối mặt với áp lực, anh ấy cần điều chỉnh trạng thái tâm lý của mình.",
+    "example2": "考试前保持好的心理状态很重要。",
+    "examplePinyin2": "Kǎo shì qián bǎo chí hǎo de xīn lǐ zhuàng tài hěn zhòng yào.",
+    "exampleVi2": "Trước kỳ thi, giữ trạng thái tâm lý tốt là rất quan trọng.",
+    "photo": "https://lh3.googleusercontent.com/d/1rxDMIsTdbMMWAJZ_4UPLF3W05ZZbbd4h=w640",
+    "memo": {"hv":"TÂM LÝ","s":"Trái tim 心 vận hành theo quy luật 理 như mài thớ ngọc 王 bên trong 里 → tâm lý, trạng thái trong lòng.","chars":{"心":{"hv":"TÂM","p":[["心","Tâm · trái tim"]],"s":"Hình dáng trái tim 心 với ba giọt máu đập nhịp nhàng trong lồng ngực → trái tim, tâm trí.","t":"Tượng hình","e":"Mô phỏng hình dáng quả tim của con người với các ngăn và mạch máu."},"理":{"hv":"LÝ","p":[["王","Ngọc · viên ngọc quý"],["里","Lý · bên trong, làng xóm"]],"s":"Người thợ tỉ mỉ gọt giũa vân bên trong 里 viên ngọc 王 theo quy tắc → lý lẽ, quản lý.","t":"Hình thanh","e":"Hình phù 王 (Ngọc · ngọc) biểu nghĩa mài giũa theo thớ ngọc; thanh phù 里 (lǐ) gợi âm đọc."}}}
    },
    {
     "word": "超人",
@@ -178,7 +198,12 @@ window.boTroHSK4Lessons = [
     "meaning": "siêu nhân",
     "example": "父亲在他心里就像超人一样无所不能。",
     "examplePinyin": "Fù qīn zài tā xīn lǐ jiù xiàng chāo rén yī yàng wú suǒ bù néng.",
-    "exampleVi": "Trong lòng anh ấy, bố giống như siêu nhân, việc gì cũng làm được."
+    "exampleVi": "Trong lòng anh ấy, bố giống như siêu nhân, việc gì cũng làm được.",
+    "example2": "孩子们都喜欢看超人的故事。",
+    "examplePinyin2": "Hái zi men dōu xǐ huan kàn chāo rén de gù shi.",
+    "exampleVi2": "Bọn trẻ đều thích xem truyện siêu nhân.",
+    "photo": "https://lh3.googleusercontent.com/d/1uMLXwkERJN5cxw46v1UGEMHNUMkm5CXr=w640",
+    "memo": {"hv":"SIÊU NHÂN","s":"Người 人 chạy 走 bứt phá vượt lên trước theo tiếng gọi 召, hơn hẳn người thường → siêu nhân.","chars":{"超":{"hv":"SIÊU","p":[["走","Tẩu · chạy nhanh"],["召","Triệu · vẫy gọi phía trước"]],"s":"Chạy 走 bứt phá thật nhanh theo tiếng vẫy gọi 召 ở phía trước → vượt qua, siêu việt.","t":"Hình thanh","e":"Hình phù 走 (Tẩu · chạy) biểu nghĩa nhảy vượt lên trước; thanh phù 召 (zhào) gợi âm đọc."},"人":{"hv":"NHÂN","p":[["人","Nhân · dáng người bước hai chân"]],"s":"Hai nét chụm đầu xòe xuống như hai bước chân chữ 人 đang đi đứng → người, con người.","t":"Tượng hình","e":"Mô phỏng dáng người đứng nghiêng với thân và đôi chân bước đi."}}}
    },
    {
     "word": "弱",
@@ -187,7 +212,12 @@ window.boTroHSK4Lessons = [
     "meaning": "yếu",
     "example": "小时候他身体很弱，经常生病。",
     "examplePinyin": "Xiǎo shí hòu tā shēn tǐ hěn ruò, jīng cháng shēng bìng.",
-    "exampleVi": "Hồi nhỏ cơ thể anh ấy rất yếu, thường xuyên ốm."
+    "exampleVi": "Hồi nhỏ cơ thể anh ấy rất yếu, thường xuyên ốm.",
+    "example2": "这棵小树很弱，风一吹就倒。",
+    "examplePinyin2": "Zhè kē xiǎo shù hěn ruò, fēng yì chuī jiù dǎo.",
+    "exampleVi2": "Cây nhỏ này rất yếu, gió thổi một cái là đổ.",
+    "photo": "https://lh3.googleusercontent.com/d/1PHCg285HssivP-yJpPXVkAzJHE-v4k4I=w640",
+    "memo": {"hv":"NHƯỢC","s":"Hai cây cung 弓 cong mềm kèm nét lông tơ 彡 mảnh mai, chẳng còn sức căng → yếu, nhược.","chars":{"弱":{"e":"Kết hợp hai chữ 弓 (cung) cong mềm và nét 彡 mảnh, biểu thị sự mềm yếu, thiếu sức mạnh.","hv":"NHƯỢC","p":[["弓","Cung · cây cung"],["彡","Sam · nét lông tơ mảnh"]],"s":"Hai cây cung 弓 cong mềm thêm nét lông tơ 彡 mảnh mai, không còn lực căng dây → yếu, nhược.","t":"Hội ý"}}}
    },
    {
     "word": "外面",
@@ -196,7 +226,12 @@ window.boTroHSK4Lessons = [
     "meaning": "bên ngoài",
     "example": "外面的世界很精彩，他决定出去闯一闯。",
     "examplePinyin": "Wài miàn de shì jiè hěn jīng cǎi, tā jué dìng chū qù chuǎng yī chuǎng.",
-    "exampleVi": "Thế giới bên ngoài rất精彩, anh ấy quyết định ra ngoài xông pha một phen."
+    "exampleVi": "Thế giới bên ngoài rất精彩, anh ấy quyết định ra ngoài xông pha một phen.",
+    "example2": "外面下雨了，记得带伞。",
+    "examplePinyin2": "Wài miàn xià yǔ le, jì de dài sǎn.",
+    "exampleVi2": "Bên ngoài mưa rồi, nhớ mang theo ô.",
+    "photo": "https://lh3.googleusercontent.com/d/1DQOb7HuHBRO-6I-gymiquhUqeMi_d3MK=w640",
+    "memo": {"hv":"NGOẠI DIỆN","s":"Khuôn mặt 面 hướng ra phía ngoài 外, rời khỏi nhà lúc tối 夕 → bên ngoài.","chars":{"外":{"hv":"NGOẠI","p":[["夕","Tịch · buổi tối, trăng khuyết"],["卜","Bốc · que bói"]],"s":"Buổi tối 夕 mang que bói 卜 ra khỏi nhà xem sao trời → bên ngoài, ngoại ngữ.","t":"Hội ý","e":"Kết hợp 夕 (buổi tối) và 卜 (bói toán) biểu thị việc bói vào ban đêm là khác lệ thường, từ đó sinh nghĩa bên ngoài."},"面":{"hv":"DIỆN","p":[["面","Diện · khuôn mặt trong khung vuông"]],"s":"Đường nét viền vuông vức bao quanh sống mũi và đôi mắt trên khuôn mặt 面 → mặt, bề mặt.","t":"Tượng hình","e":"Mô phỏng hình khuôn mặt người với đôi mắt (目) ở giữa và đường viền bao quanh."}}}
    },
    {
     "word": "摸",
@@ -205,7 +240,12 @@ window.boTroHSK4Lessons = [
     "meaning": "sờ, mó, lục (túi)",
     "example": "他摸了摸口袋里仅有的几块钱。",
     "examplePinyin": "Tā mō le mō kǒu dài lǐ jǐn yǒu de jǐ kuài qián.",
-    "exampleVi": "Anh ấy sờ mấy đồng tiền ít ỏi còn lại trong túi."
+    "exampleVi": "Anh ấy sờ mấy đồng tiền ít ỏi còn lại trong túi.",
+    "example2": "他摸了摸孩子的头。",
+    "examplePinyin2": "Tā mō le mō hái zi de tóu.",
+    "exampleVi2": "Anh ấy xoa xoa đầu đứa trẻ.",
+    "photo": "https://lh3.googleusercontent.com/d/1TlPzRehQQYEHxIJDaFu00o9MapnGPw1K=w640",
+    "memo": {"hv":"MÔ","s":"Bàn tay 扌 lần theo chữ 莫 mà sờ soạng, lục tìm → sờ, mó, lục túi.","chars":{"摸":{"e":"Hình phù 扌 (Thủ · tay) biểu nghĩa dùng tay sờ mó; thanh phù 莫 (mò) gợi âm đọc.","hv":"MÔ","p":[["扌","Thủ · bàn tay"],["莫","Mạc · chớ, không"]],"s":"Bàn tay 扌 đưa ra lần mò theo chữ 莫, sờ soạng tìm kiếm → sờ, mó.","t":"Hình thanh"}}}
    },
    {
     "word": "抓",
@@ -214,7 +254,12 @@ window.boTroHSK4Lessons = [
     "meaning": "nắm, bắt, chộp lấy",
     "example": "他一把抓住了这个机会。",
     "examplePinyin": "Tā yī bǎ zhuā zhù le zhè ge jī huì.",
-    "exampleVi": "Anh ấy chộp ngay lấy cơ hội này."
+    "exampleVi": "Anh ấy chộp ngay lấy cơ hội này.",
+    "example2": "警察抓住了那个小偷。",
+    "examplePinyin2": "Jǐng chá zhuā zhù le nà ge xiǎo tōu.",
+    "exampleVi2": "Cảnh sát đã bắt được tên trộm đó.",
+    "photo": "https://lh3.googleusercontent.com/d/1l_hzGs2AbXQ8oiedlDu9a1YIk4iv9tCH=w640",
+    "memo": {"hv":"TRẢO","s":"Bàn tay 扌 quặp lại như móng vuốt 爪 chộp lấy đồ vật → nắm, bắt, chộp lấy.","chars":{"抓":{"e":"Hình phù 扌 (Thủ · tay) biểu nghĩa nắm bắt bằng tay; thanh phù 爪 (zhuǎ · móng vuốt) vừa gợi âm vừa gợi hình bàn tay quặp lại.","hv":"TRẢO","p":[["扌","Thủ · bàn tay"],["爪","Trảo · móng vuốt"]],"s":"Bàn tay 扌 quặp lại như móng vuốt 爪 để chộp giữ đồ vật → nắm bắt, chộp lấy.","t":"Hình thanh"}}}
    },
    {
     "word": "事物",
