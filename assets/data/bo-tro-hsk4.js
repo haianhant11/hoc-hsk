@@ -21846,7 +21846,2262 @@ window.boTroHSK4Lessons = [
   "pinyin": "Liù gǒu dàduì",
   "translation": "Đội dắt chó đi dạo",
   "ready": false,
-  "vocab": [],
+  "vocab": [
+   {
+    "word": "遛",
+    "pinyin": "liù",
+    "pos": "động từ",
+    "meaning": "dắt đi dạo (chó); đi dạo",
+    "example": "爷爷每天早上遛狗。",
+    "examplePinyin": "Yé yé měi tiān zǎo shàng liù gǒu.",
+    "exampleVi": "Ông nội dắt chó đi dạo mỗi sáng.",
+    "example2": "最近，我们终于联系上了组织——“遛狗大队”。",
+    "examplePinyin2": "Zuì jìn wǒ men zhōng yú lián xì shàng le zǔ zhī liù gǒu dà duì.",
+    "exampleVi2": "Gần đây, cuối cùng chúng tôi đã liên lạc được với tổ chức — “Đội dắt chó đi dạo”.",
+    "photo": "https://lh3.googleusercontent.com/d/1tea9vDIOZFi5hFkMHoloRI2UhM-o09ny=w640",
+    "memo": {
+     "hv": "LỰU",
+     "s": "Dắt chó đi 辶 dạo, giữ 留 dây dắt trong tay → dắt đi dạo.",
+     "chars": {
+      "遛": {
+       "hv": "LỰU",
+       "p": [
+        [
+         "辶",
+         "Sước · đi"
+        ],
+        [
+         "留",
+         "Lưu · giữ lại, gợi âm lựu"
+        ]
+       ],
+       "s": "Dắt chó đi 辶 dạo quanh rồi giữ 留 dây dắt trong tay → dắt đi dạo, đi dạo.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 辶 (Sước · đi) biểu nghĩa, phần còn lại gợi âm; dắt chó đi 辶 dạo quanh rồi giữ 留 dây dắt trong tay → nghĩa dắt đi dạo (chó)."
+      }
+     }
+    }
+   },
+   {
+    "word": "团体",
+    "pinyin": "tuántǐ",
+    "pos": "danh từ",
+    "meaning": "đoàn thể; tập thể; tổ chức",
+    "example": "这个团体经常帮助老人。",
+    "examplePinyin": "Zhè ge tuán tǐ jīng cháng bāng zhù lǎo rén.",
+    "exampleVi": "Đoàn thể này thường xuyên giúp đỡ người già.",
+    "example2": "它并不是一个大型团体。",
+    "examplePinyin2": "Tā bìng bú shì yí gè dà xíng tuán tǐ.",
+    "exampleVi2": "Nó không phải là một đoàn thể lớn.",
+    "photo": "https://lh3.googleusercontent.com/d/1IysOHs4vJTTE5ZhBvz-cLl93QvYESYfT=w640",
+    "memo": {
+     "hv": "ĐOÀN THỂ",
+     "s": "Mọi người quây quần thành một thể thể → đoàn thể, tập thể.",
+     "chars": {
+      "团": {
+       "hv": "ĐOÀN",
+       "p": [
+        [
+         "囗",
+         "Vi · bao quanh"
+        ],
+        [
+         "才",
+         "Tài · gợi âm đoàn"
+        ]
+       ],
+       "s": "Mọi người quây quần trong vòng bao 囗 thành một nhóm → đoàn thể, tập thể.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 囗 (Vi · bao quanh) biểu nghĩa, phần còn lại gợi âm; mọi người quây quần trong vòng bao 囗 thành một nhóm → nghĩa đoàn thể."
+      },
+      "体": {
+       "hv": "THỂ",
+       "p": [
+        [
+         "亻",
+         "Nhân · người"
+        ],
+        [
+         "本",
+         "Bản · gốc, gợi âm thể"
+        ]
+       ],
+       "s": "Thân người 亻 là gốc 本 của con người → thân thể, tập thể.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 亻 (Nhân · người) biểu nghĩa, phần còn lại gợi âm; thân người 亻 là gốc 本 của con người → nghĩa đoàn thể."
+      }
+     }
+    }
+   },
+   {
+    "word": "机构",
+    "pinyin": "jīgòu",
+    "pos": "danh từ",
+    "meaning": "cơ quan; tổ chức; cơ cấu",
+    "example": "这家机构负责培训教师。",
+    "examplePinyin": "Zhè jiā jī gòu fù zé péi xùn jiào shī.",
+    "exampleVi": "Cơ quan này phụ trách đào tạo giáo viên.",
+    "example2": "它也没有管理机构。",
+    "examplePinyin2": "Tā yě méi yǒu guǎn lǐ jī gòu.",
+    "exampleVi2": "Nó cũng không có cơ quan quản lý.",
+    "photo": "https://lh3.googleusercontent.com/d/1_bItk-ilx7tWFEvxswbi0L1myx6kIAPW=w640",
+    "memo": {
+     "hv": "CƠ CẤU",
+     "s": "Cơ cơ cấu cấu tổ chức quản lý → cơ quan, tổ chức.",
+     "chars": {
+      "机": {
+       "hv": "CƠ",
+       "p": [
+        [
+         "木",
+         "Mộc · gỗ"
+        ],
+        [
+         "几",
+         "Kỷ · mấy, gợi âm cơ"
+        ]
+       ],
+       "s": "Máy móc xưa làm bằng gỗ 木, vận hành theo cơ chế → máy, cơ quan, cơ hội.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 木 (Mộc · gỗ) biểu nghĩa, phần còn lại gợi âm; máy móc xưa làm bằng gỗ 木, vận hành theo cơ chế → nghĩa cơ quan."
+      },
+      "构": {
+       "hv": "CẤU",
+       "p": [
+        [
+         "木",
+         "Mộc · gỗ"
+        ],
+        [
+         "勾",
+         "Câu · móc, gợi âm cấu"
+        ]
+       ],
+       "s": "Ghép gỗ 木 móc nối 勾 lại thành khung → cấu tạo, cơ cấu, tổ chức.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 木 (Mộc · gỗ) biểu nghĩa, phần còn lại gợi âm; ghép gỗ 木 móc nối 勾 lại thành khung → nghĩa cơ quan."
+      }
+     }
+    }
+   },
+   {
+    "word": "居民",
+    "pinyin": "jūmín",
+    "pos": "danh từ",
+    "meaning": "cư dân; người dân sống tại nơi đó",
+    "example": "小区居民都很友好。",
+    "examplePinyin": "Xiǎo qū jū mín dōu hěn yǒu hǎo.",
+    "exampleVi": "Cư dân trong khu dân cư đều rất thân thiện.",
+    "example2": "只是住在同一小区的养狗居民之间的聚会。",
+    "examplePinyin2": "Zhǐ shì zhù zài tóng yī xiǎo qū de yǎng gǒu jū mín zhī jiān de jù huì.",
+    "exampleVi2": "Chỉ là buổi tụ họp giữa các cư dân nuôi chó sống trong cùng một khu dân cư.",
+    "photo": "https://lh3.googleusercontent.com/d/1ts9dOX5QvZEBFplPjmWOHa3dabLdz_HN=w640",
+    "memo": {
+     "hv": "CƯ DÂN",
+     "s": "Người dân dân cư cư trú trong khu → cư dân.",
+     "chars": {
+      "居": {
+       "hv": "CƯ",
+       "p": [
+        [
+         "尸",
+         "Thi · mái nhà, thân người"
+        ],
+        [
+         "古",
+         "Cổ · xưa, gợi âm cư"
+        ]
+       ],
+       "s": "Người ở dưới mái nhà 尸 từ lâu 古 → ở, cư trú, cư dân.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 尸 (Thi · mái nhà, thân người) biểu nghĩa, phần còn lại gợi âm; người ở dưới mái nhà 尸 từ lâu 古 → nghĩa cư dân."
+      },
+      "民": {
+       "hv": "DÂN",
+       "p": [
+        [
+         "民",
+         "Dân · người dân"
+        ]
+       ],
+       "s": "Người dân thường trong xã hội → dân, cư dân, nhân dân.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Người dân thường trong xã hội → dân, cư dân, nhân dân."
+      }
+     }
+    }
+   },
+   {
+    "word": "公共",
+    "pinyin": "gōnggòng",
+    "pos": "tính từ",
+    "meaning": "công cộng; chung",
+    "example": "请爱护公共设施。",
+    "examplePinyin": "Qǐng ài hù gōng gòng shè shī.",
+    "exampleVi": "Hãy giữ gìn các thiết bị công cộng.",
+    "example2": "大家来到小区附近的公共场所集合。",
+    "examplePinyin2": "Dà jiā lái dào xiǎo qū fù jìn de gōng gòng chǎng suǒ jí hé.",
+    "exampleVi2": "Mọi người đến nơi công cộng gần khu dân cư để tập hợp.",
+    "photo": "https://lh3.googleusercontent.com/d/1vvjihdZ4b_D91RreAX76B9kCYmE9MA2d=w640",
+    "memo": {
+     "hv": "CÔNG CỘNG",
+     "s": "Chung cộng, của công công mọi người → công cộng.",
+     "chars": {
+      "公": {
+       "hv": "CÔNG",
+       "p": [
+        [
+         "八",
+         "Bát · chia ra"
+        ],
+        [
+         "厶",
+         "Tư · riêng tư"
+        ]
+       ],
+       "s": "Chia đều 八 phần riêng 厶 cho mọi người → công cộng, công bằng.",
+       "t": "Hội ý",
+       "e": "Hội ý: 八 (Bát · chia ra) + 厶 (Tư · riêng tư) ghép lại gợi nghĩa của chữ 公."
+      },
+      "共": {
+       "hv": "CỘNG",
+       "p": [
+        [
+         "共",
+         "Cộng · cùng nhau"
+        ]
+       ],
+       "s": "Nhiều bàn tay cùng nâng một vật → cùng, chung, cộng.",
+       "t": "Hội ý",
+       "e": "Hội ý: 共 (Cộng · cùng nhau) ghép lại gợi nghĩa của chữ 共."
+      }
+     }
+    }
+   },
+   {
+    "word": "集合",
+    "pinyin": "jíhé",
+    "pos": "động từ/danh từ",
+    "meaning": "tập hợp; tập trung; sự tập hợp",
+    "example": "大家八点在门口集合。",
+    "examplePinyin": "Dà jiā bā diǎn zài mén kǒu jí hé.",
+    "exampleVi": "Mọi người tập hợp ở cổng lúc tám giờ.",
+    "example2": "每天晚上，大家来到小区附近的公共场所集合。",
+    "examplePinyin2": "Měi tiān wǎn shang dà jiā lái dào xiǎo qū fù jìn de gōng gòng chǎng suǒ jí hé.",
+    "exampleVi2": "Mỗi tối, mọi người đến nơi công cộng gần khu dân cư để tập hợp.",
+    "photo": "https://lh3.googleusercontent.com/d/16WryThHTmfALQ10pwswA79uO4g2lmhGP=w640",
+    "memo": {
+     "hv": "TẬP HỢP",
+     "s": "Tụ tập tập, hợp hợp lại một chỗ → tập hợp.",
+     "chars": {
+      "集": {
+       "hv": "TẬP",
+       "p": [
+        [
+         "隹",
+         "Chuy · chim"
+        ],
+        [
+         "木",
+         "Mộc · cây"
+        ]
+       ],
+       "s": "Chim 隹 đậu tụ lại trên cây 木 → tập hợp, tụ họp.",
+       "t": "Hội ý",
+       "e": "Hội ý: 隹 (Chuy · chim) + 木 (Mộc · cây) ghép lại gợi nghĩa của chữ 集."
+      },
+      "合": {
+       "hv": "HỢP",
+       "p": [
+        [
+         "人",
+         "Nhân · người"
+        ],
+        [
+         "口",
+         "Khẩu · miệng"
+        ]
+       ],
+       "s": "Mọi người 人 cùng một tiếng nói 口, khép lại vừa nhau → hợp, tập hợp, kết hợp.",
+       "t": "Hội ý",
+       "e": "Hội ý: 人 (Nhân · người) + 口 (Khẩu · miệng) ghép lại gợi nghĩa của chữ 合."
+      }
+     }
+    }
+   },
+   {
+    "word": "列为",
+    "pinyin": "lièwéi",
+    "pos": "động từ",
+    "meaning": "xếp vào; đưa vào danh sách; coi là",
+    "example": "这本书被列为必读书。",
+    "examplePinyin": "Zhè běn shū bèi liè wèi bì dú shū.",
+    "exampleVi": "Cuốn sách này được xếp vào sách bắt buộc đọc.",
+    "example2": "公园和小广场常常被列为聚会的重要场所。",
+    "examplePinyin2": "Gōng yuán hé xiǎo guǎng chǎng cháng cháng bèi liè wéi jù huì de zhòng yào chǎng suǒ.",
+    "exampleVi2": "Công viên và quảng trường nhỏ thường được xếp vào những nơi tụ họp quan trọng.",
+    "photo": "https://lh3.googleusercontent.com/d/1UYb1iZV7ULDLCuyjnN3CZZ6owF_uNHIt=w640",
+    "memo": {
+     "hv": "LIỆT VI",
+     "s": "Xếp liệt vào, coi vi là → xếp vào, coi là.",
+     "chars": {
+      "列": {
+       "hv": "LIỆT",
+       "p": [
+        [
+         "歹",
+         "Ngạt · xương"
+        ],
+        [
+         "刂",
+         "Đao · dao"
+        ]
+       ],
+       "s": "Dùng dao 刂 chia xương 歹 thành từng phần xếp hàng → xếp, liệt kê, đưa vào danh sách.",
+       "t": "Hội ý",
+       "e": "Hội ý: 歹 (Ngạt · xương) + 刂 (Đao · dao) ghép lại gợi nghĩa của chữ 列."
+      },
+      "为": {
+       "hv": "VI",
+       "p": [
+        [
+         "为",
+         "Vi · làm, vì"
+        ]
+       ],
+       "s": "Bàn tay dắt voi làm việc → làm, vì, coi là.",
+       "t": "Hội ý",
+       "e": "Hội ý: 为 (Vi · làm, vì) ghép lại gợi nghĩa của chữ 为."
+      }
+     }
+    }
+   },
+   {
+    "word": "真实",
+    "pinyin": "zhēnshí",
+    "pos": "tính từ",
+    "meaning": "chân thật; có thật; thực tế",
+    "example": "这个故事是真实的。",
+    "examplePinyin": "Zhè ge gù shì shì zhēn shí de.",
+    "exampleVi": "Câu chuyện này là có thật.",
+    "example2": "主人们甚至不知道对方的真实姓名。",
+    "examplePinyin2": "Zhǔ rén men shèn zhì bù zhī dào duì fāng de zhēn shí xìng míng.",
+    "exampleVi2": "Các chủ chó thậm chí không biết họ tên thật của đối phương.",
+    "photo": "https://lh3.googleusercontent.com/d/17eG_RKz9KDsMuOVfRCMXW0PS8oOViULO=w640",
+    "memo": {
+     "hv": "CHÂN THỰC",
+     "s": "Chân chân, thực thực có thật → chân thật, thật.",
+     "chars": {
+      "真": {
+       "hv": "CHÂN",
+       "p": [
+        [
+         "真",
+         "Chân · thật"
+        ]
+       ],
+       "s": "Vật thật, không giả dối → chân thật, có thật.",
+       "t": "Hội ý",
+       "e": "Hội ý: 真 (Chân · thật) ghép lại gợi nghĩa của chữ 真."
+      },
+      "实": {
+       "hv": "THỰC",
+       "p": [
+        [
+         "宀",
+         "Miên · mái nhà"
+        ],
+        [
+         "头",
+         "Đầu · đầu, gợi âm thực"
+        ]
+       ],
+       "s": "Trong nhà 宀 có của cải đầy đủ, đầu 头 no ấm → thật, thực tế, đầy đủ.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 宀 (Miên · mái nhà) biểu nghĩa, phần còn lại gợi âm; trong nhà 宀 có của cải đầy đủ, đầu 头 no ấm → nghĩa chân thật."
+      }
+     }
+    }
+   },
+   {
+    "word": "姓名",
+    "pinyin": "xìngmíng",
+    "pos": "danh từ",
+    "meaning": "họ tên",
+    "example": "请写下你的姓名。",
+    "examplePinyin": "Qǐng xiě xià nǐ de xìng míng.",
+    "exampleVi": "Hãy viết họ tên của bạn.",
+    "example2": "他们不知道对方的真实姓名。",
+    "examplePinyin2": "Tā men bù zhī dào duì fāng de zhēn shí xìng míng.",
+    "exampleVi2": "Họ không biết họ tên thật của đối phương.",
+    "photo": "https://lh3.googleusercontent.com/d/1Npu59l2kq7WTaf1y8sNW3m4HxlHzVH8Z=w640",
+    "memo": {
+     "hv": "TÍNH DANH",
+     "s": "Họ tính, tên danh → họ tên.",
+     "chars": {
+      "姓": {
+       "hv": "TÍNH",
+       "p": [
+        [
+         "女",
+         "Nữ · phụ nữ"
+        ],
+        [
+         "生",
+         "Sinh · sinh ra, gợi âm tính"
+        ]
+       ],
+       "s": "Họ truyền theo dòng mẹ 女 từ khi sinh 生 ra → họ, tính.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 女 (Nữ · phụ nữ) biểu nghĩa, phần còn lại gợi âm; họ truyền theo dòng mẹ 女 từ khi sinh 生 ra → nghĩa họ tên."
+      },
+      "名": {
+       "hv": "DANH",
+       "p": [
+        [
+         "夕",
+         "Tịch · buổi tối"
+        ],
+        [
+         "口",
+         "Khẩu · miệng"
+        ]
+       ],
+       "s": "Buổi tối 夕 gọi tên bằng miệng 口 để nhận ra nhau → tên, danh.",
+       "t": "Hội ý",
+       "e": "Hội ý: 夕 (Tịch · buổi tối) + 口 (Khẩu · miệng) ghép lại gợi nghĩa của chữ 名."
+      }
+     }
+    }
+   },
+   {
+    "word": "相关",
+    "pinyin": "xiāngguān",
+    "pos": "tính từ",
+    "meaning": "liên quan; có liên quan",
+    "example": "这件事与健康相关。",
+    "examplePinyin": "Zhè jiàn shì yǔ jiàn kāng xiāng guān.",
+    "exampleVi": "Việc này liên quan đến sức khỏe.",
+    "example2": "大家聊的都是和养狗相关的一些具体的话题。",
+    "examplePinyin2": "Dà jiā liáo de dōu shì hé yǎng gǒu xiāng guān de yī xiē jù tǐ de huà tí.",
+    "exampleVi2": "Mọi người trò chuyện đều là một số chủ đề cụ thể liên quan đến nuôi chó.",
+    "photo": "https://lh3.googleusercontent.com/d/1O5nxXnBG28vYHzZBzubSPvflVbIr8_ZP=w640",
+    "memo": {
+     "hv": "TƯƠNG QUAN",
+     "s": "Tương tương quan quan liên hệ với nhau → liên quan.",
+     "chars": {
+      "相": {
+       "hv": "TƯƠNG",
+       "p": [
+        [
+         "木",
+         "Mộc · cây"
+        ],
+        [
+         "目",
+         "Mục · mắt"
+        ]
+       ],
+       "s": "Mắt 目 nhìn kỹ thân cây 木 để xem xét → xem, lẫn nhau, liên quan.",
+       "t": "Hội ý",
+       "e": "Hội ý: 木 (Mộc · cây) + 目 (Mục · mắt) ghép lại gợi nghĩa của chữ 相."
+      },
+      "关": {
+       "hv": "QUAN",
+       "p": [
+        [
+         "关",
+         "Quan · đóng, cửa ải"
+        ]
+       ],
+       "s": "Then cửa đóng lại ở cửa ải → đóng, liên quan, quan hệ.",
+       "t": "Hội ý",
+       "e": "Hội ý: 关 (Quan · đóng, cửa ải) ghép lại gợi nghĩa của chữ 关."
+      }
+     }
+    }
+   },
+   {
+    "word": "具体",
+    "pinyin": "jùtǐ",
+    "pos": "tính từ",
+    "meaning": "cụ thể; rõ ràng",
+    "example": "请你说得具体一点。",
+    "examplePinyin": "Qǐng nǐ shuō dé jù tǐ yì diǎn.",
+    "exampleVi": "Bạn hãy nói cụ thể hơn một chút.",
+    "example2": "大家聊的都是和养狗相关的一些具体的话题。",
+    "examplePinyin2": "Dà jiā liáo de dōu shì hé yǎng gǒu xiāng guān de yī xiē jù tǐ de huà tí.",
+    "exampleVi2": "Mọi người trò chuyện đều là một số chủ đề cụ thể liên quan đến nuôi chó.",
+    "photo": "https://lh3.googleusercontent.com/d/1eSwohMwk8WAe-UjLgILy4bD4dfl8zlwU=w640",
+    "memo": {
+     "hv": "CỤ THỂ",
+     "s": "Đủ cụ thể thể rõ ràng từng việc → cụ thể.",
+     "chars": {
+      "具": {
+       "hv": "CỤ",
+       "p": [
+        [
+         "具",
+         "Cụ · đồ dùng, đầy đủ"
+        ]
+       ],
+       "s": "Đồ dùng bày đủ trên bàn → dụng cụ, cụ thể, đầy đủ.",
+       "t": "Hội ý",
+       "e": "Hội ý: 具 (Cụ · đồ dùng, đầy đủ) ghép lại gợi nghĩa của chữ 具."
+      },
+      "体": {
+       "hv": "THỂ",
+       "p": [
+        [
+         "亻",
+         "Nhân · người"
+        ],
+        [
+         "本",
+         "Bản · gốc, gợi âm thể"
+        ]
+       ],
+       "s": "Thân người 亻 là gốc 本 của con người → thân thể, tập thể.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 亻 (Nhân · người) biểu nghĩa, phần còn lại gợi âm; thân người 亻 là gốc 本 của con người → nghĩa cụ thể."
+      }
+     }
+    }
+   },
+   {
+    "word": "身份证",
+    "pinyin": "shēnfènzhèng",
+    "pos": "danh từ",
+    "meaning": "chứng minh nhân dân; thẻ căn cước",
+    "example": "出门别忘了带身份证。",
+    "examplePinyin": "Chū mén bié wàng le dài shēn fèn zhèng.",
+    "exampleVi": "Ra ngoài đừng quên mang thẻ căn cước.",
+    "example2": "去哪儿办理狗狗的身份证更方便呢？",
+    "examplePinyin2": "Qù nǎ ér bàn lǐ gǒu gou de shēn fèn zhèng gèng fāng biàn ne.",
+    "exampleVi2": "Đi đâu làm thẻ căn cước cho chó tiện hơn nhỉ?",
+    "photo": "https://lh3.googleusercontent.com/d/1vjAT4tXN88sB4AQWymlXk4uJs7FlGEfb=w640",
+    "memo": {
+     "hv": "THÂN PHẬN CHỨNG",
+     "s": "Thân thân phận phận chứng chứng nhận → thẻ căn cước.",
+     "chars": {
+      "身": {
+       "hv": "THÂN",
+       "p": [
+        [
+         "身",
+         "Thân · thân thể"
+        ]
+       ],
+       "s": "Thân người với bụng mang thai → thân thể, bản thân.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Thân người với bụng mang thai → thân thể, bản thân."
+      },
+      "份": {
+       "hv": "PHẬN",
+       "p": [
+        [
+         "亻",
+         "Nhân · người"
+        ],
+        [
+         "分",
+         "Phân · chia, gợi âm phận"
+        ]
+       ],
+       "s": "Phần chia 分 cho mỗi người 亻 → phần, thân phận.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 亻 (Nhân · người) biểu nghĩa, phần còn lại gợi âm; phần chia 分 cho mỗi người 亻 → nghĩa chứng minh nhân dân."
+      },
+      "证": {
+       "hv": "CHỨNG",
+       "p": [
+        [
+         "讠",
+         "Ngôn · lời nói"
+        ],
+        [
+         "正",
+         "Chính · đúng, gợi âm chứng"
+        ]
+       ],
+       "s": "Lời nói 讠 đúng đắn 正 để làm bằng → chứng minh, giấy chứng nhận.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 讠 (Ngôn · lời nói) biểu nghĩa, phần còn lại gợi âm; lời nói 讠 đúng đắn 正 để làm bằng → nghĩa chứng minh nhân dân."
+      }
+     }
+    }
+   },
+   {
+    "word": "理发",
+    "pinyin": "lǐfà",
+    "pos": "động từ/danh từ",
+    "meaning": "cắt tóc; việc cắt tóc",
+    "example": "他周末去理发了。",
+    "examplePinyin": "Tā zhōu mò qù lǐ fà le.",
+    "exampleVi": "Cuối tuần anh ấy đã đi cắt tóc.",
+    "example2": "在哪儿给狗狗理发更便宜啊？",
+    "examplePinyin2": "Zài nǎ ér gěi gǒu gou lǐ fà gèng pián yi a.",
+    "exampleVi2": "Ở đâu cắt tóc cho chó rẻ hơn vậy?",
+    "photo": "https://lh3.googleusercontent.com/d/1fCJkj39mRjrUVP5fwI8y5mrqBRNUCH39=w640",
+    "memo": {
+     "hv": "LÝ PHÁT",
+     "s": "Sửa lý tóc phát → cắt tóc.",
+     "chars": {
+      "理": {
+       "hv": "LÝ",
+       "p": [
+        [
+         "王",
+         "Ngọc · ngọc"
+        ],
+        [
+         "里",
+         "Lý · trong, gợi âm lý"
+        ]
+       ],
+       "s": "Mài ngọc 王 theo vân trong 里 đá cho sáng → sửa sang, lý lẽ, quản lý.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 王 (Ngọc · ngọc) biểu nghĩa, phần còn lại gợi âm; mài ngọc 王 theo vân trong 里 đá cho sáng → nghĩa cắt tóc."
+      },
+      "发": {
+       "hv": "PHÁT",
+       "p": [
+        [
+         "发",
+         "Phát · tóc, phát ra"
+        ]
+       ],
+       "s": "Tóc mọc trên đầu, tỏa ra ngoài → tóc, phát ra, phát triển.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Tóc mọc trên đầu, tỏa ra ngoài → tóc, phát ra, phát triển."
+      }
+     }
+    }
+   },
+   {
+    "word": "网站",
+    "pinyin": "wǎngzhàn",
+    "pos": "danh từ",
+    "meaning": "trang web; website",
+    "example": "我在网站上买了票。",
+    "examplePinyin": "Wǒ zài wǎng zhàn shàng mǎi le piào.",
+    "exampleVi": "Tôi đã mua vé trên trang web.",
+    "example2": "不管你是网站工程师，还是政府公务员，在这里都能找到聊天的伙伴。",
+    "examplePinyin2": "Bù guǎn nǐ shì wǎng zhàn gōng chéng shī hái shì zhèng fǔ gōng wù yuán zài zhè lǐ dōu néng zhǎo dào liáo tiān de huǒ bàn.",
+    "exampleVi2": "Dù bạn là kỹ sư trang web hay công chức nhà nước, ở đây đều có thể tìm thấy bạn trò chuyện.",
+    "photo": "https://lh3.googleusercontent.com/d/13IP6RBYd1EnZ5dUSff-qtLidnO7dEkui=w640",
+    "memo": {
+     "hv": "VÕNG TRẠM",
+     "s": "Lưới võng, trạm trạm trên mạng → trang web.",
+     "chars": {
+      "网": {
+       "hv": "VÕNG",
+       "p": [
+        [
+         "网",
+         "Võng · lưới"
+        ]
+       ],
+       "s": "Tấm lưới đan sợi chằng chịt → lưới, mạng, trang web.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Tấm lưới đan sợi chằng chịt → lưới, mạng, trang web."
+      },
+      "站": {
+       "hv": "TRẠM",
+       "p": [
+        [
+         "立",
+         "Lập · đứng"
+        ],
+        [
+         "占",
+         "Chiêm · chiếm, gợi âm trạm"
+        ]
+       ],
+       "s": "Đứng 立 chiếm 占 một chỗ chờ đợi → đứng, trạm, ga.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 立 (Lập · đứng) biểu nghĩa, phần còn lại gợi âm; đứng 立 chiếm 占 một chỗ chờ đợi → nghĩa trang web."
+      }
+     }
+    }
+   },
+   {
+    "word": "工程师",
+    "pinyin": "gōngchéngshī",
+    "pos": "danh từ",
+    "meaning": "kỹ sư",
+    "example": "她是一名软件工程师。",
+    "examplePinyin": "Tā shì yī míng ruǎn jiàn gōng chéng shī.",
+    "exampleVi": "Cô ấy là một kỹ sư phần mềm.",
+    "example2": "他是一名网站工程师。",
+    "examplePinyin2": "Tā shì yī míng wǎng zhàn gōng chéng shī.",
+    "exampleVi2": "Anh ấy là một kỹ sư trang web.",
+    "photo": "https://lh3.googleusercontent.com/d/14eo9TTiNo7xcW6rCIIqDoFxeRsebFh9T=w640",
+    "memo": {
+     "hv": "CÔNG TRÌNH SƯ",
+     "s": "Công công trình trình, sư sư thầy nghề → kỹ sư.",
+     "chars": {
+      "工": {
+       "hv": "CÔNG",
+       "p": [
+        [
+         "工",
+         "Công · công việc, thước thợ"
+        ]
+       ],
+       "s": "Thước của thợ mộc, công cụ làm việc → công việc, công trình.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Thước của thợ mộc, công cụ làm việc → công việc, công trình."
+      },
+      "程": {
+       "hv": "TRÌNH",
+       "p": [
+        [
+         "禾",
+         "Hòa · lúa"
+        ],
+        [
+         "呈",
+         "Trình · trình lên, gợi âm trình"
+        ]
+       ],
+       "s": "Lúa 禾 lớn theo từng chặng rồi trình 呈 lên → quá trình, công trình, kỹ sư.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 禾 (Hòa · lúa) biểu nghĩa, phần còn lại gợi âm; lúa 禾 lớn theo từng chặng rồi trình 呈 lên → nghĩa kỹ sư."
+      },
+      "师": {
+       "hv": "SƯ",
+       "p": [
+        [
+         "师",
+         "Sư · thầy, quân đội"
+        ]
+       ],
+       "s": "Người đứng đầu dẫn dắt đội ngũ → thầy, giáo viên, kỹ sư.",
+       "t": "Hội ý",
+       "e": "Hội ý: 师 (Sư · thầy, quân đội) ghép lại gợi nghĩa của chữ 师."
+      }
+     }
+    }
+   },
+   {
+    "word": "政府",
+    "pinyin": "zhèngfǔ",
+    "pos": "danh từ",
+    "meaning": "chính phủ; chính quyền",
+    "example": "政府正在修建新路。",
+    "examplePinyin": "Zhèng fǔ zhèng zài xiū jiàn xīn lù.",
+    "exampleVi": "Chính phủ đang xây dựng con đường mới.",
+    "example2": "不管你是网站工程师，还是政府公务员，都能找到聊天的伙伴。",
+    "examplePinyin2": "Bù guǎn nǐ shì wǎng zhàn gōng chéng shī hái shì zhèng fǔ gōng wù yuán dōu néng zhǎo dào liáo tiān de huǒ bàn.",
+    "exampleVi2": "Dù bạn là kỹ sư trang web hay công chức nhà nước, đều có thể tìm thấy bạn trò chuyện.",
+    "photo": "https://lh3.googleusercontent.com/d/1H7UVwV2vxhp7RFKCRgfJ-W87XCC3NJte=w640",
+    "memo": {
+     "hv": "CHÍNH PHỦ",
+     "s": "Chính chính trị, phủ phủ quan → chính phủ.",
+     "chars": {
+      "政": {
+       "hv": "CHÍNH",
+       "p": [
+        [
+         "正",
+         "Chính · đúng"
+        ],
+        [
+         "攵",
+         "Phộc · đánh, làm"
+        ]
+       ],
+       "s": "Làm 攵 cho mọi việc ngay thẳng đúng đắn 正 → chính trị, chính phủ.",
+       "t": "Hội ý",
+       "e": "Hội ý: 正 (Chính · đúng) + 攵 (Phộc · đánh, làm) ghép lại gợi nghĩa của chữ 政."
+      },
+      "府": {
+       "hv": "PHỦ",
+       "p": [
+        [
+         "广",
+         "Nghiễm · mái nhà lớn"
+        ],
+        [
+         "付",
+         "Phó · giao, gợi âm phủ"
+        ]
+       ],
+       "s": "Ngôi nhà lớn 广 nơi quan lại làm việc, giao 付 công văn → phủ, chính phủ.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 广 (Nghiễm · mái nhà lớn) biểu nghĩa, phần còn lại gợi âm; ngôi nhà lớn 广 nơi quan lại làm việc, giao 付 công văn → nghĩa chính phủ."
+      }
+     }
+    }
+   },
+   {
+    "word": "公务员",
+    "pinyin": "gōngwùyuán",
+    "pos": "danh từ",
+    "meaning": "công chức; viên chức nhà nước",
+    "example": "他想成为一名公务员。",
+    "examplePinyin": "Tā xiǎng chéng wéi yī míng gōng wù yuán.",
+    "exampleVi": "Anh ấy muốn trở thành một công chức.",
+    "example2": "她是政府公务员。",
+    "examplePinyin2": "Tā shì zhèng fǔ gōng wù yuán.",
+    "exampleVi2": "Cô ấy là công chức nhà nước.",
+    "photo": "https://lh3.googleusercontent.com/d/1EXVU9EYpvpoPSI9rex9OUO0dTEEca3rk=w640",
+    "memo": {
+     "hv": "CÔNG VỤ VIÊN",
+     "s": "Việc vụ công công, viên viên người làm → công chức.",
+     "chars": {
+      "公": {
+       "hv": "CÔNG",
+       "p": [
+        [
+         "八",
+         "Bát · chia ra"
+        ],
+        [
+         "厶",
+         "Tư · riêng tư"
+        ]
+       ],
+       "s": "Chia đều 八 phần riêng 厶 cho mọi người → công cộng, công bằng.",
+       "t": "Hội ý",
+       "e": "Hội ý: 八 (Bát · chia ra) + 厶 (Tư · riêng tư) ghép lại gợi nghĩa của chữ 公."
+      },
+      "务": {
+       "hv": "VỤ",
+       "p": [
+        [
+         "务",
+         "Vụ · công việc"
+        ]
+       ],
+       "s": "Dốc sức làm một công việc → nhiệm vụ, công vụ, phục vụ.",
+       "t": "Hội ý",
+       "e": "Hội ý: 务 (Vụ · công việc) ghép lại gợi nghĩa của chữ 务."
+      },
+      "员": {
+       "hv": "VIÊN",
+       "p": [
+        [
+         "口",
+         "Khẩu · miệng"
+        ],
+        [
+         "贝",
+         "Bối · tiền của"
+        ]
+       ],
+       "s": "Người đếm tiền của 贝 bằng miệng 口 trong một tổ chức → nhân viên, thành viên.",
+       "t": "Hội ý",
+       "e": "Hội ý: 口 (Khẩu · miệng) + 贝 (Bối · tiền của) ghép lại gợi nghĩa của chữ 员."
+      }
+     }
+    }
+   },
+   {
+    "word": "中小学",
+    "pinyin": "zhōngxiǎoxué",
+    "pos": "danh từ",
+    "meaning": "trường tiểu học và trung học",
+    "example": "中小学下周放假。",
+    "examplePinyin": "Zhōng xiǎo xué xià zhōu fàng jià.",
+    "exampleVi": "Các trường tiểu học và trung học nghỉ vào tuần sau.",
+    "example2": "他是中小学教师。",
+    "examplePinyin2": "Tā shì zhōng xiǎo xué jiào shī.",
+    "exampleVi2": "Anh ấy là giáo viên trường tiểu học và trung học.",
+    "photo": "https://lh3.googleusercontent.com/d/1ZCMqNzAhq9AF7fTGzuKpNwGqLVIdOFjQ=w640",
+    "memo": {
+     "hv": "TRUNG TIỂU HỌC",
+     "s": "Trường trung học và tiểu tiểu học học → trường tiểu học và trung học.",
+     "chars": {
+      "中": {
+       "hv": "TRUNG",
+       "p": [
+        [
+         "中",
+         "Trung · ở giữa"
+        ]
+       ],
+       "s": "Mũi tên xuyên đúng giữa vòng tròn → giữa, trung, Trung Quốc.",
+       "t": "Chỉ sự",
+       "e": "Chỉ sự: Mũi tên xuyên đúng giữa vòng tròn → giữa, trung, Trung Quốc."
+      },
+      "小": {
+       "hv": "TIỂU",
+       "p": [
+        [
+         "小",
+         "Tiểu · nhỏ"
+        ]
+       ],
+       "s": "Ba chấm nhỏ, vật bé → nhỏ, tiểu.",
+       "t": "Chỉ sự",
+       "e": "Chỉ sự: Ba chấm nhỏ, vật bé → nhỏ, tiểu."
+      },
+      "学": {
+       "hv": "HỌC",
+       "p": [
+        [
+         "学",
+         "Học · học tập"
+        ]
+       ],
+       "s": "Đứa trẻ dưới mái nhà học chữ → học, trường học.",
+       "t": "Hội ý",
+       "e": "Hội ý: 学 (Học · học tập) ghép lại gợi nghĩa của chữ 学."
+      }
+     }
+    }
+   },
+   {
+    "word": "教师",
+    "pinyin": "jiàoshī",
+    "pos": "danh từ",
+    "meaning": "giáo viên; giảng viên",
+    "example": "这位教师很有经验。",
+    "examplePinyin": "Zhè wèi jiào shī hěn yǒu jīng yàn.",
+    "exampleVi": "Giáo viên này rất có kinh nghiệm.",
+    "example2": "不管你是中小学教师，还是实验室的研究人员，都能找到聊天的伙伴。",
+    "examplePinyin2": "Bù guǎn nǐ shì zhōng xiǎo xué jiào shī hái shì shí yàn shì de yán jiū rén yuán dōu néng zhǎo dào liáo tiān de huǒ bàn.",
+    "exampleVi2": "Dù bạn là giáo viên trường tiểu học và trung học hay nhân viên nghiên cứu của phòng thí nghiệm, đều có thể tìm thấy bạn trò chuyện.",
+    "photo": "https://lh3.googleusercontent.com/d/1xlqmmyVwejcxO5zN-gOqIW27fUZR4ECU=w640",
+    "memo": {
+     "hv": "GIÁO SƯ",
+     "s": "Dạy giáo, sư sư thầy → giáo viên.",
+     "chars": {
+      "教": {
+       "hv": "GIÁO",
+       "p": [
+        [
+         "孝",
+         "Hiếu · hiếu thảo, gợi âm giáo"
+        ],
+        [
+         "攵",
+         "Phộc · đánh, dạy"
+        ]
+       ],
+       "s": "Dạy 攵 trẻ biết hiếu 孝 và lễ nghĩa → dạy, giáo viên.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 孝 (Hiếu · hiếu thảo, gợi âm giáo) biểu nghĩa, phần còn lại gợi âm; dạy 攵 trẻ biết hiếu 孝 và lễ nghĩa → nghĩa giáo viên."
+      },
+      "师": {
+       "hv": "SƯ",
+       "p": [
+        [
+         "师",
+         "Sư · thầy, quân đội"
+        ]
+       ],
+       "s": "Người đứng đầu dẫn dắt đội ngũ → thầy, giáo viên, kỹ sư.",
+       "t": "Hội ý",
+       "e": "Hội ý: 师 (Sư · thầy, quân đội) ghép lại gợi nghĩa của chữ 师."
+      }
+     }
+    }
+   },
+   {
+    "word": "实验室",
+    "pinyin": "shíyànshì",
+    "pos": "danh từ",
+    "meaning": "phòng thí nghiệm",
+    "example": "学生们在实验室做实验。",
+    "examplePinyin": "Xué shēng men zài shí yàn shì zuò shí yàn.",
+    "exampleVi": "Các học sinh làm thí nghiệm trong phòng thí nghiệm.",
+    "example2": "他是实验室的研究人员。",
+    "examplePinyin2": "Tā shì shí yàn shì de yán jiū rén yuán.",
+    "exampleVi2": "Anh ấy là nhân viên nghiên cứu của phòng thí nghiệm.",
+    "photo": "https://lh3.googleusercontent.com/d/1eHg7Sylo1deMWIi3ejG5aynzFYf8vdA2=w640",
+    "memo": {
+     "hv": "THỰC NGHIỆM THẤT",
+     "s": "Thử thực nghiệm nghiệm trong phòng thất thất → phòng thí nghiệm.",
+     "chars": {
+      "实": {
+       "hv": "THỰC",
+       "p": [
+        [
+         "宀",
+         "Miên · mái nhà"
+        ],
+        [
+         "头",
+         "Đầu · đầu, gợi âm thực"
+        ]
+       ],
+       "s": "Trong nhà 宀 có của cải đầy đủ, đầu 头 no ấm → thật, thực tế, đầy đủ.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 宀 (Miên · mái nhà) biểu nghĩa, phần còn lại gợi âm; trong nhà 宀 có của cải đầy đủ, đầu 头 no ấm → nghĩa phòng thí nghiệm."
+      },
+      "验": {
+       "hv": "NGHIỆM",
+       "p": [
+        [
+         "马",
+         "Mã · ngựa"
+        ],
+        [
+         "佥",
+         "Thiêm · gợi âm nghiệm"
+        ]
+       ],
+       "s": "Kiểm tra ngựa 马 kỹ càng trước khi dùng → kiểm nghiệm, thí nghiệm, kinh nghiệm.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 马 (Mã · ngựa) biểu nghĩa, phần còn lại gợi âm; kiểm tra ngựa 马 kỹ càng trước khi dùng → nghĩa phòng thí nghiệm."
+      },
+      "室": {
+       "hv": "THẤT",
+       "p": [
+        [
+         "宀",
+         "Miên · mái nhà"
+        ],
+        [
+         "至",
+         "Chí · đến, gợi âm thất"
+        ]
+       ],
+       "s": "Nơi đến 至 dưới mái nhà 宀 để ở, làm việc → phòng, nhà.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 宀 (Miên · mái nhà) biểu nghĩa, phần còn lại gợi âm; nơi đến 至 dưới mái nhà 宀 để ở, làm việc → nghĩa phòng thí nghiệm."
+      }
+     }
+    }
+   },
+   {
+    "word": "吓",
+    "pinyin": "xià",
+    "pos": "động từ",
+    "meaning": "dọa; làm sợ",
+    "example": "别突然说话，会吓到她。",
+    "examplePinyin": "Bié tū rán shuō huà, huì xià dào tā.",
+    "exampleVi": "Đừng nói đột ngột, sẽ làm cô ấy sợ.",
+    "example2": "我的小狗被大队里其他狗狗的热情吓坏了。",
+    "examplePinyin2": "Wǒ de xiǎo gǒu bèi dà duì lǐ qí tā gǒu gou de rè qíng xià huài le.",
+    "exampleVi2": "Chú chó nhỏ của tôi bị sự nhiệt tình của những chú chó khác trong đội dọa sợ.",
+    "photo": "https://lh3.googleusercontent.com/d/1YtTc_j_ytPG_oIj7ylZHskxPl5lObCcp=w640",
+    "memo": {
+     "hv": "HÁCH",
+     "s": "Miệng hét làm người ta sợ → dọa, làm sợ.",
+     "chars": {
+      "吓": {
+       "hv": "HÁCH",
+       "p": [
+        [
+         "口",
+         "Khẩu · miệng"
+        ],
+        [
+         "下",
+         "Hạ · dưới, gợi âm hách"
+        ]
+       ],
+       "s": "Miệng 口 hét lớn làm người ta giật mình → dọa, làm sợ.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 口 (Khẩu · miệng) biểu nghĩa, phần còn lại gợi âm; miệng 口 hét lớn làm người ta giật mình → nghĩa dọa."
+      }
+     }
+    }
+   },
+   {
+    "word": "追",
+    "pinyin": "zhuī",
+    "pos": "động từ",
+    "meaning": "đuổi theo; truy đuổi",
+    "example": "小狗追着球跑。",
+    "examplePinyin": "Xiǎo gǒu zhuī zhe qiú pǎo.",
+    "exampleVi": "Chú chó nhỏ đuổi theo quả bóng chạy.",
+    "example2": "当其他狗狗追着他的时候，他只会躺在地上叫。",
+    "examplePinyin2": "Dāng qí tā gǒu gou zhuī zhe tā de shí hou tā zhǐ huì tǎng zài dì shang jiào.",
+    "exampleVi2": "Khi những chú chó khác đuổi theo nó, nó chỉ biết nằm trên mặt đất kêu.",
+    "photo": "https://lh3.googleusercontent.com/d/1ob283ldHY1IiV2KhRswb1-zCGAD0iu3N=w640",
+    "memo": {
+     "hv": "TRUY",
+     "s": "Chạy truy đuổi theo sau → đuổi theo.",
+     "chars": {
+      "追": {
+       "hv": "TRUY",
+       "p": [
+        [
+         "辶",
+         "Sước · đi"
+        ],
+        [
+         "𠂤",
+         "Đôi · gò đất, gợi âm truy"
+        ]
+       ],
+       "s": "Chạy đi 辶 theo sau không rời → đuổi theo, truy đuổi.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 辶 (Sước · đi) biểu nghĩa, phần còn lại gợi âm; chạy đi 辶 theo sau không rời → nghĩa đuổi theo."
+      }
+     }
+    }
+   },
+   {
+    "word": "围",
+    "pinyin": "wéi",
+    "pos": "động từ",
+    "meaning": "vây quanh; bao quanh; quấn",
+    "example": "孩子们围着老师坐。",
+    "examplePinyin": "Hái zi men wéi zhe lǎo shī zuò.",
+    "exampleVi": "Bọn trẻ ngồi vây quanh cô giáo.",
+    "example2": "当其他狗狗围着他的时候，他只会躺在地上叫。",
+    "examplePinyin2": "Dāng qí tā gǒu gou wéi zhe tā de shí hou tā zhǐ huì tǎng zài dì shang jiào.",
+    "exampleVi2": "Khi những chú chó khác vây quanh nó, nó chỉ biết nằm trên mặt đất kêu.",
+    "photo": "https://lh3.googleusercontent.com/d/1mw9K9A4BHU9bhzO5t0kJGtGwVqyagMWL=w640",
+    "memo": {
+     "hv": "VI",
+     "s": "Vòng vi bao quanh → vây quanh.",
+     "chars": {
+      "围": {
+       "hv": "VI",
+       "p": [
+        [
+         "囗",
+         "Vi · bao quanh"
+        ],
+        [
+         "韦",
+         "Vi · da thuộc, gợi âm vi"
+        ]
+       ],
+       "s": "Vòng bao 囗 khép kín xung quanh → vây quanh, bao quanh.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 囗 (Vi · bao quanh) biểu nghĩa, phần còn lại gợi âm; vòng bao 囗 khép kín xung quanh → nghĩa vây quanh."
+      }
+     }
+    }
+   },
+   {
+    "word": "指挥",
+    "pinyin": "zhǐhuī",
+    "pos": "động từ/danh từ",
+    "meaning": "chỉ huy; điều khiển; chỉ đạo",
+    "example": "他指挥大家一起工作。",
+    "examplePinyin": "Tā zhǐ huī dà jiā yì qǐ gōng zuò.",
+    "exampleVi": "Anh ấy chỉ huy mọi người cùng làm việc.",
+    "example2": "你不要怕，也别指挥和限制他。",
+    "examplePinyin2": "Nǐ bù yào pà yě bié zhǐ huī hé xiàn zhì tā.",
+    "exampleVi2": "Bạn đừng sợ, cũng đừng chỉ huy và hạn chế nó.",
+    "photo": "https://lh3.googleusercontent.com/d/1IcmZKq6iK-s3cFHYdHQNBdh-A_QfSPOz=w640",
+    "memo": {
+     "hv": "CHỈ HUY",
+     "s": "Tay chỉ chỉ, huy huy ra hiệu điều động → chỉ huy, điều khiển.",
+     "chars": {
+      "指": {
+       "hv": "CHỈ",
+       "p": [
+        [
+         "扌",
+         "Thủ · bàn tay"
+        ],
+        [
+         "旨",
+         "Chỉ · ý, gợi âm chỉ"
+        ]
+       ],
+       "s": "Ngón tay 扌 chỉ vào ý 旨 muốn nói → chỉ, ngón tay, chỉ huy.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 扌 (Thủ · bàn tay) biểu nghĩa, phần còn lại gợi âm; ngón tay 扌 chỉ vào ý 旨 muốn nói → nghĩa chỉ huy."
+      },
+      "挥": {
+       "hv": "HUY",
+       "p": [
+        [
+         "扌",
+         "Thủ · bàn tay"
+        ],
+        [
+         "军",
+         "Quân · quân đội, gợi âm huy"
+        ]
+       ],
+       "s": "Tay 扌 ra hiệu điều động quân 军 → vẫy, chỉ huy, phát huy.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 扌 (Thủ · bàn tay) biểu nghĩa, phần còn lại gợi âm; tay 扌 ra hiệu điều động quân 军 → nghĩa chỉ huy."
+      }
+     }
+    }
+   },
+   {
+    "word": "限制",
+    "pinyin": "xiànzhì",
+    "pos": "động từ/danh từ",
+    "meaning": "hạn chế; giới hạn; sự hạn chế",
+    "example": "这里限制车辆进入。",
+    "examplePinyin": "Zhè lǐ xiàn zhì chē liàng jìn rù.",
+    "exampleVi": "Ở đây hạn chế xe cộ đi vào.",
+    "example2": "就让他跟狗狗们去玩，别限制他。",
+    "examplePinyin2": "Jiù ràng tā gēn gǒu gou men qù wán bié xiàn zhì tā.",
+    "exampleVi2": "Cứ để nó đi chơi với những chú chó, đừng hạn chế nó.",
+    "photo": "https://lh3.googleusercontent.com/d/1MIqyX4hWGFsjkAce25zpF3jkFo5uzsei=w640",
+    "memo": {
+     "hv": "HẠN CHẾ",
+     "s": "Giới hạn hạn, chế chế định mức → hạn chế.",
+     "chars": {
+      "限": {
+       "hv": "HẠN",
+       "p": [
+        [
+         "阝",
+         "Phụ · gò đất"
+        ],
+        [
+         "艮",
+         "Cấn · dừng, gợi âm hạn"
+        ]
+       ],
+       "s": "Gò đất 阝 ngăn lại, phải dừng 艮 ở ranh giới → hạn chế, giới hạn.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 阝 (Phụ · gò đất) biểu nghĩa, phần còn lại gợi âm; gò đất 阝 ngăn lại, phải dừng 艮 ở ranh giới → nghĩa hạn chế."
+      },
+      "制": {
+       "hv": "CHẾ",
+       "p": [
+        [
+         "制",
+         "Chế · chế định, cắt"
+        ]
+       ],
+       "s": "Dùng dao cắt vải theo khuôn mẫu định sẵn → chế độ, hạn chế, làm ra.",
+       "t": "Hội ý",
+       "e": "Hội ý: 制 (Chế · chế định, cắt) ghép lại gợi nghĩa của chữ 制."
+      }
+     }
+    }
+   },
+   {
+    "word": "角度",
+    "pinyin": "jiǎodù",
+    "pos": "danh từ",
+    "meaning": "góc; góc độ; quan điểm",
+    "example": "换个角度看问题。",
+    "examplePinyin": "Huàn gè jiǎo dù kàn wèn tí.",
+    "exampleVi": "Hãy đổi góc độ để nhìn vấn đề.",
+    "example2": "他会从不同角度观察狗狗们。",
+    "examplePinyin2": "Tā huì cóng bù tóng jiǎo dù guān chá gǒu gou men.",
+    "exampleVi2": "Ông ấy sẽ quan sát những chú chó từ những góc độ khác nhau.",
+    "photo": "https://lh3.googleusercontent.com/d/1WNK5RGFN4aMrRaVGcPpnlGqZuHojW9Jn=w640",
+    "memo": {
+     "hv": "GIÁC ĐỘ",
+     "s": "Góc giác, độ độ đo → góc độ.",
+     "chars": {
+      "角": {
+       "hv": "GIÁC",
+       "p": [
+        [
+         "角",
+         "Giác · sừng, góc"
+        ]
+       ],
+       "s": "Chiếc sừng nhọn trên đầu thú → sừng, góc, góc độ.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Chiếc sừng nhọn trên đầu thú → sừng, góc, góc độ."
+      },
+      "度": {
+       "hv": "ĐỘ",
+       "p": [
+        [
+         "广",
+         "Nghiễm · mái nhà"
+        ],
+        [
+         "又",
+         "Hựu · tay"
+        ]
+       ],
+       "s": "Tay 又 đo đạc dưới mái nhà 广 → đo, mức độ, góc độ.",
+       "t": "Hội ý",
+       "e": "Hội ý: 广 (Nghiễm · mái nhà) + 又 (Hựu · tay) ghép lại gợi nghĩa của chữ 度."
+      }
+     }
+    }
+   },
+   {
+    "word": "加入",
+    "pinyin": "jiārù",
+    "pos": "động từ",
+    "meaning": "gia nhập; tham gia; thêm vào",
+    "example": "她加入了读书小组。",
+    "examplePinyin": "Tā jiā rù le dú shū xiǎo zǔ.",
+    "exampleVi": "Cô ấy đã gia nhập nhóm đọc sách.",
+    "example2": "他知道这里每只狗狗加入遛狗大队的时间。",
+    "examplePinyin2": "Tā zhī dào zhè lǐ měi zhǐ gǒu gou jiā rù liù gǒu dà duì de shí jiān.",
+    "exampleVi2": "Ông ấy biết thời gian mỗi chú chó ở đây gia nhập Đội dắt chó đi dạo.",
+    "photo": "https://lh3.googleusercontent.com/d/10qsM-5gYatI7Km2XSkcWzD2tDhaymyuq=w640",
+    "memo": {
+     "hv": "GIA NHẬP",
+     "s": "Thêm gia, vào nhập → gia nhập, tham gia.",
+     "chars": {
+      "加": {
+       "hv": "GIA",
+       "p": [
+        [
+         "力",
+         "Lực · sức"
+        ],
+        [
+         "口",
+         "Khẩu · miệng"
+        ]
+       ],
+       "s": "Thêm sức 力 và tiếng nói 口 vào việc chung → thêm, gia nhập, tăng.",
+       "t": "Hội ý",
+       "e": "Hội ý: 力 (Lực · sức) + 口 (Khẩu · miệng) ghép lại gợi nghĩa của chữ 加."
+      },
+      "入": {
+       "hv": "NHẬP",
+       "p": [
+        [
+         "入",
+         "Nhập · vào trong"
+        ]
+       ],
+       "s": "Mũi nhọn đi vào trong → vào, gia nhập.",
+       "t": "Chỉ sự",
+       "e": "Chỉ sự: Mũi nhọn đi vào trong → vào, gia nhập."
+      }
+     }
+    }
+   },
+   {
+    "word": "脾气",
+    "pinyin": "píqi",
+    "pos": "danh từ",
+    "meaning": "tính khí; tính nóng nảy",
+    "example": "他的脾气很好。",
+    "examplePinyin": "Tā de pí qì hěn hǎo.",
+    "exampleVi": "Tính khí của anh ấy rất tốt.",
+    "example2": "他甚至还了解每只狗狗的脾气。",
+    "examplePinyin2": "Tā shèn zhì hái liǎo jiě měi zhǐ gǒu gou de pí qi.",
+    "exampleVi2": "Ông ấy thậm chí còn hiểu tính khí của mỗi chú chó.",
+    "photo": "https://lh3.googleusercontent.com/d/1_qxEV23cbDXFKC6hj0RuZJEZIvazwZH-=w640",
+    "memo": {
+     "hv": "TỲ KHÍ",
+     "s": "Tỳ tỳ, khí khí trong người → tính khí.",
+     "chars": {
+      "脾": {
+       "hv": "TỲ",
+       "p": [
+        [
+         "月",
+         "Nhục · thịt, cơ thể"
+        ],
+        [
+         "卑",
+         "Ty · thấp, gợi âm tỳ"
+        ]
+       ],
+       "s": "Cơ quan trong cơ thể 月 nằm ở vị trí thấp 卑 → lá lách, tính khí.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 月 (Nhục · thịt, cơ thể) biểu nghĩa, phần còn lại gợi âm; cơ quan trong cơ thể 月 nằm ở vị trí thấp 卑 → nghĩa tính khí."
+      },
+      "气": {
+       "hv": "KHÍ",
+       "p": [
+        [
+         "气",
+         "Khí · hơi, khí"
+        ]
+       ],
+       "s": "Hơi nước bốc lên thành mây → khí, hơi, tính khí.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Hơi nước bốc lên thành mây → khí, hơi, tính khí."
+      }
+     }
+    }
+   },
+   {
+    "word": "大爷",
+    "pinyin": "dàyé",
+    "pos": "danh từ",
+    "meaning": "ông; bác trai lớn tuổi",
+    "example": "这位大爷每天锻炼。",
+    "examplePinyin": "Zhè wèi dà yé měi tiān duàn liàn.",
+    "exampleVi": "Ông cụ này tập thể dục mỗi ngày.",
+    "example2": "不少狗的主人都和这位大爷成了熟人。",
+    "examplePinyin2": "Bù shǎo gǒu de zhǔ rén dōu hé zhè wèi dà ye chéng le shú rén.",
+    "exampleVi2": "Không ít chủ chó đều đã thành người quen với ông cụ này.",
+    "photo": "https://lh3.googleusercontent.com/d/1Mg0-VLI3ofTHK22RyLFNWwf-Rjpp2kL_=w640",
+    "memo": {
+     "hv": "ĐẠI DA",
+     "s": "Ông đại, da da bậc trưởng bối → ông, bác trai lớn tuổi.",
+     "chars": {
+      "大": {
+       "hv": "ĐẠI",
+       "p": [
+        [
+         "大",
+         "Đại · lớn"
+        ]
+       ],
+       "s": "Người dang tay chân, thân hình lớn → lớn, đại.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Người dang tay chân, thân hình lớn → lớn, đại."
+      },
+      "爷": {
+       "hv": "DA",
+       "p": [
+        [
+         "父",
+         "Phụ · cha"
+        ],
+        [
+         "卩",
+         "Tiết · gợi âm da"
+        ]
+       ],
+       "s": "Người cha 父 già, bậc trưởng bối trong nhà → ông, bác trai lớn tuổi.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 父 (Phụ · cha) biểu nghĩa, phần còn lại gợi âm; người cha 父 già, bậc trưởng bối trong nhà → nghĩa ông."
+      }
+     }
+    }
+   },
+   {
+    "word": "熟人",
+    "pinyin": "shúrén",
+    "pos": "danh từ",
+    "meaning": "người quen",
+    "example": "我在车站遇到了熟人。",
+    "examplePinyin": "Wǒ zài chē zhàn yù dào le shú rén.",
+    "exampleVi": "Tôi đã gặp người quen ở nhà ga.",
+    "example2": "不少狗的主人都和这位大爷成了熟人。",
+    "examplePinyin2": "Bù shǎo gǒu de zhǔ rén dōu hé zhè wèi dà ye chéng le shú rén.",
+    "exampleVi2": "Không ít chủ chó đều đã thành người quen với ông cụ này.",
+    "photo": "https://lh3.googleusercontent.com/d/10JsQRtqQvydwfFhRhX2_78wlt1TqKoXY=w640",
+    "memo": {
+     "hv": "THỤC NHÂN",
+     "s": "Quen thục, người nhân → người quen.",
+     "chars": {
+      "熟": {
+       "hv": "THỤC",
+       "p": [
+        [
+         "孰",
+         "Thục · ai, gợi âm thục"
+        ],
+        [
+         "灬",
+         "Hỏa · lửa"
+        ]
+       ],
+       "s": "Nấu trên lửa 灬 đến chín kỹ, quen thuộc → chín, quen, người quen.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 孰 (Thục · ai, gợi âm thục) biểu nghĩa, phần còn lại gợi âm; nấu trên lửa 灬 đến chín kỹ, quen thuộc → nghĩa người quen."
+      },
+      "人": {
+       "hv": "NHÂN",
+       "p": [
+        [
+         "人",
+         "Nhân · người"
+        ]
+       ],
+       "s": "Người đứng thẳng hai chân → người, nhân.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Người đứng thẳng hai chân → người, nhân."
+      }
+     }
+    }
+   },
+   {
+    "word": "主动",
+    "pinyin": "zhǔdòng",
+    "pos": "tính từ/trạng từ",
+    "meaning": "chủ động; tích cực chủ động",
+    "example": "他主动帮助新同学。",
+    "examplePinyin": "Tā zhǔ dòng bāng zhù xīn tóng xué.",
+    "exampleVi": "Anh ấy chủ động giúp bạn học mới.",
+    "example2": "他没有强调自己的孤独，而是主动去寻找缓解孤独的办法。",
+    "examplePinyin2": "Tā méi yǒu qiáng diào zì jǐ de gū dú ér shì zhǔ dòng qù xún zhǎo huǎn jiě gū dú de bàn fǎ.",
+    "exampleVi2": "Ông ấy không nhấn mạnh sự cô đơn của mình, mà chủ động đi tìm cách giảm bớt cô đơn.",
+    "photo": "https://lh3.googleusercontent.com/d/1uKIO6iPOUF0xLk-xmyxsz9NiGjtvIVyO=w640",
+    "memo": {
+     "hv": "CHỦ ĐỘNG",
+     "s": "Chủ chủ, động động tự mình làm → chủ động.",
+     "chars": {
+      "主": {
+       "hv": "CHỦ",
+       "p": [
+        [
+         "丶",
+         "Chủ · điểm chính, ngọn lửa"
+        ],
+        [
+         "王",
+         "Vương · vua"
+        ]
+       ],
+       "s": "Ngọn lửa 丶 chính trên đèn, người 王 làm chủ → chủ, chính, chủ động.",
+       "t": "Chỉ sự",
+       "e": "Chỉ sự: Ngọn lửa 丶 chính trên đèn, người 王 làm chủ → chủ, chính, chủ động."
+      },
+      "动": {
+       "hv": "ĐỘNG",
+       "p": [
+        [
+         "云",
+         "Vân · mây, gợi âm động"
+        ],
+        [
+         "力",
+         "Lực · sức"
+        ]
+       ],
+       "s": "Dùng sức 力 làm vật chuyển như mây 云 bay → động, chuyển động, chủ động.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 云 (Vân · mây, gợi âm động) biểu nghĩa, phần còn lại gợi âm; dùng sức 力 làm vật chuyển như mây 云 bay → nghĩa chủ động."
+      }
+     }
+    }
+   },
+   {
+    "word": "讲话",
+    "pinyin": "jiǎnghuà",
+    "pos": "động từ/danh từ",
+    "meaning": "nói; phát biểu; bài phát biểu",
+    "example": "校长在会上讲话。",
+    "examplePinyin": "Xiào zhǎng zài huì shàng jiǎng huà.",
+    "exampleVi": "Hiệu trưởng phát biểu trong cuộc họp.",
+    "example2": "老人总是很认真地听年轻人讲话。",
+    "examplePinyin2": "Lǎo rén zǒng shì hěn rèn zhēn de tīng nián qīng rén jiǎng huà.",
+    "exampleVi2": "Ông lão luôn rất nghiêm túc nghe người trẻ nói chuyện.",
+    "photo": "https://lh3.googleusercontent.com/d/1AqPqRE7xqAgm4_D8d5j9B44cXEXcpedI=w640",
+    "memo": {
+     "hv": "GIẢNG THOẠI",
+     "s": "Giảng giảng nói, thoại thoại lời → nói, phát biểu.",
+     "chars": {
+      "讲": {
+       "hv": "GIẢNG",
+       "p": [
+        [
+         "讠",
+         "Ngôn · lời nói"
+        ],
+        [
+         "井",
+         "Tỉnh · giếng, gợi âm giảng"
+        ]
+       ],
+       "s": "Lời nói 讠 rõ ràng như nước giếng 井 → nói, giảng, phát biểu.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 讠 (Ngôn · lời nói) biểu nghĩa, phần còn lại gợi âm; lời nói 讠 rõ ràng như nước giếng 井 → nghĩa nói."
+      },
+      "话": {
+       "hv": "THOẠI",
+       "p": [
+        [
+         "讠",
+         "Ngôn · lời nói"
+        ],
+        [
+         "舌",
+         "Thiệt · lưỡi, gợi âm thoại"
+        ]
+       ],
+       "s": "Lưỡi 舌 phát ra lời nói 讠 → lời nói, câu chuyện.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 讠 (Ngôn · lời nói) biểu nghĩa, phần còn lại gợi âm; lưỡi 舌 phát ra lời nói 讠 → nghĩa nói."
+      }
+     }
+    }
+   },
+   {
+    "word": "感情",
+    "pinyin": "gǎnqíng",
+    "pos": "danh từ",
+    "meaning": "tình cảm; cảm xúc; quan hệ tình cảm",
+    "example": "他们之间的感情很好。",
+    "examplePinyin": "Tā men zhī jiān de gǎn qíng hěn hǎo.",
+    "exampleVi": "Tình cảm giữa họ rất tốt.",
+    "example2": "他也会充满感情地讲起自己养过的两只狗。",
+    "examplePinyin2": "Tā yě huì chōng mǎn gǎn qíng de jiǎng qǐ zì jǐ yǎng guò de liǎng zhǐ gǒu.",
+    "exampleVi2": "Ông ấy cũng sẽ đầy tình cảm kể về hai chú chó mình từng nuôi.",
+    "photo": "https://lh3.googleusercontent.com/d/1vxUawAGRouv-1bIIm2tODc_BXJH7pZfh=w640",
+    "memo": {
+     "hv": "CẢM TÌNH",
+     "s": "Cảm cảm xúc, tình tình cảm → tình cảm, cảm xúc.",
+     "chars": {
+      "感": {
+       "hv": "CẢM",
+       "p": [
+        [
+         "咸",
+         "Hàm · tất cả, gợi âm cảm"
+        ],
+        [
+         "心",
+         "Tâm · trái tim"
+        ]
+       ],
+       "s": "Trái tim 心 rung động trước mọi điều 咸 → cảm thấy, cảm xúc, tình cảm.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 咸 (Hàm · tất cả, gợi âm cảm) biểu nghĩa, phần còn lại gợi âm; trái tim 心 rung động trước mọi điều 咸 → nghĩa tình cảm."
+      },
+      "情": {
+       "hv": "TÌNH",
+       "p": [
+        [
+         "忄",
+         "Tâm · trái tim"
+        ],
+        [
+         "青",
+         "Thanh · xanh, gợi âm tình"
+        ]
+       ],
+       "s": "Cảm xúc trong tim 忄 tươi xanh 青 như mầm cây → tình cảm, cảm xúc.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 忄 (Tâm · trái tim) biểu nghĩa, phần còn lại gợi âm; cảm xúc trong tim 忄 tươi xanh 青 như mầm cây → nghĩa tình cảm."
+      }
+     }
+    }
+   },
+   {
+    "word": "陪伴",
+    "pinyin": "péibàn",
+    "pos": "động từ",
+    "meaning": "đồng hành; ở bên; bầu bạn",
+    "example": "女儿经常陪伴父母。",
+    "examplePinyin": "Nǚ ér jīng cháng péi bàn fù mǔ.",
+    "exampleVi": "Con gái thường ở bên bố mẹ.",
+    "example2": "对老人们来说，养狗更多是为了陪伴。",
+    "examplePinyin2": "Duì lǎo rén men lái shuō yǎng gǒu gèng duō shì wèi le péi bàn.",
+    "exampleVi2": "Đối với người già, nuôi chó nhiều hơn là để bầu bạn.",
+    "photo": "https://lh3.googleusercontent.com/d/1AVrukI3kT7thqFxgephsCJtAQgwwfx3f=w640",
+    "memo": {
+     "hv": "BỒI BẠN",
+     "s": "Bồi bồi bên cạnh, bạn bạn đồng hành → ở bên, đồng hành.",
+     "chars": {
+      "陪": {
+       "hv": "BỒI",
+       "p": [
+        [
+         "阝",
+         "Phụ · gò đất"
+        ],
+        [
+         "咅",
+         "Phẫu · gợi âm bồi"
+        ]
+       ],
+       "s": "Đứng bên cạnh như gò đất 阝 kề bên → ở bên, đồng hành, bầu bạn.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 阝 (Phụ · gò đất) biểu nghĩa, phần còn lại gợi âm; đứng bên cạnh như gò đất 阝 kề bên → nghĩa đồng hành."
+      },
+      "伴": {
+       "hv": "BẠN",
+       "p": [
+        [
+         "亻",
+         "Nhân · người"
+        ],
+        [
+         "半",
+         "Bán · một nửa, gợi âm bạn"
+        ]
+       ],
+       "s": "Người 亻 đi cùng, như nửa kia 半 bên cạnh → bạn, đồng hành, bầu bạn.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 亻 (Nhân · người) biểu nghĩa, phần còn lại gợi âm; người 亻 đi cùng, như nửa kia 半 bên cạnh → nghĩa đồng hành."
+      }
+     }
+    }
+   },
+   {
+    "word": "孤独",
+    "pinyin": "gūdú",
+    "pos": "tính từ/danh từ",
+    "meaning": "cô đơn; sự cô đơn",
+    "example": "一个人住久了会感到孤独。",
+    "examplePinyin": "Yí gè rén zhù jiǔ le huì gǎn dào gū dú.",
+    "exampleVi": "Sống một mình lâu sẽ cảm thấy cô đơn.",
+    "example2": "老人常常找不到缓解内心孤独的办法。",
+    "examplePinyin2": "Lǎo rén cháng cháng zhǎo bù dào huǎn jiě nèi xīn gū dú de bàn fǎ.",
+    "exampleVi2": "Người già thường không tìm được cách giảm bớt sự cô đơn trong lòng.",
+    "photo": "https://lh3.googleusercontent.com/d/1mxhY2jaTqlz0iBpSJz9PFyPSkN9JvmyG=w640",
+    "memo": {
+     "hv": "CÔ ĐỘC",
+     "s": "Cô cô một mình, độc độc lẻ loi → cô đơn.",
+     "chars": {
+      "孤": {
+       "hv": "CÔ",
+       "p": [
+        [
+         "子",
+         "Tử · đứa trẻ"
+        ],
+        [
+         "瓜",
+         "Qua · quả dưa, gợi âm cô"
+        ]
+       ],
+       "s": "Đứa trẻ 子 một mình như quả dưa 瓜 lẻ loi trên dây → cô đơn, mồ côi.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 子 (Tử · đứa trẻ) biểu nghĩa, phần còn lại gợi âm; đứa trẻ 子 một mình như quả dưa 瓜 lẻ loi trên dây → nghĩa cô đơn."
+      },
+      "独": {
+       "hv": "ĐỘC",
+       "p": [
+        [
+         "犭",
+         "Khuyển · chó"
+        ],
+        [
+         "虫",
+         "Trùng · sâu, gợi âm độc"
+        ]
+       ],
+       "s": "Con chó 犭 một mình giữ nhà → một mình, độc, cô đơn.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 犭 (Khuyển · chó) biểu nghĩa, phần còn lại gợi âm; con chó 犭 một mình giữ nhà → nghĩa cô đơn."
+      }
+     }
+    }
+   },
+   {
+    "word": "忽视",
+    "pinyin": "hūshì",
+    "pos": "động từ",
+    "meaning": "bỏ qua; xem nhẹ; coi thường",
+    "example": "我们不能忽视安全问题。",
+    "examplePinyin": "Wǒ men bù néng hū shì ān quán wèn tí.",
+    "exampleVi": "Chúng ta không thể xem nhẹ vấn đề an toàn.",
+    "example2": "年轻人甚至会忽视老人的情感需求。",
+    "examplePinyin2": "Nián qīng rén shèn zhì huì hū shì lǎo rén de qíng gǎn xū qiú.",
+    "exampleVi2": "Người trẻ thậm chí sẽ xem nhẹ nhu cầu tình cảm của người già.",
+    "photo": "https://lh3.googleusercontent.com/d/1mQfm-5s5TNLe0p-n0IABm9ClMDVHHt9f=w640",
+    "memo": {
+     "hv": "HỐT THỊ",
+     "s": "Hốt hốt quên, thị thị nhìn → xem nhẹ, bỏ qua.",
+     "chars": {
+      "忽": {
+       "hv": "HỐT",
+       "p": [
+        [
+         "勿",
+         "Vật · đừng, gợi âm hốt"
+        ],
+        [
+         "心",
+         "Tâm · trái tim"
+        ]
+       ],
+       "s": "Trong tim 心 bỗng quên mất, đừng 勿 để ý nữa → bỗng nhiên, xem nhẹ, bỏ qua.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 勿 (Vật · đừng, gợi âm hốt) biểu nghĩa, phần còn lại gợi âm; trong tim 心 bỗng quên mất, đừng 勿 để ý nữa → nghĩa bỏ qua."
+      },
+      "视": {
+       "hv": "THỊ",
+       "p": [
+        [
+         "礻",
+         "Thị · lễ, thần"
+        ],
+        [
+         "见",
+         "Kiến · thấy"
+        ]
+       ],
+       "s": "Nhìn 见 kỹ như khi làm lễ 礻 → nhìn, coi, xem nhẹ.",
+       "t": "Hội ý",
+       "e": "Hội ý: 礻 (Thị · lễ, thần) + 见 (Kiến · thấy) ghép lại gợi nghĩa của chữ 视."
+      }
+     }
+    }
+   },
+   {
+    "word": "情感",
+    "pinyin": "qínggǎn",
+    "pos": "danh từ",
+    "meaning": "tình cảm; cảm xúc; trải nghiệm tình cảm",
+    "example": "这首歌表达了深厚的情感。",
+    "examplePinyin": "Zhè shǒu gē biǎo dá le shēn hòu de qíng gǎn.",
+    "exampleVi": "Bài hát này thể hiện tình cảm sâu sắc.",
+    "example2": "年轻人往往不了解那种孤独的感受。",
+    "examplePinyin2": "Nián qīng rén wǎng wǎng bù liǎo jiě nà zhǒng gū dú de gǎn shòu.",
+    "exampleVi2": "Người trẻ thường không hiểu cảm giác cô đơn đó.",
+    "photo": "https://lh3.googleusercontent.com/d/1J3sicwxYpUvzvtnb3HbUbiK1K8U__fl3=w640",
+    "memo": {
+     "hv": "TÌNH CẢM",
+     "s": "Tình tình, cảm cảm xúc → tình cảm, cảm xúc.",
+     "chars": {
+      "情": {
+       "hv": "TÌNH",
+       "p": [
+        [
+         "忄",
+         "Tâm · trái tim"
+        ],
+        [
+         "青",
+         "Thanh · xanh, gợi âm tình"
+        ]
+       ],
+       "s": "Cảm xúc trong tim 忄 tươi xanh 青 như mầm cây → tình cảm, cảm xúc.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 忄 (Tâm · trái tim) biểu nghĩa, phần còn lại gợi âm; cảm xúc trong tim 忄 tươi xanh 青 như mầm cây → nghĩa tình cảm."
+      },
+      "感": {
+       "hv": "CẢM",
+       "p": [
+        [
+         "咸",
+         "Hàm · tất cả, gợi âm cảm"
+        ],
+        [
+         "心",
+         "Tâm · trái tim"
+        ]
+       ],
+       "s": "Trái tim 心 rung động trước mọi điều 咸 → cảm thấy, cảm xúc, tình cảm.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 咸 (Hàm · tất cả, gợi âm cảm) biểu nghĩa, phần còn lại gợi âm; trái tim 心 rung động trước mọi điều 咸 → nghĩa tình cảm."
+      }
+     }
+    }
+   },
+   {
+    "word": "需求",
+    "pinyin": "xūqiú",
+    "pos": "danh từ",
+    "meaning": "nhu cầu; yêu cầu; nhu cầu thị trường",
+    "example": "公司了解客户的需求。",
+    "examplePinyin": "Gōng sī liǎo jiě kè hù de xū qiú.",
+    "exampleVi": "Công ty tìm hiểu nhu cầu của khách hàng.",
+    "example2": "我们不能忽视老人的情感需求。",
+    "examplePinyin2": "Wǒ men bù néng hū shì lǎo rén de qíng gǎn xū qiú.",
+    "exampleVi2": "Chúng ta không thể xem nhẹ nhu cầu tình cảm của người già.",
+    "photo": "https://lh3.googleusercontent.com/d/13n4ZvptzzR5CIzIHwrhspS0VR0uK0J0r=w640",
+    "memo": {
+     "hv": "NHU CẦU",
+     "s": "Cần nhu, cầu cầu xin → nhu cầu.",
+     "chars": {
+      "需": {
+       "hv": "NHU",
+       "p": [
+        [
+         "雨",
+         "Vũ · mưa"
+        ],
+        [
+         "而",
+         "Nhi · râu, gợi âm nhu"
+        ]
+       ],
+       "s": "Mưa 雨 rơi xuống, cây cối cần nước để sống → cần, nhu cầu.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 雨 (Vũ · mưa) biểu nghĩa, phần còn lại gợi âm; mưa 雨 rơi xuống, cây cối cần nước để sống → nghĩa nhu cầu."
+      },
+      "求": {
+       "hv": "CẦU",
+       "p": [
+        [
+         "求",
+         "Cầu · xin, tìm"
+        ]
+       ],
+       "s": "Mặc áo lông thú, cầu xin điều mình cần → xin, tìm kiếm, nhu cầu.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Mặc áo lông thú, cầu xin điều mình cần → xin, tìm kiếm, nhu cầu."
+      }
+     }
+    }
+   },
+   {
+    "word": "结合",
+    "pinyin": "jiéhé",
+    "pos": "động từ",
+    "meaning": "kết hợp; liên kết; gắn kết",
+    "example": "学习要结合实际。",
+    "examplePinyin": "Xué xí yào jié hé shí jì.",
+    "exampleVi": "Học tập phải kết hợp với thực tế.",
+    "example2": "这位老人把年轻人、狗、老年人很好地结合在了一起。",
+    "examplePinyin2": "Zhè wèi lǎo rén bǎ nián qīng rén gǒu lǎo nián rén hěn hǎo de jié hé zài le yì qǐ.",
+    "exampleVi2": "Ông lão này đã kết hợp rất tốt người trẻ, chó và người già lại với nhau.",
+    "photo": "https://lh3.googleusercontent.com/d/1m65RzPV9QRuNq5s02kbOboX0EHUMVryG=w640",
+    "memo": {
+     "hv": "KẾT HỢP",
+     "s": "Thắt kết, hợp hợp lại → kết hợp, gắn kết.",
+     "chars": {
+      "结": {
+       "hv": "KẾT",
+       "p": [
+        [
+         "纟",
+         "Mịch · sợi tơ"
+        ],
+        [
+         "吉",
+         "Cát · tốt lành, gợi âm kết"
+        ]
+       ],
+       "s": "Sợi tơ 纟 thắt nút tốt lành 吉 gắn hai đầu → kết, buộc, kết hợp.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 纟 (Mịch · sợi tơ) biểu nghĩa, phần còn lại gợi âm; sợi tơ 纟 thắt nút tốt lành 吉 gắn hai đầu → nghĩa kết hợp."
+      },
+      "合": {
+       "hv": "HỢP",
+       "p": [
+        [
+         "人",
+         "Nhân · người"
+        ],
+        [
+         "口",
+         "Khẩu · miệng"
+        ]
+       ],
+       "s": "Mọi người 人 cùng một tiếng nói 口, khép lại vừa nhau → hợp, tập hợp, kết hợp.",
+       "t": "Hội ý",
+       "e": "Hội ý: 人 (Nhân · người) + 口 (Khẩu · miệng) ghép lại gợi nghĩa của chữ 合."
+      }
+     }
+    }
+   },
+   {
+    "word": "强调",
+    "pinyin": "qiángdiào",
+    "pos": "động từ",
+    "meaning": "nhấn mạnh; đặc biệt lưu ý",
+    "example": "老师强调要按时交作业。",
+    "examplePinyin": "Lǎo shī qiáng diào yào àn shí jiāo zuò yè.",
+    "exampleVi": "Cô giáo nhấn mạnh phải nộp bài đúng hạn.",
+    "example2": "他没有强调自己的孤独。",
+    "examplePinyin2": "Tā méi yǒu qiáng diào zì jǐ de gū dú.",
+    "exampleVi2": "Ông ấy không nhấn mạnh sự cô đơn của mình.",
+    "photo": "https://lh3.googleusercontent.com/d/1Op0gmquJtX52MdFfo_IlKHiamxVa0vLu=w640",
+    "memo": {
+     "hv": "CƯỜNG ĐIỆU",
+     "s": "Mạnh cường, điệu điệu giọng → nhấn mạnh.",
+     "chars": {
+      "强": {
+       "hv": "CƯỜNG",
+       "p": [
+        [
+         "弓",
+         "Cung · cây cung"
+        ],
+        [
+         "虽",
+         "Tuy · tuy, gợi âm cường"
+        ]
+       ],
+       "s": "Cây cung 弓 cứng mạnh, kéo khó đứt → mạnh, nhấn mạnh, kiên cường.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 弓 (Cung · cây cung) biểu nghĩa, phần còn lại gợi âm; cây cung 弓 cứng mạnh, kéo khó đứt → nghĩa nhấn mạnh."
+      },
+      "调": {
+       "hv": "ĐIỆU",
+       "p": [
+        [
+         "讠",
+         "Ngôn · lời nói"
+        ],
+        [
+         "周",
+         "Chu · vòng quanh, gợi âm điệu"
+        ]
+       ],
+       "s": "Lời nói 讠 điều chỉnh vòng quanh 周 cho hài hòa → điều chỉnh, giọng điệu, nhấn mạnh.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 讠 (Ngôn · lời nói) biểu nghĩa, phần còn lại gợi âm; lời nói 讠 điều chỉnh vòng quanh 周 cho hài hòa → nghĩa nhấn mạnh."
+      }
+     }
+    }
+   },
+   {
+    "word": "寻找",
+    "pinyin": "xúnzhǎo",
+    "pos": "động từ",
+    "meaning": "tìm kiếm; tìm",
+    "example": "他在寻找丢失的钥匙。",
+    "examplePinyin": "Tā zài xún zhǎo diū shī de yào shi.",
+    "exampleVi": "Anh ấy đang tìm chiếc chìa khóa bị mất.",
+    "example2": "他主动去寻找缓解孤独的办法。",
+    "examplePinyin2": "Tā zhǔ dòng qù xún zhǎo huǎn jiě gū dú de bàn fǎ.",
+    "exampleVi2": "Ông ấy chủ động đi tìm cách giảm bớt cô đơn.",
+    "photo": "https://lh3.googleusercontent.com/d/1Oxv5DQNXC-czhbkr_hQpdU5cp7Us1JFZ=w640",
+    "memo": {
+     "hv": "TẦM TRẢO",
+     "s": "Tầm tầm, trảo trảo tìm → tìm kiếm.",
+     "chars": {
+      "寻": {
+       "hv": "TẦM",
+       "p": [
+        [
+         "寻",
+         "Tầm · tìm kiếm"
+        ]
+       ],
+       "s": "Hai tay vươn ra dò tìm vật đã mất → tìm kiếm.",
+       "t": "Hội ý",
+       "e": "Hội ý: 寻 (Tầm · tìm kiếm) ghép lại gợi nghĩa của chữ 寻."
+      },
+      "找": {
+       "hv": "TRẢO",
+       "p": [
+        [
+         "扌",
+         "Thủ · bàn tay"
+        ],
+        [
+         "戈",
+         "Qua · giáo, gợi âm trảo"
+        ]
+       ],
+       "s": "Tay 扌 cầm giáo 戈 đi tìm vật → tìm, kiếm.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 扌 (Thủ · bàn tay) biểu nghĩa, phần còn lại gợi âm; tay 扌 cầm giáo 戈 đi tìm vật → nghĩa tìm kiếm."
+      }
+     }
+    }
+   },
+   {
+    "word": "大型",
+    "pinyin": "dàxíng",
+    "pos": "tính từ",
+    "meaning": "lớn; quy mô lớn",
+    "example": "这里将举办大型活动。",
+    "examplePinyin": "Zhè lǐ jiāng jǔ bàn dà xíng huó dòng.",
+    "exampleVi": "Nơi đây sẽ tổ chức một hoạt động quy mô lớn.",
+    "example2": "它并不是一个大型团体，也没有管理机构。",
+    "examplePinyin2": "Tā bìng bú shì yí gè dà xíng tuán tǐ yě méi yǒu guǎn lǐ jī gòu.",
+    "exampleVi2": "Nó không phải là một đoàn thể lớn, cũng không có cơ quan quản lý.",
+    "photo": "https://lh3.googleusercontent.com/d/1-mP6a2OKT3uuc9vRVf5gaKIrRPUsQtLc=w640",
+    "memo": {
+     "hv": "ĐẠI HÌNH",
+     "s": "Lớn đại, hình hình kiểu quy mô → lớn, quy mô lớn.",
+     "chars": {
+      "大": {
+       "hv": "ĐẠI",
+       "p": [
+        [
+         "大",
+         "Đại · lớn"
+        ]
+       ],
+       "s": "Người dang tay chân, thân hình lớn → lớn, đại.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Người dang tay chân, thân hình lớn → lớn, đại."
+      },
+      "型": {
+       "hv": "HÌNH",
+       "p": [
+        [
+         "刑",
+         "Hình · khuôn, gợi âm hình"
+        ],
+        [
+         "土",
+         "Thổ · đất"
+        ]
+       ],
+       "s": "Khuôn 刑 nặn đất 土 thành hình mẫu → kiểu, loại, quy mô lớn.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 刑 (Hình · khuôn, gợi âm hình) biểu nghĩa, phần còn lại gợi âm; khuôn 刑 nặn đất 土 thành hình mẫu → nghĩa lớn."
+      }
+     }
+    }
+   },
+   {
+    "word": "急忙",
+    "pinyin": "jímáng",
+    "pos": "trạng từ",
+    "meaning": "vội vàng; vội vã; hấp tấp",
+    "example": "他急忙跑去车站。",
+    "examplePinyin": "Tā jí máng pǎo qù chē zhàn.",
+    "exampleVi": "Anh ấy vội vàng chạy đến nhà ga.",
+    "example2": "我担心坏了，急忙把他带到旁边。",
+    "examplePinyin2": "Wǒ dān xīn huài le jí máng bǎ tā dài dào páng biān.",
+    "exampleVi2": "Tôi lo lắng quá, vội vàng đưa nó sang bên cạnh.",
+    "photo": "https://lh3.googleusercontent.com/d/1PHZkJuWn6-fgLX7KQspbNTZIh92K0zKv=w640",
+    "memo": {
+     "hv": "CẤP MANG",
+     "s": "Gấp cấp, mang mang bận rộn → vội vàng, vội vã.",
+     "chars": {
+      "急": {
+       "hv": "CẤP",
+       "p": [
+        [
+         "急",
+         "Cấp · vội, gấp"
+        ]
+       ],
+       "s": "Trong lòng nóng ruột, muốn làm ngay → vội, gấp, vội vàng.",
+       "t": "Hội ý",
+       "e": "Hội ý: 急 (Cấp · vội, gấp) ghép lại gợi nghĩa của chữ 急."
+      },
+      "忙": {
+       "hv": "MANG",
+       "p": [
+        [
+         "忄",
+         "Tâm · trái tim"
+        ],
+        [
+         "亡",
+         "Vong · mất, gợi âm mang"
+        ]
+       ],
+       "s": "Tim 忄 rối như sắp mất 亡 việc gì đó → bận, vội vàng.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 忄 (Tâm · trái tim) biểu nghĩa, phần còn lại gợi âm; tim 忄 rối như sắp mất 亡 việc gì đó → nghĩa vội vàng."
+      }
+     }
+    }
+   },
+   {
+    "word": "充分",
+    "pinyin": "chōngfèn",
+    "pos": "tính từ/trạng từ",
+    "meaning": "đầy đủ; sung túc; một cách đầy đủ",
+    "example": "出发前要充分准备。",
+    "examplePinyin": "Chū fā qián yào chōng fèn zhǔn bèi.",
+    "exampleVi": "Trước khi xuất phát phải chuẩn bị đầy đủ.",
+    "example2": "老人对他们表现出充分的理解。",
+    "examplePinyin2": "Lǎo rén duì tā men biǎo xiàn chū chōng fèn de lǐ jiě.",
+    "exampleVi2": "Ông lão thể hiện sự thấu hiểu đầy đủ đối với họ.",
+    "photo": "https://lh3.googleusercontent.com/d/1jUUqR0Tg9uov5yeCuJuMm5eRG_C2tvGZ=w640",
+    "memo": {
+     "hv": "SUNG PHÂN",
+     "s": "Đầy sung, phân phân đủ phần → đầy đủ.",
+     "chars": {
+      "充": {
+       "hv": "SUNG",
+       "p": [
+        [
+         "充",
+         "Sung · đầy đủ"
+        ]
+       ],
+       "s": "Đứa trẻ lớn đầy đặn, no đủ → đầy đủ, sung túc, bổ sung.",
+       "t": "Hội ý",
+       "e": "Hội ý: 充 (Sung · đầy đủ) ghép lại gợi nghĩa của chữ 充."
+      },
+      "分": {
+       "hv": "PHÂN",
+       "p": [
+        [
+         "八",
+         "Bát · chia ra"
+        ],
+        [
+         "刀",
+         "Đao · dao"
+        ]
+       ],
+       "s": "Dùng dao 刀 chia 八 vật ra thành phần → chia, phần, đầy đủ.",
+       "t": "Hội ý",
+       "e": "Hội ý: 八 (Bát · chia ra) + 刀 (Đao · dao) ghép lại gợi nghĩa của chữ 分."
+      }
+     }
+    }
+   },
+   {
+    "word": "逐渐",
+    "pinyin": "zhújiàn",
+    "pos": "trạng từ",
+    "meaning": "dần dần; từng bước",
+    "example": "天气逐渐变暖了。",
+    "examplePinyin": "Tiān qì zhú jiàn biàn nuǎn le.",
+    "exampleVi": "Thời tiết dần dần ấm lên.",
+    "example2": "老人们会逐渐失去家人的陪伴。",
+    "examplePinyin2": "Lǎo rén men huì zhú jiàn shī qù jiā rén de péi bàn.",
+    "exampleVi2": "Người già sẽ dần dần mất đi sự bầu bạn của người nhà.",
+    "photo": "https://lh3.googleusercontent.com/d/1FbisKv9qde2tb5NBrXbKyPfxnPlO5wdX=w640",
+    "memo": {
+     "hv": "TRỤC TIỆM",
+     "s": "Trục trục từng bước, tiệm tiệm thấm dần → dần dần.",
+     "chars": {
+      "逐": {
+       "hv": "TRỤC",
+       "p": [
+        [
+         "辶",
+         "Sước · đi"
+        ],
+        [
+         "豕",
+         "Thỉ · lợn, gợi âm trục"
+        ]
+       ],
+       "s": "Chạy đi 辶 đuổi theo con lợn 豕 từng bước → đuổi theo, dần dần.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 辶 (Sước · đi) biểu nghĩa, phần còn lại gợi âm; chạy đi 辶 đuổi theo con lợn 豕 từng bước → nghĩa dần dần."
+      },
+      "渐": {
+       "hv": "TIỆM",
+       "p": [
+        [
+         "氵",
+         "Thủy · nước"
+        ],
+        [
+         "斩",
+         "Trảm · chặt, gợi âm tiệm"
+        ]
+       ],
+       "s": "Nước 氵 thấm dần từng chút như chặt 斩 từng nhát → dần dần, từng bước.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 氵 (Thủy · nước) biểu nghĩa, phần còn lại gợi âm; nước 氵 thấm dần từng chút như chặt 斩 từng nhát → nghĩa dần dần."
+      }
+     }
+    }
+   },
+   {
+    "word": "打破",
+    "pinyin": "dǎpò",
+    "pos": "động từ",
+    "meaning": "đập vỡ; phá vỡ; phá (kỷ lục)",
+    "example": "他打破了学校的纪录。",
+    "examplePinyin": "Tā dǎ pò le xué xiào de jì lù.",
+    "exampleVi": "Anh ấy đã phá kỷ lục của trường.",
+    "example2": "遛狗大队里的大爷却打破了我的这种传统看法。",
+    "examplePinyin2": "Liù gǒu dà duì lǐ de dà ye què dǎ pò le wǒ de zhè zhǒng chuán tǒng kàn fa.",
+    "exampleVi2": "Nhưng ông cụ trong Đội dắt chó đi dạo lại phá vỡ cách nhìn truyền thống này của tôi.",
+    "photo": "https://lh3.googleusercontent.com/d/1XQ-eoUFTj0a2VxBJus-gOc61ieh-XDbm=w640",
+    "memo": {
+     "hv": "ĐẢ PHÁ",
+     "s": "Đả đả đập, phá phá vỡ → phá vỡ, đập vỡ.",
+     "chars": {
+      "打": {
+       "hv": "ĐẢ",
+       "p": [
+        [
+         "扌",
+         "Thủ · bàn tay"
+        ],
+        [
+         "丁",
+         "Đinh · đinh, gợi âm đả"
+        ]
+       ],
+       "s": "Tay 扌 cầm búa đóng đinh 丁 → đánh, đập, phá.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 扌 (Thủ · bàn tay) biểu nghĩa, phần còn lại gợi âm; tay 扌 cầm búa đóng đinh 丁 → nghĩa đập vỡ."
+      },
+      "破": {
+       "hv": "PHÁ",
+       "p": [
+        [
+         "石",
+         "Thạch · đá"
+        ],
+        [
+         "皮",
+         "Bì · da, gợi âm phá"
+        ]
+       ],
+       "s": "Đá 石 bị đập vỡ lớp vỏ da 皮 bên ngoài → vỡ, phá vỡ, phá kỷ lục.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 石 (Thạch · đá) biểu nghĩa, phần còn lại gợi âm; đá 石 bị đập vỡ lớp vỏ da 皮 bên ngoài → nghĩa đập vỡ."
+      }
+     }
+    }
+   }
+  ],
   "text": [],
   "grammar": []
  },
