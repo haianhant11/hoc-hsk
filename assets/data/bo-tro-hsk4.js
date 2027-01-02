@@ -226,7 +226,7 @@ window.boTroHSK4Lessons = [
     "meaning": "bên ngoài",
     "example": "外面的世界很精彩，他决定出去闯一闯。",
     "examplePinyin": "Wài miàn de shì jiè hěn jīng cǎi, tā jué dìng chū qù chuǎng yī chuǎng.",
-    "exampleVi": "Thế giới bên ngoài rất精彩, anh ấy quyết định ra ngoài xông pha một phen.",
+    "exampleVi": "Thế giới bên ngoài rất đặc sắc, anh ấy quyết định ra ngoài xông pha một phen.",
     "example2": "外面下雨了，记得带伞。",
     "examplePinyin2": "Wài miàn xià yǔ le, jì de dài sǎn.",
     "exampleVi2": "Bên ngoài mưa rồi, nhớ mang theo ô.",
@@ -2148,6 +2148,323 @@ window.boTroHSK4Lessons = [
      "fullPinyin": "Lǎo shī zhǐ dǎo tā xuǎn zé le hé shì de zhuān yè."
     }
    ]
+  },
+  "workbook": {
+   "section": "练习 · Luyện tập tổng hợp",
+   "sectionVi": "Nghe, đọc, viết theo từ vựng và bài khóa Bài 1",
+   "listening": [
+    {
+     "listen": "女：哥，你还记得我们小时候住的房子吗？男：记得一点儿，可是很多细节我都忘了。",
+     "question": "男的对小时候的房子记得怎么样？",
+     "options": [
+      "记得很清楚",
+      "只记得一点儿",
+      "完全没住过",
+      "不想回答"
+     ],
+     "answer": 1,
+     "explainVi": "Người anh chỉ nhớ một chút, nhiều chi tiết đã quên."
+    },
+    {
+     "listen": "他小时候天天在外面玩，摸鱼、抓鸟，什么新鲜事物都想看一看。",
+     "question": "他小时候喜欢做什么？",
+     "options": [
+      "在家看书",
+      "在外面玩",
+      "睡觉做梦",
+      "帮父母工作"
+     ],
+     "answer": 1,
+     "explainVi": "Hồi nhỏ anh ấy ngày nào cũng chơi bên ngoài, bắt cá, bắt chim."
+    },
+    {
+     "listen": "妹妹考上市区的高中以后，兄妹俩总算在同一所学校了，可是哥哥学习极紧张，他们几乎没见过面。",
+     "question": "为什么他们在学校几乎没见过面？",
+     "options": [
+      "学校太远",
+      "哥哥学习很紧张",
+      "妹妹不想见哥哥",
+      "他们不在同一所学校"
+     ],
+     "answer": 1,
+     "explainVi": "Anh trai học vô cùng căng thẳng nên hai anh em gần như không gặp nhau ở trường."
+    },
+    {
+     "listen": "哥哥从上海来南京看妹妹，带了一大袋零食，离开时还留下了二百块钱。",
+     "question": "哥哥离开时给妹妹留下了什么？",
+     "options": [
+      "一本书",
+      "二百块钱",
+      "一件衣服",
+      "一张车票"
+     ],
+     "answer": 1,
+     "explainVi": "Anh trai để lại cho em gái hai trăm tệ."
+    },
+    {
+     "listen": "以前我总觉得哥哥是超人，什么困难都能解决。现在我明白了，他也需要家人的依靠。",
+     "question": "说话的人现在怎么想？",
+     "options": [
+      "哥哥什么都能解决",
+      "哥哥也需要依靠",
+      "哥哥比她大很多",
+      "她不想见哥哥"
+     ],
+     "answer": 1,
+     "explainVi": "Bây giờ cô ấy hiểu anh trai cũng cần chỗ dựa của gia đình."
+    }
+   ],
+   "picListen": [
+    {
+     "listen": "哥哥提着一大袋零食来看妹妹。",
+     "options": [
+      "袋",
+      "邻居",
+      "高考",
+      "南京"
+     ],
+     "answer": 0,
+     "explainVi": "一袋零食 — một túi đồ ăn vặt.",
+     "pictures": [
+      "https://lh3.googleusercontent.com/d/1nxyYq6LS8qhAI1scZRvYZyHqr9wSV3H0=w640",
+      "https://lh3.googleusercontent.com/d/18hEeShFs1qYxtDO9IFO68VWqaAkviC9t=w640",
+      "https://lh3.googleusercontent.com/d/1ijWmdipY_reWwg6_8HyCzCzRxpP8stZs=w640",
+      "https://lh3.googleusercontent.com/d/1CPwBPfPCnqltF_bNbI7agw5grEMAwb3K=w640"
+     ]
+    },
+    {
+     "listen": "妹妹在南京上大学，哥哥特意来看她。",
+     "options": [
+      "南京",
+      "市区",
+      "袋",
+      "姐妹"
+     ],
+     "answer": 0,
+     "explainVi": "南京 Nánjīng — Nam Kinh.",
+     "pictures": [
+      "https://lh3.googleusercontent.com/d/1CPwBPfPCnqltF_bNbI7agw5grEMAwb3K=w640",
+      "https://lh3.googleusercontent.com/d/1u8U6CawxOgjDqwlVKER1fFXLPySB5qyN=w640",
+      "https://lh3.googleusercontent.com/d/1nxyYq6LS8qhAI1scZRvYZyHqr9wSV3H0=w640",
+      "https://lh3.googleusercontent.com/d/1R7IDNPxEaU6YIsI5fGNkrF_Ax3ZpHmEf=w640"
+     ]
+    },
+    {
+     "listen": "高考填志愿的时候，她请哥哥指导。",
+     "options": [
+      "高考",
+      "生活费",
+      "方向",
+      "责任"
+     ],
+     "answer": 0,
+     "explainVi": "高考 gāokǎo — kỳ thi đại học.",
+     "pictures": [
+      "https://lh3.googleusercontent.com/d/1ijWmdipY_reWwg6_8HyCzCzRxpP8stZs=w640",
+      "https://lh3.googleusercontent.com/d/1L2pvt1YqtWbl7i72Q7xbzLeFtrXu7Z3N=w640",
+      "https://lh3.googleusercontent.com/d/19TyyYUB9Jje0oXwcd2jleeJUme4paW6L=w640",
+      "https://lh3.googleusercontent.com/d/14WGCcuHUKFMmKUss0knEg_rVbIoMEixH=w640"
+     ]
+    }
+   ],
+   "reading": {
+    "passage": "小时候，妹妹总觉得哥哥比自己大得多。哥哥在外面摸鱼、抓鸟，见过很多新鲜事物；妹妹却常常和邻居家的姐妹在家附近玩。后来妹妹考上市区的高中，兄妹俩总算同校了，可是哥哥忙着准备高考，两个人几乎没在学校见过面。妹妹上大学以后，哥哥从上海到南京看她，带来一大袋零食，还把自己的生活费留给她一部分。那时妹妹才慢慢明白：哥哥只比她大两岁，他不是超人，也会累，也需要家人的依靠。",
+    "items": [
+     {
+      "question": "小时候妹妹为什么觉得哥哥比自己大得多？",
+      "options": [
+       "哥哥比她大十岁",
+       "哥哥见过很多新鲜事物",
+       "哥哥已经工作了",
+       "哥哥住在南京"
+      ],
+      "answer": 1,
+      "explainVi": "Anh trai từng thấy nhiều thứ mới lạ nên em gái cảm thấy anh lớn hơn mình rất nhiều."
+     },
+     {
+      "question": "兄妹俩同校以后为什么几乎没见过面？",
+      "options": [
+       "哥哥忙着准备高考",
+       "妹妹不住在学校",
+       "学校在市区",
+       "哥哥去了上海"
+      ],
+      "answer": 0,
+      "explainVi": "Anh trai bận chuẩn bị thi đại học."
+     },
+     {
+      "question": "哥哥去南京看妹妹时带了什么？",
+      "options": [
+       "一大袋零食",
+       "一本新书",
+       "一件衣服",
+       "一张地图"
+      ],
+      "answer": 0,
+      "explainVi": "Anh mang theo một túi đồ ăn vặt lớn."
+     },
+     {
+      "question": "“他不是超人”是什么意思？",
+      "options": [
+       "他不会飞",
+       "他也会累，需要依靠",
+       "他不喜欢妹妹",
+       "他比妹妹小"
+      ],
+      "answer": 1,
+      "explainVi": "Anh ấy cũng biết mệt và cần chỗ dựa."
+     },
+     {
+      "question": "这段话主要讲什么？",
+      "options": [
+       "怎样准备高考",
+       "妹妹慢慢理解了哥哥",
+       "南京的大学生活",
+       "邻居家的姐妹"
+      ],
+      "answer": 1,
+      "explainVi": "Đoạn văn kể việc em gái dần hiểu anh trai hơn."
+     }
+    ]
+   },
+   "judge": [
+    {
+     "statement": "作者的哥哥比她大两岁。",
+     "answer": 0,
+     "explainVi": "Đúng — anh trai chỉ hơn tác giả hai tuổi."
+    },
+    {
+     "statement": "作者小时候经常和哥哥一起摸鱼、抓鸟。",
+     "answer": 1,
+     "explainVi": "Sai — anh trai chơi với đám con trai lớn; tác giả chơi với chị em nhà hàng xóm."
+    },
+    {
+     "statement": "哥哥去南京看妹妹时，妹妹已经上大学了。",
+     "answer": 0,
+     "explainVi": "Đúng — khi ấy tác giả mới vào đại học."
+    },
+    {
+     "statement": "作者现在认为事事都可以依靠哥哥。",
+     "answer": 1,
+     "explainVi": "Sai — tác giả hiểu không thể việc gì cũng dựa vào anh, hai anh em nên dựa vào lẫn nhau."
+    }
+   ],
+   "translate": [
+    {
+     "vi": "Anh trai chỉ hơn tôi hai tuổi, nhưng hồi nhỏ tôi luôn cảm thấy anh lớn hơn tôi rất nhiều.",
+     "sample": "哥哥只比我大两岁，可是小时候我总觉得他比我大得多。"
+    },
+    {
+     "vi": "Khi điền nguyện vọng thi đại học, tôi đã nhờ anh trai hướng dẫn.",
+     "sample": "高考填志愿的时候，我请哥哥指导。"
+    },
+    {
+     "vi": "Bây giờ tôi hiểu rằng anh trai cũng cần chỗ dựa của gia đình.",
+     "sample": "现在我明白了，哥哥也需要家人的依靠。"
+    }
+   ]
+  },
+  "bookEx": {
+   "cloze": {
+    "parts": [
+     "我小时候总觉得哥哥是个",
+     "，什么困难他都能解决。学习有",
+     "了，我写信问他；高考填",
+     "时，我请他",
+     "。后来我才发现，哥哥只比我大两岁，他也要",
+     "很多责任，也需要家人的",
+     "。"
+    ],
+    "options": [
+     {
+      "zh": "疑问"
+     },
+     {
+      "zh": "承担"
+     },
+     {
+      "zh": "超人"
+     },
+     {
+      "zh": "依靠"
+     },
+     {
+      "zh": "志愿"
+     },
+     {
+      "zh": "指导"
+     }
+    ],
+    "answers": [
+     2,
+     0,
+     4,
+     5,
+     1,
+     3
+    ],
+    "passageVi": "Hồi nhỏ tôi luôn cảm thấy anh trai là một siêu nhân, khó khăn nào anh cũng giải quyết được. Học tập có thắc mắc, tôi viết thư hỏi anh; khi điền nguyện vọng thi đại học, tôi nhờ anh hướng dẫn. Sau này tôi mới phát hiện anh chỉ hơn tôi hai tuổi, anh cũng phải gánh vác nhiều trách nhiệm và cũng cần chỗ dựa của gia đình."
+   },
+   "pic": [
+    {
+     "word": "怀念",
+     "wordPinyin": "huáiniàn",
+     "wordVi": "nhớ nhung, hoài niệm",
+     "img": "https://lh3.googleusercontent.com/d/11Mjh_peHyqhhuL4rdI03ZQlewpJlHATL=w640",
+     "sample": "每次看到老照片，她都会怀念童年的日子。",
+     "samplePinyin": "Měi cì kàn dào lǎo zhào piàn, tā dōu huì huái niàn tóng nián de rì zi.",
+     "sampleVi": "Mỗi lần nhìn thấy ảnh cũ, cô ấy đều nhớ về những ngày thơ ấu."
+    },
+    {
+     "word": "邻居",
+     "wordPinyin": "línjū",
+     "wordVi": "hàng xóm",
+     "img": "https://lh3.googleusercontent.com/d/18hEeShFs1qYxtDO9IFO68VWqaAkviC9t=w640",
+     "sample": "邻居家的姐妹常常来找她玩。",
+     "samplePinyin": "Lín jū jiā de jiě mèi cháng cháng lái zhǎo tā wán.",
+     "sampleVi": "Chị em nhà hàng xóm thường đến tìm cô ấy chơi."
+    },
+    {
+     "word": "羡慕",
+     "wordPinyin": "xiànmù",
+     "wordVi": "ghen tị, ngưỡng mộ",
+     "img": "https://lh3.googleusercontent.com/d/1bAMaPXGENQFU0oIy99F0Aw9wsAt-mgsf=w640",
+     "sample": "同学们都很羡慕她有一个好哥哥。",
+     "samplePinyin": "Tóng xué men dōu hěn xiàn mù tā yǒu yí gè hǎo gē ge.",
+     "sampleVi": "Các bạn cùng lớp đều rất ngưỡng mộ cô ấy có một người anh tốt."
+    },
+    {
+     "word": "责任",
+     "wordPinyin": "zérèn",
+     "wordVi": "trách nhiệm",
+     "img": "https://lh3.googleusercontent.com/d/14WGCcuHUKFMmKUss0knEg_rVbIoMEixH=w640",
+     "sample": "长大以后，我们要学会承担自己的责任。",
+     "samplePinyin": "Zhǎng dà yǐ hòu, wǒ men yào xué huì chéng dān zì jǐ de zé rèn.",
+     "sampleVi": "Sau khi trưởng thành, chúng ta phải học cách gánh vác trách nhiệm của mình."
+    },
+    {
+     "word": "依靠",
+     "wordPinyin": "yīkào",
+     "wordVi": "dựa vào, chỗ dựa",
+     "img": "https://lh3.googleusercontent.com/d/1baM-128Oxy5Bgl4F0uNsZDDoeJN1rOq1=w640",
+     "sample": "遇到困难时，兄妹俩可以互相依靠。",
+     "samplePinyin": "Yù dào kùn nan shí, xiōng mèi liǎ kě yǐ hù xiāng yī kào.",
+     "sampleVi": "Khi gặp khó khăn, hai anh em có thể dựa vào lẫn nhau."
+    }
+   ],
+   "tasks": {
+    "speakTypeZh": "口头表达",
+    "speakTypeVi": "Nói",
+    "speakZh": "请介绍你的哥哥或姐姐（没有哥哥姐姐的，介绍一位你依靠的人）：他/她比你大还是小？小时候你们一起做过什么？你为什么依靠他/她？",
+    "speakVi": "Hãy giới thiệu anh/chị của bạn (nếu không có anh chị, giới thiệu một người bạn dựa vào): anh/chị hơn hay kém tuổi bạn? Hồi nhỏ hai người từng làm gì cùng nhau? Vì sao bạn dựa vào người ấy?",
+    "speakSample": "我有一个哥哥，他只比我大两岁。小时候，他天天在外面玩，我常常和邻居家的姐妹在一起。那时我总觉得他比我大得多，什么都懂。后来我上大学了，他特意来看我，还给我带了一大袋零食。现在我明白了，他不是超人，也会累。遇到困难时，我们应该互相依靠。",
+    "speakSampleVi": "Tôi có một người anh trai, anh chỉ hơn tôi hai tuổi. Hồi nhỏ, ngày nào anh cũng chơi bên ngoài, còn tôi thường ở cùng chị em nhà hàng xóm. Khi ấy tôi luôn cảm thấy anh lớn hơn tôi rất nhiều, cái gì cũng biết. Sau này tôi vào đại học, anh đặc biệt đến thăm tôi, còn mang cho tôi một túi đồ ăn vặt lớn. Bây giờ tôi hiểu rồi, anh không phải siêu nhân, anh cũng biết mệt. Khi gặp khó khăn, chúng tôi nên dựa vào lẫn nhau.",
+    "writeZh": "请写一小段话，题目是《我的哥哥/姐姐》，不少于80个汉字。可以写小时候的一件事，也可以写你现在对他/她的理解。",
+    "writeVi": "Hãy viết một đoạn ngắn với đề «Anh/chị của tôi», ít nhất 80 chữ Hán. Có thể viết một chuyện hồi nhỏ, hoặc viết điều bạn hiểu về anh/chị bây giờ.",
+    "minChars": 80,
+    "writeSample": "我的哥哥只比我大两岁，可是小时候我总觉得他比我大得多。他在外面摸鱼、抓鸟，见过很多新鲜事物；我却只和邻居家的姐妹玩简单的游戏。高考填志愿时，我请他指导；上大学以后，他从上海来南京看我，给我带来一大袋零食，还留下了二百块钱。那时我才明白，他不是超人，他也要承担责任、承受压力。以后，我也要成为他的依靠，我们应该互相依靠。",
+    "writeSampleVi": "Anh trai tôi chỉ hơn tôi hai tuổi, nhưng hồi nhỏ tôi luôn cảm thấy anh lớn hơn tôi rất nhiều. Anh ở ngoài bắt cá, bắt chim, từng thấy nhiều thứ mới lạ; còn tôi chỉ chơi những trò đơn giản với chị em nhà hàng xóm. Khi điền nguyện vọng thi đại học, tôi nhờ anh hướng dẫn; sau khi vào đại học, anh từ Thượng Hải đến Nam Kinh thăm tôi, mang cho tôi một túi đồ ăn vặt lớn, còn để lại hai trăm tệ. Khi ấy tôi mới hiểu, anh không phải siêu nhân, anh cũng phải gánh vác trách nhiệm, chịu đựng áp lực. Sau này, tôi cũng phải trở thành chỗ dựa của anh, chúng tôi nên dựa vào lẫn nhau."
+   }
   }
  },
  {
