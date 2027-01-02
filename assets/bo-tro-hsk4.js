@@ -16,6 +16,7 @@
   var tone = null, game = null, gameTimer = 0;
   var wbState = null, clozeSel = [], clozeActive = 0, clozeChecked = false;
   var picIndex = 0, picResults = {}, picShow = {}, taskShow = {};
+  var btScene = { scene: 0, step: 0 }, btMcqAnswers = null, btMcqNum = 0;
   var lbDoneActs = {};
   function progSave(kind, num, data) { try { localStorage.setItem('bo-tro-hsk4:' + kind + ':' + num, JSON.stringify(data)); } catch (e) {} }
   function progLoad(kind, num) { try { var raw = localStorage.getItem('bo-tro-hsk4:' + kind + ':' + num); return raw ? JSON.parse(raw) : null; } catch (e) { return null; } }
@@ -301,15 +302,97 @@
       }).join('') + '</div>';
   }
 
-  /* ===== Bài khóa: audio + ruby pinyin + dịch ===== */
+  /* ===== Bài khóa: như khóa thường (engine.js renderAnalysis) — hoạt cảnh
+     đọc từng câu (bài kể chuyện: 1 người kể 我, mỗi đoạn = 1 cảnh), trắc
+     nghiệm bài khóa, fulltext ruby, cấu trúc hay, ghi chú tự nhiên, bản dịch.
+     Dữ liệu: l.analysis {scenes, quiz, structures, natural}; bài chưa có
+     analysis thì giữ bố cục cũ (audio + fulltext + dịch). ===== */
+  function btScenes(l) { return (l.analysis && l.analysis.scenes) || []; }
+  function btQuiz(l) { return (l.analysis && l.analysis.quiz) || []; }
+  function btMcqLoad(l) {
+    if (btMcqNum !== l.num) {
+      btMcqNum = l.num;
+      var sv = progLoad('textquiz', l.num);
+      btMcqAnswers = (sv && sv.answers) || {};
+      var sc = progLoad('scene', l.num);
+      btScene = { scene: (sc && sc.scene) || 0, step: (sc && sc.step) || 0 };
+    }
+    var scenes = btScenes(l);
+    if (btScene.scene >= scenes.length) btScene.scene = Math.max(0, scenes.length - 1);
+    var lines = scenes.length ? scenes[btScene.scene].lines : [];
+    if (btScene.step >= lines.length) btScene.step = Math.max(0, lines.length - 1);
+  }
+  function btSceneStepHTML(l) {
+    var sc = btScenes(l)[btScene.scene];
+    if (!sc) return '';
+    var line = sc.lines[btScene.step], total = sc.lines.length;
+    return '<div class="scene-head"><span class="scene-context">Bối cảnh: ' + esc(sc.context) + ' (' + esc(sc.contextZh) + ')</span><span class="scene-step">Bước ' + (btScene.step + 1) + ' / ' + total + '</span></div>' +
+      '<div class="scene-stage mono"><div class="scene-side center"><div class="scene-ava active"><div class="face" role="img" aria-label="我 — người kể">我</div><div class="sname">我</div><div class="spy">wǒ · người kể</div></div></div>' +
+      '<div class="scene-card"><div class="scene-speaker">Đoạn ' + (btScene.scene + 1) + ' · ' + esc(sc.label) + '</div>' +
+      '<div class="scene-zh scene-zh-ruby">' + rubyHTML(line[1], line[2]) + '</div>' +
+      '<div class="scene-vi">' + esc(line[3]) + '</div>' +
+      '<div class="scene-actions"><button class="scene-listen" data-bt-read="' + esc(line[1]) + '">Nghe câu này</button>' +
+      (line[4] ? '<span class="scene-tip">' + esc(line[4]) + '</span>' : '') + '</div></div></div>' +
+      '<div class="scene-controls"><button class="scene-navbtn" id="btScenePrev"' + (btScene.step === 0 ? ' disabled' : '') + '>‹ Câu trước</button>' +
+      '<button class="scene-navbtn next" id="btSceneNext"' + (btScene.step === total - 1 ? ' disabled' : '') + '>Câu tiếp ›</button></div>';
+  }
+  function btScenePlayerHTML(l, audio) {
+    var scenes = btScenes(l);
+    if (!scenes.length) return '';
+    return '<article class="scene-wrap" id="btSceneBox"><div class="scene-head"><h3>Hoạt cảnh bài khóa · Bài ' + l.num + '</h3><span class="scene-source">Bài khóa kể chuyện · đọc từng câu</span></div>' +
+      '<div class="scene-tabs">' + scenes.map(function (s, i) {
+        return '<button class="scene-tab' + (i === btScene.scene ? ' active' : '') + '" data-bt-scene-tab="' + i + '" title="' + esc(s.label) + '">' + l.num + '-' + (i + 1) + '. Đoạn ' + (i + 1) + '</button>';
+      }).join('') + '</div>' + audio +
+      '<div id="btSceneStep">' + btSceneStepHTML(l) + '</div></article>';
+  }
+  function btMcqQuestionHTML(si, qi, q) {
+    var key = si + '-' + qi, sel = btMcqAnswers[key];
+    return '<div class="mcq-q"><div class="mcq-qtext"><strong>' + (qi + 1) + '. ' + esc(q.q) + '</strong>' +
+      (q.py ? '<div class="pinyin">' + esc(q.py) + '</div>' : '') + '</div><div class="mcq-opts">' +
+      q.options.map(function (o, i) {
+        return '<button type="button" class="mcq-opt' + (sel === i ? (i === q.answer ? ' correct' : ' wrong') : '') + (sel !== undefined && i === q.answer ? ' answer' : '') + '" data-bt-mcq="' + key + '" data-opt="' + i + '"><span class="mcq-letter">' + 'ABCD'[i] + '</span> ' + esc(o) + '</button>';
+      }).join('') + '</div>' +
+      (sel !== undefined ? '<p class="mcq-feedback ' + (sel === q.answer ? 'ok' : 'bad') + '">' + (sel === q.answer ? '✓ Đúng rồi.' : '✗ Chưa đúng — đáp án đúng là ' + 'ABCD'[q.answer] + '.') + ' ' + esc(q.explain || '') + '</p>' : '') + '</div>';
+  }
+  function btMcqHTML(l) {
+    var data = btQuiz(l);
+    if (!data.length) return '';
+    var si = Math.min(btScene.scene, data.length - 1), scene = data[si];
+    if (!scene.qs || !scene.qs.length) return '';
+    var total = 0, correct = 0, sceneCorrect = 0;
+    data.forEach(function (s, k) { s.qs.forEach(function (q, qi) { total++; if (btMcqAnswers[k + '-' + qi] === q.answer) correct++; }); });
+    scene.qs.forEach(function (q, qi) { if (btMcqAnswers[si + '-' + qi] === q.answer) sceneCorrect++; });
+    return '<article class="info-card mcq-card"><h3>Trắc nghiệm bài khóa · Đọc bài khóa rồi chọn đáp án đúng</h3>' +
+      '<div class="mcq-score">Đoạn này: <strong>' + sceneCorrect + '/' + scene.qs.length + '</strong> · Cả bài: <strong>' + correct + '/' + total + '</strong></div>' +
+      '<div class="mcq-scene"><h4>' + esc(scene.title) + '</h4>' +
+      scene.qs.map(function (q, qi) { return btMcqQuestionHTML(si, qi, q); }).join('') + '</div></article>';
+  }
+  function btMcqAwardCheck(l) {
+    var data = btQuiz(l), total = 0, correct = 0, answered = 0;
+    data.forEach(function (s, k) { s.qs.forEach(function (q, qi) { total++; var a = btMcqAnswers[k + '-' + qi]; if (a !== undefined) { answered++; if (a === q.answer) correct++; } }); });
+    if (total > 0 && answered >= total) lbAwardOnce('quiz', 'textquiz:bo-tro-hsk4:' + l.num, correct, total);
+  }
+  function btUpdateSceneStep() {
+    var st = document.getElementById('btSceneStep');
+    if (st) st.innerHTML = btSceneStepHTML(lesson());
+    var wrap = document.getElementById('btMcqWrap');
+    if (wrap) wrap.innerHTML = btMcqHTML(lesson());
+    document.querySelectorAll('[data-bt-scene-tab]').forEach(function (t) {
+      t.classList.toggle('active', Number(t.getAttribute('data-bt-scene-tab')) === btScene.scene);
+    });
+  }
   function renderAnalysis(l) {
     var panel = $('#analysisPanel');
     if (!l.text || !l.text.length) { panel.innerHTML = ''; return; }
+    btMcqLoad(l);
     var audio = l.audio ? '<div class="orig-audio-box"><div class="orig-audio-label">' + esc(l.audioLabel || ('Nghe bài khóa · Bài ' + l.num)) + '</div><audio class="orig-audio" controls preload="metadata" src="' + esc(l.audio) + '"></audio></div>' : '';
+    var scenes = btScenes(l), d = l.analysis || {};
     /* Như khóa thường: thẻ fulltext-card (font KaiTi) chỉ chứa chữ Hán;
        bản dịch tiếng Việt nằm ngoài thẻ đó, dùng class scene-vi với font UI. */
     var viParas = l.text.filter(function (p) { return p.vi; });
-    panel.innerHTML = '<div class="stack">' + audio +
+    panel.innerHTML = '<div class="stack">' +
+      (scenes.length ? btScenePlayerHTML(l, audio) : audio) +
+      '<div id="btMcqWrap">' + btMcqHTML(l) + '</div>' +
       '<article class="info-card fulltext-card fulltext-page"><div class="fulltext-scene fulltext-has-ruby"><div class="fulltext-scene-head">课文</div>' +
       l.text.map(function (p) {
         return '<p class="fulltext-para fulltext-ruby">' + rubyHTML(p.zh, p.py) + '</p>';
@@ -317,6 +400,12 @@
       (viParas.length ? '<article class="info-card"><h3>Bản dịch tiếng Việt</h3>' +
         viParas.map(function (p) { return '<p class="scene-vi">' + esc(p.vi) + '</p>'; }).join('') +
         '</article>' : '') +
+      (d.structures && d.structures.length ? '<article class="info-card"><h3>Cấu trúc hay nên nhớ</h3><div class="structure-list">' +
+        d.structures.map(function (s) {
+          return '<div class="structure"><div class="han">' + esc(s.han) + '</div><div class="pinyin">' + esc(s.pinyin) + '</div><strong>' + esc(s.meaning) + '</strong>' + (s.note ? '<div class="note">' + esc(s.note) + '</div>' : '') + '</div>';
+        }).join('') + '</div></article>' : '') +
+      (d.natural && d.natural.length ? '<article class="info-card"><h3>Người Trung Quốc có nói vậy không?</h3><ul class="natural-list">' +
+        d.natural.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('') + '</ul></article>' : '') +
       '</div>';
   }
 
@@ -1275,6 +1364,7 @@ function finishKaraoke(){if(!karaoke||karaoke.over)return;const k=karaoke;k.over
   function resetLessonState() {
     vFocus = -1; vGroup = 0; dictIdx = 0; dictResults = {}; dictAttempts = {};
     fillIdx = 0; fillResults = {}; tone = null; stopAllGames(); wbState = null; clozeSel = []; clozeChecked = false; picIndex = 0; picResults = {}; picShow = {}; taskShow = {};
+    btMcqNum = 0; btMcqAnswers = null; btScene = { scene: 0, step: 0 };
   }
 
   document.addEventListener('click', function (e) {
@@ -1294,6 +1384,21 @@ function finishKaraoke(){if(!karaoke||karaoke.over)return;const k=karaoke;k.over
     if (wb) { vFocus = Number(wb.getAttribute('data-vword')); render(); window.scrollTo({ top: 0 }); return; }
     var sp = e.target.closest('[data-speak]');
     if (sp) { var v = lesson().vocab[Number(sp.getAttribute('data-speak'))]; if (v) speak(v.word + '。' + (v.example || '')); return; }
+    var bst = e.target.closest('[data-bt-scene-tab]');
+    if (bst) { btScene.scene = Number(bst.getAttribute('data-bt-scene-tab')); btScene.step = 0; progSave('scene', lesson().num, btScene); btUpdateSceneStep(); return; }
+    var brd = e.target.closest('[data-bt-read]');
+    if (brd) { speak(brd.getAttribute('data-bt-read'), 0.82); return; }
+    var bmq = e.target.closest('[data-bt-mcq]');
+    if (bmq) {
+      var lmq = lesson(); btMcqLoad(lmq);
+      var key = bmq.getAttribute('data-bt-mcq'), opt = Number(bmq.getAttribute('data-opt'));
+      if (btMcqAnswers[key] === opt) delete btMcqAnswers[key]; else btMcqAnswers[key] = opt;
+      progSave('textquiz', lmq.num, { answers: btMcqAnswers });
+      markStreak(); btMcqAwardCheck(lmq);
+      var mwrap = document.getElementById('btMcqWrap');
+      if (mwrap) mwrap.innerHTML = btMcqHTML(lmq);
+      return;
+    }
     var fc = e.target.closest('[data-fill-chip]');
     if (fc) { var inp = $('#fillInput'); if (inp && !inp.disabled) { inp.value = fc.getAttribute('data-fill-chip'); inp.focus(); } return; }
     var ta = e.target.closest('[data-tone-answer]');
@@ -1378,6 +1483,8 @@ function finishKaraoke(){if(!karaoke||karaoke.over)return;const k=karaoke;k.over
     else if (id === 'picPrev' && picIndex > 0) { picIndex--; picSave(lesson()); renderPicBody(lesson()); }
     else if (id === 'picNext') { picIndex++; picSave(lesson()); renderPicBody(lesson()); }
     else if (id === 'picRedo') { picIndex = 0; picResults = {}; picShow = {}; picSave(lesson()); renderPicBody(lesson()); }
+    else if (id === 'btScenePrev' && btScene.step > 0) { btScene.step--; progSave('scene', lesson().num, btScene); btUpdateSceneStep(); }
+    else if (id === 'btSceneNext') { var bsc = btScenes(lesson())[btScene.scene]; if (bsc && btScene.step < bsc.lines.length - 1) { btScene.step++; progSave('scene', lesson().num, btScene); btUpdateSceneStep(); } }
     else if (id === 'taskSpeakShow') { taskShow.speak = !taskShow.speak; taskSave(lesson()); renderTask(lesson()); }
     else if (id === 'taskWriteShow') { taskShow.write = !taskShow.write; taskSave(lesson()); renderTask(lesson()); }
   });
