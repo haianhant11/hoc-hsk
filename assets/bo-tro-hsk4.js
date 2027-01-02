@@ -227,12 +227,18 @@
     var panel = $('#analysisPanel');
     if (!l.text || !l.text.length) { panel.innerHTML = ''; return; }
     var audio = l.audio ? '<div class="orig-audio-box"><div class="orig-audio-label">' + esc(l.audioLabel || ('Nghe bài khóa · Bài ' + l.num)) + '</div><audio class="orig-audio" controls preload="metadata" src="' + esc(l.audio) + '"></audio></div>' : '';
+    /* Như khóa thường: thẻ fulltext-card (font KaiTi) chỉ chứa chữ Hán;
+       bản dịch tiếng Việt nằm ngoài thẻ đó, dùng class scene-vi với font UI. */
+    var viParas = l.text.filter(function (p) { return p.vi; });
     panel.innerHTML = '<div class="stack">' + audio +
       '<article class="info-card fulltext-card fulltext-page"><div class="fulltext-scene fulltext-has-ruby"><div class="fulltext-scene-head">课文</div>' +
       l.text.map(function (p) {
-        return '<p class="fulltext-para fulltext-ruby">' + rubyHTML(p.zh, p.py) + '</p>' +
-          (p.vi ? '<p class="scene-vi">' + esc(p.vi) + '</p>' : '');
-      }).join('') + '</div></article></div>';
+        return '<p class="fulltext-para fulltext-ruby">' + rubyHTML(p.zh, p.py) + '</p>';
+      }).join('') + '</div></article>' +
+      (viParas.length ? '<article class="info-card"><h3>Bản dịch tiếng Việt</h3>' +
+        viParas.map(function (p) { return '<p class="scene-vi">' + esc(p.vi) + '</p>'; }).join('') +
+        '</article>' : '') +
+      '</div>';
   }
 
   /* ===== Luyện tập ===== */
