@@ -17,6 +17,9 @@ window.boTroHSK4Lessons = [
     "example": "他非常怀念童年的美好时光。",
     "examplePinyin": "Tā fēi cháng huái niàn tóng nián de měi hǎo shí guāng.",
     "exampleVi": "Anh ấy rất nhớ những ngày tháng đẹp đẽ của tuổi thơ.",
+    "example2": "我很怀念小时候和哥哥一起玩的日子。",
+    "examplePinyin2": "Wǒ hěn huái niàn xiǎo shí hou hé gē ge yì qǐ wán de rì zi.",
+    "exampleVi2": "Tôi rất nhớ những ngày hồi nhỏ chơi cùng anh trai.",
     "photo": "https://lh3.googleusercontent.com/d/11Mjh_peHyqhhuL4rdI03ZQlewpJlHATL=w640",
     "memo": {"hv": "HOÀI NIỆM", "s": "Trái tim 忄 ôm chặt ký ức xưa, lòng 心 cứ nghĩ về hôm nay 今 mà nhớ người cũ → hoài niệm, nhớ nhung.", "chars": {"怀": {"hv": "HOÀI", "p": [["忄", "Tâm · trái tim, cảm xúc"], ["不", "Bất · phần giản hóa của 褱 trong phồn thể 懷"]], "s": "Trái tim 忄 ôm giữ một điều không 不 buông được trong lòng → ôm ấp, hoài nhớ.", "t": "Hình thanh", "e": "Phồn thể 懷: hình phù 忄 (tâm) biểu nghĩa cảm xúc trong lòng, thanh phù 褱 gợi âm; giản thể rút gọn thành 怀."}, "念": {"hv": "NIỆM", "p": [["今", "Kim · nay, hiện tại"], ["心", "Tâm · trái tim, lòng"]], "s": "Lòng 心 lúc này 今 cứ nghĩ mãi về một người, một chuyện → niệm, nhớ nghĩ.", "t": "Hội ý", "e": "Kết hợp 今 (nay) ở trên và 心 (tim) ở dưới: điều đang chứa trong lòng, từ đó có nghĩa nghĩ nhớ, đọc niệm."}}}
    },
@@ -28,6 +31,9 @@ window.boTroHSK4Lessons = [
     "example": "这个故事的细节写得非常感人。",
     "examplePinyin": "Zhè ge gù shì de xì jié xiě dé fēi cháng gǎn rén.",
     "exampleVi": "Các chi tiết của câu chuyện này được viết rất cảm động.",
+    "example2": "请你再说一遍，我想听清楚细节。",
+    "examplePinyin2": "Qǐng nǐ zài shuō yí biàn, wǒ xiǎng tīng qīng chu xì jié.",
+    "exampleVi2": "Bạn nói lại một lần nữa nhé, tôi muốn nghe rõ các chi tiết.",
     "photo": "https://lh3.googleusercontent.com/d/1mQGXPjQ70JXvub3SogrAVjujfX_aQ65C=w640",
     "memo": {"hv": "TẾ TIẾT", "s": "Soi từng sợi tơ 纟 mảnh trên thửa ruộng chia ô 田 và từng đốt cỏ 艹 thẻ tre 卩 nhỏ xíu → chi tiết.", "chars": {"细": {"hv": "TẾ", "p": [["纟", "Mịch · sợi tơ"], ["田", "Điền · thửa ruộng chia ô"]], "s": "Chia thửa ruộng 田 thành từng ô nhỏ li ti như sợi tơ 纟 mảnh đòi hỏi sự chăm chút → tỉ mỉ, nhỏ.", "t": "Hình thanh", "e": "Hình phù 纟 (mịch · sợi tơ) biểu nghĩa sợi chỉ nhỏ mịn; thanh phù 田 (biến dạng từ 囟 xìn) gợi âm đọc."}, "节": {"hv": "TIẾT", "p": [["艹", "Thảo · cỏ cây, đốt trúc"], ["卩", "Tiết · thẻ tre phân đoạn"]], "s": "Cây cỏ 艹 được chia từng đốt theo thẻ tre phân đoạn 卩 rõ ràng → tiết, mùa, lễ tiết.", "t": "Hình thanh", "e": "Hình phù 艹 (giản thể từ 竹 · tre) biểu nghĩa đốt tre, tiết mục; thanh phù 卩 (jié) gợi âm đọc."}}}
    },
@@ -39,6 +45,9 @@ window.boTroHSK4Lessons = [
     "example": "他觉得城市太吵，于是搬去了郊区。",
     "examplePinyin": "Tā jué de chéng shì tài chǎo, yú shì bān qù le jiāo qū.",
     "exampleVi": "Anh ấy thấy thành phố quá ồn, thế là chuyển ra ngoại ô.",
+    "example2": "雨下得很大，于是我们决定明天再去。",
+    "examplePinyin2": "Yǔ xià de hěn dà, yú shì wǒ men jué dìng míng tiān zài qù.",
+    "exampleVi2": "Mưa rất to, thế là chúng tôi quyết định mai hãy đi.",
     "photo": "https://lh3.googleusercontent.com/d/1u5qlOPKB0ZdqQu7SDlXTGXUex3dZK2iV=w640",
     "memo": {"hv": "Ư THỊ", "s": "Qua hai tầng ngang 二 có móc trụ 亅 dưới mặt trời soi sáng 日 liền bước chân đi thẳng 疋 → thế là, do đó.", "chars": {"于": {"hv": "Ư", "p": [["二", "Nhị · hai tầng ngang"], ["亅", "Quyết · móc trụ thẳng"]], "s": "Chiếc móc trụ 亅 gắn vào hai thanh ngang 二 xác định rõ vị trí, mốc điểm → ở, về, đối với.", "t": "Giả tá", "e": "Vốn là chỉ sự luồng hơi thở thoát ra đều đặn, sau giả tá dùng rộng rãi làm giới từ “ở, tại, đối với”."}, "是": {"hv": "THỊ", "p": [["日", "Nhật · mặt trời soi sáng"], ["疋", "Sơ · bước chân đi thẳng"]], "s": "Dưới ánh mặt trời 日 soi rõ, bước chân đi thẳng 疋 theo lẽ phải → đúng vậy, là.", "t": "Hội ý", "e": "Kết hợp 日 (mặt trời) và biến thể 正 (ngay thẳng) biểu thị điều sáng tỏ, đúng đắn."}}}
    },
@@ -50,6 +59,9 @@ window.boTroHSK4Lessons = [
     "example": "听到这个消息，他感到很失望。",
     "examplePinyin": "Tīng dào zhè ge xiāo xī, tā gǎn dào hěn shī wàng.",
     "exampleVi": "Nghe tin này, anh ấy cảm thấy rất thất vọng.",
+    "example2": "比赛输了，大家都有一点失望。",
+    "examplePinyin2": "Bǐ sài shū le, dà jiā dōu yǒu yì diǎn shī wàng.",
+    "exampleVi2": "Thua trận, mọi người đều hơi thất vọng.",
     "photo": "https://lh3.googleusercontent.com/d/1JeZB_wpxxkjanv7SdW-BUSLtb6EJVMuV=w640",
     "memo": {"hv": "THẤT VỌNG", "s": "Đánh rơi tuột 丿 món đồ nên người đàn ông 夫 ngước nhìn trăng 月 khuất xa 亡 nơi đức vua 王 mà hụt hẫng → thất vọng.", "chars": {"失": {"hv": "THẤT", "p": [["丿", "Phiệt · vật rơi tuột xuống"], ["夫", "Phu · người đàn ông"]], "s": "Anh chàng 夫 sơ ý để tuột rơi mất món đồ 丿 trên tay xuống đất → mất, thất vọng.", "t": "Hội ý", "e": "Mô phỏng bàn tay (biến dạng thành 夫) để vật trượt tuột rơi ra ngoài (nét 丿), biểu thị nghĩa đánh mất."}, "望": {"hv": "VỌNG", "p": [["亡", "Vong · đi xa, khuất dạng"], ["月", "Nguyệt · mặt trăng"], ["王", "Vương · vị vua"]], "s": "Vị vua 王 đứng ngóng trông vầng trăng 月 nơi phương xa 亡 với niềm mong mỏi → trông mong, hy vọng.", "t": "Hình thanh", "e": "Hình phù 月 (mặt trăng) và người ngẩng nhìn biểu nghĩa trông ngóng; thanh phù 亡 (wáng) gợi âm đọc."}}}
    },
@@ -61,6 +73,9 @@ window.boTroHSK4Lessons = [
     "example": "他连做梦都想回到老家。",
     "examplePinyin": "Tā lián zuò mèng dōu xiǎng huí dào lǎo jiā.",
     "exampleVi": "Ngay cả trong mơ anh ấy cũng muốn trở về quê.",
+    "example2": "他连早饭都没吃就去上班了。",
+    "examplePinyin2": "Tā lián zǎo fàn dōu méi chī jiù qù shàng bān le.",
+    "exampleVi2": "Anh ấy đến bữa sáng cũng chưa ăn đã đi làm rồi.",
     "photo": "https://lh3.googleusercontent.com/d/1hmbmHDIvyjt9fHkGYv7ippS6VQrcywtL=w640",
     "memo": {"hv": "LIÊN", "s": "Đoàn xe 车 nối đuôi trên đường 辶 không dứt → liên tiếp, ngay cả.", "chars": {"连": {"hv": "LIÊN", "p": [["辶", "Sước · bước đi"], ["车", "Xa · chiếc xe"]], "s": "Đoàn xe 车 nối đuôi chạy dài trên đường 辶 không dứt, kéo theo cả đoàn → liên tiếp, ngay cả.", "t": "Hội ý", "e": "Kết hợp 辶 (Sước · bước đi) và 车 (Xa · chiếc xe) để biểu thị xe nối tiếp nhau đi, nghĩa là liên kết."}}}
    },
@@ -72,6 +87,9 @@ window.boTroHSK4Lessons = [
     "example": "上大学之前，他一直住在农村。",
     "examplePinyin": "Shàng dà xué zhī qián, tā yì zhí zhù zài nóng cūn.",
     "exampleVi": "Trước khi lên đại học, anh ấy luôn sống ở nông thôn.",
+    "example2": "睡觉之前，他喜欢看几页书。",
+    "examplePinyin2": "Shuì jiào zhī qián, tā xǐ huan kàn jǐ yè shū.",
+    "exampleVi2": "Trước khi ngủ, anh ấy thích đọc vài trang sách.",
     "photo": "https://lh3.googleusercontent.com/d/1eDIN4dzfCLNWEVgKC8Y5WGbJz5RO9JPc=w640",
     "memo": {"hv": "CHI TIỀN", "s": "Theo dấu bước 之 quay về phía trước 前 của mốc thời gian → trước khi, trước đó.", "chars": {"之": {"hv": "CHI", "p": [["之", "Chi · dấu bước đi uốn lượn"]], "s": "Dấu chấm đầu dẫn bước chân uốn lượn thành chữ 之 nối liền trước sau → của, ở giữa, sau khi.", "t": "Chỉ sự", "e": "Mô phỏng bàn chân bước ra khỏi vạch đất 一, gốc nghĩa là “đi tới”, sau giả tá làm trợ từ."}, "前": {"hv": "TIỀN", "p": [["丷", "Bát ngửa · hai cái sừng"], ["一", "Nhất · mũi thuyền, một"], ["月", "Nguyệt · con thuyền, tháng"], ["刂", "Đao · mái chèo, dao đứng"]], "s": "Con thuyền 月 gắn hai sừng 丷 trên mũi 一 dùng mái chèo 刂 lướt thẳng tiến lên → phía trước, trước đây.", "t": "Hội ý", "e": "Vốn kết hợp 止 (bàn chân) và 舟 (con thuyền, nay thành 月) biểu thị tiến tới trước; thêm 刂 khi phân hóa với 剪."}}}
    },
@@ -83,6 +101,9 @@ window.boTroHSK4Lessons = [
     "example": "城市生活和农村生活有很大的区别。",
     "examplePinyin": "Chéng shì shēng huó hé nóng cūn shēng huó yǒu hěn dà de qū bié.",
     "exampleVi": "Cuộc sống thành thị và nông thôn có sự khác biệt rất lớn.",
+    "example2": "这两个词的意思有什么区别？",
+    "examplePinyin2": "Zhè liǎng ge cí de yì si yǒu shén me qū bié?",
+    "exampleVi2": "Nghĩa của hai từ này có gì khác nhau?",
     "photo": "https://lh3.googleusercontent.com/d/1x_2-__iMVeGEgm_j7QzXauuEdQ_-d0Wm=w640",
     "memo": {"hv": "KHU BIỆT", "s": "Khoanh từng khu 区 riêng rồi dùng dao 刂 tách biệt 别 ra → phân biệt, khác nhau.", "chars": {"区": {"hv": "KHU", "p": [["匸", "Hệ · khung ranh giới"], ["乂", "Nghệ · dấu chéo chia vùng"]], "s": "Khoanh vùng khung đất 匸 rồi đánh dấu chéo 乂 chia ranh giới → khu vực.", "t": "Hội ý", "e": "Dạng giản thể của 區, kết hợp khung bao 匸 và nét 乂 (giản hóa từ 品) biểu thị khu vực được phân chia."}, "别": {"hv": "BIỆT", "p": [["口", "Khẩu · cái miệng"], ["力", "Lực · sức mạnh"], ["刂", "Đao · con dao đứng"]], "s": "Miệng 口 ra sức 力 nói lời chia cắt như dao 刂 để rẽ lối riêng → tách biệt, khác.", "t": "Hội ý", "e": "Kết hợp 另 (biến thể từ 冎 · xương khớp) và 刂 (con dao) biểu thị việc róc tách xương, nghĩa là phân biệt, chia lìa."}}}
    },
@@ -94,6 +115,9 @@ window.boTroHSK4Lessons = [
     "example": "等他长大成人后，才懂得父母的辛苦。",
     "examplePinyin": "Děng tā zhǎng dà chéng rén hòu, cái dǒng de fù mǔ de xīn kǔ.",
     "exampleVi": "Đợi đến khi trưởng thành, anh ấy mới hiểu nỗi vất vả của bố mẹ.",
+    "example2": "成人以后，他开始自己挣钱了。",
+    "examplePinyin2": "Chéng rén yǐ hòu, tā kāi shǐ zì jǐ zhèng qián le.",
+    "exampleVi2": "Sau khi trưởng thành, anh ấy bắt đầu tự kiếm tiền.",
     "photo": "https://lh3.googleusercontent.com/d/1PPf8OZAyj5gJ5lCRHrppWKXSQYaCeczA=w640",
     "memo": {"hv": "THÀNH NHÂN", "s": "Người 人 cầm giáo 戈 lập công thành 成 danh, đủ trưởng thành → người lớn, thành nhân.", "chars": {"成": {"hv": "THÀNH", "p": [["丁", "Đinh · người lính"], ["戈", "Qua · cây giáo"]], "s": "Người lính 丁 cầm chắc cây giáo 戈 lập chiến công vang dội → thành công, hoàn thành.", "t": "Hình thanh", "e": "Hình phù 戈 (binh khí, vốn là 戊) biểu nghĩa bình định, hoàn thành; thanh phù 丁 (dīng) gợi âm đọc."}, "人": {"hv": "NHÂN", "p": [["人", "Nhân · dáng người bước hai chân"]], "s": "Hai nét chụm đầu xòe xuống như hai bước chân chữ 人 đang đi đứng → người, con người.", "t": "Tượng hình", "e": "Mô phỏng dáng người đứng nghiêng với thân và đôi chân bước đi."}}}
    },
@@ -105,6 +129,9 @@ window.boTroHSK4Lessons = [
     "example": "毕业之后，他选择留在了大城市。",
     "examplePinyin": "Bì yè zhī hòu, tā xuǎn zé liú zài le dà chéng shì.",
     "exampleVi": "Sau khi tốt nghiệp, anh ấy chọn ở lại thành phố lớn.",
+    "example2": "吃完饭之后，我们一起去散步。",
+    "examplePinyin2": "Chī wán fàn zhī hòu, wǒ men yì qǐ qù sàn bù.",
+    "exampleVi2": "Sau khi ăn cơm xong, chúng ta cùng đi dạo nhé.",
     "photo": "https://lh3.googleusercontent.com/d/1MLaK1oS_Tmk8E54oGVYMiS3tzQHgwlud=w640",
     "memo": {"hv": "CHI HẬU", "s": "Theo dấu bước chân 之 đi qua rồi mới mở miệng 口 nói một 一 lời dưới mái che 丿 → sau, sau khi.", "chars": {"之": {"hv": "CHI", "p": [["之", "Chi · dấu bước đi uốn lượn"]], "s": "Dấu chấm đầu dẫn bước chân uốn lượn thành chữ 之 nối liền trước sau → của, ở giữa, sau khi.", "t": "Chỉ sự", "e": "Mô phỏng bàn chân bước ra khỏi vạch đất 一, gốc nghĩa là “đi tới”, sau giả tá làm trợ từ."}, "后": {"hv": "HẬU", "p": [["丿", "Phiệt · hai nét phẩy che"], ["一", "Nhất · một"], ["口", "Khẩu · cái miệng"]], "s": "Núp sau hai nét phẩy che 丿 và một 一 nét ngang, thò miệng 口 ra gọi phía sau → sau, sau này.", "t": "Hội ý", "e": "Vốn vẽ hình người kèm 口 (miệng ra lệnh) biểu thị vua chúa, hoàng hậu; nay cũng là dạng giản thể của 後 (phía sau)."}}}
    },
