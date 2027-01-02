@@ -520,7 +520,12 @@ window.boTroHSK4Lessons = [
     "meaning": "kỳ thi đại học (Trung Quốc)",
     "example": "他希望通过高考改变自己的命运。",
     "examplePinyin": "Tā xī wàng tōng guò gāo kǎo gǎi biàn zì jǐ de mìng yùn.",
-    "exampleVi": "Anh ấy hy vọng thông qua kỳ thi đại học để thay đổi số phận của mình."
+    "exampleVi": "Anh ấy hy vọng thông qua kỳ thi đại học để thay đổi số phận của mình.",
+    "example2": "高考对很多学生来说非常重要。",
+    "examplePinyin2": "Gāo kǎo duì hěn duō xué sheng lái shuō fēi cháng zhòng yào.",
+    "exampleVi2": "Kỳ thi đại học rất quan trọng đối với nhiều học sinh.",
+    "photo": "https://lh3.googleusercontent.com/d/1ijWmdipY_reWwg6_8HyCzCzRxpP8stZs=w640",
+    "memo": {"hv":"CAO KHẢO","s":"Tòa lầu 高 vươn cao, bậc thầy già 耂 đặt câu hỏi 丂 thử tài để vào đại học → kỳ thi đại học.","chars":{"高":{"hv":"CAO","p":[["高","Cao · tòa lầu hai tầng mái nhọn"]],"s":"Tòa lầu gác mái nhọn nhiều tầng vươn thẳng lên trời xanh sừng sững 高 → cao.","t":"Tượng hình","e":"Mô phỏng hình tòa lầu cao có mái nhọn, tầng gác và cửa nền."},"考":{"hv":"KHẢO","p":[["耂","Lão · bậc thầy già"],["丂","Khảo · nét uốn thử thách"]],"s":"Bậc thầy già 耂 đặt ra câu hỏi uốn lượn 丂 để thử tài học trò → thi cử, cân nhắc.","t":"Hình thanh","e":"Hình phù 耂 (lão · người già) biểu nghĩa tuổi thọ, bậc tiền bối; thanh phù 丂 (kǎo) gợi âm đọc."}}}
    },
    {
     "word": "填",
@@ -529,7 +534,12 @@ window.boTroHSK4Lessons = [
     "meaning": "điền (vào mẫu đơn)",
     "example": "他认真地填了高考志愿表。",
     "examplePinyin": "Tā rèn zhēn dì tián le gāo kǎo zhì yuàn biǎo.",
-    "exampleVi": "Anh ấy cẩn thận điền phiếu đăng ký nguyện vọng thi đại học."
+    "exampleVi": "Anh ấy cẩn thận điền phiếu đăng ký nguyện vọng thi đại học.",
+    "example2": "请把你的名字填在这里。",
+    "examplePinyin2": "Qǐng bǎ nǐ de míng zi tián zài zhè lǐ.",
+    "exampleVi2": "Hãy điền tên của bạn vào đây.",
+    "photo": "https://lh3.googleusercontent.com/d/1KCqjQ5rz2lSsEDfvjcvKtiw7_Fk9MYBL=w640",
+    "memo": {"hv":"ĐIỀN","s":"Lấy đất 土 lấp thật 真 chặt vào chỗ trống cho đầy → điền vào mẫu đơn.","chars":{"填":{"hv":"ĐIỀN","p":[["土","Thổ · đất"],["真","Chân · thật, đầy đặn"]],"s":"Lấy đất 土 lấp thật 真 chặt vào chỗ trũng cho bằng phẳng → lấp đầy, điền (thông tin).","t":"Hình thanh","e":"Hình phù 土 (Thổ · đất) biểu nghĩa lấp đầy bằng đất; thanh phù 真 (zhēn) gợi âm đọc cổ."}}}
    },
    {
     "word": "志愿",
@@ -538,7 +548,12 @@ window.boTroHSK4Lessons = [
     "meaning": "nguyện vọng (đăng ký trường)",
     "example": "他的第一志愿是南京的大学。",
     "examplePinyin": "Tā de dì yī zhì yuàn shì nán jīng de dà xué.",
-    "exampleVi": "Nguyện vọng một của anh ấy là một trường đại học ở Nam Kinh."
+    "exampleVi": "Nguyện vọng một của anh ấy là một trường đại học ở Nam Kinh.",
+    "example2": "他的志愿是当一名医生。",
+    "examplePinyin2": "Tā de zhì yuàn shì dāng yì míng yī shēng.",
+    "exampleVi2": "Nguyện vọng của anh ấy là trở thành bác sĩ.",
+    "photo": "https://lh3.googleusercontent.com/d/1s5H8ZHz_LxcbO6is2014IRhaVBQnUIw_=w640",
+    "memo": {"hv":"CHÍ NGUYỆN","s":"Lòng 心 của người sĩ 士 hướng về một mục tiêu, mong ước từ nguồn 原 sâu trong tim 心 → nguyện vọng đăng ký trường.","chars":{"志":{"e":"Kết hợp 士 (người học thức) và 心 (trái tim), biểu thị lòng hướng về một mục tiêu, ý chí.","hv":"CHÍ","p":[["士","Sĩ · người học thức"],["心","Tâm · trái tim"]],"s":"Trái tim 心 của người sĩ 士 luôn hướng về một mục tiêu phía trước → ý chí, chí hướng.","t":"Hội ý"},"愿":{"hv":"NGUYỆN","p":[["原","Nguyên · nguồn gốc"],["心","Tâm · trái tim"]],"s":"Mong ước xuất phát từ tận nguồn gốc 原 sâu thẳm của trái tim 心 → nguyện ý, sẵn lòng.","t":"Hình thanh","e":"Hình phù 心 (tâm ý) biểu nghĩa mong ước, nguyện vọng; thanh phù 原 (yuán) gợi âm đọc."}}}
    },
    {
     "word": "求",
@@ -547,7 +562,12 @@ window.boTroHSK4Lessons = [
     "meaning": "cầu, tìm kiếm (求学 = đi học xa)",
     "example": "他离家去大城市求学。",
     "examplePinyin": "Tā lí jiā qù dà chéng shì qiú xué.",
-    "exampleVi": "Anh ấy rời nhà lên thành phố lớn học tập."
+    "exampleVi": "Anh ấy rời nhà lên thành phố lớn học tập.",
+    "example2": "他去北京求学。",
+    "examplePinyin2": "Tā qù Běi jīng qiú xué.",
+    "exampleVi2": "Anh ấy đến Bắc Kinh để học tập.",
+    "photo": "https://lh3.googleusercontent.com/d/1TmC9zJ151NT-CSDNECajRDHUB0GyRM7j=w640",
+    "memo": {"hv":"CẦU","s":"Chỉ một 一 giọt nước 氺 giữa cơn khát cũng phải tìm cho được → cầu, tìm kiếm; 求学 là đi học xa.","chars":{"求":{"hv":"CẦU","p":[["一","Nhất · một"],["氺","Thủy · nước (biến thể 水)"]],"s":"Chỉ cần một 一 giọt nước 氺 mát giữa cơn khát cũng phải xin cho được → cầu xin, yêu cầu.","t":"Giả tá","e":"Vốn tượng hình chiếc áo lông thú, được giả tá dùng để chỉ sự tìm kiếm, cầu xin."}}}
    },
    {
     "word": "指导",
@@ -556,7 +576,12 @@ window.boTroHSK4Lessons = [
     "meaning": "hướng dẫn, chỉ đạo",
     "example": "老师指导他选择了合适的专业。",
     "examplePinyin": "Lǎo shī zhǐ dǎo tā xuǎn zé le hé shì de zhuān yè.",
-    "exampleVi": "Thầy/cô hướng dẫn anh ấy chọn ngành học phù hợp."
+    "exampleVi": "Thầy/cô hướng dẫn anh ấy chọn ngành học phù hợp.",
+    "example2": "谢谢老师的指导。",
+    "examplePinyin2": "Xiè xie lǎo shī de zhǐ dǎo.",
+    "exampleVi2": "Cảm ơn sự hướng dẫn của thầy/cô.",
+    "photo": "https://lh3.googleusercontent.com/d/18sGJaYhcmNqu8uq4KnyIrRiQ_wrka7XF=w640",
+    "memo": {"hv":"CHỈ ĐẠO","s":"Ngón tay 扌 trỏ theo ý chỉ 旨, bàn tay 寸 chỉ dọc con đường 巳 → hướng dẫn, chỉ đạo.","chars":{"指":{"hv":"CHỈ","p":[["扌","Thủ · bàn tay"],["旨","Chỉ · ý chỉ, mục đích"]],"s":"Dùng ngón tay 扌 trỏ thẳng về hướng chỉ định 旨 rõ ràng → ngón tay, chỉ trỏ.","t":"Hình thanh","e":"Hình phù 扌 (bàn tay) biểu nghĩa ngón tay, động tác chỉ hướng; thanh phù 旨 (zhǐ) gợi âm đọc."},"导":{"hv":"ĐẠO","p":[["巳","Tỵ · con đường uốn lượn"],["寸","Thốn · bàn tay"]],"s":"Bàn tay 寸 giơ ra chỉ dọc theo con đường uốn lượn 巳 phía trước → dẫn dắt, hướng dẫn.","t":"Hình thanh","e":"Hình phù 寸 (Thốn · bàn tay) biểu nghĩa dẫn dắt; phần trên 巳 giản thể hóa từ thanh phù 道 (dào) trong chữ phồn thể 導."}}}
    },
    {
     "word": "方向",
@@ -565,7 +590,12 @@ window.boTroHSK4Lessons = [
     "meaning": "phương hướng, hướng đi",
     "example": "他终于找到了人生的方向。",
     "examplePinyin": "Tā zhōng yú zhǎo dào le rén shēng de fāng xiàng.",
-    "exampleVi": "Cuối cùng anh ấy cũng tìm thấy hướng đi của cuộc đời."
+    "exampleVi": "Cuối cùng anh ấy cũng tìm thấy hướng đi của cuộc đời.",
+    "example2": "我们走错方向了。",
+    "examplePinyin2": "Wǒ men zǒu cuò fāng xiàng le.",
+    "exampleVi2": "Chúng ta đi sai hướng rồi.",
+    "photo": "https://lh3.googleusercontent.com/d/19TyyYUB9Jje0oXwcd2jleeJUme4paW6L=w640",
+    "memo": {"hv":"PHƯƠNG HƯỚNG","s":"Đứng giữa bốn phương 方 nhìn ngôi nhà 冂 có ống khói 丿 và ô cửa sổ 口 quay về lối nào → phương hướng.","chars":{"方":{"hv":"PHƯƠNG","p":[["方","Phương · hình vuông, bốn phương"]],"s":"Tấm biển vuông vắn 方 chỉ rõ đường đi khắp bốn bề rất dễ tìm → phương hướng, thuận tiện.","t":"Tượng hình","e":"Cổ tự mô phỏng hình lưỡi cày có tay cầm (hoặc hai thuyền ghép đôi), sau mở rộng chỉ phương hướng, hình vuông."},"向":{"hv":"HƯỚNG","p":[["丿","Phiệt · ống khói trên nóc"],["冂","Quynh · khung nhà"],["口","Khẩu · ô cửa sổ"]],"s":"Trên nóc nhà có ống khói 丿, khung tường 冂 mở ô cửa sổ 口 hướng ra ngoài → hướng về.","t":"Tượng hình","e":"Mô phỏng ngôi nhà (冂 có nóc 丿) với một ô cửa sổ (口) mở ra ngoài, từ đó dẫn nghĩa thành phương hướng."}}}
    },
    {
     "word": "生长",
@@ -574,7 +604,12 @@ window.boTroHSK4Lessons = [
     "meaning": "sinh trưởng, lớn lên",
     "example": "他生长在农村，对土地有很深的感情。",
     "examplePinyin": "Tā shēng zhǎng zài nóng cūn, duì tǔ dì yǒu hěn shēn de gǎn qíng.",
-    "exampleVi": "Anh ấy lớn lên ở nông thôn, có tình cảm sâu sắc với đất đai."
+    "exampleVi": "Anh ấy lớn lên ở nông thôn, có tình cảm sâu sắc với đất đai.",
+    "example2": "这种植物生长在南方。",
+    "examplePinyin2": "Zhè zhǒng zhí wù shēng zhǎng zài nán fāng.",
+    "exampleVi2": "Loài cây này sinh trưởng ở miền Nam.",
+    "photo": "https://lh3.googleusercontent.com/d/1_XxIJ_2V8IzzIMWL4MAyDKh4hox69ZfV=w640",
+    "memo": {"hv":"SINH TRƯỞNG","s":"Mầm non 生 đội đất vươn lên, ngày càng lớn 长 như cụ già tóc dài chống gậy → sinh trưởng, lớn lên.","chars":{"生":{"hv":"SINH","p":[["生","Sinh · mầm non vươn lên từ đất"]],"s":"Mầm non 生 xanh mơn mởn đội đất vươn mình đâm chồi nảy lộc → sinh ra, cuộc sống.","t":"Tượng hình","e":"Mô phỏng hình mầm cây non vươn lên khỏi mặt đất, biểu thị sự sinh sôi và phát triển."},"长":{"hv":"TRƯỞNG","p":[["长","Trường/Trưởng · mái tóc dài và cây gậy"]],"s":"Hình ảnh cụ già tóc dài chống gậy 长 từng ngày tích lũy kinh nghiệm, càng sống lâu càng lớn mạnh → lớn lên, hiệu trưởng.","t":"Tượng hình","e":"Mô phỏng hình người già tóc dài cầm gậy, biểu thị nghĩa dài và lớn tuổi (giản thể từ 長)."}}}
    },
    {
     "word": "年代",
@@ -583,7 +618,12 @@ window.boTroHSK4Lessons = [
     "meaning": "thời đại, những năm tháng",
     "example": "那个年代的生活条件很艰苦。",
     "examplePinyin": "Nà ge nián dài de shēng huó tiáo jiàn hěn jiān kǔ.",
-    "exampleVi": "Điều kiện sống thời đó rất gian khổ."
+    "exampleVi": "Điều kiện sống thời đó rất gian khổ.",
+    "example2": "那个年代没有手机。",
+    "examplePinyin2": "Nà ge nián dài méi yǒu shǒu jī.",
+    "exampleVi2": "Thời đại đó không có điện thoại di động.",
+    "photo": "https://lh3.googleusercontent.com/d/1C9NjsUA67D2ZZOCpsIHXkr-5JvuZBlye=w640",
+    "memo": {"hv":"NIÊN ĐẠI","s":"Người gánh bó lúa 年 qua từng mùa, người 亻 thay thế 弋 nhau theo thời gian → thời đại, những năm tháng.","chars":{"年":{"hv":"NIÊN","p":[["年","Niên · người gánh bó lúa nặng trĩu"]],"s":"Chữ 年 như dáng người gánh bó lúa nặng trĩu về nhà mỗi mùa thu hoạch → năm.","t":"Hội ý","e":"Vốn kết hợp 禾 (bông lúa) và 人 (người) mô phỏng cảnh gánh lúa thu hoạch, từ đó biểu thị một vụ mùa hay một năm."},"代":{"e":"Hình phù 亻 (Nhân · người) biểu nghĩa sự thay người, nối đời; thanh phù 弋 (yì) gợi âm đọc.","hv":"ĐẠI","p":[["亻","Nhân · người"],["弋","Dặc · chiếc cọc, mũi tên có dây"]],"s":"Người 亻 này nối tiếp người kia như mũi tên 弋 truyền tay nhau → thay thế, đời, thời đại.","t":"Hình thanh"}}}
    },
    {
     "word": "引路",
@@ -592,7 +632,12 @@ window.boTroHSK4Lessons = [
     "meaning": "dẫn đường, chỉ đường",
     "example": "父亲的话为他引路，让他不再迷茫。",
     "examplePinyin": "Fù qīn de huà wèi tā yǐn lù, ràng tā bù zài mí máng.",
-    "exampleVi": "Lời của bố dẫn đường cho anh ấy, khiến anh ấy không còn hoang mang."
+    "exampleVi": "Lời của bố dẫn đường cho anh ấy, khiến anh ấy không còn hoang mang.",
+    "example2": "老人提着灯为我们引路。",
+    "examplePinyin2": "Lǎo rén tí zhe dēng wèi wǒ men yǐn lù.",
+    "exampleVi2": "Ông cụ xách đèn dẫn đường cho chúng tôi.",
+    "photo": "https://lh3.googleusercontent.com/d/1hg63CzE3gjZUDrYUq9l-ToJ3kbGojbo3=w640",
+    "memo": {"hv":"DẪN LỘ","s":"Kéo dây 丨 trên cung 弓 dẫn người đi theo con đường 路 mà chân 足 ai cũng bước → dẫn đường, chỉ đường.","chars":{"引":{"hv":"DẪN","p":[["弓","Cung · cây cung"],["丨","Cổn · dây kéo thẳng"]],"s":"Kéo căng sợi dây thẳng 丨 trên cây cung 弓 về phía mình → kéo, thu hút, dẫn đến.","t":"Hội ý","e":"Kết hợp 弓 (cây cung) và 丨 (dây kéo thẳng) biểu thị động tác giương cung, kéo giãn."},"路":{"hv":"LỘ","p":[["足","Túc · bàn chân"],["各","Các · mỗi người"]],"s":"Nơi bàn chân 足 của mỗi người 各 đều bước qua mỗi ngày → con đường.","t":"Hình thanh","e":"Hình phù 足 (Túc · bàn chân) biểu nghĩa con đường đi lại; thanh phù 各 (gè) gợi âm đọc."}}}
    },
    {
     "word": "依靠",
