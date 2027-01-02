@@ -1,14 +1,17 @@
 /* Khóa Bổ trợ HSK4: khóa bằng mật khẩu (chỉ lưu SHA-256), bài học bổ sung dần.
-   Giao diện dùng chung class/component với các khóa HSK khác (theme.css). */
+   Giao diện/component dùng chung với các khóa HSK khác (theme.css + games.css):
+   danh sách từ + màn học từng từ, bài khóa ruby + audio, luyện tập, trò chơi. */
 (function () {
   'use strict';
   var BT_LOCK_HASH = '71be8726ee2e5dc940f26b2566dfbc0b434f7ef7a9eb81dad088b52cb3183525';
   var BT_UNLOCK_KEY = 'btHsk4Unlock';
   var lessons = window.boTroHSK4Lessons || [];
-  var activeNum = 1;
-  var activeTab = 'vocab';
-  var pinyinVisible = true;
-  var openWord = -1;
+  var activeNum = 1, activeTab = 'vocab', pinyinVisible = true;
+  var vFocus = -1; // -1 = danh sách từ; >=0 = đang học từng từ
+  var flashDeck = [], flashIndex = 0;
+  var dictIdx = 0, dictResults = {}, dictAttempts = {};
+  var fillIdx = 0, fillResults = {};
+  var tone = null, game = null, gameTimer = 0;
 
   function $(s) { return document.querySelector(s); }
   function esc(s) {
@@ -16,49 +19,116 @@
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
     });
   }
-  function unlocked() {
-    try { return sessionStorage.getItem(BT_UNLOCK_KEY) === '1'; } catch (e) { return false; }
-  }
-  function sha256Hex(text) {
-    var data = new TextEncoder().encode(text);
-    return crypto.subtle.digest('SHA-256', data).then(function (buf) {
-      return Array.prototype.map.call(new Uint8Array(buf), function (b) {
-        return ('0' + b.toString(16)).slice(-2);
-      }).join('');
-    });
-  }
-  function lessonByNum(n) {
-    for (var i = 0; i < lessons.length; i++) if (lessons[i].num === n) return lessons[i];
+  function lesson() {
+    for (var i = 0; i < lessons.length; i++) if (lessons[i].num === activeNum) return lessons[i];
     return lessons[0];
   }
+  function hasVocab(l) { return !!(l.vocab && l.vocab.length); }
+  function shuffle(a) {
+    a = a.slice();
+    for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; }
+    return a;
+  }
+  function speak(text, rate) {
+    if (!('speechSynthesis' in window)) return;
+    speechSynthesis.cancel();
+    var u = new SpeechSynthesisUtterance(text);
+    u.lang = 'zh-CN'; u.rate = rate || 0.78;
+    speechSynthesis.speak(u);
+  }
+  function rubyHTML(text, syl) {
+    if (!syl || !syl.length) return esc(text);
+    var chars = Array.from(String(text || '')), i = 0, out = '';
+    for (var ci = 0; ci < chars.length; ci++) {
+      var ch = chars[ci];
+      if (/[\u3400-\u9fff]/.test(ch) && i < syl.length) {
+        out += '<ruby>' + esc(ch) + '<rt><span class="rt-syl">' + esc(syl[i]) + '</span></rt></ruby>';
+        i++;
+      } else if (/[0-9]/.test(ch) && i < syl.length) {
+        out += '<ruby>' + esc(ch) + '<rt><span class="rt-syl">' + esc(syl[i]) + '</span></rt></ruby>';
+        i++;
+      } else out += esc(ch);
+    }
+    return out;
+  }
+  function exampleHTML(v, open) {
+    if (!v.example) return '';
+    return '<details class="example"' + (open ? ' open' : '') + '><summary>Xem câu ví dụ</summary>' +
+      '<div class="ex-item"><p class="han">' + esc(v.example) + '</p>' +
+      '<p class="example-pinyin pinyin">' + esc(v.examplePinyin) + '</p>' +
+      '<p class="vi">' + esc(v.exampleVi) + '</p></div></details>';
+  }
 
+  /* ===== Khung bài học ===== */
   function renderNav() {
     $('#lessonNav').innerHTML = lessons.map(function (l) {
       return '<button class="lesson-btn ' + (l.num === activeNum ? 'active' : '') + '" data-lesson="' + l.num + '"><span class="n">' + l.num + '</span><span>' + esc(l.han) + '</span></button>';
     }).join('');
   }
   function renderHead(l) {
-    $('#lessonHead').innerHTML = '<div class="lesson-kicker"><span class="seal-mini">课</span> Bài ' + l.num + '</div><h2>' + esc(l.han) + '</h2><div class="lesson-pinyin pinyin">' + esc(l.pinyin) + '</div><p>' + esc(l.translation) + '</p>';
+    $('#lessonHead').innerHTML = '<div class="lesson-kicker"><span class="seal-mini">课</span> Bài ' + l.num + '</div><h2>' + esc(l.han) + '</h2><div class="lesson-pinyin pinyin">' + esc(l.pinyin) + '</div><p>' + esc(l.translation) + '</p><p class="source-line">Bổ trợ thêm từ vựng cho trình độ HSK4, bổ sung dần từng bài.</p>';
     var cr = $('#studyCrumb');
     if (cr) cr.textContent = 'Bổ trợ HSK4 · Bài ' + l.num;
   }
-  function exampleHTML(v) {
-    if (!v.example) return '';
-    return '<details class="example" open><summary>Xem câu ví dụ</summary>' +
-      '<div class="ex-item"><p class="han">' + esc(v.example) + '</p>' +
-      '<p class="example-pinyin pinyin">' + esc(v.examplePinyin) + '</p>' +
-      '<p class="vi">' + esc(v.exampleVi) + '</p></div></details>';
+
+  /* ===== Từ vựng: danh sách + học từng từ (như khóa thường) ===== */
+  function vocabPhoto(v, i) {
+    return v.photo || ('assets/vocab-photos/bo-tro/bai' + String(activeNum).padStart(2, '0') + '-' + String(i).padStart(2, '0') + '.jpg');
+  }
+  function vocabCard(v, i) {
+    return '<article class="vocab-card"><div class="vocab-media"><img class="vocab-photo" src="' + esc(vocabPhoto(v, i)) + '" alt="Ảnh minh họa ' + esc(v.word) + ' — ' + esc(v.meaning) + '" loading="lazy" decoding="async" onerror="this.classList.add(\'broken\');this.parentElement.classList.add(\'no-photo\')"><span class="vocab-photo-fallback" aria-hidden="true">' + esc(v.word.charAt(0)) + '</span></div>' +
+      '<div class="vocab-body"><div class="vocab-top"><div><div class="word">' + esc(v.word) + '</div><div class="pinyin">' + esc(v.pinyin) + '</div><span class="pos">' + esc(v.pos) + '</span></div>' +
+      '<button class="speak" data-speak="' + i + '" aria-label="Nghe ' + esc(v.word) + '">▶</button></div>' +
+      '<p class="meaning">' + esc(v.meaning) + '</p></div>' + exampleHTML(v, true) + '</article>';
   }
   function renderVocab(l) {
     var panel = $('#vocabPanel');
-    if (!l.vocab || !l.vocab.length) { panel.innerHTML = ''; return; }
+    if (!hasVocab(l)) { panel.innerHTML = ''; return; }
+    if (vFocus >= 0) { renderVocabFocus(l); return; }
     panel.innerHTML = '<div class="section-intro"><h3>Từ vựng trọng tâm</h3><span class="count">' + l.vocab.length + ' từ</span></div>' +
-      '<div class="vocab-group"><div class="v-table">' +
-      l.vocab.map(function (v, i) {
-        return '<button class="v-row" data-vword="' + i + '"><span class="v-num">' + (i + 1) + '</span><span class="v-han">' + esc(v.word) + '</span><span class="pinyin">' + esc(v.pinyin) + '</span><span class="pos">' + esc(v.pos) + '</span><span class="v-vi">' + esc(v.meaning) + '</span></button>' +
-          (i === openWord ? exampleHTML(v) : '');
+      '<div class="vocab-group"><div class="v-start-row"><button class="action" id="vStart">Bắt đầu học từng từ</button></div>' +
+      '<div class="v-table">' + l.vocab.map(function (v, i) {
+        return '<button class="v-row" data-vword="' + i + '"><span class="v-num">' + (i + 1) + '</span><span class="v-han">' + esc(v.word) + '</span><span class="pinyin">' + esc(v.pinyin) + '</span><span class="pos">' + esc(v.pos) + '</span><span class="v-vi">' + esc(v.meaning) + '</span></button>';
       }).join('') + '</div></div>';
   }
+  function renderVocabFocus(l) {
+    var panel = $('#vocabPanel');
+    var w = Math.min(l.vocab.length - 1, Math.max(0, vFocus)); vFocus = w;
+    var v = l.vocab[w], last = w === l.vocab.length - 1;
+    var chars = Array.from(v.word);
+    panel.innerHTML = '<div class="v-focus-wrap"><button class="action" id="vBack">← Danh sách từ</button>' +
+      '<div class="v-focus-head"><span class="group-title">Bài ' + l.num + '</span><span class="count">Từ ' + (w + 1) + '/' + l.vocab.length + '</span></div>' +
+      '<div class="cn-track v-progress"><div class="cn-fill" style="width:' + ((w + 1) / l.vocab.length * 100) + '%"></div></div>' +
+      vocabCard(v, w) +
+      '<div class="v-write"><div class="v-write-head"><div class="group-title">Luyện viết chữ Hán</div></div>' +
+      '<div class="v-seg" role="group" aria-label="Chế độ luyện viết"><button class="v-seg-btn" id="vWriteBtn" aria-pressed="false"><span>Thứ tự nét</span></button></div>' +
+      '<div class="v-write-stage" id="vWriteStage">' + chars.map(function (ch) { return '<span class="v-char">' + esc(ch) + '</span>'; }).join('') + '</div>' +
+      '<p class="game-note" id="vWriteStatus">Bấm “Thứ tự nét” để xem nét bút mẫu nhé!</p></div>' +
+      '<div class="v-nav"><button class="game-other" id="vPrev" ' + (w === 0 ? 'disabled' : '') + '>← Từ trước</button>' +
+      (last ? '<button class="action" id="vAgain">Học lại bài này</button>' : '<button class="action" id="vNext">Từ tiếp theo →</button>') + '</div></div>';
+  }
+  function animateStrokes() {
+    var stage = $('#vWriteStage'); if (!stage) return;
+    var v = lesson().vocab[vFocus]; if (!v) return;
+    var chars = Array.from(v.word);
+    var size = chars.length === 1 ? 150 : chars.length === 2 ? 120 : 96;
+    stage.innerHTML = '';
+    if (typeof HanziWriter === 'undefined') {
+      stage.innerHTML = chars.map(function (ch) { return '<span class="v-char">' + esc(ch) + '</span>'; }).join('');
+      var st = $('#vWriteStatus'); if (st) st.textContent = 'Không tải được thư viện nét — kiểm tra mạng rồi thử lại nhé.';
+      return;
+    }
+    var chain = Promise.resolve();
+    chars.forEach(function (ch) {
+      chain = chain.then(function () {
+        var el = document.createElement('div'); el.className = 'v-hw-cell'; stage.appendChild(el);
+        var w = HanziWriter.create(el, ch, { width: size, height: size, padding: 6, strokeColor: '#15334d', outlineColor: 'rgba(21,51,77,.18)', delayBetweenStrokes: 200, strokeAnimationSpeed: 0.8 });
+        return w.animateCharacter();
+      });
+    });
+  }
+
+  /* ===== Ngữ pháp ===== */
   function renderGrammar(l) {
     var panel = $('#grammarPanel');
     if (!l.grammar || !l.grammar.length) { panel.innerHTML = ''; return; }
@@ -68,14 +138,280 @@
           (g.explain ? '<div class="grammar-body"><p>' + esc(g.explain) + '</p></div>' : '') + '</article>';
       }).join('') + '</div>';
   }
+
+  /* ===== Bài khóa: audio + ruby pinyin + dịch ===== */
   function renderAnalysis(l) {
     var panel = $('#analysisPanel');
     if (!l.text || !l.text.length) { panel.innerHTML = ''; return; }
-    panel.innerHTML = '<div class="stack"><article class="info-card fulltext-card fulltext-page">' +
+    var audio = l.audio ? '<div class="orig-audio-box"><div class="orig-audio-label">' + esc(l.audioLabel || ('Nghe bài khóa · Bài ' + l.num)) + '</div><audio class="orig-audio" controls preload="metadata" src="' + esc(l.audio) + '"></audio></div>' : '';
+    panel.innerHTML = '<div class="stack">' + audio +
+      '<article class="info-card fulltext-card fulltext-page"><div class="fulltext-scene fulltext-has-ruby"><div class="fulltext-scene-head">课文</div>' +
       l.text.map(function (p) {
-        return '<p class="fulltext-para">' + esc(p.zh) + '</p>' +
+        return '<p class="fulltext-para fulltext-ruby">' + rubyHTML(p.zh, p.py) + '</p>' +
           (p.vi ? '<p class="scene-vi">' + esc(p.vi) + '</p>' : '');
-      }).join('') + '</article></div>';
+      }).join('') + '</div></article></div>';
+  }
+
+  /* ===== Luyện tập ===== */
+  function practiceCardsHTML(l) {
+    if (!hasVocab(l)) return '';
+    function card(cn, title, desc, tab) {
+      return '<article class="gz-card"><div class="gz-cn">' + cn + '</div><h4>' + title + '</h4><p class="gz-desc">' + desc + '</p><button class="action gz-play" data-practice="' + tab + '">Luyện ngay</button></article>';
+    }
+    return '<div class="dictation-shell"><div class="gz-head"><span class="level-badge">Luyện tập</span><h3 class="game-title">Luyện tập · Bài ' + l.num + '</h3><p class="gz-sub">Chọn một dạng để luyện từ vựng và câu của bài.</p></div><div class="gz-grid">' +
+      card('闪卡', 'Flashcard', 'Lật thẻ để nhớ chữ Hán, pinyin và nghĩa của từ.', 'flashcard') +
+      card('听写', 'Nghe chép', 'Nghe câu rồi chép lại đúng chữ Hán.', 'quiz') +
+      card('填空', 'Điền từ', 'Điền từ đúng vào chỗ trống trong câu.', 'fill') +
+      card('声调', 'Luyện thanh điệu', 'Nghe từ rồi chọn đúng pinyin có dấu thanh. 10 câu một ván.', 'tone') +
+      '</div></div>';
+  }
+  function renderPractice(l) { $('#practicePanel').innerHTML = practiceCardsHTML(l); }
+
+  /* Nghe chép */
+  function dictItems(l) { return l.dictation || []; }
+  function normalizeZh(t) { return String(t).normalize('NFKC').replace(/[\s，。！？、；：,.!?;:'"“”‘’（）()\-—]/g, '').toLowerCase(); }
+  function dictFold(t) { return normalizeZh(t).replace(/她/g, '他'); }
+  function renderDictation(l) {
+    var panel = $('#quizPanel'), items = dictItems(l);
+    if (!items.length) { panel.innerHTML = ''; return; }
+    if (dictIdx >= items.length) {
+      var score = Object.keys(dictResults).filter(function (k) { return dictResults[k].correct; }).length;
+      panel.innerHTML = '<button class="back-to-zone" data-main="practice">← Tất cả dạng luyện tập</button><div class="dictation-shell"><div class="score-card"><span class="level-badge">Hoàn thành ' + items.length + ' câu</span><h3>Kết quả nghe chép</h3><div class="score">' + score + '/' + items.length + '</div><button class="action" id="dictationRedo">Làm lại ' + items.length + ' câu</button></div></div>';
+      return;
+    }
+    var item = items[dictIdx], done = dictResults[dictIdx];
+    panel.innerHTML = '<button class="back-to-zone" data-main="practice">← Tất cả dạng luyện tập</button><div class="dictation-shell">' +
+      '<div class="dictation-intro"><div><h3>Nghe và gõ lại câu tiếng Trung</h3><p class="count">Câu ' + (dictIdx + 1) + '/' + items.length + ' · Có thể nghe nhiều lần trước khi kiểm tra.</p></div><span class="level-badge">Nghe chép</span></div>' +
+      '<div class="quiz-progress"><i style="width:' + (dictIdx / items.length * 100) + '%"></i></div>' +
+      '<div class="listen-stage"><button class="listen-button" id="listenSentence" aria-label="Nghe câu ' + (dictIdx + 1) + '">▶</button><p class="listen-hint">Bấm để nghe tốc độ thường</p></div>' +
+      '<div class="dictation-form"><label for="dictationInput"><strong>Gõ lại câu bạn nghe được</strong></label>' +
+      '<input id="dictationInput" class="dictation-input" lang="zh-CN" autocomplete="off" placeholder="在这里输入中文…" value="' + (done ? esc(done.typed) : '') + '" ' + (done ? 'disabled' : '') + '>' +
+      '<div class="dictation-actions"><button id="listenSlow">Nghe chậm</button><button id="showAnswer">Xem đáp án</button><button class="check" id="checkDictation" ' + (done ? 'disabled' : '') + '>Kiểm tra</button></div></div>' +
+      '<div id="dictationFeedback">' + (done ? dictFeedback(l, done) : '') + '</div>' +
+      '<div class="dictation-nav"><button id="dictationPrev" ' + (dictIdx === 0 ? 'disabled' : '') + '>← Câu trước</button>' +
+      '<div class="dictation-dots">' + items.map(function (_, i) { return '<i class="dictation-dot ' + (dictResults[i] ? 'done' : '') + ' ' + (i === dictIdx ? 'current' : '') + '"></i>'; }).join('') + '</div>' +
+      '<button id="dictationNext">' + (dictIdx === items.length - 1 ? 'Xem kết quả' : 'Câu sau →') + '</button></div></div>';
+  }
+  function dictFeedback(l, r) {
+    var item = dictItems(l)[dictIdx];
+    var py = (l.dictationPy || [])[dictIdx];
+    return '<div class="dictation-result ' + (r.correct ? 'correct' : 'wrong') + '"><strong>' + (r.correct ? 'Chính xác!' : 'Chưa khớp hoàn toàn.') + '</strong>' +
+      '<div class="answer-line">' + rubyHTML(item[0], py) + '</div><div class="answer-meta">' + esc(item[1]) + '</div>' +
+      '<div class="focus-words">Trọng tâm ngữ pháp &amp; từ vựng: ' + esc(item[2]) + '</div>' +
+      (!r.correct && r.typed ? '<div class="answer-meta">Bạn đã gõ: ' + esc(r.typed) + '</div>' : '') + '</div>';
+  }
+  function checkDictation(reveal) {
+    var l = lesson(), item = dictItems(l)[dictIdx], input = $('#dictationInput');
+    if (!input || !item) return;
+    var typed = input.value.trim();
+    if (!typed && !reveal) { input.focus(); return; }
+    var correct = !reveal && dictFold(typed) === dictFold(item[0]);
+    if (!reveal && !correct) {
+      dictAttempts[dictIdx] = (dictAttempts[dictIdx] || 0) + 1;
+      $('#dictationFeedback').innerHTML = '<div class="dictation-result wrong"><strong>Chưa khớp' + (dictAttempts[dictIdx] > 1 ? ' — lần thử ' + dictAttempts[dictIdx] : '') + '.</strong><div class="answer-meta">Nghe lại, sửa câu rồi bấm Kiểm tra lần nữa nhé.</div></div>';
+      input.focus(); return;
+    }
+    dictResults[dictIdx] = { typed: typed, correct: correct, revealed: reveal };
+    renderDictation(l);
+  }
+
+  /* Điền từ */
+  function fillItems(l) { return (l.fill && l.fill.items) || []; }
+  function renderFill(l) {
+    var panel = $('#fillPanel'), items = fillItems(l);
+    if (!items.length) { panel.innerHTML = ''; return; }
+    if (fillIdx >= items.length) {
+      var score = Object.keys(fillResults).filter(function (k) { return fillResults[k].correct; }).length;
+      panel.innerHTML = '<button class="back-to-zone" data-main="practice">← Tất cả dạng luyện tập</button><div class="dictation-shell"><div class="score-card"><span class="level-badge">Hoàn thành ' + items.length + ' câu</span><h3>Kết quả điền từ</h3><div class="score">' + score + '/' + items.length + '</div><button class="action" id="fillRedo">Làm lại</button></div></div>';
+      return;
+    }
+    var it = items[fillIdx], done = fillResults[fillIdx];
+    var used = {};
+    items.forEach(function (x, i) { if (fillResults[i] && fillResults[i].correct) used[x.answer] = true; });
+    var bank = shuffle(l.fill.bank).map(function (b) {
+      return '<button type="button" class="bank-chip' + (used[b.w] ? ' used' : '') + '" data-fill-chip="' + esc(b.w) + '" ' + (used[b.w] ? 'disabled' : '') + '>' + esc(b.w) + '<span class="chip-py">' + esc(b.py) + '</span></button>';
+    }).join('');
+    panel.innerHTML = '<button class="back-to-zone" data-main="practice">← Tất cả dạng luyện tập</button><div class="dictation-shell">' +
+      '<div class="dictation-intro"><div><h3>Điền từ còn thiếu vào câu</h3><p class="count">Câu ' + (fillIdx + 1) + '/' + items.length + ' · Đọc gợi ý tiếng Việt, chọn từ trong ngân hàng từ rồi gõ vào chỗ trống.</p></div><span class="level-badge">Điền từ</span></div>' +
+      '<div class="quiz-progress"><i style="width:' + (fillIdx / items.length * 100) + '%"></i></div>' +
+      '<div class="listen-stage"><div class="bank-chips" aria-label="Ngân hàng từ của bài">' + bank + '</div>' +
+      '<p class="blank-sentence">' + esc(it.sentence) + '</p><p class="blank-vi">' + esc(it.hintVi) + '</p>' +
+      '<button class="listen-button" id="fillListen" aria-label="Nghe câu">▶</button><p class="listen-hint">Nghe cả câu (sẽ đọc cả đáp án — chỉ nghe khi thật bí)</p></div>' +
+      '<div class="dictation-form"><label for="fillInput"><strong>Gõ từ còn thiếu (chữ Hán)</strong></label>' +
+      '<input id="fillInput" class="dictation-input" lang="zh-CN" autocomplete="off" placeholder="输入缺少的词…" value="' + (done ? esc(done.typed) : '') + '" ' + (done ? 'disabled' : '') + '>' +
+      '<div class="dictation-actions"><button id="fillShow">Xem đáp án</button><button class="check" id="fillCheck" ' + (done ? 'disabled' : '') + '>Kiểm tra</button></div></div>' +
+      '<div id="fillFeedback">' + (done ? fillFeedback(it, done) : '') + '</div>' +
+      '<div class="dictation-nav"><button id="fillPrev" ' + (fillIdx === 0 ? 'disabled' : '') + '>← Câu trước</button>' +
+      '<div class="dictation-dots">' + items.map(function (_, i) { return '<i class="dictation-dot ' + (fillResults[i] ? 'done' : '') + ' ' + (i === fillIdx ? 'current' : '') + '"></i>'; }).join('') + '</div>' +
+      '<button id="fillNext">' + (fillIdx === items.length - 1 ? 'Xem kết quả' : 'Câu sau →') + '</button></div></div>';
+  }
+  function fillFeedback(it, r) {
+    if (r.correct) return '<div class="dictation-result correct"><strong>Đúng rồi!</strong><div class="answer-line">' + esc(it.fullSentence) + '</div><div class="answer-meta">' + esc(it.fullPinyin) + '</div><div class="answer-meta">' + esc(it.hintVi) + '</div></div>';
+    return '<div class="dictation-result wrong"><strong>Đáp án đúng là:</strong><div class="answer-line">' + esc(it.fullSentence) + '</div><div class="answer-meta">' + esc(it.fullPinyin) + '</div><div class="answer-meta">' + esc(it.hintVi) + '</div></div>';
+  }
+  function checkFill(reveal) {
+    var l = lesson(), it = fillItems(l)[fillIdx], input = $('#fillInput');
+    if (!input || !it) return;
+    var typed = input.value.trim();
+    if (!typed && !reveal) { input.focus(); return; }
+    var correct = !reveal && normalizeZh(typed) === normalizeZh(it.answer);
+    if (!reveal && !correct) {
+      $('#fillFeedback').innerHTML = '<div class="dictation-result wrong"><strong>Chưa khớp.</strong><div class="answer-meta">Thử lại nhé, hoặc bấm Xem đáp án.</div></div>';
+      input.focus(); return;
+    }
+    fillResults[fillIdx] = { typed: typed, correct: correct };
+    renderFill(l);
+  }
+
+  /* Luyện thanh điệu */
+  var TONE_MAP = { 'ā': ['a', 1], 'á': ['a', 2], 'ǎ': ['a', 3], 'à': ['a', 4], 'ē': ['e', 1], 'é': ['e', 2], 'ě': ['e', 3], 'è': ['e', 4], 'ī': ['i', 1], 'í': ['i', 2], 'ǐ': ['i', 3], 'ì': ['i', 4], 'ō': ['o', 1], 'ó': ['o', 2], 'ǒ': ['o', 3], 'ò': ['o', 4], 'ū': ['u', 1], 'ú': ['u', 2], 'ǔ': ['u', 3], 'ù': ['u', 4], 'ǖ': ['ü', 1], 'ǘ': ['ü', 2], 'ǚ': ['ü', 3], 'ǜ': ['ü', 4] };
+  var TONES = { a: ['a', 'ā', 'á', 'ǎ', 'à'], e: ['e', 'ē', 'é', 'ě', 'è'], i: ['i', 'ī', 'í', 'ǐ', 'ì'], o: ['o', 'ō', 'ó', 'ǒ', 'ò'], u: ['u', 'ū', 'ú', 'ǔ', 'ù'], 'ü': ['ü', 'ǖ', 'ǘ', 'ǚ', 'ǜ'] };
+  function toneVariants(pinyin, count) {
+    var chars = Array.from(pinyin), out = [];
+    chars.forEach(function (ch, idx) {
+      var t = TONE_MAP[ch]; if (!t) return;
+      for (var ti = 1; ti <= 4; ti++) {
+        if (ti === t[1]) continue;
+        var v = chars.slice(); v[idx] = TONES[t[0]][ti]; out.push(v.join(''));
+      }
+    });
+    return shuffle(Array.from(new Set(out)).filter(function (x) { return x !== pinyin; })).slice(0, count);
+  }
+  function renderTone(l) {
+    var panel = $('#tonePanel');
+    if (!hasVocab(l)) { panel.innerHTML = ''; return; }
+    if (!tone) tone = { answered: 0, correct: 0, total: 10, round: null, over: false };
+    if (tone.over || tone.answered >= tone.total) {
+      panel.innerHTML = '<button class="back-to-zone" data-main="practice">← Tất cả dạng luyện tập</button><div class="dictation-shell"><div class="score-card"><span class="level-badge">Hoàn thành ' + tone.total + ' câu</span><h3>Kết quả luyện thanh điệu</h3><div class="score">' + tone.correct + '/' + tone.total + '</div><button class="action" id="toneRedo">Luyện lại</button></div></div>';
+      return;
+    }
+    if (!tone.round) {
+      var pool = l.vocab.map(function (v, i) { return i; }).filter(function (i) { return /[āáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]/.test(l.vocab[i].pinyin); });
+      var idx = pool[Math.floor(Math.random() * pool.length)];
+      var v = l.vocab[idx];
+      tone.round = { idx: idx, opts: shuffle([v.pinyin].concat(toneVariants(v.pinyin, 3))), done: false, picked: -1 };
+    }
+    var r = tone.round, word = l.vocab[r.idx];
+    panel.innerHTML = '<button class="back-to-zone" data-main="practice">← Tất cả dạng luyện tập</button><div class="dictation-shell">' +
+      '<div class="dictation-intro"><div><h3>Nghe từ rồi chọn đúng pinyin</h3><p class="count">Câu ' + (tone.answered + 1) + '/' + tone.total + ' · Đúng ' + tone.correct + '</p></div><span class="level-badge">Thanh điệu</span></div>' +
+      '<div class="quiz-progress"><i style="width:' + (tone.answered / tone.total * 100) + '%"></i></div>' +
+      '<div class="listen-stage"><button class="listen-button" id="toneListen" aria-label="Nghe từ">▶</button><p class="listen-hint">Bấm để nghe từ</p>' +
+      '<div class="mcq-opts">' + r.opts.map(function (o, i) {
+        var cls = r.done ? (o === word.pinyin ? ' correct' : (i === r.picked ? ' wrong' : '')) : '';
+        return '<button type="button" class="mcq-opt' + cls + '" data-tone="' + i + '" ' + (r.done ? 'disabled' : '') + '><span class="mcq-letter">' + 'ABCD'[i] + '</span> ' + esc(o) + '</button>';
+      }).join('') + '</div>' +
+      (r.done ? '<p class="mcq-feedback ' + (r.opts[r.picked] === word.pinyin ? 'ok' : 'bad') + '">' + (r.opts[r.picked] === word.pinyin ? '✓ Đúng rồi.' : '✗ Chưa đúng — đáp án là ' + esc(word.pinyin) + '.') + ' ' + esc(word.word) + ' · ' + esc(word.meaning) + '</p><div class="toolbar"><button class="primary" id="toneNext">Câu tiếp →</button></div>' : '') +
+      '</div></div>';
+  }
+
+  /* ===== Trò chơi ===== */
+  function gameCardsHTML(l) {
+    if (!hasVocab(l)) return '';
+    function card(cn, title, desc, id) {
+      return '<article class="gz-card"><div class="gz-cn">' + cn + '</div><h4>' + title + '</h4><p class="gz-desc">' + desc + '</p><button class="action gz-play" data-game="' + id + '">Chơi ngay</button></article>';
+    }
+    return '<div class="dictation-shell"><div class="gz-head"><span class="level-badge">Khu trò chơi</span><h3 class="game-title">Trò chơi · Bài ' + l.num + '</h3><p class="gz-sub">Chọn một game để chơi. Điểm chỉ tính trong ván này, tải lại trang là chơi lại từ đầu.</p></div><div class="gz-grid">' +
+      card('炮火拼音', 'Pháo đài Pinyin', 'Gõ đúng pinyin để pháo bắn hạ hết từ trong bài.', 'cannon') +
+      card('词语雨', 'Từ rơi', 'Từ rơi từ trên xuống, chạm đúng nghĩa tiếng Việt trước khi chạm đất.', 'fall') +
+      '</div></div>';
+  }
+  function renderGames(l) { if (!game) $('#guessPanel').innerHTML = gameCardsHTML(l); }
+  function stripTones(s) {
+    return String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ü/g, 'v').replace(/[^a-z]/gi, '').toLowerCase();
+  }
+  function stopGame() { if (gameTimer) { clearInterval(gameTimer); gameTimer = 0; } game = null; }
+  function gameShell(title, inner) {
+    $('#guessPanel').innerHTML = '<button class="back-to-zone" data-game-back>← Tất cả trò chơi</button><div class="dictation-shell">' +
+      '<div class="gz-head"><span class="level-badge">Trò chơi</span><h3 class="game-title">' + title + '</h3></div>' + inner + '</div>';
+  }
+  function startFall() {
+    var l = lesson();
+    game = { type: 'fall', score: 0, lives: 3, deck: shuffle(l.vocab.map(function (_, i) { return i; })), di: 0, cur: null, y: 0 };
+    nextFall();
+  }
+  function nextFall() {
+    var l = lesson();
+    if (!game || game.lives <= 0 || game.di >= game.deck.length) { fallOver(); return; }
+    var idx = game.deck[game.di++], v = l.vocab[idx];
+    var opts = shuffle([idx].concat(shuffle(l.vocab.map(function (_, i) { return i; }).filter(function (i) { return i !== idx; })).slice(0, 3)));
+    game.cur = { idx: idx, opts: opts }; game.y = 0;
+    gameShell('Từ Rơi Bắt Nghĩa',
+      '<p class="count">Điểm ' + game.score + ' · Mạng ' + game.lives + ' · Từ ' + game.di + '/' + game.deck.length + '</p>' +
+      '<div class="listen-stage" style="position:relative;min-height:180px;overflow:hidden"><div id="fallWord" style="position:absolute;left:50%;transform:translateX(-50%);top:0;font-size:44px" class="han">' + esc(v.word) + '</div></div>' +
+      '<div class="mcq-opts">' + opts.map(function (oi) {
+        return '<button type="button" class="mcq-opt" data-fall="' + oi + '">' + esc(l.vocab[oi].meaning) + '</button>';
+      }).join('') + '</div><p class="mcq-feedback" id="fallFb"></p>');
+    if (gameTimer) clearInterval(gameTimer);
+    gameTimer = setInterval(function () {
+      if (!game || game.type !== 'fall') return;
+      game.y += 2;
+      var el = $('#fallWord'); if (el) el.style.top = game.y + 'px';
+      if (game.y > 130) { game.lives--; nextFall(); }
+    }, 60);
+  }
+  function fallOver() {
+    var score = game ? game.score : 0;
+    stopGame();
+    gameShell('Từ Rơi Bắt Nghĩa', '<div class="score-card"><span class="level-badge">Kết thúc ván</span><h3>Điểm của bạn</h3><div class="score">' + score + '</div><button class="action" data-game="fall">Chơi lại</button></div>');
+    game = null;
+  }
+  function startCannon() {
+    var l = lesson();
+    game = { type: 'cannon', score: 0, lives: 3, deck: shuffle(l.vocab.map(function (_, i) { return i; })), di: 0, cur: null, y: 0 };
+    nextCannon();
+  }
+  function nextCannon() {
+    var l = lesson();
+    if (!game || game.lives <= 0 || game.di >= game.deck.length) { cannonOver(); return; }
+    var idx = game.deck[game.di++];
+    game.cur = idx; game.y = 0;
+    var v = l.vocab[idx];
+    gameShell('Pháo Đài Pinyin',
+      '<p class="count">Điểm ' + game.score + ' · Mạng ' + game.lives + ' · Từ ' + game.di + '/' + game.deck.length + '</p>' +
+      '<div class="listen-stage" style="position:relative;min-height:180px;overflow:hidden"><div id="cannonWord" style="position:absolute;left:50%;transform:translateX(-50%);top:0;font-size:44px" class="han">' + esc(v.word) + '</div></div>' +
+      '<div class="dictation-form"><label for="cannonInput"><strong>Gõ pinyin không dấu thanh rồi Enter</strong></label>' +
+      '<input id="cannonInput" class="dictation-input" autocomplete="off" placeholder="pinyin…"></div><p class="mcq-feedback" id="cannonFb"></p>');
+    var inp = $('#cannonInput'); if (inp) inp.focus();
+    if (gameTimer) clearInterval(gameTimer);
+    gameTimer = setInterval(function () {
+      if (!game || game.type !== 'cannon') return;
+      game.y += 1.4;
+      var el = $('#cannonWord'); if (el) el.style.top = game.y + 'px';
+      if (game.y > 130) { game.lives--; nextCannon(); }
+    }, 60);
+  }
+  function cannonOver() {
+    var score = game ? game.score : 0;
+    stopGame();
+    gameShell('Pháo Đài Pinyin', '<div class="score-card"><span class="level-badge">Kết thúc ván</span><h3>Điểm của bạn</h3><div class="score">' + score + '</div><button class="action" data-game="cannon">Chơi lại</button></div>');
+    game = null;
+  }
+
+  /* ===== Flashcard ===== */
+  function renderFlash() {
+    var l = lesson(), v = flashDeck[flashIndex];
+    if (!v) return;
+    $('#flashTitle').textContent = 'Bài ' + l.num + ' · Chạm thẻ để lật';
+    $('#flashCount').textContent = (flashIndex + 1) + ' / ' + flashDeck.length;
+    var card = $('#flashCard');
+    card.classList.remove('flipped');
+    card.innerHTML = '<div class="flash-front"><div class="word">' + esc(v.word) + '</div></div>' +
+      '<div class="flash-back"><div class="word">' + esc(v.word) + '</div><div class="pinyin">' + esc(v.pinyin) + '</div><p class="meaning">' + esc(v.meaning) + '</p>' + exampleHTML(v, true) + '</div>';
+  }
+  function openFlash() {
+    var l = lesson();
+    if (!hasVocab(l)) return;
+    flashDeck = l.vocab.slice(); flashIndex = 0;
+    renderFlash();
+    $('#flashOverlay').classList.add('open');
+  }
+
+  /* ===== Render tổng ===== */
+  var PANELS = { vocab: 'vocabPanel', grammar: 'grammarPanel', analysis: 'analysisPanel', practice: 'practicePanel', quiz: 'quizPanel', fill: 'fillPanel', tone: 'tonePanel', games: 'guessPanel' };
+  function mainTabOf(tab) {
+    if (tab === 'games') return 'games';
+    if (['vocab', 'grammar', 'analysis'].indexOf(tab) >= 0) return tab;
+    return 'practice';
   }
   function syncPinyinUI() {
     document.body.classList.toggle('hide-pinyin', !pinyinVisible);
@@ -83,49 +419,113 @@
     if (t) t.textContent = pinyinVisible ? 'Pinyin · Ẩn' : 'Pinyin · Hiện';
   }
   function render() {
-    var l = lessonByNum(activeNum);
-    renderNav();
-    renderHead(l);
-    renderVocab(l);
-    renderGrammar(l);
-    renderAnalysis(l);
-    ['vocab', 'grammar', 'analysis'].forEach(function (tab) {
-      document.getElementById(tab + 'Panel').hidden = tab !== activeTab;
+    var l = lesson();
+    renderNav(); renderHead(l);
+    renderVocab(l); renderGrammar(l); renderAnalysis(l);
+    renderPractice(l); renderDictation(l); renderFill(l); renderTone(l); renderGames(l);
+    Object.keys(PANELS).forEach(function (tab) {
+      document.getElementById(PANELS[tab]).hidden = tab !== activeTab;
     });
-    document.querySelectorAll('.maintab').forEach(function (t) {
-      t.classList.toggle('active', t.dataset.main === activeTab);
-    });
-    document.querySelectorAll('.bottom-nav button').forEach(function (t) {
-      t.classList.toggle('active', t.dataset.main === activeTab);
-    });
+    var mt = mainTabOf(activeTab);
+    document.querySelectorAll('.maintab').forEach(function (t) { t.classList.toggle('active', t.dataset.main === mt); });
+    document.querySelectorAll('.bottom-nav button').forEach(function (t) { t.classList.toggle('active', t.dataset.main === mt); });
+    var fo = $('#flashOpen');
+    if (fo) fo.style.display = (activeTab === 'vocab' && hasVocab(l)) ? '' : 'none';
     syncPinyinUI();
   }
-  function showContent() {
-    $('#btLockMain').hidden = true;
-    $('#btLayout').hidden = false;
-    $('#btBottomNav').hidden = false;
+  function setTab(tab) {
+    if (tab !== 'games') stopGame();
+    activeTab = tab;
     render();
+    window.scrollTo({ top: 0 });
+  }
+  function resetLessonState() {
+    vFocus = -1; dictIdx = 0; dictResults = {}; dictAttempts = {};
+    fillIdx = 0; fillResults = {}; tone = null; stopGame();
   }
 
   document.addEventListener('click', function (e) {
     var lb = e.target.closest('[data-lesson]');
-    if (lb) { activeNum = Number(lb.getAttribute('data-lesson')); openWord = -1; render(); return; }
-    var tb = e.target.closest('[data-main]');
-    if (tb) { activeTab = tb.getAttribute('data-main'); render(); return; }
-    var wb = e.target.closest('[data-vword]');
-    if (wb) {
-      var i = Number(wb.getAttribute('data-vword'));
-      openWord = openWord === i ? -1 : i;
-      render();
+    if (lb) { activeNum = Number(lb.getAttribute('data-lesson')); resetLessonState(); render(); return; }
+    var pr = e.target.closest('[data-practice]');
+    if (pr) {
+      var p = pr.getAttribute('data-practice');
+      if (p === 'flashcard') { openFlash(); return; }
+      setTab(p); return;
+    }
+    var gb = e.target.closest('[data-game]');
+    if (gb) {
+      var g = gb.getAttribute('data-game');
+      activeTab = 'games';
+      Object.keys(PANELS).forEach(function (tab) { document.getElementById(PANELS[tab]).hidden = tab !== 'games'; });
+      document.querySelectorAll('.maintab').forEach(function (t) { t.classList.toggle('active', t.dataset.main === 'games'); });
+      if (g === 'fall') startFall(); else startCannon();
       return;
     }
-    if (e.target.id === 'pinyinToggle') { pinyinVisible = !pinyinVisible; syncPinyinUI(); }
-    if (e.target.id === 'backTop') window.scrollTo({ top: 0, behavior: 'smooth' });
+    if (e.target.closest('[data-game-back]')) { stopGame(); activeTab = 'games'; render(); return; }
+    var tb = e.target.closest('[data-main]');
+    if (tb) { setTab(tb.getAttribute('data-main')); return; }
+    var wb = e.target.closest('[data-vword]');
+    if (wb) { vFocus = Number(wb.getAttribute('data-vword')); render(); window.scrollTo({ top: 0 }); return; }
+    var sp = e.target.closest('[data-speak]');
+    if (sp) { var v = lesson().vocab[Number(sp.getAttribute('data-speak'))]; if (v) speak(v.word + '。' + (v.example || '')); return; }
+    var fc = e.target.closest('[data-fill-chip]');
+    if (fc) { var inp = $('#fillInput'); if (inp && !inp.disabled) { inp.value = fc.getAttribute('data-fill-chip'); inp.focus(); } return; }
+    var tn = e.target.closest('[data-tone]');
+    if (tn && tone && tone.round && !tone.round.done) {
+      tone.round.done = true; tone.round.picked = Number(tn.getAttribute('data-tone'));
+      if (tone.round.opts[tone.round.picked] === lesson().vocab[tone.round.idx].pinyin) tone.correct++;
+      renderTone(lesson()); return;
+    }
+    var fa = e.target.closest('[data-fall]');
+    if (fa && game && game.type === 'fall' && game.cur) {
+      if (Number(fa.getAttribute('data-fall')) === game.cur.idx) game.score += 10; else game.lives--;
+      nextFall(); return;
+    }
+    var id = e.target.id;
+    if (id === 'pinyinToggle') { pinyinVisible = !pinyinVisible; syncPinyinUI(); }
+    else if (id === 'backTop') window.scrollTo({ top: 0, behavior: 'smooth' });
+    else if (id === 'vStart') { vFocus = 0; render(); window.scrollTo({ top: 0 }); }
+    else if (id === 'vBack') { vFocus = -1; render(); }
+    else if (id === 'vPrev' && vFocus > 0) { vFocus--; render(); }
+    else if (id === 'vNext') { vFocus++; render(); }
+    else if (id === 'vAgain') { vFocus = 0; render(); }
+    else if (id === 'vWriteBtn') animateStrokes();
+    else if (id === 'flashOpen') openFlash();
+    else if (id === 'flashClose') $('#flashOverlay').classList.remove('open');
+    else if (id === 'flashCard') $('#flashCard').classList.toggle('flipped');
+    else if (id === 'flashPrev') { flashIndex = (flashIndex - 1 + flashDeck.length) % flashDeck.length; renderFlash(); }
+    else if (id === 'flashNext') { flashIndex = (flashIndex + 1) % flashDeck.length; renderFlash(); }
+    else if (id === 'flashShuffle') { flashDeck = shuffle(flashDeck); flashIndex = 0; renderFlash(); }
+    else if (id === 'flashSpeak') { var fv = flashDeck[flashIndex]; if (fv) speak(fv.word + '。' + (fv.example || '')); }
+    else if (id === 'listenSentence') speak(dictItems(lesson())[dictIdx][0], 0.82);
+    else if (id === 'listenSlow') speak(dictItems(lesson())[dictIdx][0], 0.62);
+    else if (id === 'checkDictation') checkDictation(false);
+    else if (id === 'showAnswer') checkDictation(true);
+    else if (id === 'dictationPrev' && dictIdx > 0) { dictIdx--; renderDictation(lesson()); }
+    else if (id === 'dictationNext') { dictIdx++; renderDictation(lesson()); }
+    else if (id === 'dictationRedo') { dictIdx = 0; dictResults = {}; dictAttempts = {}; renderDictation(lesson()); }
+    else if (id === 'fillListen') speak(fillItems(lesson())[fillIdx].fullSentence, 0.82);
+    else if (id === 'fillCheck') checkFill(false);
+    else if (id === 'fillShow') checkFill(true);
+    else if (id === 'fillPrev' && fillIdx > 0) { fillIdx--; renderFill(lesson()); }
+    else if (id === 'fillNext') { fillIdx++; renderFill(lesson()); }
+    else if (id === 'fillRedo') { fillIdx = 0; fillResults = {}; renderFill(lesson()); }
+    else if (id === 'toneListen') speak(lesson().vocab[tone.round.idx].word, 0.82);
+    else if (id === 'toneNext') { tone.answered++; tone.round = null; renderTone(lesson()); }
+    else if (id === 'toneRedo') { tone = null; renderTone(lesson()); }
   });
   document.addEventListener('keydown', function (e) {
+    if (e.key === 'Enter' && e.target.id === 'dictationInput') { e.preventDefault(); checkDictation(false); return; }
+    if (e.key === 'Enter' && e.target.id === 'fillInput') { e.preventDefault(); checkFill(false); return; }
+    if (e.key === 'Enter' && e.target.id === 'cannonInput' && game && game.type === 'cannon') {
+      e.preventDefault();
+      var v = lesson().vocab[game.cur];
+      if (stripTones(e.target.value) === stripTones(v.pinyin)) game.score += 10; else game.lives--;
+      nextCannon(); return;
+    }
     if ((e.key === 'p' || e.key === 'P') && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) {
-      pinyinVisible = !pinyinVisible;
-      syncPinyinUI();
+      pinyinVisible = !pinyinVisible; syncPinyinUI();
     }
   });
   window.addEventListener('scroll', function () {
@@ -133,6 +533,23 @@
     if (b) b.classList.toggle('show', window.scrollY > 600);
   });
 
+  /* ===== Cổng mật khẩu ===== */
+  function unlocked() {
+    try { return sessionStorage.getItem(BT_UNLOCK_KEY) === '1'; } catch (e) { return false; }
+  }
+  function sha256Hex(text) {
+    return crypto.subtle.digest('SHA-256', new TextEncoder().encode(text)).then(function (buf) {
+      return Array.prototype.map.call(new Uint8Array(buf), function (b) {
+        return ('0' + b.toString(16)).slice(-2);
+      }).join('');
+    });
+  }
+  function showContent() {
+    $('#btLockMain').hidden = true;
+    $('#btLayout').hidden = false;
+    $('#btBottomNav').hidden = false;
+    render();
+  }
   if (unlocked()) {
     showContent();
   } else {
