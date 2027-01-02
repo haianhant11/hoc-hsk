@@ -11380,7 +11380,2185 @@ window.boTroHSK4Lessons = [
   "pinyin": "Zuì chà de guànjūn",
   "translation": "Nhà vô địch tệ nhất",
   "ready": false,
-  "vocab": [],
+  "vocab": [
+   {
+    "word": "冠军",
+    "pinyin": "guànjūn",
+    "pos": "danh từ",
+    "meaning": "quán quân, nhà vô địch, giải nhất",
+    "example": "他获得了比赛冠军。",
+    "examplePinyin": "Tā huò dé le bǐ sài guàn jūn.",
+    "exampleVi": "Anh ấy giành được chức vô địch cuộc thi.",
+    "example2": "她终于得了冠军，大家都为她高兴。",
+    "examplePinyin2": "Tā zhōng yú de le guān jūn dà jiā dōu wèi tā gāo xìng.",
+    "exampleVi2": "Cuối cùng cô ấy giành chức vô địch, mọi người đều mừng cho cô ấy.",
+    "photo": "https://lh3.googleusercontent.com/d/1nd5Lj7p-9HjVFoBm65hqXZ39QcTJZS2x=w640",
+    "memo": {
+     "hv": "QUAN QUÂN",
+     "s": "Người đứng đầu 冠 của đội quân 军 thi đấu, giỏi nhất → quán quân, nhà vô địch.",
+     "chars": {
+      "冠": {
+       "hv": "QUAN",
+       "p": [
+        [
+         "冖",
+         "Mịch · khăn trùm"
+        ],
+        [
+         "元",
+         "Nguyên · đầu, người đứng đầu"
+        ],
+        [
+         "寸",
+         "Thốn · tay đo"
+        ]
+       ],
+       "s": "Khăn 冖 trùm lên đầu 元 của người đứng đầu, tay 寸 nâng lên trao giải → vương miện, quán quân.",
+       "t": "Hội ý",
+       "e": "Hội ý: 冖 (Mịch · khăn trùm) + 元 (Nguyên · đầu, người đứng đầu) + 寸 (Thốn · tay đo) ghép lại gợi nghĩa của chữ 冠."
+      },
+      "军": {
+       "hv": "QUÂN",
+       "p": [
+        [
+         "冖",
+         "Mịch · khăn trùm, che phủ"
+        ],
+        [
+         "车",
+         "Xa · xe"
+        ]
+       ],
+       "s": "Xe 车 được che phủ 冖 kín khi ra trận, đội ngũ có tổ chức → quân đội, quân.",
+       "t": "Hội ý",
+       "e": "Hội ý: 冖 (Mịch · khăn trùm, che phủ) + 车 (Xa · xe) ghép lại gợi nghĩa của chữ 军."
+      }
+     }
+    }
+   },
+   {
+    "word": "笨",
+    "pinyin": "bèn",
+    "pos": "tính từ",
+    "meaning": "ngốc; vụng về",
+    "example": "我手很笨，做不好手工。",
+    "examplePinyin": "Wǒ shǒu hěn bèn, zuò bù hǎo shǒu gōng.",
+    "exampleVi": "Tay tôi rất vụng, làm thủ công không tốt.",
+    "example2": "别人总说他笨，其实他很努力。",
+    "examplePinyin2": "Bié rén zǒng shuō tā bèn qí shí tā hěn nǔ lì.",
+    "exampleVi2": "Người khác luôn nói anh ấy ngốc, thật ra anh ấy rất nỗ lực.",
+    "photo": "https://lh3.googleusercontent.com/d/1TUoDqeXtFemD8ubqmW7DGXOLpTXref0K=w640",
+    "memo": {
+     "hv": "ĐỘN",
+     "s": "Tre 竹 rỗng ruột, đầu óc không thông → ngốc, vụng về.",
+     "chars": {
+      "笨": {
+       "hv": "ĐỘN",
+       "p": [
+        [
+         "竹",
+         "Trúc · tre"
+        ],
+        [
+         "本",
+         "Bản · gốc, gợi âm độn"
+        ]
+       ],
+       "s": "Tre 竹 rỗng ruột, gốc 本 đặc cứng khó uốn → ngốc, vụng về.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 竹 (Trúc · tre) biểu nghĩa, phần còn lại gợi âm; tre 竹 rỗng ruột, gốc 本 đặc cứng khó uốn → nghĩa ngốc."
+      }
+     }
+    }
+   },
+   {
+    "word": "智力",
+    "pinyin": "zhìlì",
+    "pos": "danh từ",
+    "meaning": "trí lực, trí tuệ",
+    "example": "阅读能提高孩子的智力。",
+    "examplePinyin": "Yuè dú néng tí gāo hái zi de zhì lì.",
+    "exampleVi": "Đọc sách có thể nâng cao trí tuệ của trẻ.",
+    "example2": "他的智力正常，只是学习方法不对。",
+    "examplePinyin2": "Tā de zhì lì zhèng cháng zhǐ shì xué xí fāng fǎ bù duì.",
+    "exampleVi2": "Trí lực của anh ấy bình thường, chỉ là phương pháp học chưa đúng.",
+    "photo": "https://lh3.googleusercontent.com/d/1cQpAFzEP8-PbxajtsoU61GnZrVCkgTlh=w640",
+    "memo": {
+     "hv": "TRÍ LỰC",
+     "s": "Trí tuệ 智 là sức lực 力 của đầu óc → trí lực, trí tuệ.",
+     "chars": {
+      "智": {
+       "hv": "TRÍ",
+       "p": [
+        [
+         "知",
+         "Tri · biết, gợi âm trí"
+        ],
+        [
+         "日",
+         "Nhật · mặt trời, ngày"
+        ]
+       ],
+       "s": "Biết 知 rõ như mặt trời 日 soi sáng mọi việc → trí tuệ, thông minh.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 知 (Tri · biết, gợi âm trí) biểu nghĩa, phần còn lại gợi âm; biết 知 rõ như mặt trời 日 soi sáng mọi việc → nghĩa trí lực."
+      },
+      "力": {
+       "hv": "LỰC",
+       "p": [
+        [
+         "力",
+         "Lực · cánh tay gồng sức"
+        ]
+       ],
+       "s": "Cánh tay gồng lên khi dùng sức → sức lực, lực.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Cánh tay gồng lên khi dùng sức → sức lực, lực."
+      }
+     }
+    }
+   },
+   {
+    "word": "刺绣",
+    "pinyin": "cìxiù",
+    "pos": "danh từ, động từ",
+    "meaning": "thêu; đồ thêu",
+    "example": "她喜欢刺绣。",
+    "examplePinyin": "Tā xǐ huān cì xiù.",
+    "exampleVi": "Cô ấy thích thêu.",
+    "example2": "他喜欢刺绣，有一手好活儿。",
+    "examplePinyin2": "Tā xǐ huān cì xiù yǒu yī shǒu hǎo huó ér.",
+    "exampleVi2": "Anh ấy thích thêu, có tay nghề rất giỏi.",
+    "photo": "https://lh3.googleusercontent.com/d/1De2H2BP9bsQaB9tq-zjV6xFFgh88vyVa=w640",
+    "memo": {
+     "hv": "THỨ TÚ",
+     "s": "Kim đâm 刺 qua vải, sợi tơ thêu thành hình đẹp 绣 → thêu, đồ thêu.",
+     "chars": {
+      "刺": {
+       "hv": "THỨ",
+       "p": [
+        [
+         "朿",
+         "Thứ · gai nhọn, gợi âm thứ"
+        ],
+        [
+         "刂",
+         "Đao · dao"
+        ]
+       ],
+       "s": "Gai nhọn 朿 gắn dao 刂 đâm xuyên qua → đâm, châm, thêu (kim đâm vải).",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 朿 (Thứ · gai nhọn, gợi âm thứ) biểu nghĩa, phần còn lại gợi âm; gai nhọn 朿 gắn dao 刂 đâm xuyên qua → nghĩa thêu."
+      },
+      "绣": {
+       "hv": "TÚ",
+       "p": [
+        [
+         "纟",
+         "Mịch · sợi tơ"
+        ],
+        [
+         "秀",
+         "Tú · đẹp, gợi âm tú"
+        ]
+       ],
+       "s": "Sợi tơ 纟 thêu thành hình đẹp 秀 trên vải → thêu, đồ thêu.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 纟 (Mịch · sợi tơ) biểu nghĩa, phần còn lại gợi âm; sợi tơ 纟 thêu thành hình đẹp 秀 trên vải → nghĩa thêu."
+      }
+     }
+    }
+   },
+   {
+    "word": "活儿",
+    "pinyin": "huór",
+    "pos": "danh từ",
+    "meaning": "việc, công việc",
+    "example": "今天的活儿很多。",
+    "examplePinyin": "Jīn tiān de huó er hěn duō.",
+    "exampleVi": "Việc hôm nay rất nhiều.",
+    "example2": "他有一手好活儿，绣的花特别好看。",
+    "examplePinyin2": "Tā yǒu yī shǒu hǎo huó ér xiù de huā tè bié hǎo kàn.",
+    "exampleVi2": "Anh ấy có tay nghề giỏi, hoa thêu ra đặc biệt đẹp.",
+    "photo": "https://lh3.googleusercontent.com/d/19nPIQ0PGwZS_8ZBmBz4mL1bOQ8dsxSiL=w640",
+    "memo": {
+     "hv": "HOẠT NHI",
+     "s": "Việc sống 活 hằng ngày, thêm 儿 cho thân mật → việc, công việc.",
+     "chars": {
+      "活": {
+       "hv": "HOẠT",
+       "p": [
+        [
+         "氵",
+         "Thủy · nước"
+        ],
+        [
+         "舌",
+         "Thiệt · lưỡi, gợi âm hoạt"
+        ]
+       ],
+       "s": "Nước 氵 chảy, lưỡi 舌 động đậy nói cười → sống, sinh hoạt, việc làm.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 氵 (Thủy · nước) biểu nghĩa, phần còn lại gợi âm; nước 氵 chảy, lưỡi 舌 động đậy nói cười → nghĩa việc."
+      },
+      "儿": {
+       "hv": "NHI",
+       "p": [
+        [
+         "儿",
+         "Nhi · đứa trẻ"
+        ]
+       ],
+       "s": "Đứa trẻ nhỏ hai chân chập chững → con trẻ; thêm sau từ tạo âm uốn lưỡi.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Đứa trẻ nhỏ hai chân chập chững → con trẻ; thêm sau từ tạo âm uốn lưỡi."
+      }
+     }
+    }
+   },
+   {
+    "word": "作品",
+    "pinyin": "zuòpǐn",
+    "pos": "danh từ",
+    "meaning": "tác phẩm",
+    "example": "这是他最新的作品。",
+    "examplePinyin": "Zhè shì tā zuì xīn de zuò pǐn.",
+    "exampleVi": "Đây là tác phẩm mới nhất của anh ấy.",
+    "example2": "他想让自己的作品更优美一些。",
+    "examplePinyin2": "Tā xiǎng ràng zì jǐ de zuò pǐn gèng yōu měi yī xiē.",
+    "exampleVi2": "Anh ấy muốn tác phẩm của mình đẹp hơn một chút.",
+    "photo": "https://lh3.googleusercontent.com/d/1N9royd9G_T2xTCvRuV8t6IC_d-nU7EU2=w640",
+    "memo": {
+     "hv": "TÁC PHẨM",
+     "s": "Làm 作 ra một vật phẩm 品 để mọi người xem → tác phẩm.",
+     "chars": {
+      "作": {
+       "hv": "TÁC",
+       "p": [
+        [
+         "亻",
+         "Nhân · người"
+        ],
+        [
+         "乍",
+         "Sạ · chợt, gợi âm tác"
+        ]
+       ],
+       "s": "Người 亻 chợt 乍 bắt tay làm một việc → làm, sáng tác.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 亻 (Nhân · người) biểu nghĩa, phần còn lại gợi âm; người 亻 chợt 乍 bắt tay làm một việc → nghĩa tác phẩm."
+      },
+      "品": {
+       "hv": "PHẨM",
+       "p": [
+        [
+         "口",
+         "Khẩu · miệng, vật"
+        ],
+        [
+         "口",
+         "Khẩu · miệng, vật"
+        ],
+        [
+         "口",
+         "Khẩu · miệng, vật"
+        ]
+       ],
+       "s": "Ba vật 口 xếp lại để xem xét, đánh giá → phẩm chất, sản phẩm.",
+       "t": "Hội ý",
+       "e": "Hội ý: 口 (Khẩu · miệng, vật) + 口 (Khẩu · miệng, vật) + 口 (Khẩu · miệng, vật) ghép lại gợi nghĩa của chữ 品."
+      }
+     }
+    }
+   },
+   {
+    "word": "优美",
+    "pinyin": "yōuměi",
+    "pos": "tính từ",
+    "meaning": "duyên dáng, đẹp đẽ, uyển chuyển",
+    "example": "她的舞姿很优美。",
+    "examplePinyin": "Tā de wǔ zī hěn yōu měi.",
+    "exampleVi": "Dáng múa của cô ấy rất duyên dáng.",
+    "example2": "她绣的花很优美，大家都喜欢。",
+    "examplePinyin2": "Tā xiù de huā hěn yōu měi dà jiā dōu xǐ huān.",
+    "exampleVi2": "Hoa cô ấy thêu rất đẹp, mọi người đều thích.",
+    "photo": "https://lh3.googleusercontent.com/d/1eilQq5Fa65K0icYToe09qQBVG0aUUJeQ=w640",
+    "memo": {
+     "hv": "ƯU MỸ",
+     "s": "Ưu tú 优 mà lại đẹp 美, nhìn rất duyên dáng → duyên dáng, đẹp đẽ.",
+     "chars": {
+      "优": {
+       "hv": "ƯU",
+       "p": [
+        [
+         "亻",
+         "Nhân · người"
+        ],
+        [
+         "尤",
+         "Vưu · đặc biệt, gợi âm ưu"
+        ]
+       ],
+       "s": "Người 亻 đặc biệt 尤 nổi bật hơn người khác → ưu tú, tốt đẹp.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 亻 (Nhân · người) biểu nghĩa, phần còn lại gợi âm; người 亻 đặc biệt 尤 nổi bật hơn người khác → nghĩa duyên dáng."
+      },
+      "美": {
+       "hv": "MỸ",
+       "p": [
+        [
+         "羊",
+         "Dương · con dê"
+        ],
+        [
+         "大",
+         "Đại · to, lớn"
+        ]
+       ],
+       "s": "Con dê 羊 to 大 béo tốt thời xưa là ngon đẹp → đẹp, mỹ.",
+       "t": "Hội ý",
+       "e": "Hội ý: 羊 (Dương · con dê) + 大 (Đại · to, lớn) ghép lại gợi nghĩa của chữ 美."
+      }
+     }
+    }
+   },
+   {
+    "word": "率先",
+    "pinyin": "shuàixiān",
+    "pos": "phó từ",
+    "meaning": "đi đầu, tiên phong, làm trước",
+    "example": "他率先站起来发言。",
+    "examplePinyin": "Tā shuài xiān zhàn qǐ lái fā yán.",
+    "exampleVi": "Anh ấy đứng dậy phát biểu đầu tiên.",
+    "example2": "他是我们同学中率先当上大老板的。",
+    "examplePinyin2": "Tā shì wǒ men tóng xué zhōng shuài xiān dāng shang dà lǎo bǎn de.",
+    "exampleVi2": "Anh ấy là người đầu tiên trong số bạn học chúng tôi làm ông chủ lớn.",
+    "photo": "https://lh3.googleusercontent.com/d/1hcaclMN5Nj55BVkOG0_R9SGrUD8HOCsK=w640",
+    "memo": {
+     "hv": "SUẤT TIÊN",
+     "s": "Dẫn dắt 率 cả đội đi trước 先 → đi đầu, tiên phong.",
+     "chars": {
+      "率": {
+       "hv": "SUẤT",
+       "p": [
+        [
+         "率",
+         "Suất · dẫn dắt, tỉ lệ"
+        ]
+       ],
+       "s": "Sợi dây kéo cả lưới đi theo một hướng → dẫn đầu, tỉ lệ.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Sợi dây kéo cả lưới đi theo một hướng → dẫn đầu, tỉ lệ."
+      },
+      "先": {
+       "hv": "TIÊN",
+       "p": [
+        [
+         "先",
+         "Tiên · người đi trước"
+        ]
+       ],
+       "s": "Người bước chân lên trước người khác → trước, đầu tiên.",
+       "t": "Hội ý",
+       "e": "Hội ý: 先 (Tiên · người đi trước) ghép lại gợi nghĩa của chữ 先."
+      }
+     }
+    }
+   },
+   {
+    "word": "当初",
+    "pinyin": "dāngchū",
+    "pos": "danh từ chỉ thời gian",
+    "meaning": "lúc đầu, khi xưa, ban đầu",
+    "example": "当初我什么都不会。",
+    "examplePinyin": "Dāng chū wǒ shén me dōu bú huì.",
+    "exampleVi": "Lúc đầu tôi chẳng biết gì cả.",
+    "example2": "当初，我用最平常的心来对待生活。",
+    "examplePinyin2": "Dāng chū wǒ yòng zuì píng cháng de xīn lái duì dài shēng huó.",
+    "exampleVi2": "Lúc đầu, tôi dùng tâm thế bình thường nhất để đối đãi với cuộc sống.",
+    "photo": "https://lh3.googleusercontent.com/d/1ImascCcKVmbMGmnwLwy_e6172ZCK0zED=w640",
+    "memo": {
+     "hv": "ĐƯƠNG SƠ",
+     "s": "Đang 当 ở lúc ban đầu 初 ấy → lúc đầu, khi xưa.",
+     "chars": {
+      "当": {
+       "hv": "ĐƯƠNG",
+       "p": [
+        [
+         "当",
+         "Đương · đang, đảm đương"
+        ]
+       ],
+       "s": "Đang gánh một việc trên vai ngay lúc đó → đang, đảm đương, lúc.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Đang gánh một việc trên vai ngay lúc đó → đang, đảm đương, lúc."
+      },
+      "初": {
+       "hv": "SƠ",
+       "p": [
+        [
+         "衤",
+         "Y · áo"
+        ],
+        [
+         "刀",
+         "Đao · dao"
+        ]
+       ],
+       "s": "Dao 刀 cắt vải áo 衤 bước đầu tiên khi may → ban đầu, sơ.",
+       "t": "Hội ý",
+       "e": "Hội ý: 衤 (Y · áo) + 刀 (Đao · dao) ghép lại gợi nghĩa của chữ 初."
+      }
+     }
+    }
+   },
+   {
+    "word": "前途",
+    "pinyin": "qiántú",
+    "pos": "danh từ",
+    "meaning": "tương lai, tiền đồ, triển vọng",
+    "example": "他的前途很光明。",
+    "examplePinyin": "Tā de qián tú hěn guāng míng.",
+    "exampleVi": "Tương lai của anh ấy rất tươi sáng.",
+    "example2": "每个人的前途可能都不太一样。",
+    "examplePinyin2": "Měi gè rén de qián tú kě néng dōu bù tài yī yàng.",
+    "exampleVi2": "Tương lai của mỗi người có lẽ đều không giống nhau lắm.",
+    "photo": "https://lh3.googleusercontent.com/d/1flf1U_gzBxCilFhVq0zm_FIErkJxQUip=w640",
+    "memo": {
+     "hv": "TIỀN ĐỒ",
+     "s": "Con đường 途 phía trước 前 của đời người → tương lai, tiền đồ.",
+     "chars": {
+      "前": {
+       "hv": "TIỀN",
+       "p": [
+        [
+         "前",
+         "Tiền · phía trước, chiếc thuyền tiến lên"
+        ]
+       ],
+       "s": "Chiếc thuyền rẽ nước tiến về phía trước → trước, phía trước.",
+       "t": "Hội ý",
+       "e": "Hội ý: 前 (Tiền · phía trước, chiếc thuyền tiến lên) ghép lại gợi nghĩa của chữ 前."
+      },
+      "途": {
+       "hv": "ĐỒ",
+       "p": [
+        [
+         "辶",
+         "Sước · đi, đường đi"
+        ],
+        [
+         "余",
+         "Dư · còn lại, gợi âm đồ"
+        ]
+       ],
+       "s": "Đi 辶 trên con đường dài còn dư 余 phía trước → đường đi, tiền đồ.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 辶 (Sước · đi, đường đi) biểu nghĩa, phần còn lại gợi âm; đi 辶 trên con đường dài còn dư 余 phía trước → nghĩa tương lai."
+      }
+     }
+    }
+   },
+   {
+    "word": "称",
+    "pinyin": "chēng / chèn",
+    "pos": "động từ",
+    "meaning": "gọi là, xưng; xứng, hợp",
+    "example": "大家都称她为老师。",
+    "examplePinyin": "Dà jiā dōu chēng tā wèi lǎo shī.",
+    "exampleVi": "Mọi người đều gọi cô ấy là cô giáo.",
+    "example2": "同学们都称他为生活中的冠军。",
+    "examplePinyin2": "Tóng xué men dōu chēng tā wèi shēng huó zhōng de guān jūn.",
+    "exampleVi2": "Các bạn học đều gọi anh ấy là nhà vô địch trong cuộc sống.",
+    "photo": "https://lh3.googleusercontent.com/d/1eaoFzDrLvibDLJaGYM9VF6L45Y4NrgFw=w640",
+    "memo": {
+     "hv": "XƯNG",
+     "s": "Gọi tên, xưng 称 một người bằng một danh hiệu → gọi là, xưng.",
+     "chars": {
+      "称": {
+       "hv": "XƯNG",
+       "p": [
+        [
+         "禾",
+         "Hòa · lúa"
+        ],
+        [
+         "尔",
+         "Nhĩ · ngươi, gợi âm xưng"
+        ]
+       ],
+       "s": "Cân lúa 禾 rồi gọi tên, xưng hô với người 尔 → gọi là, xưng.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 禾 (Hòa · lúa) biểu nghĩa, phần còn lại gợi âm; cân lúa 禾 rồi gọi tên, xưng hô với người 尔 → nghĩa gọi là."
+      }
+     }
+    }
+   },
+   {
+    "word": "出色",
+    "pinyin": "chūsè",
+    "pos": "tính từ",
+    "meaning": "xuất sắc, nổi bật",
+    "example": "他的表现很出色。",
+    "examplePinyin": "Tā de biǎo xiàn hěn chū sè.",
+    "exampleVi": "Biểu hiện của anh ấy rất xuất sắc.",
+    "example2": "在学校里，他不是最出色的学生。",
+    "examplePinyin2": "Zài xué xiào lǐ tā bù shì zuì chū sè de xué shēng.",
+    "exampleVi2": "Ở trường, anh ấy không phải học sinh xuất sắc nhất.",
+    "photo": "https://lh3.googleusercontent.com/d/1k18i6jhu_05MfY8AWGhX_GuC_mPNi9N5=w640",
+    "memo": {
+     "hv": "XUẤT SẮC",
+     "s": "Nổi bật ra 出, màu sắc 色 hơn người khác → xuất sắc, nổi bật.",
+     "chars": {
+      "出": {
+       "hv": "XUẤT",
+       "p": [
+        [
+         "出",
+         "Xuất · bước chân ra khỏi hang"
+        ]
+       ],
+       "s": "Bàn chân bước ra khỏi chỗ trú → ra, xuất hiện, nổi bật.",
+       "t": "Hội ý",
+       "e": "Hội ý: 出 (Xuất · bước chân ra khỏi hang) ghép lại gợi nghĩa của chữ 出."
+      },
+      "色": {
+       "hv": "SẮC",
+       "p": [
+        [
+         "色",
+         "Sắc · màu sắc, vẻ mặt"
+        ]
+       ],
+       "s": "Vẻ mặt và màu sắc hiện ra bên ngoài → màu, sắc.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Vẻ mặt và màu sắc hiện ra bên ngoài → màu, sắc."
+      }
+     }
+    }
+   },
+   {
+    "word": "模特儿",
+    "pinyin": "mótèr",
+    "pos": "danh từ",
+    "meaning": "người mẫu",
+    "example": "她是一名模特儿。",
+    "examplePinyin": "Tā shì yī míng mó tè ér.",
+    "exampleVi": "Cô ấy là một người mẫu.",
+    "example2": "那个模特儿一直面带微笑。",
+    "examplePinyin2": "Nà gè mó tè ér yī zhí miàn dài wēi xiào.",
+    "exampleVi2": "Người mẫu đó luôn nở nụ cười trên mặt.",
+    "photo": "https://lh3.googleusercontent.com/d/1I3r8Ni6lWv8gkPaoHgVU4k-2Ef7cXh1D=w640",
+    "memo": {
+     "hv": "MÔ ĐẶC NHI",
+     "s": "Người làm khuôn mẫu 模 đặc biệt 特 cho trang phục, thêm 儿 → người mẫu.",
+     "chars": {
+      "模": {
+       "hv": "MÔ",
+       "p": [
+        [
+         "木",
+         "Mộc · gỗ"
+        ],
+        [
+         "莫",
+         "Mạc · gợi âm mô"
+        ]
+       ],
+       "s": "Khuôn gỗ 木 làm mẫu cho vật khác theo → khuôn mẫu, mô hình.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 木 (Mộc · gỗ) biểu nghĩa, phần còn lại gợi âm; khuôn gỗ 木 làm mẫu cho vật khác theo → nghĩa người mẫu."
+      },
+      "特": {
+       "hv": "ĐẶC",
+       "p": [
+        [
+         "牛",
+         "Ngưu · con bò"
+        ],
+        [
+         "寺",
+         "Tự · chùa, gợi âm đặc"
+        ]
+       ],
+       "s": "Con bò 牛 riêng để cúng ở chùa 寺, khác thường → đặc biệt.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 牛 (Ngưu · con bò) biểu nghĩa, phần còn lại gợi âm; con bò 牛 riêng để cúng ở chùa 寺, khác thường → nghĩa người mẫu."
+      },
+      "儿": {
+       "hv": "NHI",
+       "p": [
+        [
+         "儿",
+         "Nhi · đứa trẻ"
+        ]
+       ],
+       "s": "Đứa trẻ nhỏ hai chân chập chững → con trẻ; thêm sau từ tạo âm uốn lưỡi.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Đứa trẻ nhỏ hai chân chập chững → con trẻ; thêm sau từ tạo âm uốn lưỡi."
+      }
+     }
+    }
+   },
+   {
+    "word": "最初",
+    "pinyin": "zuìchū",
+    "pos": "danh từ, phó từ",
+    "meaning": "ban đầu, lúc đầu tiên",
+    "example": "最初我不想参加。",
+    "examplePinyin": "Zuì chū wǒ bù xiǎng cān jiā.",
+    "exampleVi": "Ban đầu tôi không muốn tham gia.",
+    "example2": "最初，我对这个比赛并不感兴趣。",
+    "examplePinyin2": "Zuì chū wǒ duì zhè gè bǐ sài bìng bù gǎn xìng qù.",
+    "exampleVi2": "Ban đầu, tôi không hứng thú với cuộc thi này.",
+    "photo": "https://lh3.googleusercontent.com/d/1fl-FAw3SONTMpcG5kkMmKQA7ankb--jG=w640",
+    "memo": {
+     "hv": "TỐI SƠ",
+     "s": "Nhất 最 ở lúc ban đầu 初 → ban đầu, lúc đầu tiên.",
+     "chars": {
+      "最": {
+       "hv": "TỐI",
+       "p": [
+        [
+         "曰",
+         "Viết · nói, mặt trời"
+        ],
+        [
+         "取",
+         "Thủ · lấy"
+        ]
+       ],
+       "s": "Lấy 取 được phần hơn hết dưới mặt trời 曰 → nhất, tối đa.",
+       "t": "Hội ý",
+       "e": "Hội ý: 曰 (Viết · nói, mặt trời) + 取 (Thủ · lấy) ghép lại gợi nghĩa của chữ 最."
+      },
+      "初": {
+       "hv": "SƠ",
+       "p": [
+        [
+         "衤",
+         "Y · áo"
+        ],
+        [
+         "刀",
+         "Đao · dao"
+        ]
+       ],
+       "s": "Dao 刀 cắt vải áo 衤 bước đầu tiên khi may → ban đầu, sơ.",
+       "t": "Hội ý",
+       "e": "Hội ý: 衤 (Y · áo) + 刀 (Đao · dao) ghép lại gợi nghĩa của chữ 初."
+      }
+     }
+    }
+   },
+   {
+    "word": "盯",
+    "pinyin": "dīng",
+    "pos": "động từ",
+    "meaning": "nhìn chằm chằm, theo dõi sát",
+    "example": "他盯着屏幕看。",
+    "examplePinyin": "Tā dīng zhe píng mù kàn.",
+    "exampleVi": "Anh ấy nhìn chằm chằm vào màn hình.",
+    "example2": "我开始紧紧地盯着每一轮比赛。",
+    "examplePinyin2": "Wǒ kāi shǐ jǐn jǐn de dīng zhe měi yī lún bǐ sài.",
+    "exampleVi2": "Tôi bắt đầu theo dõi sát từng vòng thi.",
+    "photo": "https://lh3.googleusercontent.com/d/1P7V1hPpk3c39UvSYLBRU4FRcR87u7Ry-=w640",
+    "memo": {
+     "hv": "ĐINH",
+     "s": "Mắt đóng đinh 盯 vào một chỗ không rời → nhìn chằm chằm, theo dõi sát.",
+     "chars": {
+      "盯": {
+       "hv": "ĐINH",
+       "p": [
+        [
+         "目",
+         "Mục · mắt"
+        ],
+        [
+         "丁",
+         "Đinh · cái đinh, gợi âm đinh"
+        ]
+       ],
+       "s": "Mắt 目 đóng đinh 丁 cố định vào một điểm không rời → nhìn chằm chằm.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 目 (Mục · mắt) biểu nghĩa, phần còn lại gợi âm; mắt 目 đóng đinh 丁 cố định vào một điểm không rời → nghĩa nhìn chằm chằm."
+      }
+     }
+    }
+   },
+   {
+    "word": "决赛",
+    "pinyin": "juésài",
+    "pos": "danh từ",
+    "meaning": "trận chung kết, vòng chung kết",
+    "example": "明天是决赛。",
+    "examplePinyin": "Míng tiān shì jué sài.",
+    "exampleVi": "Ngày mai là trận chung kết.",
+    "example2": "决赛一共有两轮。",
+    "examplePinyin2": "Jué sài yī gòng yǒu liǎng lún.",
+    "exampleVi2": "Vòng chung kết tổng cộng có hai lượt.",
+    "photo": "https://lh3.googleusercontent.com/d/16rRqXoW9dcEebseP4AWDx7EuEM3Im7jv=w640",
+    "memo": {
+     "hv": "QUYẾT TÁI",
+     "s": "Quyết 决 định thắng thua trong trận thi 赛 cuối cùng → vòng chung kết.",
+     "chars": {
+      "决": {
+       "hv": "QUYẾT",
+       "p": [
+        [
+         "冫",
+         "Băng · nước đá"
+        ],
+        [
+         "夬",
+         "Quái · quyết đoán, gợi âm quyết"
+        ]
+       ],
+       "s": "Phá băng 冫 một cách quyết đoán 夬, không do dự → quyết định, phân thắng bại.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 冫 (Băng · nước đá) biểu nghĩa, phần còn lại gợi âm; phá băng 冫 một cách quyết đoán 夬, không do dự → nghĩa trận chung kết."
+      },
+      "赛": {
+       "hv": "TÁI",
+       "p": [
+        [
+         "赛",
+         "Tái · thi đấu, tranh tài"
+        ]
+       ],
+       "s": "Nhiều người cùng tranh nhau giành phần hơn → thi đấu, trận đấu.",
+       "t": "Hội ý",
+       "e": "Hội ý: 赛 (Tái · thi đấu, tranh tài) ghép lại gợi nghĩa của chữ 赛."
+      }
+     }
+    }
+   },
+   {
+    "word": "主持人",
+    "pinyin": "zhǔchírén",
+    "pos": "danh từ",
+    "meaning": "người dẫn chương trình",
+    "example": "主持人介绍了嘉宾。",
+    "examplePinyin": "Zhǔ chí rén jiè shào le jiā bīn.",
+    "exampleVi": "Người dẫn chương trình giới thiệu khách mời.",
+    "example2": "主持人说：“请14号往前走一步。”",
+    "examplePinyin2": "Zhǔ chí rén shuō qǐng hào wǎng qián zǒu yī bù",
+    "exampleVi2": "Người dẫn chương trình nói: “Mời số 14 bước lên phía trước một bước.”",
+    "photo": "https://lh3.googleusercontent.com/d/1UNtTnwB2OW4f8T8D95IjeeJuRfuHlMiU=w640",
+    "memo": {
+     "hv": "CHỦ TRÌ NHÂN",
+     "s": "Người 人 chủ trì 主持 chương trình → người dẫn chương trình.",
+     "chars": {
+      "主": {
+       "hv": "CHỦ",
+       "p": [
+        [
+         "丶",
+         "Chủ · ngọn lửa, điểm chính"
+        ],
+        [
+         "王",
+         "Vương · vua"
+        ]
+       ],
+       "s": "Ngọn lửa 丶 trên đèn, người 王 làm chủ giữ đèn → chủ, chính.",
+       "t": "Chỉ sự",
+       "e": "Chỉ sự: Ngọn lửa 丶 trên đèn, người 王 làm chủ giữ đèn → chủ, chính."
+      },
+      "持": {
+       "hv": "TRÌ",
+       "p": [
+        [
+         "扌",
+         "Thủ · bàn tay"
+        ],
+        [
+         "寺",
+         "Tự · chùa, gợi âm trì"
+        ]
+       ],
+       "s": "Bàn tay 扌 giữ chặt không buông → cầm giữ, chủ trì.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 扌 (Thủ · bàn tay) biểu nghĩa, phần còn lại gợi âm; bàn tay 扌 giữ chặt không buông → nghĩa người dẫn chương trình."
+      },
+      "人": {
+       "hv": "NHÂN",
+       "p": [
+        [
+         "人",
+         "Nhân · người"
+        ]
+       ],
+       "s": "Người đứng thẳng hai chân → người.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Người đứng thẳng hai chân → người."
+      }
+     }
+    }
+   },
+   {
+    "word": "挑选",
+    "pinyin": "tiāoxuǎn",
+    "pos": "động từ",
+    "meaning": "lựa chọn, chọn lọc",
+    "example": "她在挑选礼物。",
+    "examplePinyin": "Tā zài tiāo xuǎn lǐ wù.",
+    "exampleVi": "Cô ấy đang chọn quà.",
+    "example2": "这一轮，我们要挑选出一个最差的模特儿。",
+    "examplePinyin2": "Zhè yī lún wǒ men yào tiāo xuǎn chū yī gè zuì chà de mó tè ér.",
+    "exampleVi2": "Lượt này, chúng ta phải chọn ra một người mẫu tệ nhất.",
+    "photo": "https://lh3.googleusercontent.com/d/1V6PeMUU9yE0fZDtvI9cs4S4dcmaqKOqW=w640",
+    "memo": {
+     "hv": "KHIÊU TUYỂN",
+     "s": "Bàn tay lựa 挑 rồi chọn 选 ra cái tốt nhất → lựa chọn, chọn lọc.",
+     "chars": {
+      "挑": {
+       "hv": "KHIÊU",
+       "p": [
+        [
+         "扌",
+         "Thủ · bàn tay"
+        ],
+        [
+         "兆",
+         "Triệu · dấu hiệu, gợi âm khiêu"
+        ]
+       ],
+       "s": "Bàn tay 扌 lựa theo dấu hiệu 兆 để chọn ra → chọn lựa, gánh.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 扌 (Thủ · bàn tay) biểu nghĩa, phần còn lại gợi âm; bàn tay 扌 lựa theo dấu hiệu 兆 để chọn ra → nghĩa lựa chọn."
+      },
+      "选": {
+       "hv": "TUYỂN",
+       "p": [
+        [
+         "辶",
+         "Sước · đi"
+        ],
+        [
+         "先",
+         "Tiên · trước, gợi âm tuyển"
+        ]
+       ],
+       "s": "Đi 辶 chọn người đi trước 先, chọn ra người tốt → lựa chọn, tuyển.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 辶 (Sước · đi) biểu nghĩa, phần còn lại gợi âm; đi 辶 chọn người đi trước 先, chọn ra người tốt → nghĩa lựa chọn."
+      }
+     }
+    }
+   },
+   {
+    "word": "台上",
+    "pinyin": "tái shàng",
+    "pos": "cụm chỉ vị trí",
+    "meaning": "trên sân khấu, trên bục",
+    "example": "演员站在台上唱歌。",
+    "examplePinyin": "Yǎn yuán zhàn zài tái shàng chàng gē.",
+    "exampleVi": "Diễn viên đứng trên sân khấu hát.",
+    "example2": "她在台上的综合表现最差。",
+    "examplePinyin2": "Tā zài tái shang de zōng hé biǎo xiàn zuì chà.",
+    "exampleVi2": "Biểu hiện tổng hợp của cô ấy trên sân khấu là tệ nhất.",
+    "photo": "https://lh3.googleusercontent.com/d/1GlgQE2uD_eCPy4lr-l_OBaEPOkucZDYm=w640",
+    "memo": {
+     "hv": "ĐÀI THƯỢNG",
+     "s": "Ở trên 上 sân khấu 台 → trên sân khấu, trên bục.",
+     "chars": {
+      "台": {
+       "hv": "ĐÀI",
+       "p": [
+        [
+         "台",
+         "Đài · bục cao"
+        ]
+       ],
+       "s": "Bục cao dựng lên để đứng nói → đài, sân khấu, bục.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Bục cao dựng lên để đứng nói → đài, sân khấu, bục."
+      },
+      "上": {
+       "hv": "THƯỢNG",
+       "p": [
+        [
+         "一",
+         "Nhất · mặt phẳng"
+        ],
+        [
+         "丨",
+         "nét chỉ lên trên"
+        ]
+       ],
+       "s": "Nét chỉ lên trên mặt phẳng 一 → ở trên, phía trên.",
+       "t": "Chỉ sự",
+       "e": "Chỉ sự: Nét chỉ lên trên mặt phẳng 一 → ở trên, phía trên."
+      }
+     }
+    }
+   },
+   {
+    "word": "综合",
+    "pinyin": "zōnghé",
+    "pos": "tính từ, động từ",
+    "meaning": "tổng hợp; toàn diện",
+    "example": "这是一门综合课程。",
+    "examplePinyin": "Zhè shì yī mén zōng hé kè chéng.",
+    "exampleVi": "Đây là một khóa học tổng hợp.",
+    "example2": "她的综合表现最差。",
+    "examplePinyin2": "Tā de zōng hé biǎo xiàn zuì chà.",
+    "exampleVi2": "Biểu hiện tổng hợp của cô ấy là tệ nhất.",
+    "photo": "https://lh3.googleusercontent.com/d/1_oT3gK6ZhlzJGBtf7tY8agIWt2rHfLvC=w640",
+    "memo": {
+     "hv": "TỔNG HỢP",
+     "s": "Gom tổng 综 các phần hợp 合 lại thành một → tổng hợp, toàn diện.",
+     "chars": {
+      "综": {
+       "hv": "TỔNG",
+       "p": [
+        [
+         "纟",
+         "Mịch · sợi tơ"
+        ],
+        [
+         "宗",
+         "Tông · gốc, gợi âm tổng"
+        ]
+       ],
+       "s": "Nhiều sợi tơ 纟 gom về một mối gốc 宗 → tổng hợp, gom lại.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 纟 (Mịch · sợi tơ) biểu nghĩa, phần còn lại gợi âm; nhiều sợi tơ 纟 gom về một mối gốc 宗 → nghĩa tổng hợp."
+      },
+      "合": {
+       "hv": "HỢP",
+       "p": [
+        [
+         "人",
+         "Nhân · người"
+        ],
+        [
+         "口",
+         "Khẩu · miệng, hộp"
+        ]
+       ],
+       "s": "Nắp hộp đậy khớp miệng hộp 口 → hợp lại, kết hợp.",
+       "t": "Hội ý",
+       "e": "Hội ý: 人 (Nhân · người) + 口 (Khẩu · miệng, hộp) ghép lại gợi nghĩa của chữ 合."
+      }
+     }
+    }
+   },
+   {
+    "word": "尴尬",
+    "pinyin": "gāngà",
+    "pos": "tính từ",
+    "meaning": "lúng túng, ngượng ngùng, khó xử",
+    "example": "我当时很尴尬。",
+    "examplePinyin": "Wǒ dāng shí hěn gān gà.",
+    "exampleVi": "Lúc đó tôi rất lúng túng.",
+    "example2": "这真是件尴尬的事情。",
+    "examplePinyin2": "Zhè zhēn shì jiàn gān gà de shì qíng.",
+    "exampleVi2": "Đây thật là một việc khó xử.",
+    "photo": "https://lh3.googleusercontent.com/d/1asFc4R_o_0zKe3H-nAbqGode6mr7oVQR=w640",
+    "memo": {
+     "hv": "GIAM GIỚI",
+     "s": "Kẹt ở giữa, tiến không được lui không xong → lúng túng, khó xử.",
+     "chars": {
+      "尴": {
+       "hv": "GIAM",
+       "p": [
+        [
+         "尢",
+         "Uông · yếu, khập khiễng"
+        ],
+        [
+         "监",
+         "Giám · trông coi, gợi âm giam"
+        ]
+       ],
+       "s": "Người yếu 尢 bị trông coi 监, lúng túng không biết làm sao → lúng túng (trong 尴尬).",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 尢 (Uông · yếu, khập khiễng) biểu nghĩa, phần còn lại gợi âm; người yếu 尢 bị trông coi 监, lúng túng không biết làm sao → nghĩa lúng túng."
+      },
+      "尬": {
+       "hv": "GIỚI",
+       "p": [
+        [
+         "尢",
+         "Uông · yếu, khập khiễng"
+        ],
+        [
+         "介",
+         "Giới · ở giữa, gợi âm giới"
+        ]
+       ],
+       "s": "Kẹt ở giữa 介, chân yếu 尢 không tiến không lui được → khó xử (trong 尴尬).",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 尢 (Uông · yếu, khập khiễng) biểu nghĩa, phần còn lại gợi âm; kẹt ở giữa 介, chân yếu 尢 không tiến không lui được → nghĩa lúng túng."
+      }
+     }
+    }
+   },
+   {
+    "word": "奖",
+    "pinyin": "jiǎng",
+    "pos": "danh từ, động từ",
+    "meaning": "giải thưởng; thưởng",
+    "example": "他获得了一个奖。",
+    "examplePinyin": "Tā huò dé le yí gè jiǎng.",
+    "exampleVi": "Anh ấy nhận được một giải thưởng.",
+    "example2": "从来没有一个比赛会选最差模特儿奖。",
+    "examplePinyin2": "Cóng lái méi yǒu yī gè bǐ sài huì xuǎn zuì chà mó tè ér jiǎng.",
+    "exampleVi2": "Chưa từng có cuộc thi nào chọn giải người mẫu tệ nhất.",
+    "photo": "https://lh3.googleusercontent.com/d/1jMwBXhb8jAQ1cYum6Q9aYjilS0zVLuAO=w640",
+    "memo": {
+     "hv": "TƯỞNG",
+     "s": "Phần thưởng 奖 trao cho người thắng → giải thưởng.",
+     "chars": {
+      "奖": {
+       "hv": "TƯỞNG",
+       "p": [
+        [
+         "将",
+         "Tướng · sắp, dẫn đầu"
+        ],
+        [
+         "大",
+         "Đại · to, lớn"
+        ]
+       ],
+       "s": "Phần thưởng lớn 大 trao cho người dẫn đầu 将 → giải thưởng, thưởng.",
+       "t": "Hội ý",
+       "e": "Hội ý: 将 (Tướng · sắp, dẫn đầu) + 大 (Đại · to, lớn) ghép lại gợi nghĩa của chữ 奖."
+      }
+     }
+    }
+   },
+   {
+    "word": "恐怖",
+    "pinyin": "kǒngbù",
+    "pos": "tính từ, danh từ",
+    "meaning": "đáng sợ, kinh khủng; khủng bố",
+    "example": "这部电影很恐怖。",
+    "examplePinyin": "Zhè bù diàn yǐng hěn kǒng bù.",
+    "exampleVi": "Bộ phim này rất đáng sợ.",
+    "example2": "这对模特儿来说，简直太恐怖了。",
+    "examplePinyin2": "Zhè duì mó tè ér lái shuō jiǎn zhí tài kǒng bù le.",
+    "exampleVi2": "Điều này đối với người mẫu mà nói, quả thật quá đáng sợ.",
+    "photo": "https://lh3.googleusercontent.com/d/1jUzFnp1tUuntSzZGBZn-aLA1kYKEjCuP=w640",
+    "memo": {
+     "hv": "KHỦNG BỐ",
+     "s": "Tim thắt lại vì sợ 恐, run lên như vải 怖 → đáng sợ, kinh khủng.",
+     "chars": {
+      "恐": {
+       "hv": "KHỦNG",
+       "p": [
+        [
+         "巩",
+         "Củng · giữ chặt, gợi âm khủng"
+        ],
+        [
+         "心",
+         "Tâm · trái tim"
+        ]
+       ],
+       "s": "Trái tim 心 bị giữ chặt 巩, thắt lại vì sợ → sợ hãi, khủng.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 巩 (Củng · giữ chặt, gợi âm khủng) biểu nghĩa, phần còn lại gợi âm; trái tim 心 bị giữ chặt 巩, thắt lại vì sợ → nghĩa đáng sợ."
+      },
+      "怖": {
+       "hv": "BỐ",
+       "p": [
+        [
+         "忄",
+         "Tâm · trái tim"
+        ],
+        [
+         "布",
+         "Bố · vải, gợi âm bố"
+        ]
+       ],
+       "s": "Trái tim 忄 run lên như vải 布 phấp phới → đáng sợ, kinh khủng.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 忄 (Tâm · trái tim) biểu nghĩa, phần còn lại gợi âm; trái tim 忄 run lên như vải 布 phấp phới → nghĩa đáng sợ."
+      }
+     }
+    }
+   },
+   {
+    "word": "步",
+    "pinyin": "bù",
+    "pos": "danh từ, lượng từ",
+    "meaning": "bước, bước chân; giai đoạn, bậc",
+    "example": "他向前走了一步。",
+    "examplePinyin": "Tā xiàng qián zǒu le yī bù.",
+    "exampleVi": "Anh ấy bước về phía trước một bước.",
+    "example2": "请14号往前走一步。",
+    "examplePinyin2": "Qǐng hào wǎng qián zǒu yī bù.",
+    "exampleVi2": "Mời số 14 bước lên phía trước một bước.",
+    "photo": "https://lh3.googleusercontent.com/d/1SOZXpsQmjK68TwdTMm_1A8FT3--tB_8s=w640",
+    "memo": {
+     "hv": "BỘ",
+     "s": "Hai bàn chân nối nhau → bước, bước chân.",
+     "chars": {
+      "步": {
+       "hv": "BỘ",
+       "p": [
+        [
+         "止",
+         "Chỉ · bàn chân"
+        ],
+        [
+         "少",
+         "Thiểu · ít, bước còn lại"
+        ]
+       ],
+       "s": "Hai bàn chân nối nhau bước đi → bước, bước chân.",
+       "t": "Hội ý",
+       "e": "Hội ý: 止 (Chỉ · bàn chân) + 少 (Thiểu · ít, bước còn lại) ghép lại gợi nghĩa của chữ 步."
+      }
+     }
+    }
+   },
+   {
+    "word": "哭",
+    "pinyin": "kū",
+    "pos": "động từ",
+    "meaning": "khóc",
+    "example": "孩子哭了。",
+    "examplePinyin": "Hái zi kū le.",
+    "exampleVi": "Đứa trẻ khóc rồi.",
+    "example2": "如果站在那里的是我，我也许会哭。",
+    "examplePinyin2": "Rú guǒ zhàn zài nà lǐ de shì wǒ wǒ yě xǔ huì kū.",
+    "exampleVi2": "Nếu người đứng ở đó là tôi, có lẽ tôi sẽ khóc.",
+    "photo": "https://lh3.googleusercontent.com/d/1-Zom5B0azzFx2hBX5XkGV59E1MXk8jSH=w640",
+    "memo": {
+     "hv": "KHỐC",
+     "s": "Miệng há to kêu, nước mắt chảy → khóc.",
+     "chars": {
+      "哭": {
+       "hv": "KHỐC",
+       "p": [
+        [
+         "口",
+         "Khẩu · miệng"
+        ],
+        [
+         "犬",
+         "Khuyển · con chó"
+        ]
+       ],
+       "s": "Miệng 口 há to kêu như chó 犬 tru → khóc.",
+       "t": "Hội ý",
+       "e": "Hội ý: 口 (Khẩu · miệng) + 犬 (Khuyển · con chó) ghép lại gợi nghĩa của chữ 哭."
+      }
+     }
+    }
+   },
+   {
+    "word": "微笑",
+    "pinyin": "wēixiào",
+    "pos": "động từ, danh từ",
+    "meaning": "mỉm cười; nụ cười",
+    "example": "她对我微笑。",
+    "examplePinyin": "Tā duì wǒ wēi xiào.",
+    "exampleVi": "Cô ấy mỉm cười với tôi.",
+    "example2": "她始终面带微笑。",
+    "examplePinyin2": "Tā shǐ zhōng miàn dài wēi xiào.",
+    "exampleVi2": "Cô ấy từ đầu đến cuối luôn nở nụ cười trên mặt.",
+    "photo": "https://lh3.googleusercontent.com/d/1AUUwXNToTb8elT_AGjxFHM_cKyPvcUvv=w640",
+    "memo": {
+     "hv": "VI TIẾU",
+     "s": "Cười 笑 nhẹ nhàng, nhỏ 微 thôi → mỉm cười, nụ cười.",
+     "chars": {
+      "微": {
+       "hv": "VI",
+       "p": [
+        [
+         "彳",
+         "Xích · bước nhỏ"
+        ],
+        [
+         "微",
+         "Vi · nhỏ bé, tinh tế"
+        ]
+       ],
+       "s": "Bước đi nhỏ 彳 nhẹ nhàng, tinh tế → nhỏ, nhẹ, mỉm.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 彳 (Xích · bước nhỏ) biểu nghĩa, phần còn lại gợi âm; bước đi nhỏ 彳 nhẹ nhàng, tinh tế → nghĩa mỉm cười."
+      },
+      "笑": {
+       "hv": "TIẾU",
+       "p": [
+        [
+         "竹",
+         "Trúc · tre"
+        ],
+        [
+         "夭",
+         "Yêu · cong, gợi âm tiếu"
+        ]
+       ],
+       "s": "Tre 竹 cong 夭 đung đưa như người cười ngả nghiêng → cười.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 竹 (Trúc · tre) biểu nghĩa, phần còn lại gợi âm; tre 竹 cong 夭 đung đưa như người cười ngả nghiêng → nghĩa mỉm cười."
+      }
+     }
+    }
+   },
+   {
+    "word": "评委",
+    "pinyin": "píngwěi",
+    "pos": "danh từ",
+    "meaning": "giám khảo, thành viên ban giám khảo",
+    "example": "评委给了他高分。",
+    "examplePinyin": "Píng wěi gěi le tā gāo fēn.",
+    "exampleVi": "Giám khảo cho anh ấy điểm cao.",
+    "example2": "评委们开始评价她。",
+    "examplePinyin2": "Píng wěi men kāi shǐ píng jià tā.",
+    "exampleVi2": "Các giám khảo bắt đầu nhận xét cô ấy.",
+    "photo": "https://lh3.googleusercontent.com/d/1i0XnEnXSkMYDzDjFvd42kaKNsT1gx9Ue=w640",
+    "memo": {
+     "hv": "BÌNH ỦY",
+     "s": "Người bình 评 luận, ủy 委 viên chấm điểm → giám khảo.",
+     "chars": {
+      "评": {
+       "hv": "BÌNH",
+       "p": [
+        [
+         "讠",
+         "Ngôn · lời nói"
+        ],
+        [
+         "平",
+         "Bình · bằng phẳng, gợi âm bình"
+        ]
+       ],
+       "s": "Dùng lời nói 讠 cân bằng 平 mà đánh giá → bình luận, chấm điểm.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 讠 (Ngôn · lời nói) biểu nghĩa, phần còn lại gợi âm; dùng lời nói 讠 cân bằng 平 mà đánh giá → nghĩa giám khảo."
+      },
+      "委": {
+       "hv": "ỦY",
+       "p": [
+        [
+         "禾",
+         "Hòa · lúa"
+        ],
+        [
+         "女",
+         "Nữ · phụ nữ"
+        ]
+       ],
+       "s": "Giao lúa 禾 cho người nữ 女 trông coi → ủy thác, ủy viên.",
+       "t": "Hội ý",
+       "e": "Hội ý: 禾 (Hòa · lúa) + 女 (Nữ · phụ nữ) ghép lại gợi nghĩa của chữ 委."
+      }
+     }
+    }
+   },
+   {
+    "word": "服装",
+    "pinyin": "fúzhuāng",
+    "pos": "danh từ",
+    "meaning": "trang phục, quần áo",
+    "example": "她喜欢设计服装。",
+    "examplePinyin": "Tā xǐ huān shè jì fú zhuāng.",
+    "exampleVi": "Cô ấy thích thiết kế trang phục.",
+    "example2": "她的服装色彩不太合理。",
+    "examplePinyin2": "Tā de fú zhuāng sè cǎi bù tài hé lǐ.",
+    "exampleVi2": "Màu sắc trang phục của cô ấy không hợp lý lắm.",
+    "photo": "https://lh3.googleusercontent.com/d/1ApYUbfhY8z_0Xv8QmqPldxMrHnY2OiMT=w640",
+    "memo": {
+     "hv": "PHỤC TRANG",
+     "s": "Quần áo 服 mặc vào thành trang 装 phục → trang phục.",
+     "chars": {
+      "服": {
+       "hv": "PHỤC",
+       "p": [
+        [
+         "月",
+         "Nhục · thịt, cơ thể"
+        ],
+        [
+         "卩",
+         "Tiết · dấu ấn"
+        ]
+       ],
+       "s": "Đồ mặc sát cơ thể 月, người mặc phải phục tùng quy định → quần áo, phục.",
+       "t": "Hội ý",
+       "e": "Hội ý: 月 (Nhục · thịt, cơ thể) + 卩 (Tiết · dấu ấn) ghép lại gợi nghĩa của chữ 服."
+      },
+      "装": {
+       "hv": "TRANG",
+       "p": [
+        [
+         "壮",
+         "Tráng · khỏe, gợi âm trang"
+        ],
+        [
+         "衣",
+         "Y · áo"
+        ]
+       ],
+       "s": "Mặc áo 衣 vào cho ra dáng khỏe khoắn 壮 → trang phục, mặc, lắp đặt.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 壮 (Tráng · khỏe, gợi âm trang) biểu nghĩa, phần còn lại gợi âm; mặc áo 衣 vào cho ra dáng khỏe khoắn 壮 → nghĩa trang phục."
+      }
+     }
+    }
+   },
+   {
+    "word": "脸",
+    "pinyin": "liǎn",
+    "pos": "danh từ",
+    "meaning": "mặt, khuôn mặt",
+    "example": "他的脸很红。",
+    "examplePinyin": "Tā de liǎn hěn hóng.",
+    "exampleVi": "Mặt anh ấy rất đỏ.",
+    "example2": "她一脸平静地听着。",
+    "examplePinyin2": "Tā yī liǎn píng jìng de tīng zhe.",
+    "exampleVi2": "Cô ấy vẻ mặt bình tĩnh lắng nghe.",
+    "photo": "https://lh3.googleusercontent.com/d/1eJG2dYpNdSz51xB_hszhmqgVkrIMHA1a=w640",
+    "memo": {
+     "hv": "KIỂM",
+     "s": "Phần trước đầu, ai cũng nhìn thấy → mặt, khuôn mặt.",
+     "chars": {
+      "脸": {
+       "hv": "KIỂM",
+       "p": [
+        [
+         "月",
+         "Nhục · thịt, cơ thể"
+        ],
+        [
+         "佥",
+         "Thiêm · tất cả, gợi âm kiểm"
+        ]
+       ],
+       "s": "Phần thịt 月 phía trước đầu, ai cũng nhìn thấy → mặt, khuôn mặt.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 月 (Nhục · thịt, cơ thể) biểu nghĩa, phần còn lại gợi âm; phần thịt 月 phía trước đầu, ai cũng nhìn thấy → nghĩa mặt."
+      }
+     }
+    }
+   },
+   {
+    "word": "注意",
+    "pinyin": "zhùyì",
+    "pos": "động từ, danh từ",
+    "meaning": "chú ý; sự chú ý",
+    "example": "请注意安全。",
+    "examplePinyin": "Qǐng zhù yì ān quán.",
+    "exampleVi": "Xin chú ý an toàn.",
+    "example2": "我知道了，下次一定注意。",
+    "examplePinyin2": "Wǒ zhī dào le xià cì yī dìng zhù yì.",
+    "exampleVi2": "Tôi biết rồi, lần sau nhất định sẽ chú ý.",
+    "photo": "https://lh3.googleusercontent.com/d/1Sqypd66BXxyDQH4p7f6d2NzQS3seg2QW=w640",
+    "memo": {
+     "hv": "CHÚ Ý",
+     "s": "Dồn chú 注 ý 意 vào một việc → chú ý.",
+     "chars": {
+      "注": {
+       "hv": "CHÚ",
+       "p": [
+        [
+         "氵",
+         "Thủy · nước"
+        ],
+        [
+         "主",
+         "Chủ · chính, gợi âm chú"
+        ]
+       ],
+       "s": "Nước 氵 dồn về một chỗ chính 主 → dồn vào, chú ý, ghi chú.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 氵 (Thủy · nước) biểu nghĩa, phần còn lại gợi âm; nước 氵 dồn về một chỗ chính 主 → nghĩa chú ý."
+      },
+      "意": {
+       "hv": "Ý",
+       "p": [
+        [
+         "音",
+         "Âm · âm thanh"
+        ],
+        [
+         "心",
+         "Tâm · trái tim"
+        ]
+       ],
+       "s": "Âm thanh 音 phát ra từ trái tim 心 → ý nghĩ, ý muốn.",
+       "t": "Hội ý",
+       "e": "Hội ý: 音 (Âm · âm thanh) + 心 (Tâm · trái tim) ghép lại gợi nghĩa của chữ 意."
+      }
+     }
+    }
+   },
+   {
+    "word": "对手",
+    "pinyin": "duìshǒu",
+    "pos": "danh từ",
+    "meaning": "đối thủ",
+    "example": "他的对手很强。",
+    "examplePinyin": "Tā de duì shǒu hěn qiáng.",
+    "exampleVi": "Đối thủ của anh ấy rất mạnh.",
+    "example2": "少了一个对手，她们会轻松一些。",
+    "examplePinyin2": "Shǎo le yī gè duì shǒu tā men huì qīng sōng yī xiē.",
+    "exampleVi2": "Ít đi một đối thủ, họ sẽ nhẹ nhõm hơn một chút.",
+    "photo": "https://lh3.googleusercontent.com/d/1rVTUU4OSuKZsF9ANk4e7Kr3GaeCCOU-i=w640",
+    "memo": {
+     "hv": "ĐỐI THỦ",
+     "s": "Hai bên đối 对 mặt, tay 手 đấu với nhau → đối thủ.",
+     "chars": {
+      "对": {
+       "hv": "ĐỐI",
+       "p": [
+        [
+         "对",
+         "Đối · hai bên đối nhau"
+        ]
+       ],
+       "s": "Hai bên quay mặt vào nhau → đối diện, đối thủ, đúng.",
+       "t": "Hội ý",
+       "e": "Hội ý: 对 (Đối · hai bên đối nhau) ghép lại gợi nghĩa của chữ 对."
+      },
+      "手": {
+       "hv": "THỦ",
+       "p": [
+        [
+         "手",
+         "Thủ · bàn tay"
+        ]
+       ],
+       "s": "Bàn tay năm ngón xòe ra → tay.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Bàn tay năm ngón xòe ra → tay."
+      }
+     }
+    }
+   },
+   {
+    "word": "记者",
+    "pinyin": "jìzhě",
+    "pos": "danh từ",
+    "meaning": "phóng viên, nhà báo",
+    "example": "记者采访了他。",
+    "examplePinyin": "Jì zhě cǎi fǎng le tā.",
+    "exampleVi": "Phóng viên phỏng vấn anh ấy.",
+    "example2": "有记者问她是怎么顶住压力的。",
+    "examplePinyin2": "Yǒu jì zhě wèn tā shì zěn me dǐng zhù yā lì de.",
+    "exampleVi2": "Có phóng viên hỏi cô ấy đã chống đỡ áp lực lớn như vậy bằng cách nào.",
+    "photo": "https://lh3.googleusercontent.com/d/1TwZ1Xvql7fenkYJM4r6o7FyE_70UT3vo=w640",
+    "memo": {
+     "hv": "KÝ GIẢ",
+     "s": "Người ghi 记 lại tin tức, giả 者 chuyên nghề → phóng viên, nhà báo.",
+     "chars": {
+      "记": {
+       "hv": "KÝ",
+       "p": [
+        [
+         "讠",
+         "Ngôn · lời nói"
+        ],
+        [
+         "己",
+         "Kỷ · mình, gợi âm ký"
+        ]
+       ],
+       "s": "Ghi lời nói 讠 của mình 己 lại để nhớ → ghi, nhớ, ký giả.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 讠 (Ngôn · lời nói) biểu nghĩa, phần còn lại gợi âm; ghi lời nói 讠 của mình 己 lại để nhớ → nghĩa phóng viên."
+      },
+      "者": {
+       "hv": "GIẢ",
+       "p": [
+        [
+         "者",
+         "Giả · người làm việc gì"
+        ]
+       ],
+       "s": "Người chuyên làm một việc nào đó → người, giả.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Người chuyên làm một việc nào đó → người, giả."
+      }
+     }
+    }
+   },
+   {
+    "word": "顶",
+    "pinyin": "dǐng",
+    "pos": "danh từ, động từ, lượng từ",
+    "meaning": "đỉnh, nóc; đội, chống đỡ; lượng từ cho mũ",
+    "example": "他顶着雨回家。",
+    "examplePinyin": "Tā dǐng zhe yǔ huí jiā.",
+    "exampleVi": "Anh ấy đội mưa về nhà.",
+    "example2": "她是怎么顶住那么大的压力的？",
+    "examplePinyin2": "Tā shì zěn me dǐng zhù nà me dà de yā lì de.",
+    "exampleVi2": "Cô ấy đã chống đỡ áp lực lớn như vậy bằng cách nào?",
+    "photo": "https://lh3.googleusercontent.com/d/1ORUwU-XGyQE7XyA5VgakgIPJoBpvGDwK=w640",
+    "memo": {
+     "hv": "ĐỈNH",
+     "s": "Đội trên đỉnh 顶 đầu, gồng lên chống đỡ → đội, chống đỡ, đỉnh.",
+     "chars": {
+      "顶": {
+       "hv": "ĐỈNH",
+       "p": [
+        [
+         "丁",
+         "Đinh · cái đinh, gợi âm đỉnh"
+        ],
+        [
+         "页",
+         "Hiệt · đầu, trang"
+        ]
+       ],
+       "s": "Phần trên cùng của đầu 页 như đầu đinh 丁 → đỉnh, đội trên đầu, chống đỡ.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 丁 (Đinh · cái đinh, gợi âm đỉnh) biểu nghĩa, phần còn lại gợi âm; phần trên cùng của đầu 页 như đầu đinh 丁 → nghĩa đỉnh."
+      }
+     }
+    }
+   },
+   {
+    "word": "陷阱",
+    "pinyin": "xiànjǐng",
+    "pos": "danh từ",
+    "meaning": "cạm bẫy, bẫy",
+    "example": "小心，别掉进陷阱。",
+    "examplePinyin": "Xiǎo xīn, bié diào jìn xiàn jǐng.",
+    "exampleVi": "Cẩn thận, đừng rơi vào bẫy.",
+    "example2": "选最差模特儿是评委们故意设置的一个陷阱。",
+    "examplePinyin2": "Xuǎn zuì chà mó tè ér shì píng wěi men gù yì shè zhì de yī gè xiàn jǐng.",
+    "exampleVi2": "Chọn người mẫu tệ nhất là một cái bẫy các giám khảo cố ý đặt ra.",
+    "photo": "https://lh3.googleusercontent.com/d/1I6mGanxaM1eFC1dyybk091jXPDJdDCrC=w640",
+    "memo": {
+     "hv": "HÃM TỈNH",
+     "s": "Hố sâu như giếng, rơi xuống là mắc → cạm bẫy, bẫy.",
+     "chars": {
+      "陷": {
+       "hv": "HÃM",
+       "p": [
+        [
+         "阝",
+         "Phụ · gò đất"
+        ],
+        [
+         "臽",
+         "Hãm · rơi xuống hố, gợi âm hãm"
+        ]
+       ],
+       "s": "Rơi xuống hố 臽 bên gò đất 阝 không lên được → sụp, mắc bẫy.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 阝 (Phụ · gò đất) biểu nghĩa, phần còn lại gợi âm; rơi xuống hố 臽 bên gò đất 阝 không lên được → nghĩa cạm bẫy."
+      },
+      "阱": {
+       "hv": "TỈNH",
+       "p": [
+        [
+         "阝",
+         "Phụ · gò đất"
+        ],
+        [
+         "井",
+         "Tỉnh · cái giếng, gợi âm tỉnh"
+        ]
+       ],
+       "s": "Hố sâu như giếng 井 đào sẵn để bắt thú → bẫy.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 阝 (Phụ · gò đất) biểu nghĩa, phần còn lại gợi âm; hố sâu như giếng 井 đào sẵn để bắt thú → nghĩa cạm bẫy."
+      }
+     }
+    }
+   },
+   {
+    "word": "素质",
+    "pinyin": "sùzhì",
+    "pos": "danh từ",
+    "meaning": "tố chất, phẩm chất, trình độ, tu dưỡng",
+    "example": "他的素质很高。",
+    "examplePinyin": "Tā de sù zhì hěn gāo.",
+    "exampleVi": "Tố chất của anh ấy rất cao.",
+    "example2": "他们要考察她心理素质如何。",
+    "examplePinyin2": "Tā men yào kǎo chá tā xīn lǐ sù zhì rú hé.",
+    "exampleVi2": "Họ muốn xem tố chất tâm lý của cô ấy thế nào.",
+    "photo": "https://lh3.googleusercontent.com/d/1bc2iNMCevO_S8nUJ-yCOtANNAH39nJAg=w640",
+    "memo": {
+     "hv": "TỐ CHẤT",
+     "s": "Bản chất tố 素 và phẩm chất 质 bên trong con người → tố chất, phẩm chất.",
+     "chars": {
+      "素": {
+       "hv": "TỐ",
+       "p": [
+        [
+         "素",
+         "Tố · tơ trắng nguyên chất"
+        ]
+       ],
+       "s": "Tơ trắng chưa nhuộm, giữ nguyên bản chất → nguyên chất, tố chất.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Tơ trắng chưa nhuộm, giữ nguyên bản chất → nguyên chất, tố chất."
+      },
+      "质": {
+       "hv": "CHẤT",
+       "p": [
+        [
+         "质",
+         "Chất · bản chất, cầm cố"
+        ]
+       ],
+       "s": "Bản chất thật bên trong một vật, một người → chất lượng, phẩm chất.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Bản chất thật bên trong một vật, một người → chất lượng, phẩm chất."
+      }
+     }
+    }
+   },
+   {
+    "word": "过关",
+    "pinyin": "guòguān",
+    "pos": "động từ",
+    "meaning": "qua cửa, đạt yêu cầu, vượt qua thử thách",
+    "example": "他顺利过关了。",
+    "examplePinyin": "Tā shùn lì guò guān le.",
+    "exampleVi": "Anh ấy đã thuận lợi vượt qua.",
+    "example2": "如果她过不了这一关，冠军就会变成别人。",
+    "examplePinyin2": "Rú guǒ tā guò bù le zhè yī guān guān jūn jiù huì biàn chéng bié rén.",
+    "exampleVi2": "Nếu cô ấy không qua được cửa ải này, chức vô địch sẽ thuộc về người khác.",
+    "photo": "https://lh3.googleusercontent.com/d/1B58RTTnmS6Eur2-qI0SMWOJl2shwPN5_=w640",
+    "memo": {
+     "hv": "QUÁ QUAN",
+     "s": "Qua 过 được cửa ải 关 khó → qua cửa, vượt qua thử thách.",
+     "chars": {
+      "过": {
+       "hv": "QUÁ",
+       "p": [
+        [
+         "辶",
+         "Sước · đi"
+        ],
+        [
+         "寸",
+         "Thốn · tấc, gợi âm quá"
+        ]
+       ],
+       "s": "Đi 辶 qua một khoảng, vượt qua mốc → qua, vượt qua.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 辶 (Sước · đi) biểu nghĩa, phần còn lại gợi âm; đi 辶 qua một khoảng, vượt qua mốc → nghĩa qua cửa."
+      },
+      "关": {
+       "hv": "QUAN",
+       "p": [
+        [
+         "关",
+         "Quan · cửa ải, đóng"
+        ]
+       ],
+       "s": "Cửa ải có then đóng chặt → cửa ải, đóng, liên quan.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Cửa ải có then đóng chặt → cửa ải, đóng, liên quan."
+      }
+     }
+    }
+   },
+   {
+    "word": "胜利",
+    "pinyin": "shènglì",
+    "pos": "danh từ, động từ",
+    "meaning": "thắng lợi, chiến thắng",
+    "example": "我们取得了胜利。",
+    "examplePinyin": "Wǒ men qǔ dé le shèng lì.",
+    "exampleVi": "Chúng tôi đã giành được thắng lợi.",
+    "example2": "正是她的平常心让她赢得了最后的胜利。",
+    "examplePinyin2": "Zhèng shì tā de píng cháng xīn ràng tā yíng de le zuì hòu de shèng lì.",
+    "exampleVi2": "Chính tâm thế bình thường của cô ấy đã giúp cô ấy giành thắng lợi cuối cùng.",
+    "photo": "https://lh3.googleusercontent.com/d/1wbDf7m_aA4W1RH4TO07aSaxKjKYeECIJ=w640",
+    "memo": {
+     "hv": "THẮNG LỢI",
+     "s": "Thắng 胜 và được lợi 利 → thắng lợi, chiến thắng.",
+     "chars": {
+      "胜": {
+       "hv": "THẮNG",
+       "p": [
+        [
+         "月",
+         "Nhục · thịt, cơ thể"
+        ],
+        [
+         "生",
+         "Sinh · sinh, gợi âm thắng"
+        ]
+       ],
+       "s": "Cơ thể 月 khỏe mạnh sinh 生 ra sức hơn người → thắng, thắng lợi.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 月 (Nhục · thịt, cơ thể) biểu nghĩa, phần còn lại gợi âm; cơ thể 月 khỏe mạnh sinh 生 ra sức hơn người → nghĩa thắng lợi."
+      },
+      "利": {
+       "hv": "LỢI",
+       "p": [
+        [
+         "禾",
+         "Hòa · lúa"
+        ],
+        [
+         "刂",
+         "Đao · dao"
+        ]
+       ],
+       "s": "Dao 刂 cắt lúa 禾 thu hoạch được lợi → lợi ích, sắc bén.",
+       "t": "Hội ý",
+       "e": "Hội ý: 禾 (Hòa · lúa) + 刂 (Đao · dao) ghép lại gợi nghĩa của chữ 利."
+      }
+     }
+    }
+   },
+   {
+    "word": "得意",
+    "pinyin": "déyì",
+    "pos": "tính từ",
+    "meaning": "đắc ý, hài lòng, tự mãn",
+    "example": "他得意地笑了。",
+    "examplePinyin": "Tā dé yì dì xiào le.",
+    "exampleVi": "Anh ấy cười đắc ý.",
+    "example2": "成功时不得意，失败时仍然坚持努力。",
+    "examplePinyin2": "Chéng gōng shí bù dé yì shī bài shí réng rán jiān chí nǔ lì.",
+    "exampleVi2": "Khi thành công không đắc ý, khi thất bại vẫn kiên trì nỗ lực.",
+    "photo": "https://lh3.googleusercontent.com/d/1OoxmP_ulsQI5aUw3EKG12xhD6d2OTlHJ=w640",
+    "memo": {
+     "hv": "ĐẮC Ý",
+     "s": "Được 得 điều mình muốn trong lòng ý 意 → đắc ý, tự mãn.",
+     "chars": {
+      "得": {
+       "hv": "ĐẮC",
+       "p": [
+        [
+         "彳",
+         "Xích · bước đi"
+        ],
+        [
+         "得",
+         "Đắc · nhặt được của"
+        ]
+       ],
+       "s": "Đi 彳 đường nhặt được của quý → được, giành được.",
+       "t": "Hội ý",
+       "e": "Hội ý: 彳 (Xích · bước đi) + 得 (Đắc · nhặt được của) ghép lại gợi nghĩa của chữ 得."
+      },
+      "意": {
+       "hv": "Ý",
+       "p": [
+        [
+         "音",
+         "Âm · âm thanh"
+        ],
+        [
+         "心",
+         "Tâm · trái tim"
+        ]
+       ],
+       "s": "Âm thanh 音 phát ra từ trái tim 心 → ý nghĩ, ý muốn.",
+       "t": "Hội ý",
+       "e": "Hội ý: 音 (Âm · âm thanh) + 心 (Tâm · trái tim) ghép lại gợi nghĩa của chữ 意."
+      }
+     }
+    }
+   },
+   {
+    "word": "格外",
+    "pinyin": "géwài",
+    "pos": "phó từ",
+    "meaning": "đặc biệt, hết sức, vô cùng",
+    "example": "今天格外冷。",
+    "examplePinyin": "Jīn tiān gé wài lěng.",
+    "exampleVi": "Hôm nay đặc biệt lạnh.",
+    "example2": "他学习格外努力。",
+    "examplePinyin2": "Tā xué xí gé wài nǔ lì.",
+    "exampleVi2": "Anh ấy học tập đặc biệt nỗ lực.",
+    "photo": "https://lh3.googleusercontent.com/d/1iv_ACA00vbA_XUXUw7L-y-60b6YEnWyi=w640",
+    "memo": {
+     "hv": "CÁCH NGOẠI",
+     "s": "Ra ngoài 格 khuôn thường, hơn hẳn bình thường → đặc biệt, hết sức.",
+     "chars": {
+      "格": {
+       "hv": "CÁCH",
+       "p": [
+        [
+         "木",
+         "Mộc · gỗ"
+        ],
+        [
+         "各",
+         "Các · mỗi, gợi âm cách"
+        ]
+       ],
+       "s": "Khung gỗ 木 chia mỗi ô 各 một ngăn, ra ngoài khuôn → ô, cách, đặc biệt.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 木 (Mộc · gỗ) biểu nghĩa, phần còn lại gợi âm; khung gỗ 木 chia mỗi ô 各 một ngăn, ra ngoài khuôn → nghĩa đặc biệt."
+      },
+      "外": {
+       "hv": "NGOẠI",
+       "p": [
+        [
+         "夕",
+         "Tịch · buổi tối"
+        ],
+        [
+         "卜",
+         "Bốc · bói"
+        ]
+       ],
+       "s": "Buổi tối 夕 bói 卜 thấy điềm ở bên ngoài nhà → ngoài, bên ngoài.",
+       "t": "Hội ý",
+       "e": "Hội ý: 夕 (Tịch · buổi tối) + 卜 (Bốc · bói) ghép lại gợi nghĩa của chữ 外."
+      }
+     }
+    }
+   },
+   {
+    "word": "紧",
+    "pinyin": "jǐn",
+    "pos": "tính từ",
+    "meaning": "chặt, chật; gấp, căng",
+    "example": "时间很紧，我们快走吧。",
+    "examplePinyin": "Shí jiān hěn jǐn, wǒ men kuài zǒu ba.",
+    "exampleVi": "Thời gian rất gấp, chúng ta đi nhanh đi.",
+    "example2": "我紧紧地盯着每一轮比赛。",
+    "examplePinyin2": "Wǒ jǐn jǐn de dīng zhe měi yī lún bǐ sài.",
+    "exampleVi2": "Tôi theo dõi sát sao từng vòng thi.",
+    "photo": "https://lh3.googleusercontent.com/d/1a72EWlWlYNNbayrbxqY3lbuCGVTn1R8Z=w640",
+    "memo": {
+     "hv": "KHẨN",
+     "s": "Dây siết chặt, không nới ra được → chặt, gấp, căng.",
+     "chars": {
+      "紧": {
+       "hv": "KHẨN",
+       "p": [
+        [
+         "紧",
+         "Khẩn · siết chặt"
+        ]
+       ],
+       "s": "Sợi dây bị siết chặt không nới ra được → chặt, gấp, căng.",
+       "t": "Hội ý",
+       "e": "Hội ý: 紧 (Khẩn · siết chặt) ghép lại gợi nghĩa của chữ 紧."
+      }
+     }
+    }
+   },
+   {
+    "word": "公布",
+    "pinyin": "gōngbù",
+    "pos": "động từ",
+    "meaning": "công bố, thông báo",
+    "example": "学校公布了成绩。",
+    "examplePinyin": "Xué xiào gōng bù le chéng jì.",
+    "exampleVi": "Trường công bố điểm số.",
+    "example2": "最差模特儿选了出来，现场公布：14号。",
+    "examplePinyin2": "Zuì chà mó tè ér xuǎn le chū lái xiàn chǎng gōng bù hào.",
+    "exampleVi2": "Người mẫu tệ nhất đã được chọn ra, công bố tại hiện trường: số 14.",
+    "photo": "https://lh3.googleusercontent.com/d/15e-wrpQIfCj4rlxqUzFGlqwJ8RaW6r7N=w640",
+    "memo": {
+     "hv": "CÔNG BỐ",
+     "s": "Trải ra công 公 khai cho mọi người thấy 布 → công bố, thông báo.",
+     "chars": {
+      "公": {
+       "hv": "CÔNG",
+       "p": [
+        [
+         "八",
+         "Bát · chia ra"
+        ],
+        [
+         "厶",
+         "Tư · riêng tư"
+        ]
+       ],
+       "s": "Chia đều 八 phần riêng 厶 cho mọi người → công cộng, công khai.",
+       "t": "Hội ý",
+       "e": "Hội ý: 八 (Bát · chia ra) + 厶 (Tư · riêng tư) ghép lại gợi nghĩa của chữ 公."
+      },
+      "布": {
+       "hv": "BỐ",
+       "p": [
+        [
+         "布",
+         "Bố · vải, trải ra"
+        ]
+       ],
+       "s": "Trải tấm vải ra cho mọi người cùng thấy → công bố, vải.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Trải tấm vải ra cho mọi người cùng thấy → công bố, vải."
+      }
+     }
+    }
+   },
+   {
+    "word": "替",
+    "pinyin": "tì",
+    "pos": "giới từ, động từ",
+    "meaning": "thay cho, vì; thay thế",
+    "example": "我替你去吧。",
+    "examplePinyin": "Wǒ tì nǐ qù ba.",
+    "exampleVi": "Tôi đi thay bạn nhé.",
+    "example2": "我真替她难过。",
+    "examplePinyin2": "Wǒ zhēn tì tā nán guò.",
+    "exampleVi2": "Tôi thật sự buồn thay cho cô ấy.",
+    "photo": "https://lh3.googleusercontent.com/d/11wYxi3CYtZKwuUDjIrZMkKYh5QqoOOmH=w640",
+    "memo": {
+     "hv": "THẾ",
+     "s": "Đứng vào chỗ của người khác → thay cho, vì.",
+     "chars": {
+      "替": {
+       "hv": "THẾ",
+       "p": [
+        [
+         "替",
+         "Thế · thay thế"
+        ]
+       ],
+       "s": "Người này đứng vào chỗ người kia → thay cho, thay thế.",
+       "t": "Hội ý",
+       "e": "Hội ý: 替 (Thế · thay thế) ghép lại gợi nghĩa của chữ 替."
+      }
+     }
+    }
+   },
+   {
+    "word": "设置",
+    "pinyin": "shèzhì",
+    "pos": "động từ",
+    "meaning": "thiết lập, cài đặt, bố trí, thành lập",
+    "example": "请设置一个密码。",
+    "examplePinyin": "Qǐng shè zhì yí gè mì mǎ.",
+    "exampleVi": "Xin hãy cài đặt một mật khẩu.",
+    "example2": "这是评委们故意设置的一个陷阱。",
+    "examplePinyin2": "Zhè shì píng wěi men gù yì shè zhì de yī gè xiàn jǐng.",
+    "exampleVi2": "Đây là một cái bẫy các giám khảo cố ý đặt ra.",
+    "photo": "https://lh3.googleusercontent.com/d/15-2xOmvzrfspKGh1rR5cr6D7Zb9-TlW4=w640",
+    "memo": {
+     "hv": "THIẾT TRÍ",
+     "s": "Thiết 设 lập, bố trí trí 置 vào đúng chỗ → thiết lập, cài đặt, bố trí.",
+     "chars": {
+      "设": {
+       "hv": "THIẾT",
+       "p": [
+        [
+         "讠",
+         "Ngôn · lời nói"
+        ],
+        [
+         "殳",
+         "Thù · vũ khí, gợi âm thiết"
+        ]
+       ],
+       "s": "Nói 讠 ra rồi dựng lên, bố trí → thiết lập, cài đặt.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 讠 (Ngôn · lời nói) biểu nghĩa, phần còn lại gợi âm; nói 讠 ra rồi dựng lên, bố trí → nghĩa thiết lập."
+      },
+      "置": {
+       "hv": "TRÍ",
+       "p": [
+        [
+         "罒",
+         "Võng · lưới"
+        ],
+        [
+         "直",
+         "Trực · thẳng, gợi âm trí"
+        ]
+       ],
+       "s": "Đặt thẳng 直 vật vào đúng chỗ dưới lưới 罒 → đặt, bố trí.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 罒 (Võng · lưới) biểu nghĩa, phần còn lại gợi âm; đặt thẳng 直 vật vào đúng chỗ dưới lưới 罒 → nghĩa thiết lập."
+      }
+     }
+    }
+   },
+   {
+    "word": "考察",
+    "pinyin": "kǎochá",
+    "pos": "động từ",
+    "meaning": "khảo sát, xem xét, kiểm tra, thị sát",
+    "example": "他们去工厂考察。",
+    "examplePinyin": "Tā men qù gōng chǎng kǎo chá.",
+    "exampleVi": "Họ đi khảo sát nhà máy.",
+    "example2": "他们要考察她的心理素质如何。",
+    "examplePinyin2": "Tā men yào kǎo chá tā de xīn lǐ sù zhì rú hé.",
+    "exampleVi2": "Họ muốn xem xét tố chất tâm lý của cô ấy thế nào.",
+    "photo": "https://lh3.googleusercontent.com/d/1W6-UztsEfhms3jk92y2AncWAjfPTiIcQ=w640",
+    "memo": {
+     "hv": "KHẢO SÁT",
+     "s": "Khảo 考 sát, quan sát 察 kỹ càng → khảo sát, xem xét.",
+     "chars": {
+      "考": {
+       "hv": "KHẢO",
+       "p": [
+        [
+         "考",
+         "Khảo · kiểm tra, ông già"
+        ]
+       ],
+       "s": "Người già kiểm tra, xem xét kỹ càng → khảo sát, thi cử.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Người già kiểm tra, xem xét kỹ càng → khảo sát, thi cử."
+      },
+      "察": {
+       "hv": "SÁT",
+       "p": [
+        [
+         "宀",
+         "Miên · mái nhà"
+        ],
+        [
+         "祭",
+         "Tế · cúng tế, gợi âm sát"
+        ]
+       ],
+       "s": "Dưới mái nhà 宀 quan sát kỹ lễ tế 祭 → quan sát, kiểm tra.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 宀 (Miên · mái nhà) biểu nghĩa, phần còn lại gợi âm; dưới mái nhà 宀 quan sát kỹ lễ tế 祭 → nghĩa khảo sát."
+      }
+     }
+    }
+   },
+   {
+    "word": "赢得",
+    "pinyin": "yíngdé",
+    "pos": "động từ",
+    "meaning": "giành được, thắng được",
+    "example": "他赢得了比赛。",
+    "examplePinyin": "Tā yíng dé le bǐ sài.",
+    "exampleVi": "Anh ấy thắng cuộc thi.",
+    "example2": "她赢得了最后的胜利。",
+    "examplePinyin2": "Tā yíng de le zuì hòu de shèng lì.",
+    "exampleVi2": "Cô ấy đã giành được thắng lợi cuối cùng.",
+    "photo": "https://lh3.googleusercontent.com/d/11IhfE3MQhXs1FFp0JFYZlajZ1GM5rrSj=w640",
+    "memo": {
+     "hv": "DOANH ĐẮC",
+     "s": "Thắng 赢 và được 得 phần thưởng → giành được, thắng được.",
+     "chars": {
+      "赢": {
+       "hv": "DOANH",
+       "p": [
+        [
+         "赢",
+         "Doanh · thắng, được lợi"
+        ]
+       ],
+       "s": "Gom đủ mọi thứ tốt về mình sau cuộc tranh tài → thắng, giành được.",
+       "t": "Hội ý",
+       "e": "Hội ý: 赢 (Doanh · thắng, được lợi) ghép lại gợi nghĩa của chữ 赢."
+      },
+      "得": {
+       "hv": "ĐẮC",
+       "p": [
+        [
+         "彳",
+         "Xích · bước đi"
+        ],
+        [
+         "得",
+         "Đắc · nhặt được của"
+        ]
+       ],
+       "s": "Đi 彳 đường nhặt được của quý → được, giành được.",
+       "t": "Hội ý",
+       "e": "Hội ý: 彳 (Xích · bước đi) + 得 (Đắc · nhặt được của) ghép lại gợi nghĩa của chữ 得."
+      }
+     }
+    }
+   },
+   {
+    "word": "多么",
+    "pinyin": "duōme",
+    "pos": "phó từ",
+    "meaning": "biết bao, thật là, đến mức nào",
+    "example": "这里的风景多么美啊！",
+    "examplePinyin": "Zhè lǐ de fēng jǐng duō me měi a!",
+    "exampleVi": "Phong cảnh ở đây đẹp biết bao!",
+    "example2": "多么不容易啊！",
+    "examplePinyin2": "Duō me bù róng yì a.",
+    "exampleVi2": "Thật không dễ dàng biết bao!",
+    "photo": "https://lh3.googleusercontent.com/d/1fikE1WVfuRQfP0sZiGgvPufJU2ocn41u=w640",
+    "memo": {
+     "hv": "ĐA MÔ",
+     "s": "Nhiều 多 đến mức không đếm được, thêm 么 cảm thán → biết bao, thật là.",
+     "chars": {
+      "多": {
+       "hv": "ĐA",
+       "p": [
+        [
+         "夕",
+         "Tịch · buổi tối"
+        ],
+        [
+         "夕",
+         "Tịch · buổi tối"
+        ]
+       ],
+       "s": "Hai buổi tối 夕 chồng lên nhau, nhiều không đếm xuể → nhiều, biết bao.",
+       "t": "Hội ý",
+       "e": "Hội ý: 夕 (Tịch · buổi tối) + 夕 (Tịch · buổi tối) ghép lại gợi nghĩa của chữ 多."
+      },
+      "么": {
+       "hv": "MÔ",
+       "p": [
+        [
+         "么",
+         "Mô · nhỏ, gì"
+        ]
+       ],
+       "s": "Sợi tơ nhỏ, dùng trong từ hỏi và cảm thán → gì, biết bao (多么).",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Sợi tơ nhỏ, dùng trong từ hỏi và cảm thán → gì, biết bao (多么)."
+      }
+     }
+    }
+   },
+   {
+    "word": "坚持",
+    "pinyin": "jiānchí",
+    "pos": "động từ",
+    "meaning": "kiên trì, giữ vững, khăng khăng",
+    "example": "他坚持每天跑步。",
+    "examplePinyin": "Tā jiān chí měi tiān pǎo bù.",
+    "exampleVi": "Anh ấy kiên trì chạy bộ mỗi ngày.",
+    "example2": "失败了就继续努力，坚持下去。",
+    "examplePinyin2": "Shī bài le jiù jì xù nǔ lì jiān chí xià qù.",
+    "exampleVi2": "Thất bại thì tiếp tục nỗ lực, kiên trì đến cùng.",
+    "photo": "https://lh3.googleusercontent.com/d/1Iyz5XmBuwkaI4CPjh4bUGWzL799LLZnx=w640",
+    "memo": {
+     "hv": "KIÊN TRÌ",
+     "s": "Cứng kiên 坚, giữ trì 持 không buông → kiên trì, giữ vững.",
+     "chars": {
+      "坚": {
+       "hv": "KIÊN",
+       "p": [
+        [
+         "坚",
+         "Kiên · cứng chắc"
+        ]
+       ],
+       "s": "Đất nện chặt cứng như đá không vỡ → cứng, kiên định.",
+       "t": "Hội ý",
+       "e": "Hội ý: 坚 (Kiên · cứng chắc) ghép lại gợi nghĩa của chữ 坚."
+      },
+      "持": {
+       "hv": "TRÌ",
+       "p": [
+        [
+         "扌",
+         "Thủ · bàn tay"
+        ],
+        [
+         "寺",
+         "Tự · chùa, gợi âm trì"
+        ]
+       ],
+       "s": "Bàn tay 扌 giữ chặt không buông → cầm giữ, chủ trì.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 扌 (Thủ · bàn tay) biểu nghĩa, phần còn lại gợi âm; bàn tay 扌 giữ chặt không buông → nghĩa kiên trì."
+      }
+     }
+    }
+   }
+  ],
   "text": [],
   "grammar": []
  },
