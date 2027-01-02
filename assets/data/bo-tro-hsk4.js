@@ -54920,7 +54920,1883 @@ window.boTroHSK4Lessons = [
   "pinyin": "Fēi xiàng tàikōng",
   "translation": "Bay vào vũ trụ",
   "ready": false,
-  "vocab": [],
+  "vocab": [
+   {
+    "word": "太空",
+    "pinyin": "tàikōng",
+    "pos": "danh từ",
+    "meaning": "vũ trụ; không gian vũ trụ",
+    "example": "航天员在太空工作。",
+    "examplePinyin": "Háng tiān yuán zài tài kōng gōng zuò.",
+    "exampleVi": "Phi hành gia làm việc trong vũ trụ.",
+    "example2": "作为中国第一位飞往太空的航天员，我也难免会遇到一些无法预测的情况。",
+    "examplePinyin2": "Zuò wéi zhōng guó dì yí wèi fēi wǎng tài kōng de háng tiān yuán wǒ yě nán miǎn huì yù dào yì xiē wú fǎ yù cè de qíng kuàng.",
+    "exampleVi2": "Với tư cách là phi hành gia đầu tiên của Trung Quốc bay vào vũ trụ, tôi cũng khó tránh khỏi gặp những tình huống không thể dự đoán.",
+    "photo": "https://lh3.googleusercontent.com/d/1ah0_HlIyGYXUK8p2JnyDGmHKCBmEqQYs=w640",
+    "memo": {
+     "hv": "THÁI KHÔNG",
+     "s": "Thái cực lớn, không trống rỗng → vũ trụ.",
+     "chars": {
+      "太": {
+       "hv": "THÁI",
+       "p": [
+        [
+         "大",
+         "Đại · lớn"
+        ],
+        [
+         "丶",
+         "chấm nhấn thêm"
+        ]
+       ],
+       "s": "Lớn hơn cả lớn, cực kỳ → thái; 太空 là khoảng không cực lớn ngoài Trái Đất.",
+       "t": "Hội ý",
+       "e": "Hội ý: 大 (Đại · lớn) + 丶 (chấm nhấn thêm) ghép lại gợi nghĩa của chữ 太."
+      },
+      "空": {
+       "hv": "KHÔNG",
+       "p": [
+        [
+         "穴",
+         "Huyệt · hang, lỗ"
+        ],
+        [
+         "工",
+         "Công · gợi âm không"
+        ]
+       ],
+       "s": "Khoảng trống rỗng, không có gì → không; 太空 là vũ trụ, 空间 là không gian.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 穴 (Huyệt · hang, lỗ) biểu nghĩa, phần còn lại gợi âm; khoảng trống rỗng, không có gì → nghĩa vũ trụ."
+      }
+     }
+    }
+   },
+   {
+    "word": "航天员",
+    "pinyin": "hángtiānyuán",
+    "pos": "danh từ",
+    "meaning": "phi hành gia",
+    "example": "他想成为航天员。",
+    "examplePinyin": "Tā xiǎng chéng wéi háng tiān yuán.",
+    "exampleVi": "Anh ấy muốn trở thành phi hành gia.",
+    "example2": "百分之八九十的航天员都会产生一种感觉。",
+    "examplePinyin2": "Bǎi fēn zhī bā jiǔ shí de háng tiān yuán dōu huì chǎn shēng yì zhǒng gǎn jué.",
+    "exampleVi2": "Tám mươi đến chín mươi phần trăm phi hành gia đều nảy sinh một cảm giác.",
+    "photo": "https://lh3.googleusercontent.com/d/1MEMM3X9jM2kh9PAUBwAhjfKNWn2zZRvJ=w640",
+    "memo": {
+     "hv": "HÀNG THIÊN VIÊN",
+     "s": "Hàng đi xa, thiên trời, viên thành viên → phi hành gia.",
+     "chars": {
+      "航": {
+       "hv": "HÀNG",
+       "p": [
+        [
+         "舟",
+         "Chu · thuyền"
+        ],
+        [
+         "亢",
+         "Cang · gợi âm hàng"
+        ]
+       ],
+       "s": "Thuyền 舟 đi xa trên nước, nay cả bay → hàng; 航天 là bay vào vũ trụ.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 舟 (Chu · thuyền) biểu nghĩa, phần còn lại gợi âm; thuyền 舟 đi xa trên nước, nay cả bay → nghĩa phi hành gia."
+      },
+      "天": {
+       "hv": "THIÊN",
+       "p": [
+        [
+         "天",
+         "Thiên · trời"
+        ]
+       ],
+       "s": "Bầu trời trên đầu người → thiên; 航天员 là phi hành gia.",
+       "t": "Hội ý",
+       "e": "Hội ý: 天 (Thiên · trời) ghép lại gợi nghĩa của chữ 天."
+      },
+      "员": {
+       "hv": "VIÊN",
+       "p": [
+        [
+         "口",
+         "Khẩu · miệng"
+        ],
+        [
+         "贝",
+         "Bối · vỏ sò, tiền"
+        ]
+       ],
+       "s": "Người trong một tổ chức, thành viên → viên; 航天员 là người bay vũ trụ.",
+       "t": "Hội ý",
+       "e": "Hội ý: 口 (Khẩu · miệng) + 贝 (Bối · vỏ sò, tiền) ghép lại gợi nghĩa của chữ 员."
+      }
+     }
+    }
+   },
+   {
+    "word": "难题",
+    "pinyin": "nántí",
+    "pos": "danh từ",
+    "meaning": "bài toán khó; vấn đề nan giải",
+    "example": "这是一个难题。",
+    "examplePinyin": "Zhè shì yí gè nán tí.",
+    "exampleVi": "Đây là một vấn đề nan giải.",
+    "example2": "除了一些小难题，我也难免会遇到一些突然发生的情况。",
+    "examplePinyin2": "Chú le yì xiē xiǎo nán tí wǒ yě nán miǎn huì yù dào yì xiē tū rán fā shēng de qíng kuàng.",
+    "exampleVi2": "Ngoài một số vấn đề nhỏ khó giải quyết, tôi cũng khó tránh khỏi gặp những tình huống đột ngột xảy ra.",
+    "photo": "https://lh3.googleusercontent.com/d/1SolXqnymYyR_pDun2eMsfd0sjXGCF-vm=w640",
+    "memo": {
+     "hv": "NAN ĐỀ",
+     "s": "Nan khó, đề vấn đề → vấn đề nan giải.",
+     "chars": {
+      "难": {
+       "hv": "NAN",
+       "p": [
+        [
+         "难",
+         "Nan · khó"
+        ]
+       ],
+       "s": "Khó khăn, gian nan → nan; 难题 là vấn đề nan giải, 难免 là khó tránh.",
+       "t": "Hội ý",
+       "e": "Hội ý: 难 (Nan · khó) ghép lại gợi nghĩa của chữ 难."
+      },
+      "题": {
+       "hv": "ĐỀ",
+       "p": [
+        [
+         "页",
+         "Hiệt · trang giấy"
+        ],
+        [
+         "是",
+         "Thị · gợi âm đề"
+        ]
+       ],
+       "s": "Vấn đề viết trên trang giấy → đề; 难题 là bài toán khó.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 页 (Hiệt · trang giấy) biểu nghĩa, phần còn lại gợi âm; vấn đề viết trên trang giấy → nghĩa bài toán khó."
+      }
+     }
+    }
+   },
+   {
+    "word": "原因",
+    "pinyin": "yuányīn",
+    "pos": "danh từ",
+    "meaning": "nguyên nhân; lý do",
+    "example": "你知道原因吗？",
+    "examplePinyin": "Nǐ zhī dào yuán yīn ma?",
+    "exampleVi": "Bạn biết nguyên nhân không?",
+    "example2": "我也难免会遇到一些原因不明确的情况。",
+    "examplePinyin2": "Wǒ yě nán miǎn huì yù dào yì xiē yuán yīn bù míng què de qíng kuàng.",
+    "exampleVi2": "Tôi cũng khó tránh khỏi gặp những tình huống nguyên nhân không rõ ràng.",
+    "photo": "https://lh3.googleusercontent.com/d/1ZIQNPedQfG3MSmIPgEJw_Upp7GoM1FSC=w640",
+    "memo": {
+     "hv": "NGUYÊN NHÂN",
+     "s": "Nguyên gốc, nhân lý do → nguyên nhân.",
+     "chars": {
+      "原": {
+       "hv": "NGUYÊN",
+       "p": [
+        [
+         "原",
+         "Nguyên · gốc, nguồn"
+        ]
+       ],
+       "s": "Gốc gác ban đầu → nguyên; 原因 là nguyên nhân.",
+       "t": "Hội ý",
+       "e": "Hội ý: 原 (Nguyên · gốc, nguồn) ghép lại gợi nghĩa của chữ 原."
+      },
+      "因": {
+       "hv": "NHÂN",
+       "p": [
+        [
+         "囗",
+         "Vi · khung"
+        ],
+        [
+         "大",
+         "Đại · lớn"
+        ]
+       ],
+       "s": "Lý do, nguyên cớ → nhân; 原因 là nguyên nhân, lý do.",
+       "t": "Hội ý",
+       "e": "Hội ý: 囗 (Vi · khung) + 大 (Đại · lớn) ghép lại gợi nghĩa của chữ 因."
+      }
+     }
+    }
+   },
+   {
+    "word": "预测",
+    "pinyin": "yùcè",
+    "pos": "động từ/danh từ",
+    "meaning": "dự đoán; dự báo",
+    "example": "专家预测明天会下雨。",
+    "examplePinyin": "Zhuān jiā yù cè míng tiān huì xià yǔ.",
+    "exampleVi": "Chuyên gia dự báo ngày mai sẽ mưa.",
+    "example2": "我也难免会遇到一些无法预测的情况。",
+    "examplePinyin2": "Wǒ yě nán miǎn huì yù dào yì xiē wú fǎ yù cè de qíng kuàng.",
+    "exampleVi2": "Tôi cũng khó tránh khỏi gặp những tình huống không thể dự đoán.",
+    "photo": "https://lh3.googleusercontent.com/d/1zzAvcu4UySh2pMq_IgdPxc6oZSs6q31w=w640",
+    "memo": {
+     "hv": "DỰ TRẮC",
+     "s": "Dự đoán trước, trắc đo đạc → dự đoán.",
+     "chars": {
+      "预": {
+       "hv": "DỰ",
+       "p": [
+        [
+         "页",
+         "Hiệt · trang"
+        ],
+        [
+         "予",
+         "Dư · gợi âm dự"
+        ]
+       ],
+       "s": "Chuẩn bị trước, đoán trước → dự; 预测 là dự đoán.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 页 (Hiệt · trang) biểu nghĩa, phần còn lại gợi âm; chuẩn bị trước, đoán trước → nghĩa dự đoán."
+      },
+      "测": {
+       "hv": "TRẮC",
+       "p": [
+        [
+         "氵",
+         "Thủy · nước"
+        ],
+        [
+         "则",
+         "Tắc · gợi âm trắc"
+        ]
+       ],
+       "s": "Đo đạc như đo mực nước → trắc; 预测 là dự báo.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 氵 (Thủy · nước) biểu nghĩa, phần còn lại gợi âm; đo đạc như đo mực nước → nghĩa dự đoán."
+      }
+     }
+    }
+   },
+   {
+    "word": "飞船",
+    "pinyin": "fēichuán",
+    "pos": "danh từ",
+    "meaning": "tàu vũ trụ",
+    "example": "飞船飞向太空。",
+    "examplePinyin": "Fēi chuán fēi xiàng tài kōng.",
+    "exampleVi": "Tàu vũ trụ bay vào vũ trụ.",
+    "example2": "当飞船刚刚进入轨道，在失重状态下，百分之八九十的航天员都会产生一种感觉。",
+    "examplePinyin2": "Dāng fēi chuán gāng gāng jìn rù guǐ dào zài shī zhòng zhuàng tài xià bǎi fēn zhī bā jiǔ shí de háng tiān yuán dōu huì chǎn shēng yì zhǒng gǎn jué.",
+    "exampleVi2": "Khi tàu vũ trụ vừa đi vào quỹ đạo, trong trạng thái mất trọng lực, tám mươi đến chín mươi phần trăm phi hành gia đều nảy sinh một cảm giác.",
+    "photo": "https://lh3.googleusercontent.com/d/1aAnWoUXsb_NpAd8quFPt8u2RZf9V7it1=w640",
+    "memo": {
+     "hv": "PHI THUYỀN",
+     "s": "Phi bay, thuyền tàu → tàu vũ trụ.",
+     "chars": {
+      "飞": {
+       "hv": "PHI",
+       "p": [
+        [
+         "飞",
+         "Phi · bay"
+        ]
+       ],
+       "s": "Cánh chim vỗ bay lên → phi; 飞船 là tàu vũ trụ.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Cánh chim vỗ bay lên → phi; 飞船 là tàu vũ trụ."
+      },
+      "船": {
+       "hv": "THUYỀN",
+       "p": [
+        [
+         "舟",
+         "Chu · thuyền"
+        ],
+        [
+         "㕣",
+         "gợi âm thuyền"
+        ]
+       ],
+       "s": "Phương tiện đi trên nước, nay cả tàu vũ trụ → thuyền; 飞船 là tàu vũ trụ.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 舟 (Chu · thuyền) biểu nghĩa, phần còn lại gợi âm; phương tiện đi trên nước, nay cả tàu vũ trụ → nghĩa tàu vũ trụ."
+      }
+     }
+    }
+   },
+   {
+    "word": "进入",
+    "pinyin": "jìnrù",
+    "pos": "động từ",
+    "meaning": "đi vào; bước vào",
+    "example": "请进入教室。",
+    "examplePinyin": "Qǐng jìn rù jiào shì.",
+    "exampleVi": "Mời vào lớp học.",
+    "example2": "神舟六号和神舟七号进入轨道后，航天员也都产生过这种感觉。",
+    "examplePinyin2": "Shén zhōu liù hào hé shén zhōu qī hào jìn rù guǐ dào hòu háng tiān yuán yě dōu chǎn shēng guò zhè zhǒng gǎn jué.",
+    "exampleVi2": "Sau khi Thần Châu 6 và Thần Châu 7 đi vào quỹ đạo, các phi hành gia cũng đều từng nảy sinh cảm giác này.",
+    "photo": "https://lh3.googleusercontent.com/d/1Q48RdSY2ZEFcJs4AqPW5O9tosoE8Fune=w640",
+    "memo": {
+     "hv": "TIẾN NHẬP",
+     "s": "Tiến bước tới, nhập vào trong → đi vào.",
+     "chars": {
+      "进": {
+       "hv": "TIẾN",
+       "p": [
+        [
+         "辶",
+         "Sước · đi"
+        ],
+        [
+         "井",
+         "Tỉnh · gợi âm tiến"
+        ]
+       ],
+       "s": "Bước đi 辶 về phía trước, vào trong → tiến; 进入 là đi vào.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 辶 (Sước · đi) biểu nghĩa, phần còn lại gợi âm; bước đi 辶 về phía trước, vào trong → nghĩa đi vào."
+      },
+      "入": {
+       "hv": "NHẬP",
+       "p": [
+        [
+         "入",
+         "Nhập · vào"
+        ]
+       ],
+       "s": "Đi vào bên trong → nhập; 进入 là bước vào.",
+       "t": "Hội ý",
+       "e": "Hội ý: 入 (Nhập · vào) ghép lại gợi nghĩa của chữ 入."
+      }
+     }
+    }
+   },
+   {
+    "word": "轨道",
+    "pinyin": "guǐdào",
+    "pos": "danh từ",
+    "meaning": "quỹ đạo; đường ray",
+    "example": "卫星进入轨道。",
+    "examplePinyin": "Wèi xīng jìn rù guǐ dào.",
+    "exampleVi": "Vệ tinh đi vào quỹ đạo.",
+    "example2": "当飞船刚刚进入轨道，在失重状态下，航天员都会产生一种感觉。",
+    "examplePinyin2": "Dāng fēi chuán gāng gāng jìn rù guǐ dào zài shī zhòng zhuàng tài xià háng tiān yuán dōu huì chǎn shēng yì zhǒng gǎn jué.",
+    "exampleVi2": "Khi tàu vũ trụ vừa đi vào quỹ đạo, trong trạng thái mất trọng lực, các phi hành gia đều nảy sinh một cảm giác.",
+    "photo": "https://lh3.googleusercontent.com/d/19FIiar82WVVRMtVGybJiNxTaNdHnZTgM=w640",
+    "memo": {
+     "hv": "QUỸ ĐẠO",
+     "s": "Quỹ vệt bánh xe, đạo đường → quỹ đạo.",
+     "chars": {
+      "轨": {
+       "hv": "QUỸ",
+       "p": [
+        [
+         "车",
+         "Xa · xe"
+        ],
+        [
+         "九",
+         "Cửu · gợi âm quỹ"
+        ]
+       ],
+       "s": "Vệt bánh xe 车 lăn thành đường → quỹ; 轨道 là quỹ đạo.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 车 (Xa · xe) biểu nghĩa, phần còn lại gợi âm; vệt bánh xe 车 lăn thành đường → nghĩa quỹ đạo."
+      },
+      "道": {
+       "hv": "ĐẠO",
+       "p": [
+        [
+         "辶",
+         "Sước · đi"
+        ],
+        [
+         "首",
+         "Thủ · đầu"
+        ]
+       ],
+       "s": "Con đường người đi → đạo; 轨道 là đường bay quanh Trái Đất.",
+       "t": "Hội ý",
+       "e": "Hội ý: 辶 (Sước · đi) + 首 (Thủ · đầu) ghép lại gợi nghĩa của chữ 道."
+      }
+     }
+    }
+   },
+   {
+    "word": "失重",
+    "pinyin": "shīzhòng",
+    "pos": "động từ/danh từ",
+    "meaning": "mất trọng lực; trạng thái không trọng lượng",
+    "example": "在太空会失重。",
+    "examplePinyin": "Zài tài kōng huì shī zhòng.",
+    "exampleVi": "Trong vũ trụ sẽ mất trọng lực.",
+    "example2": "在失重状态下，百分之八九十的航天员都会产生一种感觉。",
+    "examplePinyin2": "Zài shī zhòng zhuàng tài xià bǎi fēn zhī bā jiǔ shí de háng tiān yuán dōu huì chǎn shēng yì zhǒng gǎn jué.",
+    "exampleVi2": "Trong trạng thái mất trọng lực, tám mươi đến chín mươi phần trăm phi hành gia đều nảy sinh một cảm giác.",
+    "photo": "https://lh3.googleusercontent.com/d/1vGqzefNV-l8GTs_uM7FibLo0SI8-ox0r=w640",
+    "memo": {
+     "hv": "THẤT TRỌNG",
+     "s": "Thất mất, trọng sức nặng → mất trọng lực.",
+     "chars": {
+      "失": {
+       "hv": "THẤT",
+       "p": [
+        [
+         "失",
+         "Thất · mất"
+        ]
+       ],
+       "s": "Đánh rơi, mất đi → thất; 失重 là mất trọng lực.",
+       "t": "Hội ý",
+       "e": "Hội ý: 失 (Thất · mất) ghép lại gợi nghĩa của chữ 失."
+      },
+      "重": {
+       "hv": "TRỌNG",
+       "p": [
+        [
+         "重",
+         "Trọng · nặng"
+        ]
+       ],
+       "s": "Nặng, sức nặng → trọng; 失重 là trạng thái không trọng lượng.",
+       "t": "Hội ý",
+       "e": "Hội ý: 重 (Trọng · nặng) ghép lại gợi nghĩa của chữ 重."
+      }
+     }
+    }
+   },
+   {
+    "word": "状态",
+    "pinyin": "zhuàngtài",
+    "pos": "danh từ",
+    "meaning": "trạng thái; tình trạng",
+    "example": "他今天状态很好。",
+    "examplePinyin": "Tā jīn tiān zhuàng tài hěn hǎo.",
+    "exampleVi": "Hôm nay trạng thái của anh ấy rất tốt.",
+    "example2": "在失重状态下，百分之八九十的航天员都会产生一种感觉。",
+    "examplePinyin2": "Zài shī zhòng zhuàng tài xià bǎi fēn zhī bā jiǔ shí de háng tiān yuán dōu huì chǎn shēng yì zhǒng gǎn jué.",
+    "exampleVi2": "Trong trạng thái mất trọng lực, tám mươi đến chín mươi phần trăm phi hành gia đều nảy sinh một cảm giác.",
+    "photo": "https://lh3.googleusercontent.com/d/1NXgAMpFf7Q7nlTJCCmSge1twqOtHUJW8=w640",
+    "memo": {
+     "hv": "TRẠNG THÁI",
+     "s": "Trạng hình dạng, thái dáng vẻ → trạng thái.",
+     "chars": {
+      "状": {
+       "hv": "TRẠNG",
+       "p": [
+        [
+         "丬",
+         "tấm gỗ"
+        ],
+        [
+         "犬",
+         "Khuyển · gợi âm trạng"
+        ]
+       ],
+       "s": "Hình dạng, tình trạng bày ra → trạng; 状态 là trạng thái.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 丬 (tấm gỗ) biểu nghĩa, phần còn lại gợi âm; hình dạng, tình trạng bày ra → nghĩa trạng thái."
+      },
+      "态": {
+       "hv": "THÁI",
+       "p": [
+        [
+         "心",
+         "Tâm · lòng"
+        ],
+        [
+         "太",
+         "Thái · gợi âm thái"
+        ]
+       ],
+       "s": "Dáng vẻ, tình thế → thái; 状态 là trạng thái.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 心 (Tâm · lòng) biểu nghĩa, phần còn lại gợi âm; dáng vẻ, tình thế → nghĩa trạng thái."
+      }
+     }
+    }
+   },
+   {
+    "word": "倒",
+    "pinyin": "dào",
+    "pos": "động từ/phó từ",
+    "meaning": "đổ; lật ngược; ngược lại",
+    "example": "杯子倒了。",
+    "examplePinyin": "Bēi zi dào le.",
+    "exampleVi": "Cái cốc bị đổ.",
+    "example2": "如果不调整这种倒着的感觉，就会觉得自己一直在倒着飞。",
+    "examplePinyin2": "Rú guǒ bù tiáo zhěng zhè zhǒng dào zhe de gǎn jué jiù huì jué de zì jǐ yì zhí zài dào zhe fēi.",
+    "exampleVi2": "Nếu không điều chỉnh cảm giác lộn ngược này, sẽ thấy mình cứ bay lộn ngược mãi.",
+    "photo": "https://lh3.googleusercontent.com/d/1B8JSPvwyY30O13dRVWLXouv2G7NlkMVv=w640",
+    "memo": {
+     "hv": "ĐẢO",
+     "s": "Đảo lật ngược → lộn ngược, chúc xuống.",
+     "chars": {
+      "倒": {
+       "hv": "ĐẢO",
+       "p": [
+        [
+         "亻",
+         "Nhân · người"
+        ],
+        [
+         "到",
+         "Đáo · gợi âm đảo"
+        ]
+       ],
+       "s": "Người ngã lật ngược → đảo; 倒着 là bị lộn ngược, đầu chúc xuống.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 亻 (Nhân · người) biểu nghĩa, phần còn lại gợi âm; người ngã lật ngược → nghĩa đổ."
+      }
+     }
+    }
+   },
+   {
+    "word": "空间",
+    "pinyin": "kōngjiān",
+    "pos": "danh từ",
+    "meaning": "không gian",
+    "example": "这里空间很大。",
+    "examplePinyin": "Zhè lǐ kōng jiān hěn dà.",
+    "exampleVi": "Không gian ở đây rất lớn.",
+    "example2": "严重时还可能导致空间运动病，影响任务的完成。",
+    "examplePinyin2": "Yán zhòng shí hái kě néng dǎo zhì kōng jiān yùn dòng bìng yǐng xiǎng rèn wu de wán chéng.",
+    "exampleVi2": "Khi nghiêm trọng còn có thể dẫn đến bệnh say không gian, ảnh hưởng việc hoàn thành nhiệm vụ.",
+    "photo": "https://lh3.googleusercontent.com/d/18fLDPiJXs0c0249HEKDh0e-gY6nSJjR1=w640",
+    "memo": {
+     "hv": "KHÔNG GIAN",
+     "s": "Không trống, gian khoảng → không gian.",
+     "chars": {
+      "空": {
+       "hv": "KHÔNG",
+       "p": [
+        [
+         "穴",
+         "Huyệt · hang, lỗ"
+        ],
+        [
+         "工",
+         "Công · gợi âm không"
+        ]
+       ],
+       "s": "Khoảng trống rỗng, không có gì → không; 太空 là vũ trụ, 空间 là không gian.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 穴 (Huyệt · hang, lỗ) biểu nghĩa, phần còn lại gợi âm; khoảng trống rỗng, không có gì → nghĩa không gian."
+      },
+      "间": {
+       "hv": "GIAN",
+       "p": [
+        [
+         "门",
+         "Môn · cửa"
+        ],
+        [
+         "日",
+         "Nhật · mặt trời"
+        ]
+       ],
+       "s": "Ánh sáng lọt qua khe cửa 门 → khoảng giữa; 空间 là không gian.",
+       "t": "Hội ý",
+       "e": "Hội ý: 门 (Môn · cửa) + 日 (Nhật · mặt trời) ghép lại gợi nghĩa của chữ 间."
+      }
+     }
+    }
+   },
+   {
+    "word": "任务",
+    "pinyin": "rènwu",
+    "pos": "danh từ",
+    "meaning": "nhiệm vụ",
+    "example": "我们完成了任务。",
+    "examplePinyin": "Wǒ men wán chéng le rèn wù.",
+    "exampleVi": "Chúng tôi đã hoàn thành nhiệm vụ.",
+    "example2": "严重时还可能导致空间运动病，影响任务的完成。",
+    "examplePinyin2": "Yán zhòng shí hái kě néng dǎo zhì kōng jiān yùn dòng bìng yǐng xiǎng rèn wu de wán chéng.",
+    "exampleVi2": "Khi nghiêm trọng còn có thể dẫn đến bệnh say không gian, ảnh hưởng việc hoàn thành nhiệm vụ.",
+    "photo": "https://lh3.googleusercontent.com/d/1egqaiaqzWpHeuTwLN-zr3W1M0LF20tLh=w640",
+    "memo": {
+     "hv": "NHẬM VỤ",
+     "s": "Nhậm đảm nhận, vụ việc → nhiệm vụ.",
+     "chars": {
+      "任": {
+       "hv": "NHẬM",
+       "p": [
+        [
+         "亻",
+         "Nhân · người"
+        ],
+        [
+         "壬",
+         "Nhâm · gợi âm nhậm"
+        ]
+       ],
+       "s": "Người 亻 đảm nhận việc → nhậm; 任务 là nhiệm vụ.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 亻 (Nhân · người) biểu nghĩa, phần còn lại gợi âm; người 亻 đảm nhận việc → nghĩa nhiệm vụ."
+      },
+      "务": {
+       "hv": "VỤ",
+       "p": [
+        [
+         "务",
+         "Vụ · việc phải làm"
+        ]
+       ],
+       "s": "Việc cần làm → vụ; 任务 là nhiệm vụ được giao.",
+       "t": "Hội ý",
+       "e": "Hội ý: 务 (Vụ · việc phải làm) ghép lại gợi nghĩa của chữ 务."
+      }
+     }
+    }
+   },
+   {
+    "word": "提",
+    "pinyin": "tí",
+    "pos": "động từ",
+    "meaning": "nhấc lên; nêu ra; nhắc tới",
+    "example": "他提了一个问题。",
+    "examplePinyin": "Tā tí le yí gè wèn tí.",
+    "exampleVi": "Anh ấy nêu ra một câu hỏi.",
+    "example2": "在地面时，没人提到过这种情况。",
+    "examplePinyin2": "Zài dì miàn shí méi rén tí dào guò zhè zhǒng qíng kuàng.",
+    "exampleVi2": "Khi ở mặt đất, không ai nhắc tới tình huống này.",
+    "photo": "https://lh3.googleusercontent.com/d/1WXO3hNY9rrUjC3DtuhtquYNW5y6UzO5O=w640",
+    "memo": {
+     "hv": "ĐỀ",
+     "s": "Đề nhấc lên, nêu ra → nhắc tới.",
+     "chars": {
+      "提": {
+       "hv": "ĐỀ",
+       "p": [
+        [
+         "扌",
+         "Thủ · tay"
+        ],
+        [
+         "是",
+         "Thị · gợi âm đề"
+        ]
+       ],
+       "s": "Tay 扌 nhấc lên, nêu ra → đề; 提到 là nhắc tới.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 扌 (Thủ · tay) biểu nghĩa, phần còn lại gợi âm; tay 扌 nhấc lên, nêu ra → nghĩa nhấc lên."
+      }
+     }
+    }
+   },
+   {
+    "word": "训练",
+    "pinyin": "xùnliàn",
+    "pos": "động từ/danh từ",
+    "meaning": "huấn luyện; đào tạo",
+    "example": "运动员每天训练。",
+    "examplePinyin": "Yùn dòng yuán měi tiān xùn liàn.",
+    "exampleVi": "Vận động viên huấn luyện mỗi ngày.",
+    "example2": "哪怕有人知道，训练也没办法模拟。",
+    "examplePinyin2": "Nǎ pà yǒu rén zhī dào xùn liàn yě méi bàn fǎ mó nǐ.",
+    "exampleVi2": "Dù có người biết, huấn luyện cũng không có cách nào mô phỏng được.",
+    "photo": "https://lh3.googleusercontent.com/d/1xiSUZgFdUep3jZp2FPEZ2wSkymxImZly=w640",
+    "memo": {
+     "hv": "HUẤN LUYỆN",
+     "s": "Huấn dạy dỗ, luyện tập đi tập lại → huấn luyện.",
+     "chars": {
+      "训": {
+       "hv": "HUẤN",
+       "p": [
+        [
+         "讠",
+         "Ngôn · lời nói"
+        ],
+        [
+         "川",
+         "Xuyên · gợi âm huấn"
+        ]
+       ],
+       "s": "Dùng lời 讠 dạy dỗ → huấn; 训练 là huấn luyện.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 讠 (Ngôn · lời nói) biểu nghĩa, phần còn lại gợi âm; dùng lời 讠 dạy dỗ → nghĩa huấn luyện."
+      },
+      "练": {
+       "hv": "LUYỆN",
+       "p": [
+        [
+         "纟",
+         "Mịch · sợi tơ"
+        ],
+        [
+         "东",
+         "Đông · gợi âm luyện"
+        ]
+       ],
+       "s": "Luyện sợi tơ cho mềm, tập đi tập lại → luyện; 训练 là đào tạo.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 纟 (Mịch · sợi tơ) biểu nghĩa, phần còn lại gợi âm; luyện sợi tơ cho mềm, tập đi tập lại → nghĩa huấn luyện."
+      }
+     }
+    }
+   },
+   {
+    "word": "模拟",
+    "pinyin": "mónǐ",
+    "pos": "động từ",
+    "meaning": "mô phỏng",
+    "example": "他们模拟太空环境。",
+    "examplePinyin": "Tā men mó nǐ tài kōng huán jìng.",
+    "exampleVi": "Họ mô phỏng môi trường vũ trụ.",
+    "example2": "哪怕有人知道，训练也没办法模拟。",
+    "examplePinyin2": "Nǎ pà yǒu rén zhī dào xùn liàn yě méi bàn fǎ mó nǐ.",
+    "exampleVi2": "Dù có người biết, huấn luyện cũng không có cách nào mô phỏng được.",
+    "photo": "https://lh3.googleusercontent.com/d/1fBJFmJbmjdkZXea5t3GysWHCH3USHfNs=w640",
+    "memo": {
+     "hv": "MÔ NGHĨ",
+     "s": "Mô khuôn mẫu, nghĩ bắt chước → mô phỏng.",
+     "chars": {
+      "模": {
+       "hv": "MÔ",
+       "p": [
+        [
+         "木",
+         "Mộc · gỗ"
+        ],
+        [
+         "莫",
+         "Mạc · gợi âm mô"
+        ]
+       ],
+       "s": "Khuôn mẫu bằng gỗ 木 → mô; 模拟 là mô phỏng.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 木 (Mộc · gỗ) biểu nghĩa, phần còn lại gợi âm; khuôn mẫu bằng gỗ 木 → nghĩa mô phỏng."
+      },
+      "拟": {
+       "hv": "NGHĨ",
+       "p": [
+        [
+         "扌",
+         "Thủ · tay"
+        ],
+        [
+         "以",
+         "Dĩ · gợi âm nghĩ"
+        ]
+       ],
+       "s": "Tay 扌 làm theo mẫu, bắt chước → nghĩ; 模拟 là mô phỏng.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 扌 (Thủ · tay) biểu nghĩa, phần còn lại gợi âm; tay 扌 làm theo mẫu, bắt chước → nghĩa mô phỏng."
+      }
+     }
+    }
+   },
+   {
+    "word": "克服",
+    "pinyin": "kèfú",
+    "pos": "động từ",
+    "meaning": "khắc phục; vượt qua",
+    "example": "我们要克服困难。",
+    "examplePinyin": "Wǒ men yào kè fú kùn nán.",
+    "exampleVi": "Chúng ta phải khắc phục khó khăn.",
+    "example2": "没有别的办法，只能完全靠自己去克服这种感觉。",
+    "examplePinyin2": "Méi yǒu bié de bàn fǎ zhǐ néng wán quán kào zì jǐ qù kè fú zhè zhǒng gǎn jué.",
+    "exampleVi2": "Không có cách nào khác, chỉ có thể hoàn toàn dựa vào chính mình để khắc phục cảm giác này.",
+    "photo": "https://lh3.googleusercontent.com/d/1u7Up1cy-ERUkJDxDHiSdfy8CPsU4Nd1T=w640",
+    "memo": {
+     "hv": "KHẮC PHỤC",
+     "s": "Khắc chế ngự, phục khuất phục → khắc phục.",
+     "chars": {
+      "克": {
+       "hv": "KHẮC",
+       "p": [
+        [
+         "克",
+         "Khắc · chế ngự"
+        ]
+       ],
+       "s": "Chế ngự, vượt qua → khắc; 克服 là khắc phục.",
+       "t": "Hội ý",
+       "e": "Hội ý: 克 (Khắc · chế ngự) ghép lại gợi nghĩa của chữ 克."
+      },
+      "服": {
+       "hv": "PHỤC",
+       "p": [
+        [
+         "月",
+         "Nhục · thân thể"
+        ],
+        [
+         "服",
+         "Phục · khuất phục"
+        ]
+       ],
+       "s": "Làm cho khuất phục → phục; 克服 là vượt qua khó khăn.",
+       "t": "Hội ý",
+       "e": "Hội ý: 月 (Nhục · thân thể) + 服 (Phục · khuất phục) ghép lại gợi nghĩa của chữ 服."
+      }
+     }
+    }
+   },
+   {
+    "word": "内部",
+    "pinyin": "nèibù",
+    "pos": "danh từ",
+    "meaning": "bên trong; nội bộ",
+    "example": "这是公司内部的事情。",
+    "examplePinyin": "Zhè shì gōng sī nèi bù de shì qíng.",
+    "exampleVi": "Đây là việc nội bộ của công ty.",
+    "example2": "飞船内部也经过了改进，上下刷着不同的颜色。",
+    "examplePinyin2": "Fēi chuán nèi bù yě jīng guò le gǎi jìn shàng xià shuā zhe bù tóng de yán sè.",
+    "exampleVi2": "Bên trong tàu vũ trụ cũng đã được cải tiến, trên dưới sơn màu khác nhau.",
+    "photo": "https://lh3.googleusercontent.com/d/1fvpsUpVxrFJtepRubqpxMGMP18NCyBet=w640",
+    "memo": {
+     "hv": "NỘI BỘ",
+     "s": "Nội bên trong, bộ bộ phận → bên trong, nội bộ.",
+     "chars": {
+      "内": {
+       "hv": "NỘI",
+       "p": [
+        [
+         "内",
+         "Nội · bên trong"
+        ]
+       ],
+       "s": "Phía trong → nội; 内部 là bên trong.",
+       "t": "Hội ý",
+       "e": "Hội ý: 内 (Nội · bên trong) ghép lại gợi nghĩa của chữ 内."
+      },
+      "部": {
+       "hv": "BỘ",
+       "p": [
+        [
+         "阝",
+         "Ấp · vùng đất"
+        ],
+        [
+         "咅",
+         "gợi âm bộ"
+        ]
+       ],
+       "s": "Một phần, một bộ phận → bộ; 内部 là nội bộ, bên trong.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 阝 (Ấp · vùng đất) biểu nghĩa, phần còn lại gợi âm; một phần, một bộ phận → nghĩa bên trong."
+      }
+     }
+    }
+   },
+   {
+    "word": "刷",
+    "pinyin": "shuā",
+    "pos": "động từ",
+    "meaning": "chải; quét; làm mới (trang)",
+    "example": "他每天刷牙两次。",
+    "examplePinyin": "Tā měi tiān shuā yá liǎng cì.",
+    "exampleVi": "Anh ấy đánh răng hai lần mỗi ngày.",
+    "example2": "飞船内部也经过了改进，上下刷着不同的颜色。",
+    "examplePinyin2": "Fēi chuán nèi bù yě jīng guò le gǎi jìn shàng xià shuā zhe bù tóng de yán sè.",
+    "exampleVi2": "Bên trong tàu vũ trụ cũng đã được cải tiến, trên dưới sơn màu khác nhau.",
+    "photo": "https://lh3.googleusercontent.com/d/1PmaJTR6AD977nRY13fx1EZjiBGAQZck6=w640",
+    "memo": {
+     "hv": "SOÁT",
+     "s": "Soát chải, quét → quét, sơn.",
+     "chars": {
+      "刷": {
+       "hv": "SOÁT",
+       "p": [
+        [
+         "刀",
+         "Đao · dao"
+        ],
+        [
+         "刷",
+         "Soát · chải, quét"
+        ]
+       ],
+       "s": "Chải, quét sạch → soát; 刷着不同的颜色 là sơn quét màu khác nhau.",
+       "t": "Hội ý",
+       "e": "Hội ý: 刀 (Đao · dao) + 刷 (Soát · chải, quét) ghép lại gợi nghĩa của chữ 刷."
+      }
+     }
+    }
+   },
+   {
+    "word": "迅速",
+    "pinyin": "xùnsù",
+    "pos": "tính từ/phó từ",
+    "meaning": "nhanh chóng",
+    "example": "他迅速跑了出去。",
+    "examplePinyin": "Tā xùn sù pǎo le chū qù.",
+    "exampleVi": "Anh ấy nhanh chóng chạy ra ngoài.",
+    "example2": "这样可以帮助航天员迅速调整感觉。",
+    "examplePinyin2": "Zhè yàng kě yǐ bāng zhù háng tiān yuán xùn sù tiáo zhěng gǎn jué.",
+    "exampleVi2": "Như vậy có thể giúp phi hành gia nhanh chóng điều chỉnh cảm giác.",
+    "photo": "https://lh3.googleusercontent.com/d/1Wx6KyvPBAaGuOc5wsRD2NLJsVIUGFVJ6=w640",
+    "memo": {
+     "hv": "TẤN TỐC",
+     "s": "Tấn nhanh, tốc nhanh → nhanh chóng.",
+     "chars": {
+      "迅": {
+       "hv": "TẤN",
+       "p": [
+        [
+         "辶",
+         "Sước · đi"
+        ],
+        [
+         "卂",
+         "gợi âm tấn"
+        ]
+       ],
+       "s": "Đi 辶 rất nhanh → tấn; 迅速 là nhanh chóng.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 辶 (Sước · đi) biểu nghĩa, phần còn lại gợi âm; đi 辶 rất nhanh → nghĩa nhanh chóng."
+      },
+      "速": {
+       "hv": "TỐC",
+       "p": [
+        [
+         "辶",
+         "Sước · đi"
+        ],
+        [
+         "束",
+         "Thúc · gợi âm tốc"
+        ]
+       ],
+       "s": "Đi 辶 nhanh → tốc; 迅速 là nhanh chóng.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 辶 (Sước · đi) biểu nghĩa, phần còn lại gợi âm; đi 辶 nhanh → nghĩa nhanh chóng."
+      }
+     }
+    }
+   },
+   {
+    "word": "敲",
+    "pinyin": "qiāo",
+    "pos": "động từ",
+    "meaning": "gõ; đánh",
+    "example": "有人敲门。",
+    "examplePinyin": "Yǒu rén qiāo mén.",
+    "exampleVi": "Có người gõ cửa.",
+    "example2": "我在太空还遇到了经常出现的敲打声。",
+    "examplePinyin2": "Wǒ zài tài kōng hái yù dào le jīng cháng chū xiàn de qiāo dǎ shēng.",
+    "exampleVi2": "Ở vũ trụ tôi còn gặp tiếng gõ thường xuyên xuất hiện.",
+    "photo": "https://lh3.googleusercontent.com/d/1odyzmypNOqLAt3WuUDsla6T0kVhSF1iX=w640",
+    "memo": {
+     "hv": "KHIÊU",
+     "s": "Khiêu gõ đánh → gõ.",
+     "chars": {
+      "敲": {
+       "hv": "KHIÊU",
+       "p": [
+        [
+         "攵",
+         "Phộc · đánh"
+        ],
+        [
+         "高",
+         "Cao · gợi âm khiêu"
+        ]
+       ],
+       "s": "Tay đánh 攵 gõ vào vật → khiêu; 敲打声 là tiếng gõ.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 攵 (Phộc · đánh) biểu nghĩa, phần còn lại gợi âm; tay đánh 攵 gõ vào vật → nghĩa gõ."
+      }
+     }
+    }
+   },
+   {
+    "word": "响",
+    "pinyin": "xiǎng",
+    "pos": "động từ/tính từ",
+    "meaning": "vang lên; kêu; to (âm thanh)",
+    "example": "电话响了。",
+    "examplePinyin": "Diàn huà xiǎng le.",
+    "exampleVi": "Điện thoại reo rồi.",
+    "example2": "说不定什么时候就响起一声。",
+    "examplePinyin2": "Shuō bu dìng shén me shí hou jiù xiǎng qǐ yì shēng.",
+    "exampleVi2": "Không biết lúc nào lại vang lên một tiếng.",
+    "photo": "https://lh3.googleusercontent.com/d/1tuL98ymFtx_p0C8ydl5CZo0W9SqQ1pzH=w640",
+    "memo": {
+     "hv": "HƯỞNG",
+     "s": "Hưởng âm thanh vang lên → vang, kêu.",
+     "chars": {
+      "响": {
+       "hv": "HƯỞNG",
+       "p": [
+        [
+         "口",
+         "Khẩu · miệng"
+        ],
+        [
+         "向",
+         "Hướng · gợi âm hưởng"
+        ]
+       ],
+       "s": "Âm thanh phát ra → hưởng; 响声 là tiếng vang.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 口 (Khẩu · miệng) biểu nghĩa, phần còn lại gợi âm; âm thanh phát ra → nghĩa vang lên."
+      }
+     }
+    }
+   },
+   {
+    "word": "规律",
+    "pinyin": "guīlǜ",
+    "pos": "danh từ",
+    "meaning": "quy luật; nếp sinh hoạt",
+    "example": "他的生活很有规律。",
+    "examplePinyin": "Tā de shēng huó hěn yǒu guī lǜ.",
+    "exampleVi": "Cuộc sống của anh ấy rất có quy luật.",
+    "example2": "不管白天黑夜，完全没有规律。",
+    "examplePinyin2": "Bù guǎn bái tiān hēi yè wán quán méi yǒu guī lǜ.",
+    "exampleVi2": "Bất kể ngày đêm, hoàn toàn không có quy luật.",
+    "photo": "https://lh3.googleusercontent.com/d/1NDyLmUYTlIBjzlD53nNEyKl5QjIEIJfL=w640",
+    "memo": {
+     "hv": "QUY LUẬT",
+     "s": "Quy khuôn phép, luật phép tắc → quy luật.",
+     "chars": {
+      "规": {
+       "hv": "QUY",
+       "p": [
+        [
+         "见",
+         "Kiến · thấy"
+        ],
+        [
+         "夫",
+         "Phu · gợi âm quy"
+        ]
+       ],
+       "s": "Khuôn phép, quy định → quy; 规律 là quy luật.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 见 (Kiến · thấy) biểu nghĩa, phần còn lại gợi âm; khuôn phép, quy định → nghĩa quy luật."
+      },
+      "律": {
+       "hv": "LUẬT",
+       "p": [
+        [
+         "彳",
+         "Xích · bước đi"
+        ],
+        [
+         "聿",
+         "Duật · gợi âm luật"
+        ]
+       ],
+       "s": "Phép tắc phải theo → luật; 规律 là quy luật.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 彳 (Xích · bước đi) biểu nghĩa, phần còn lại gợi âm; phép tắc phải theo → nghĩa quy luật."
+      }
+     }
+    }
+   },
+   {
+    "word": "准确",
+    "pinyin": "zhǔnquè",
+    "pos": "tính từ",
+    "meaning": "chính xác",
+    "example": "这个答案很准确。",
+    "examplePinyin": "Zhè ge dá àn hěn zhǔn què.",
+    "exampleVi": "Đáp án này rất chính xác.",
+    "example2": "很难准确地描述它。",
+    "examplePinyin2": "Hěn nán zhǔn què de miáo shù tā.",
+    "exampleVi2": "Rất khó mô tả nó một cách chính xác.",
+    "photo": "https://lh3.googleusercontent.com/d/1nKzcZaqd_pyAV561Roym-nyaz6yE5C6f=w640",
+    "memo": {
+     "hv": "CHUẨN XÁC",
+     "s": "Chuẩn đúng mức, xác chắc chắn → chính xác.",
+     "chars": {
+      "准": {
+       "hv": "CHUẨN",
+       "p": [
+        [
+         "冫",
+         "Băng · nước đá"
+        ],
+        [
+         "隹",
+         "Chuy · gợi âm chuẩn"
+        ]
+       ],
+       "s": "Đúng mức, chính xác → chuẩn; 准确 là chính xác.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 冫 (Băng · nước đá) biểu nghĩa, phần còn lại gợi âm; đúng mức, chính xác → nghĩa chính xác."
+      },
+      "确": {
+       "hv": "XÁC",
+       "p": [
+        [
+         "石",
+         "Thạch · đá"
+        ],
+        [
+         "角",
+         "Giác · gợi âm xác"
+        ]
+       ],
+       "s": "Chắc chắn như đá 石 → xác; 准确 là chính xác.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 石 (Thạch · đá) biểu nghĩa, phần còn lại gợi âm; chắc chắn như đá 石 → nghĩa chính xác."
+      }
+     }
+    }
+   },
+   {
+    "word": "叮叮",
+    "pinyin": "dīngdīng",
+    "pos": "từ tượng thanh",
+    "meaning": "leng keng",
+    "example": "铃铛叮叮响。",
+    "examplePinyin": "Líng dāng dīng dīng xiǎng.",
+    "exampleVi": "Chuông kêu leng keng.",
+    "example2": "不是叮叮的，也不是当当的。",
+    "examplePinyin2": "Bú shì dīng dīng de yě bú shì dāng dāng de.",
+    "exampleVi2": "Không phải tiếng leng keng, cũng không phải tiếng đong đong.",
+    "photo": "https://lh3.googleusercontent.com/d/1Oo0hP2CJaopehBH7LFsuF1Wsbxs2kh4a=w640",
+    "memo": {
+     "hv": "ĐINH ĐINH",
+     "s": "Đinh tiếng leng keng → leng keng.",
+     "chars": {
+      "叮": {
+       "hv": "ĐINH",
+       "p": [
+        [
+         "口",
+         "Khẩu · miệng, tiếng"
+        ],
+        [
+         "丁",
+         "Đinh · gợi âm đinh"
+        ]
+       ],
+       "s": "Chữ có 口 chỉ tiếng kêu leng keng → đinh; 叮叮 là tiếng leng keng.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 口 (Khẩu · miệng, tiếng) biểu nghĩa, phần còn lại gợi âm; chữ có 口 chỉ tiếng kêu leng keng → nghĩa leng keng."
+      }
+     }
+    }
+   },
+   {
+    "word": "当当",
+    "pinyin": "dāngdāng",
+    "pos": "từ tượng thanh",
+    "meaning": "đong đong (tiếng chuông, tiếng gõ)",
+    "example": "钟当当响了三下。",
+    "examplePinyin": "Zhōng dāng dāng xiǎng le sān xià.",
+    "exampleVi": "Chuông kêu đong đong ba tiếng.",
+    "example2": "不是叮叮的，也不是当当的。",
+    "examplePinyin2": "Bú shì dīng dīng de yě bú shì dāng dāng de.",
+    "exampleVi2": "Không phải tiếng leng keng, cũng không phải tiếng đong đong.",
+    "photo": "https://lh3.googleusercontent.com/d/1kBVtPxVYnL1oH8ltMsPdpIr3NqFaqEJN=w640",
+    "memo": {
+     "hv": "ĐƯƠNG ĐƯƠNG",
+     "s": "Đương tiếng chuông → đong đong.",
+     "chars": {
+      "当": {
+       "hv": "ĐƯƠNG",
+       "p": [
+        [
+         "当",
+         "Đương · đang, đảm đương"
+        ]
+       ],
+       "s": "Tiếng chuông đong đong viết bằng 当当 → đương.",
+       "t": "Hội ý",
+       "e": "Hội ý: 当 (Đương · đang, đảm đương) ghép lại gợi nghĩa của chữ 当."
+      }
+     }
+    }
+   },
+   {
+    "word": "木头",
+    "pinyin": "mùtou",
+    "pos": "danh từ",
+    "meaning": "gỗ; khúc gỗ",
+    "example": "这张桌子是木头的。",
+    "examplePinyin": "Zhè zhāng zhuō zi shì mù tou de.",
+    "exampleVi": "Cái bàn này làm bằng gỗ.",
+    "example2": "更像是用一把木头锤子敲铁桶。",
+    "examplePinyin2": "Gèng xiàng shì yòng yì bǎ mù tou chuí zi qiāo tiě tǒng.",
+    "exampleVi2": "Mà giống dùng một cái búa gỗ gõ thùng sắt hơn.",
+    "photo": "https://lh3.googleusercontent.com/d/1O7gytffIfnEfcF3dhzXeD2fjpCpMJ6CP=w640",
+    "memo": {
+     "hv": "MỘC ĐẦU",
+     "s": "Mộc gỗ, đầu khúc → gỗ, khúc gỗ.",
+     "chars": {
+      "木": {
+       "hv": "MỘC",
+       "p": [
+        [
+         "木",
+         "Mộc · cây, gỗ"
+        ]
+       ],
+       "s": "Cây có rễ và cành → mộc; 木头 là gỗ.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Cây có rễ và cành → mộc; 木头 là gỗ."
+      },
+      "头": {
+       "hv": "ĐẦU",
+       "p": [
+        [
+         "头",
+         "Đầu · cái đầu"
+        ]
+       ],
+       "s": "Phần đầu, khúc đầu → đầu; 木头 là khúc gỗ, 锤子 có đầu búa.",
+       "t": "Hội ý",
+       "e": "Hội ý: 头 (Đầu · cái đầu) ghép lại gợi nghĩa của chữ 头."
+      }
+     }
+    }
+   },
+   {
+    "word": "铁桶",
+    "pinyin": "tiětǒng",
+    "pos": "danh từ",
+    "meaning": "thùng sắt",
+    "example": "他提着一个铁桶。",
+    "examplePinyin": "Tā tí zhe yí gè tiě tǒng.",
+    "exampleVi": "Anh ấy xách một thùng sắt.",
+    "example2": "更像是用一把木头锤子敲铁桶。",
+    "examplePinyin2": "Gèng xiàng shì yòng yì bǎ mù tou chuí zi qiāo tiě tǒng.",
+    "exampleVi2": "Mà giống dùng một cái búa gỗ gõ thùng sắt hơn.",
+    "photo": "https://lh3.googleusercontent.com/d/1JRVpZsu2nl2bMJcnodxwWXlo2Ix5Qt5s=w640",
+    "memo": {
+     "hv": "THIẾT THỐNG",
+     "s": "Thiết sắt, thống thùng → thùng sắt.",
+     "chars": {
+      "铁": {
+       "hv": "THIẾT",
+       "p": [
+        [
+         "钅",
+         "Kim · kim loại"
+        ],
+        [
+         "失",
+         "Thất · gợi âm thiết"
+        ]
+       ],
+       "s": "Kim loại 钅 cứng → sắt; 铁桶 là thùng sắt.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 钅 (Kim · kim loại) biểu nghĩa, phần còn lại gợi âm; kim loại 钅 cứng → nghĩa thùng sắt."
+      },
+      "桶": {
+       "hv": "THỐNG",
+       "p": [
+        [
+         "木",
+         "Mộc · gỗ"
+        ],
+        [
+         "甬",
+         "Dũng · gợi âm thống"
+        ]
+       ],
+       "s": "Thùng đựng, xưa bằng gỗ 木 → thống; 铁桶 là thùng sắt.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 木 (Mộc · gỗ) biểu nghĩa, phần còn lại gợi âm; thùng đựng, xưa bằng gỗ 木 → nghĩa thùng sắt."
+      }
+     }
+    }
+   },
+   {
+    "word": "锤子",
+    "pinyin": "chuízi",
+    "pos": "danh từ",
+    "meaning": "búa",
+    "example": "他用锤子敲钉子。",
+    "examplePinyin": "Tā yòng chuí zi qiāo dīng zi.",
+    "exampleVi": "Anh ấy dùng búa đóng đinh.",
+    "example2": "更像是用一把木头锤子敲铁桶。",
+    "examplePinyin2": "Gèng xiàng shì yòng yì bǎ mù tou chuí zi qiāo tiě tǒng.",
+    "exampleVi2": "Mà giống dùng một cái búa gỗ gõ thùng sắt hơn.",
+    "photo": "https://lh3.googleusercontent.com/d/191hvQ9N61z5KMvSMs2Wq4KCy-J0mhPWr=w640",
+    "memo": {
+     "hv": "CHÙY TỬ",
+     "s": "Chùy đầu búa, tử vật nhỏ → búa.",
+     "chars": {
+      "锤": {
+       "hv": "CHÙY",
+       "p": [
+        [
+         "钅",
+         "Kim · kim loại"
+        ],
+        [
+         "垂",
+         "Thùy · gợi âm chùy"
+        ]
+       ],
+       "s": "Đầu búa bằng kim loại 钅 → chùy; 锤子 là cái búa.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 钅 (Kim · kim loại) biểu nghĩa, phần còn lại gợi âm; đầu búa bằng kim loại 钅 → nghĩa búa."
+      },
+      "子": {
+       "hv": "TỬ",
+       "p": [
+        [
+         "子",
+         "Tử · con, vật nhỏ"
+        ]
+       ],
+       "s": "Hậu tố chỉ vật nhỏ → tử; 锤子 là cái búa.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Hậu tố chỉ vật nhỏ → tử; 锤子 là cái búa."
+      }
+     }
+    }
+   },
+   {
+    "word": "咚咚",
+    "pinyin": "dōngdōng",
+    "pos": "từ tượng thanh",
+    "meaning": "thùng thùng",
+    "example": "有人咚咚敲门。",
+    "examplePinyin": "Yǒu rén dōng dōng qiāo mén.",
+    "exampleVi": "Có người gõ cửa thùng thùng.",
+    "example2": "更像是用一把木头锤子敲铁桶：咚，咚咚，咚。",
+    "examplePinyin2": "Gèng xiàng shì yòng yì bǎ mù tou chuí zi qiāo tiě tǒng dōng dōng dōng dōng.",
+    "exampleVi2": "Mà giống dùng một cái búa gỗ gõ thùng sắt hơn: thùng, thùng thùng, thùng.",
+    "photo": "https://lh3.googleusercontent.com/d/1T1cBtAzk6epcrc_lFjHFuV_gDbZzB6FO=w640",
+    "memo": {
+     "hv": "ĐÔNG ĐÔNG",
+     "s": "Đông tiếng thùng thùng → thùng thùng.",
+     "chars": {
+      "咚": {
+       "hv": "ĐÔNG",
+       "p": [
+        [
+         "口",
+         "Khẩu · tiếng"
+        ],
+        [
+         "东",
+         "Đông · gợi âm đông"
+        ]
+       ],
+       "s": "Chữ có 口 chỉ tiếng thùng thùng → đông; 咚咚 là tiếng gõ thùng thùng.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 口 (Khẩu · tiếng) biểu nghĩa, phần còn lại gợi âm; chữ có 口 chỉ tiếng thùng thùng → nghĩa thùng thùng."
+      }
+     }
+    }
+   },
+   {
+    "word": "报告",
+    "pinyin": "bàogào",
+    "pos": "danh từ/động từ",
+    "meaning": "báo cáo",
+    "example": "他向老师报告了情况。",
+    "examplePinyin": "Tā xiàng lǎo shī bào gào le qíng kuàng.",
+    "exampleVi": "Anh ấy báo cáo tình hình với giáo viên.",
+    "example2": "飞船的飞行一直很正常，所以我并没有向地面报告这一情况。",
+    "examplePinyin2": "Fēi chuán de fēi xíng yì zhí hěn zhèng cháng suǒ yǐ wǒ bìng méi yǒu xiàng dì miàn bào gào zhè yì qíng kuàng.",
+    "exampleVi2": "Chuyến bay của tàu vũ trụ luôn rất bình thường, nên tôi đã không báo cáo tình huống này về mặt đất.",
+    "photo": "https://lh3.googleusercontent.com/d/1S7BysUlww8n1ZYKcQceVwzINnB7qX5Ze=w640",
+    "memo": {
+     "hv": "BÁO CÁO",
+     "s": "Báo đưa tin, cáo nói cho biết → báo cáo.",
+     "chars": {
+      "报": {
+       "hv": "BÁO",
+       "p": [
+        [
+         "扌",
+         "Thủ · tay"
+        ],
+        [
+         "报",
+         "Báo · báo tin"
+        ]
+       ],
+       "s": "Đưa tin, báo cáo → báo; 报告 là báo cáo.",
+       "t": "Hội ý",
+       "e": "Hội ý: 扌 (Thủ · tay) + 报 (Báo · báo tin) ghép lại gợi nghĩa của chữ 报."
+      },
+      "告": {
+       "hv": "CÁO",
+       "p": [
+        [
+         "口",
+         "Khẩu · miệng"
+        ],
+        [
+         "牛",
+         "Ngưu · gợi âm cáo"
+        ]
+       ],
+       "s": "Dùng miệng 口 nói cho biết → cáo; 报告 là báo cáo.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 口 (Khẩu · miệng) biểu nghĩa, phần còn lại gợi âm; dùng miệng 口 nói cho biết → nghĩa báo cáo."
+      }
+     }
+    }
+   },
+   {
+    "word": "窗户",
+    "pinyin": "chuānghu",
+    "pos": "danh từ",
+    "meaning": "cửa sổ",
+    "example": "请打开窗户。",
+    "examplePinyin": "Qǐng dǎ kāi chuāng hù.",
+    "exampleVi": "Hãy mở cửa sổ.",
+    "example2": "每次响声传来的时候，我就靠在飞船的窗户那里。",
+    "examplePinyin2": "Měi cì xiǎng shēng chuán lái de shí hou wǒ jiù kào zài fēi chuán de chuāng hu nà li.",
+    "exampleVi2": "Mỗi lần tiếng vang truyền đến, tôi lại dựa ở chỗ cửa sổ của tàu vũ trụ.",
+    "photo": "https://lh3.googleusercontent.com/d/1zvak8tuSSepleLy9AXMmpjrWI-O7NJWt=w640",
+    "memo": {
+     "hv": "SONG HỘ",
+     "s": "Song cửa lấy sáng, hộ cánh cửa → cửa sổ.",
+     "chars": {
+      "窗": {
+       "hv": "SONG",
+       "p": [
+        [
+         "穴",
+         "Huyệt · lỗ"
+        ],
+        [
+         "囱",
+         "gợi âm song"
+        ]
+       ],
+       "s": "Lỗ mở trên tường lấy sáng → song; 窗户 là cửa sổ.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 穴 (Huyệt · lỗ) biểu nghĩa, phần còn lại gợi âm; lỗ mở trên tường lấy sáng → nghĩa cửa sổ."
+      },
+      "户": {
+       "hv": "HỘ",
+       "p": [
+        [
+         "户",
+         "Hộ · cánh cửa"
+        ]
+       ],
+       "s": "Cánh cửa một bên → hộ; 窗户 là cửa sổ.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Cánh cửa một bên → hộ; 窗户 là cửa sổ."
+      }
+     }
+    }
+   },
+   {
+    "word": "猜测",
+    "pinyin": "cāicè",
+    "pos": "động từ/danh từ",
+    "meaning": "đoán; phỏng đoán",
+    "example": "我猜测他不会来。",
+    "examplePinyin": "Wǒ cāi cè tā bú huì lái.",
+    "exampleVi": "Tôi đoán anh ấy sẽ không đến.",
+    "example2": "回到地面后，人们对这个声音做过许多猜测。",
+    "examplePinyin2": "Huí dào dì miàn hòu rén men duì zhè ge shēng yīn zuò guò xǔ duō cāi cè.",
+    "exampleVi2": "Sau khi trở về mặt đất, mọi người đã đưa ra nhiều phỏng đoán về âm thanh này.",
+    "photo": "https://lh3.googleusercontent.com/d/1lbIjkEVzWuu-nLxHh10l-OsZVSKMDijq=w640",
+    "memo": {
+     "hv": "SAI TRẮC",
+     "s": "Sai đoán, trắc đo lường → phỏng đoán.",
+     "chars": {
+      "猜": {
+       "hv": "SAI",
+       "p": [
+        [
+         "犭",
+         "Khuyển · thú"
+        ],
+        [
+         "青",
+         "Thanh · gợi âm sai"
+        ]
+       ],
+       "s": "Đoán, phỏng đoán → sai; 猜测 là phỏng đoán.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 犭 (Khuyển · thú) biểu nghĩa, phần còn lại gợi âm; đoán, phỏng đoán → nghĩa đoán."
+      },
+      "测": {
+       "hv": "TRẮC",
+       "p": [
+        [
+         "氵",
+         "Thủy · nước"
+        ],
+        [
+         "则",
+         "Tắc · gợi âm trắc"
+        ]
+       ],
+       "s": "Đo đạc như đo mực nước → trắc; 预测 là dự báo.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 氵 (Thủy · nước) biểu nghĩa, phần còn lại gợi âm; đo đạc như đo mực nước → nghĩa đoán."
+      }
+     }
+    }
+   },
+   {
+    "word": "录音",
+    "pinyin": "lùyīn",
+    "pos": "danh từ/động từ",
+    "meaning": "bản ghi âm; ghi âm",
+    "example": "我听了这段录音。",
+    "examplePinyin": "Wǒ tīng le zhè duàn lù yīn.",
+    "exampleVi": "Tôi đã nghe đoạn ghi âm này.",
+    "example2": "技术人员拿着录音让我一次又一次地听。",
+    "examplePinyin2": "Jì shù rén yuán ná zhe lù yīn ràng wǒ yí cì yòu yí cì de tīng.",
+    "exampleVi2": "Nhân viên kỹ thuật cầm bản ghi âm cho tôi nghe hết lần này đến lần khác.",
+    "photo": "https://lh3.googleusercontent.com/d/12N6Pwd0qISsHoac6q0HkYKsRC8XMl9rF=w640",
+    "memo": {
+     "hv": "LỤC ÂM",
+     "s": "Lục ghi lại, âm tiếng → bản ghi âm.",
+     "chars": {
+      "录": {
+       "hv": "LỤC",
+       "p": [
+        [
+         "录",
+         "Lục · ghi chép"
+        ]
+       ],
+       "s": "Ghi lại → lục; 录音 là ghi âm.",
+       "t": "Hội ý",
+       "e": "Hội ý: 录 (Lục · ghi chép) ghép lại gợi nghĩa của chữ 录."
+      },
+      "音": {
+       "hv": "ÂM",
+       "p": [
+        [
+         "音",
+         "Âm · tiếng"
+        ]
+       ],
+       "s": "Tiếng, âm thanh → âm; 录音 là bản ghi âm.",
+       "t": "Hội ý",
+       "e": "Hội ý: 音 (Âm · tiếng) ghép lại gợi nghĩa của chữ 音."
+      }
+     }
+    }
+   },
+   {
+    "word": "职业",
+    "pinyin": "zhíyè",
+    "pos": "danh từ",
+    "meaning": "nghề nghiệp",
+    "example": "你的职业是什么？",
+    "examplePinyin": "Nǐ de zhí yè shì shén me?",
+    "exampleVi": "Nghề nghiệp của bạn là gì?",
+    "example2": "不然就对不起我们的这份职业。",
+    "examplePinyin2": "Bù rán jiù duì bu qǐ wǒ men de zhè fèn zhí yè.",
+    "exampleVi2": "Nếu không thì có lỗi với nghề nghiệp này của chúng ta.",
+    "photo": "https://lh3.googleusercontent.com/d/1yqFrp-yTUUevo_BPvmHkL0T9rujD3xEK=w640",
+    "memo": {
+     "hv": "CHỨC NGHIỆP",
+     "s": "Chức công việc, nghiệp nghề → nghề nghiệp.",
+     "chars": {
+      "职": {
+       "hv": "CHỨC",
+       "p": [
+        [
+         "耳",
+         "Nhĩ · tai"
+        ],
+        [
+         "只",
+         "Chỉ · gợi âm chức"
+        ]
+       ],
+       "s": "Công việc, chức vụ → chức; 职业 là nghề nghiệp.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 耳 (Nhĩ · tai) biểu nghĩa, phần còn lại gợi âm; công việc, chức vụ → nghĩa nghề nghiệp."
+      },
+      "业": {
+       "hv": "NGHIỆP",
+       "p": [
+        [
+         "业",
+         "Nghiệp · nghề, việc"
+        ]
+       ],
+       "s": "Nghề, sự nghiệp → nghiệp; 职业 là nghề nghiệp, 事业 là sự nghiệp.",
+       "t": "Hội ý",
+       "e": "Hội ý: 业 (Nghiệp · nghề, việc) ghép lại gợi nghĩa của chữ 业."
+      }
+     }
+    }
+   },
+   {
+    "word": "作为",
+    "pinyin": "zuòwéi",
+    "pos": "giới từ/động từ",
+    "meaning": "với tư cách là; coi như",
+    "example": "作为学生，要努力学习。",
+    "examplePinyin": "Zuò wéi xué shēng, yào nǔ lì xué xí.",
+    "exampleVi": "Với tư cách là học sinh, phải chăm chỉ học tập.",
+    "example2": "作为中国第一位飞往太空的航天员，我也难免会遇到无法预测的情况。",
+    "examplePinyin2": "Zuò wéi zhōng guó dì yí wèi fēi wǎng tài kōng de háng tiān yuán wǒ yě nán miǎn huì yù dào wú fǎ yù cè de qíng kuàng.",
+    "exampleVi2": "Với tư cách là phi hành gia đầu tiên của Trung Quốc bay vào vũ trụ, tôi cũng khó tránh khỏi gặp tình huống không thể dự đoán.",
+    "photo": "https://lh3.googleusercontent.com/d/18CbdgKvIa-BxX2EA4w7Eej5UjVsz2swW=w640",
+    "memo": {
+     "hv": "TÁC VI",
+     "s": "Tác đóng vai, vi là → với tư cách là.",
+     "chars": {
+      "作": {
+       "hv": "TÁC",
+       "p": [
+        [
+         "亻",
+         "Nhân · người"
+        ],
+        [
+         "乍",
+         "Sạ · gợi âm tác"
+        ]
+       ],
+       "s": "Người 亻 làm việc, đóng vai → tác; 作为 là với tư cách là.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 亻 (Nhân · người) biểu nghĩa, phần còn lại gợi âm; người 亻 làm việc, đóng vai → nghĩa với tư cách là."
+      },
+      "为": {
+       "hv": "VI",
+       "p": [
+        [
+         "为",
+         "Vi · làm, là"
+        ]
+       ],
+       "s": "Làm, là, vì → vi; 作为 là với tư cách.",
+       "t": "Hội ý",
+       "e": "Hội ý: 为 (Vi · làm, là) ghép lại gợi nghĩa của chữ 为."
+      }
+     }
+    }
+   },
+   {
+    "word": "难免",
+    "pinyin": "nánmiǎn",
+    "pos": "tính từ/phó từ",
+    "meaning": "khó tránh khỏi",
+    "example": "学习中难免会犯错误。",
+    "examplePinyin": "Xué xí zhōng nán miǎn huì fàn cuò wù.",
+    "exampleVi": "Trong học tập khó tránh khỏi mắc lỗi.",
+    "example2": "我也难免会遇到一些突然发生的情况。",
+    "examplePinyin2": "Wǒ yě nán miǎn huì yù dào yì xiē tū rán fā shēng de qíng kuàng.",
+    "exampleVi2": "Tôi cũng khó tránh khỏi gặp một số tình huống đột ngột xảy ra.",
+    "photo": "https://lh3.googleusercontent.com/d/1NbYiNxHR8IHYcxdqKNL5dMDUL1PR7Vic=w640",
+    "memo": {
+     "hv": "NAN MIỄN",
+     "s": "Nan khó, miễn tránh khỏi → khó tránh khỏi.",
+     "chars": {
+      "难": {
+       "hv": "NAN",
+       "p": [
+        [
+         "难",
+         "Nan · khó"
+        ]
+       ],
+       "s": "Khó khăn, gian nan → nan; 难题 là vấn đề nan giải, 难免 là khó tránh.",
+       "t": "Hội ý",
+       "e": "Hội ý: 难 (Nan · khó) ghép lại gợi nghĩa của chữ 难."
+      },
+      "免": {
+       "hv": "MIỄN",
+       "p": [
+        [
+         "免",
+         "Miễn · tránh khỏi"
+        ]
+       ],
+       "s": "Tránh khỏi, miễn → miễn; 难免 là khó tránh khỏi.",
+       "t": "Hội ý",
+       "e": "Hội ý: 免 (Miễn · tránh khỏi) ghép lại gợi nghĩa của chữ 免."
+      }
+     }
+    }
+   },
+   {
+    "word": "产生",
+    "pinyin": "chǎnshēng",
+    "pos": "động từ",
+    "meaning": "nảy sinh; tạo ra",
+    "example": "他对汉语产生了兴趣。",
+    "examplePinyin": "Tā duì hàn yǔ chǎn shēng le xìng qù.",
+    "exampleVi": "Anh ấy nảy sinh hứng thú với tiếng Trung.",
+    "example2": "百分之八九十的航天员都会产生一种感觉。",
+    "examplePinyin2": "Bǎi fēn zhī bā jiǔ shí de háng tiān yuán dōu huì chǎn shēng yì zhǒng gǎn jué.",
+    "exampleVi2": "Tám mươi đến chín mươi phần trăm phi hành gia đều nảy sinh một cảm giác.",
+    "photo": "https://lh3.googleusercontent.com/d/13a_xEj1TfsecxFvfdr4wh60wZMgWGGVg=w640",
+    "memo": {
+     "hv": "SẢN SINH",
+     "s": "Sản sinh ra, sinh mọc lên → nảy sinh.",
+     "chars": {
+      "产": {
+       "hv": "SẢN",
+       "p": [
+        [
+         "产",
+         "Sản · sinh ra"
+        ]
+       ],
+       "s": "Sinh ra, tạo ra → sản; 产生 là nảy sinh.",
+       "t": "Hội ý",
+       "e": "Hội ý: 产 (Sản · sinh ra) ghép lại gợi nghĩa của chữ 产."
+      },
+      "生": {
+       "hv": "SINH",
+       "p": [
+        [
+         "生",
+         "Sinh · sống, sinh"
+        ]
+       ],
+       "s": "Mầm cây mọc lên, sinh ra → sinh; 产生 là nảy sinh.",
+       "t": "Tượng hình",
+       "e": "Tượng hình: Mầm cây mọc lên, sinh ra → sinh; 产生 là nảy sinh."
+      }
+     }
+    }
+   },
+   {
+    "word": "导致",
+    "pinyin": "dǎozhì",
+    "pos": "động từ",
+    "meaning": "dẫn đến; gây ra",
+    "example": "粗心导致了错误。",
+    "examplePinyin": "Cū xīn dǎo zhì le cuò wù.",
+    "exampleVi": "Sự bất cẩn đã dẫn đến sai lầm.",
+    "example2": "严重时还可能导致空间运动病。",
+    "examplePinyin2": "Yán zhòng shí hái kě néng dǎo zhì kōng jiān yùn dòng bìng.",
+    "exampleVi2": "Khi nghiêm trọng còn có thể dẫn đến bệnh say không gian.",
+    "photo": "https://lh3.googleusercontent.com/d/1DcU3BD-_w2NsOcJ0q-ftWe0L0AwVC0fy=w640",
+    "memo": {
+     "hv": "ĐẠO TRÍ",
+     "s": "Đạo dẫn dắt, trí đưa đến → dẫn đến.",
+     "chars": {
+      "导": {
+       "hv": "ĐẠO",
+       "p": [
+        [
+         "导",
+         "Đạo · dẫn dắt"
+        ]
+       ],
+       "s": "Dẫn dắt, đưa tới → đạo; 导致 là dẫn đến.",
+       "t": "Hội ý",
+       "e": "Hội ý: 导 (Đạo · dẫn dắt) ghép lại gợi nghĩa của chữ 导."
+      },
+      "致": {
+       "hv": "TRÍ",
+       "p": [
+        [
+         "至",
+         "Chí · đến"
+        ],
+        [
+         "攵",
+         "Phộc · làm"
+        ]
+       ],
+       "s": "Đưa đến kết quả → trí; 导致 là gây ra, dẫn đến.",
+       "t": "Hội ý",
+       "e": "Hội ý: 至 (Chí · đến) + 攵 (Phộc · làm) ghép lại gợi nghĩa của chữ 致."
+      }
+     }
+    }
+   },
+   {
+    "word": "改进",
+    "pinyin": "gǎijìn",
+    "pos": "động từ",
+    "meaning": "cải tiến; cải thiện",
+    "example": "我们要改进方法。",
+    "examplePinyin": "Wǒ men yào gǎi jìn fāng fǎ.",
+    "exampleVi": "Chúng ta phải cải thiện phương pháp.",
+    "example2": "飞船内部也经过了改进，上下刷着不同的颜色。",
+    "examplePinyin2": "Fēi chuán nèi bù yě jīng guò le gǎi jìn shàng xià shuā zhe bù tóng de yán sè.",
+    "exampleVi2": "Bên trong tàu vũ trụ cũng đã được cải tiến, trên dưới sơn màu khác nhau.",
+    "photo": "https://lh3.googleusercontent.com/d/1KQtDJLvTGXEmwvslnNA5_2h5m3GrXH8T=w640",
+    "memo": {
+     "hv": "CẢI TIẾN",
+     "s": "Cải sửa đổi, tiến bước tới → cải tiến.",
+     "chars": {
+      "改": {
+       "hv": "CẢI",
+       "p": [
+        [
+         "攵",
+         "Phộc · đánh, làm"
+        ],
+        [
+         "己",
+         "Kỷ · gợi âm cải"
+        ]
+       ],
+       "s": "Sửa đổi → cải; 改进 là cải tiến.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 攵 (Phộc · đánh, làm) biểu nghĩa, phần còn lại gợi âm; sửa đổi → nghĩa cải tiến."
+      },
+      "进": {
+       "hv": "TIẾN",
+       "p": [
+        [
+         "辶",
+         "Sước · đi"
+        ],
+        [
+         "井",
+         "Tỉnh · gợi âm tiến"
+        ]
+       ],
+       "s": "Bước đi 辶 về phía trước, vào trong → tiến; 进入 là đi vào.",
+       "t": "Hình thanh",
+       "e": "Hình thanh: thành phần 辶 (Sước · đi) biểu nghĩa, phần còn lại gợi âm; bước đi 辶 về phía trước, vào trong → nghĩa cải tiến."
+      }
+     }
+    }
+   },
+   {
+    "word": "直到",
+    "pinyin": "zhídào",
+    "pos": "giới từ/động từ",
+    "meaning": "cho đến khi; mãi đến",
+    "example": "他直到晚上十点才回家。",
+    "examplePinyin": "Tā zhí dào wǎn shàng shí diǎn cái huí jiā.",
+    "exampleVi": "Mãi đến mười giờ tối anh ấy mới về nhà.",
+    "example2": "但是，直到现在也没有确认。",
+    "examplePinyin2": "Dàn shì zhí dào xiàn zài yě méi yǒu què rèn.",
+    "exampleVi2": "Nhưng cho đến bây giờ vẫn chưa xác nhận được.",
+    "photo": "https://lh3.googleusercontent.com/d/1dwtSH7ML74oObs7nUgB9-LXwZtbVxuXJ=w640",
+    "memo": {
+     "hv": "TRỰC ĐÁO",
+     "s": "Trực thẳng, đáo đến → cho đến khi, mãi đến.",
+     "chars": {
+      "直": {
+       "hv": "TRỰC",
+       "p": [
+        [
+         "直",
+         "Trực · thẳng"
+        ]
+       ],
+       "s": "Thẳng, trực tiếp → trực; 直到 là cho đến khi.",
+       "t": "Hội ý",
+       "e": "Hội ý: 直 (Trực · thẳng) ghép lại gợi nghĩa của chữ 直."
+      },
+      "到": {
+       "hv": "ĐÁO",
+       "p": [
+        [
+         "到",
+         "Đáo · đến"
+        ]
+       ],
+       "s": "Đi đến nơi → đáo; 直到 là mãi đến.",
+       "t": "Hội ý",
+       "e": "Hội ý: 到 (Đáo · đến) ghép lại gợi nghĩa của chữ 到."
+      }
+     }
+    }
+   }
+  ],
   "text": [],
   "grammar": []
  },
